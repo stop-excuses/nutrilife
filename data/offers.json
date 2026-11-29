@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:58:50.229840Z",
+  "generated_at": "2026-11-29T23:01:12.277395Z",
   "store_last_scraped": {
     "Billa": "2026-11-27",
     "Dar": "2026-11-27",
@@ -11,10 +11,10 @@
   "unavailable_stores": [
     "Kaufland"
   ],
-  "content_hash": "a635eb2f04f04abd86aa36da4fd1ff88",
-  "total_offers": 4237,
+  "content_hash": "a5405cb23adf7f2dc086ca72df4ef40f",
+  "total_offers": 4230,
   "promo_offers": 1570,
-  "assortment_offers": 2667,
+  "assortment_offers": 2660,
   "stores": [
     "Billa",
     "Dar",
@@ -242,101 +242,6 @@
         ]
       ],
       "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Lidl",
-      "address": null,
-      "new_price": 3.99,
-      "new_price_eur": 2.04,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 39.9,
-      "price_per_kg_eur": 20.4,
-      "source_type": "assortment",
-      "available_stores": [
-        "Lidl"
-      ],
-      "store_prices": [
-        {
-          "store": "Lidl",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Lidl",
-      "best_price": 3.99,
-      "comparison_count": 1,
-      "product_id": "lidl-норвежка-пушена-сьомга-100g",
-      "weight_grams": 100,
-      "weight_raw": "100 g",
-      "name": "Норвежка пушена сьомга",
-      "image": "https://www.lidl.bg/assets/gcpee3df702bd7d46249601cf920d6111ec.png",
-      "category": "canned",
-      "emoji": "🥫",
-      "health_score": 10,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": true,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "high_protein",
-        "keto",
-        "mediterranean"
-      ],
-      "macros": {
-        "kcal": 208,
-        "p": 20,
-        "f": 13,
-        "c": 0
-      },
-      "avg_price": 7.48,
-      "lowest_price": 3.99,
-      "lowest_price_date": "2026-11-15",
-      "price_history": [
-        [
-          "2026-05-07",
-          5.26,
-          6.98,
-          25
-        ],
-        [
-          "2026-07-12",
-          7.8,
-          null,
-          null
-        ],
-        [
-          "2026-07-26",
-          13.48,
-          null,
-          null
-        ],
-        [
-          "2026-09-27",
-          6.89,
-          null,
-          null
-        ],
-        [
-          "2026-11-15",
-          3.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
       "price_signal": "buy"
     },
     {
@@ -3401,76 +3306,6 @@
     {
       "store": "Lidl",
       "address": null,
-      "new_price": 2.3,
-      "new_price_eur": 1.18,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 23.0,
-      "price_per_kg_eur": 11.76,
-      "source_type": "assortment",
-      "available_stores": [
-        "Lidl"
-      ],
-      "store_prices": [
-        {
-          "store": "Lidl",
-          "price": 2.3,
-          "price_eur": 1.18,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Lidl",
-      "best_price": 2.3,
-      "comparison_count": 1,
-      "product_id": "lidl-меко-сирене-100g",
-      "weight_grams": 100,
-      "weight_raw": "100 g",
-      "name": "Меко сирене",
-      "image": "https://www.lidl.bg/assets/gcp500a363a2ec34b358d4bd338da056fa1.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 2.3,
-      "lowest_price": 2.3,
-      "lowest_price_date": "2026-11-22",
-      "price_history": [
-        [
-          "2026-11-22",
-          2.3,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Lidl",
-      "address": null,
       "new_price": 2.99,
       "new_price_eur": 1.53,
       "old_price": null,
@@ -5885,96 +5720,6 @@
     {
       "store": "Lidl",
       "address": null,
-      "new_price": 2.7,
-      "new_price_eur": 1.38,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 13.5,
-      "price_per_kg_eur": 6.9,
-      "source_type": "assortment",
-      "available_stores": [
-        "Lidl"
-      ],
-      "store_prices": [
-        {
-          "store": "Lidl",
-          "price": 2.7,
-          "price_eur": 1.38,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Lidl",
-      "best_price": 2.7,
-      "comparison_count": 1,
-      "product_id": "lidl-британски-чедър-200g",
-      "weight_grams": 200,
-      "weight_raw": "200 g",
-      "name": "Британски чедър",
-      "image": "https://www.lidl.bg/assets/gcpf43b7f6f6689463baa695ba3c342756b.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 334,
-        "p": 21,
-        "f": 28,
-        "c": 0.5
-      },
-      "avg_price": 5.56,
-      "lowest_price": 2.7,
-      "lowest_price_date": "2026-11-22",
-      "price_history": [
-        [
-          "2026-05-31",
-          7.41,
-          null,
-          null
-        ],
-        [
-          "2026-06-14",
-          6.49,
-          null,
-          null
-        ],
-        [
-          "2026-07-12",
-          7.41,
-          null,
-          null
-        ],
-        [
-          "2026-10-18",
-          3.79,
-          null,
-          null
-        ],
-        [
-          "2026-11-22",
-          2.7,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Lidl",
-      "address": null,
       "new_price": 2.89,
       "new_price_eur": 1.48,
       "old_price": null,
@@ -6112,90 +5857,6 @@
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "Lidl",
-      "address": null,
-      "new_price": 2.99,
-      "new_price_eur": 1.53,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 11.96,
-      "price_per_kg_eur": 6.12,
-      "source_type": "assortment",
-      "available_stores": [
-        "Lidl"
-      ],
-      "store_prices": [
-        {
-          "store": "Lidl",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Lidl",
-      "best_price": 2.99,
-      "comparison_count": 1,
-      "product_id": "lidl-масло-250g",
-      "weight_grams": 250,
-      "weight_raw": "250 g",
-      "name": "Масло",
-      "image": "https://www.lidl.bg/assets/gcp5dda0075690242aa8ac2c8e9551cf083.jpg",
-      "category": "other",
-      "emoji": "🛒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 717,
-        "p": 0.9,
-        "f": 81,
-        "c": 0.1
-      },
-      "avg_price": 2.71,
-      "lowest_price": 1.89,
-      "lowest_price_date": "2026-10-04",
-      "price_history": [
-        [
-          "2026-09-27",
-          3.79,
-          null,
-          null
-        ],
-        [
-          "2026-10-04",
-          1.89,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          2.19,
-          null,
-          null
-        ],
-        [
-          "2026-11-22",
-          2.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
     },
     {
       "store": "Lidl",
@@ -9768,160 +9429,6 @@
     {
       "store": "Lidl",
       "address": null,
-      "new_price": 1.78,
-      "new_price_eur": 0.91,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 16.18,
-      "price_per_kg_eur": 8.27,
-      "source_type": "assortment",
-      "available_stores": [
-        "Lidl"
-      ],
-      "store_prices": [
-        {
-          "store": "Lidl",
-          "price": 1.78,
-          "price_eur": 0.91,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Lidl",
-      "best_price": 1.78,
-      "comparison_count": 1,
-      "product_id": "lidl-десерт-110g",
-      "weight_grams": 110,
-      "weight_raw": "110 g",
-      "name": "Десерт",
-      "image": "https://www.lidl.bg/assets/gcp79e55f85e2334f97819baa98a00f4eb2.png",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 3.34,
-      "lowest_price": 1.78,
-      "lowest_price_date": "2026-11-22",
-      "price_history": [
-        [
-          "2026-07-19",
-          7.59,
-          null,
-          null
-        ],
-        [
-          "2026-08-23",
-          1.79,
-          null,
-          null
-        ],
-        [
-          "2026-09-13",
-          3.88,
-          null,
-          null
-        ],
-        [
-          "2026-10-04",
-          1.79,
-          null,
-          null
-        ],
-        [
-          "2026-10-18",
-          3.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-01",
-          2.55,
-          null,
-          null
-        ],
-        [
-          "2026-11-22",
-          1.78,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Lidl",
-      "address": null,
-      "new_price": 1.79,
-      "new_price_eur": 0.92,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 14.32,
-      "price_per_kg_eur": 7.32,
-      "source_type": "assortment",
-      "available_stores": [
-        "Lidl"
-      ],
-      "store_prices": [
-        {
-          "store": "Lidl",
-          "price": 1.79,
-          "price_eur": 0.92,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Lidl",
-      "best_price": 1.79,
-      "comparison_count": 1,
-      "product_id": "lidl-гурме-пастет-125g",
-      "weight_grams": 125,
-      "weight_raw": "125 g",
-      "name": "Гурме пастет",
-      "image": "https://www.lidl.bg/assets/gcpc69b42d4955a488ca4abd83c4b26644d.png",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": true,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 1.79,
-      "lowest_price": 1.79,
-      "lowest_price_date": "2026-11-22",
-      "price_history": [
-        [
-          "2026-11-22",
-          1.79,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Lidl",
-      "address": null,
       "new_price": 1.89,
       "new_price_eur": 0.97,
       "old_price": 2.29,
@@ -10455,6 +9962,107 @@
     {
       "store": "Lidl",
       "address": null,
+      "new_price": 2.04,
+      "new_price_eur": 1.04,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 11.33,
+      "price_per_kg_eur": 5.79,
+      "source_type": "assortment",
+      "available_stores": [
+        "Lidl"
+      ],
+      "store_prices": [
+        {
+          "store": "Lidl",
+          "price": 2.04,
+          "price_eur": 1.04,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Lidl",
+      "best_price": 2.04,
+      "comparison_count": 1,
+      "product_id": "lidl-десерт-180g",
+      "weight_grams": 180,
+      "weight_raw": "180 g",
+      "name": "Десерт",
+      "image": "https://www.lidl.bg/assets/gcp3bca597256794841be58421f9175305f.jpg",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 3.18,
+      "lowest_price": 1.78,
+      "lowest_price_date": "2026-11-22",
+      "price_history": [
+        [
+          "2026-07-19",
+          7.59,
+          null,
+          null
+        ],
+        [
+          "2026-08-23",
+          1.79,
+          null,
+          null
+        ],
+        [
+          "2026-09-13",
+          3.88,
+          null,
+          null
+        ],
+        [
+          "2026-10-04",
+          1.79,
+          null,
+          null
+        ],
+        [
+          "2026-10-18",
+          3.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-01",
+          2.55,
+          null,
+          null
+        ],
+        [
+          "2026-11-22",
+          1.78,
+          null,
+          null
+        ],
+        [
+          "2026-11-29",
+          2.04,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "good"
+    },
+    {
+      "store": "Lidl",
+      "address": null,
       "new_price": 2.09,
       "new_price_eur": 1.07,
       "old_price": null,
@@ -10769,140 +10377,6 @@
     {
       "store": "Lidl",
       "address": null,
-      "new_price": 2.55,
-      "new_price_eur": 1.3,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 21.25,
-      "price_per_kg_eur": 10.86,
-      "source_type": "assortment",
-      "available_stores": [
-        "Lidl"
-      ],
-      "store_prices": [
-        {
-          "store": "Lidl",
-          "price": 2.55,
-          "price_eur": 1.3,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Lidl",
-      "best_price": 2.55,
-      "comparison_count": 1,
-      "product_id": "lidl-десерт-в-чаша-120g",
-      "weight_grams": 120,
-      "weight_raw": "2 x 60 g",
-      "name": "Десерт в чаша",
-      "image": "https://www.lidl.bg/assets/gcp411a10771c5b49548027e6236fb06de3.png",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 2.97,
-      "lowest_price": 1.79,
-      "lowest_price_date": "2026-11-08",
-      "price_history": [
-        [
-          "2026-07-12",
-          4.99,
-          null,
-          null
-        ],
-        [
-          "2026-10-11",
-          2.55,
-          null,
-          null
-        ],
-        [
-          "2026-11-08",
-          1.79,
-          null,
-          null
-        ],
-        [
-          "2026-11-15",
-          2.55,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "good"
-    },
-    {
-      "store": "Lidl",
-      "address": null,
-      "new_price": 2.55,
-      "new_price_eur": 1.3,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "Lidl"
-      ],
-      "store_prices": [
-        {
-          "store": "Lidl",
-          "price": 2.55,
-          "price_eur": 1.3,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Lidl",
-      "best_price": 2.55,
-      "comparison_count": 1,
-      "product_id": "lidl-фует",
-      "name": "Фует",
-      "image": "https://www.lidl.bg/assets/gcpcb4ab938f04a4890980de3c7557d3334.png",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 2.55,
-      "lowest_price": 2.55,
-      "lowest_price_date": "2026-10-18",
-      "price_history": [
-        [
-          "2026-10-18",
-          2.55,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Lidl",
-      "address": null,
       "new_price": 2.99,
       "new_price_eur": 1.53,
       "old_price": 3.83,
@@ -10958,6 +10432,71 @@
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "Lidl",
+      "address": null,
+      "new_price": 2.99,
+      "new_price_eur": 1.53,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 13.0,
+      "price_per_kg_eur": 6.65,
+      "source_type": "assortment",
+      "available_stores": [
+        "Lidl"
+      ],
+      "store_prices": [
+        {
+          "store": "Lidl",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Lidl",
+      "best_price": 2.99,
+      "comparison_count": 1,
+      "product_id": "lidl-гурме-пастет-230g",
+      "weight_grams": 230,
+      "weight_raw": "230 g",
+      "name": "Гурме пастет",
+      "image": "https://www.lidl.bg/assets/gcp91ecb7ce9c904c6eb1702977e661f499.png",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 2.39,
+      "lowest_price": 1.79,
+      "lowest_price_date": "2026-11-22",
+      "price_history": [
+        [
+          "2026-11-22",
+          1.79,
+          null,
+          null
+        ],
+        [
+          "2026-11-29",
+          2.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "wait"
     },
     {
       "store": "Lidl",
@@ -11076,101 +10615,6 @@
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "Lidl",
-      "address": null,
-      "new_price": 3.09,
-      "new_price_eur": 1.58,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 30.9,
-      "price_per_kg_eur": 15.8,
-      "source_type": "assortment",
-      "available_stores": [
-        "Lidl"
-      ],
-      "store_prices": [
-        {
-          "store": "Lidl",
-          "price": 3.09,
-          "price_eur": 1.58,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Lidl",
-      "best_price": 3.09,
-      "comparison_count": 1,
-      "product_id": "lidl-пармиджано-реджано-100g",
-      "weight_grams": 100,
-      "weight_raw": "100 g",
-      "name": "Пармиджано Реджано",
-      "image": "https://www.lidl.bg/assets/gcp51a7fb2024ca4bdfaad94e709b9b6972.png",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 4.82,
-      "lowest_price": 2.59,
-      "lowest_price_date": "2026-08-23",
-      "price_history": [
-        [
-          "2026-04-25",
-          5.07,
-          null,
-          null
-        ],
-        [
-          "2026-05-31",
-          6.04,
-          null,
-          null
-        ],
-        [
-          "2026-06-14",
-          5.85,
-          7.49,
-          22
-        ],
-        [
-          "2026-06-28",
-          5.07,
-          null,
-          null
-        ],
-        [
-          "2026-07-12",
-          6.04,
-          null,
-          null
-        ],
-        [
-          "2026-08-23",
-          2.59,
-          null,
-          null
-        ],
-        [
-          "2026-11-22",
-          3.09,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "good"
     },
     {
       "store": "Lidl",
