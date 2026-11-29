@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:27:14.707806Z",
+  "generated_at": "2026-11-29T21:10:33.805002Z",
   "store_last_scraped": {
     "Billa": "2026-11-27",
     "Dar": "2026-11-27",
@@ -11,9 +11,9 @@
   "unavailable_stores": [
     "Kaufland"
   ],
-  "content_hash": "84d43fde2dad74b20abc447e67a44600",
-  "total_offers": 4277,
-  "promo_offers": 1590,
+  "content_hash": "a87c43f6b6c815006bd3bfc02cfa0451",
+  "total_offers": 4275,
+  "promo_offers": 1588,
   "assortment_offers": 2687,
   "stores": [
     "Billa",
@@ -5917,81 +5917,6 @@
     {
       "store": "Lidl",
       "address": null,
-      "new_price": 0.99,
-      "new_price_eur": 0.51,
-      "old_price": 1.53,
-      "old_price_eur": 0.78,
-      "discount_pct": 35,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 0.99,
-      "price_per_kg_eur": 0.51,
-      "source_type": "promo",
-      "available_stores": [
-        "Lidl"
-      ],
-      "store_prices": [
-        {
-          "store": "Lidl",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.53,
-          "old_price_eur": 0.78,
-          "discount_pct": 35,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Lidl",
-      "best_price": 0.99,
-      "comparison_count": 1,
-      "product_id": "lidl-сок-мултивитамин-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 l",
-      "name": "Сок Мултивитамин",
-      "image": "https://www.lidl.bg/assets/gcp4998ed047d0a430292b725c48f0797af.png",
-      "category": "drinks",
-      "emoji": "🍺",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "avg_price": 0.69,
-      "lowest_price": 0.33,
-      "lowest_price_date": "2026-09-06",
-      "price_history": [
-        [
-          "2026-09-06",
-          0.33,
-          0.45,
-          27
-        ],
-        [
-          "2026-10-22",
-          0.76,
-          1.53,
-          50
-        ],
-        [
-          "2026-11-22",
-          0.99,
-          1.53,
-          35
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
-      "store": "Lidl",
-      "address": null,
       "new_price": 1.15,
       "new_price_eur": 0.59,
       "old_price": 1.53,
@@ -8571,93 +8496,6 @@
     {
       "store": "Lidl",
       "address": null,
-      "new_price": 4.6,
-      "new_price_eur": 2.35,
-      "old_price": 9.2,
-      "old_price_eur": 4.7,
-      "discount_pct": 50,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 2.3,
-      "price_per_kg_eur": 1.18,
-      "source_type": "promo",
-      "available_stores": [
-        "Lidl"
-      ],
-      "store_prices": [
-        {
-          "store": "Lidl",
-          "price": 4.6,
-          "price_eur": 2.35,
-          "old_price": 9.2,
-          "old_price_eur": 4.7,
-          "discount_pct": 50,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Lidl",
-      "best_price": 4.6,
-      "comparison_count": 1,
-      "product_id": "lidl-бутербанички-2000g",
-      "weight_grams": 2000,
-      "weight_raw": "2 x 1 kg",
-      "name": "Бутербанички",
-      "image": "https://www.lidl.bg/assets/gcpca7cdda3cddf42419d28c8f15b48d463.png",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 160,
-        "p": 20,
-        "f": 9,
-        "c": 0
-      },
-      "avg_price": 5.35,
-      "lowest_price": 2.79,
-      "lowest_price_date": "2026-09-13",
-      "price_history": [
-        [
-          "2026-05-07",
-          4.99,
-          null,
-          null
-        ],
-        [
-          "2026-07-26",
-          9.0,
-          17.99,
-          50
-        ],
-        [
-          "2026-09-13",
-          2.79,
-          null,
-          null
-        ],
-        [
-          "2026-11-22",
-          4.6,
-          9.2,
-          50
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "good"
-    },
-    {
-      "store": "Lidl",
-      "address": null,
       "new_price": 4.99,
       "new_price_eur": 2.55,
       "old_price": null,
@@ -10597,7 +10435,7 @@
       "weight_grams": 1500,
       "weight_raw": "1.5 l",
       "name": "Негазирана безалкохолна напитка",
-      "image": "https://www.lidl.bg/assets/gcpcb7cd553ae974f9b82ae05a1db86d57e.png",
+      "image": "https://www.lidl.bg/assets/gcp6ffb772a133847b9ad3e0a65c4dd40c9.png",
       "category": "bread",
       "emoji": "🍞",
       "health_score": 2,

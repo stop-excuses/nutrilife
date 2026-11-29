@@ -1,5 +1,5 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-11-29T18:59:49.547353Z",
+  "generated_at": "2026-11-29T21:10:31.529214Z",
   "total_products": 62201,
   "products": [
     {
@@ -2525449,7 +2525449,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcpcb7cd553ae974f9b82ae05a1db86d57e.png",
+      "image": "https://www.lidl.bg/assets/gcp6ffb772a133847b9ad3e0a65c4dd40c9.png",
       "product_id": "lidl-негазирана-безалкохолна-напитка-1500g",
       "last_seen": "2026-11-29",
       "first_seen": "2026-05-16",
