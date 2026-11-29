@@ -1,6 +1,6 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-11-29T21:10:31.529214Z",
-  "total_products": 62201,
+  "generated_at": "2026-11-29T21:58:47.463708Z",
+  "total_products": 62202,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -2483358,104 +2483358,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 1.49
     },
     {
-      "name": "Боровинки",
-      "store": "Lidl",
-      "emoji": "🥦",
-      "category": "vegetable",
-      "weight_raw": "125 g",
-      "weight_grams": 125,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 9,
-      "diet_tags": [],
-      "macros": {
-        "kcal": 57,
-        "p": 0.7,
-        "f": 0.3,
-        "c": 14
-      },
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp10a4fd8f3f164978ae6570e1cef1f341.jpg",
-      "product_id": "lidl-боровинки-125g",
-      "last_seen": "2026-11-29",
-      "first_seen": "2026-05-07",
-      "price_history": [
-        {
-          "date": "2026-05-07",
-          "store": "Lidl",
-          "price": 4.99,
-          "price_eur": 2.55,
-          "old_price": 7.22,
-          "discount_pct": 31
-        },
-        {
-          "date": "2026-05-31",
-          "store": "Lidl",
-          "price": 4.67,
-          "price_eur": 2.39,
-          "old_price": 7.22,
-          "discount_pct": 35
-        },
-        {
-          "date": "2026-06-14",
-          "store": "Lidl",
-          "price": 1.94,
-          "price_eur": 0.99,
-          "old_price": 3.5,
-          "discount_pct": 45
-        },
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 7.02,
-          "price_eur": 3.59,
-          "old_price": 10.93,
-          "discount_pct": 36
-        },
-        {
-          "date": "2026-11-08",
-          "store": "Lidl",
-          "price": 1.69,
-          "price_eur": 0.86,
-          "old_price": 2.25,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-11-15",
-          "store": "Lidl",
-          "price": 1.79,
-          "price_eur": 0.92,
-          "old_price": 2.29,
-          "discount_pct": 22
-        },
-        {
-          "date": "2026-11-22",
-          "store": "Lidl",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-29",
-          "store": "Lidl",
-          "price": 1.95,
-          "price_eur": 1.0,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 1.69,
-      "lowest_price_date": "2026-11-08",
-      "avg_price": 3.25
-    },
-    {
       "name": "Спанак",
       "store": "Lidl",
       "emoji": "🥦",
@@ -2551578,6 +2551480,149 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 11.29,
       "lowest_price_date": "2026-11-29",
       "avg_price": 11.29
+    },
+    {
+      "name": "Боровинки",
+      "store": "Lidl",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": "400 g",
+      "weight_grams": 400,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 9,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 57,
+        "p": 0.7,
+        "f": 0.3,
+        "c": 14
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpfe497b19c5b54aecb8c4aa59fd5790bf.jpg",
+      "product_id": "lidl-боровинки-400g",
+      "last_seen": "2026-11-29",
+      "first_seen": "2026-05-07",
+      "price_history": [
+        {
+          "date": "2026-05-07",
+          "store": "Lidl",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": 7.22,
+          "discount_pct": 31
+        },
+        {
+          "date": "2026-05-31",
+          "store": "Lidl",
+          "price": 4.67,
+          "price_eur": 2.39,
+          "old_price": 7.22,
+          "discount_pct": 35
+        },
+        {
+          "date": "2026-06-14",
+          "store": "Lidl",
+          "price": 1.94,
+          "price_eur": 0.99,
+          "old_price": 3.5,
+          "discount_pct": 45
+        },
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 7.02,
+          "price_eur": 3.59,
+          "old_price": 10.93,
+          "discount_pct": 36
+        },
+        {
+          "date": "2026-11-08",
+          "store": "Lidl",
+          "price": 1.69,
+          "price_eur": 0.86,
+          "old_price": 2.25,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-11-15",
+          "store": "Lidl",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": 2.29,
+          "discount_pct": 22
+        },
+        {
+          "date": "2026-11-22",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-29",
+          "store": "Lidl",
+          "price": 1.95,
+          "price_eur": 1.0,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.69,
+      "lowest_price_date": "2026-11-08",
+      "avg_price": 3.25
+    },
+    {
+      "name": "Свински флейки",
+      "store": "Lidl",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "700 g",
+      "weight_grams": 700,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 6,
+      "diet_tags": [
+        "high_protein",
+        "keto"
+      ],
+      "macros": {
+        "kcal": 242,
+        "p": 27,
+        "f": 14,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp0383dcb05b9349c3b5f885117556d142.png",
+      "product_id": "lidl-свински-флеики-700g",
+      "last_seen": "2026-11-29",
+      "first_seen": "2026-11-29",
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "store": "Lidl",
+          "price": 6.99,
+          "price_eur": 3.57,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 6.99,
+      "lowest_price_date": "2026-11-29",
+      "avg_price": 6.99
     }
   ]
 };
