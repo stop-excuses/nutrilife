@@ -1,5 +1,5 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-11-30T19:59:22.358853Z",
+  "generated_at": "2026-11-30T22:05:01.478190Z",
   "total_products": 62661,
   "products": [
     {
