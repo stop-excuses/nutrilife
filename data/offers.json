@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-30T18:57:14.696973Z",
+  "generated_at": "2026-12-01T03:26:48.106151Z",
   "store_last_scraped": {
     "Billa": "2026-11-27",
     "Dar": "2026-11-27",
     "Fantastico": "2026-11-27",
-    "Kaufland": "2026-11-30",
+    "Kaufland": "2026-12-01",
     "Lidl": "2026-11-29",
-    "T-Market": "2026-11-30"
+    "T-Market": "2026-12-01"
   },
   "unavailable_stores": [],
-  "content_hash": "3e1d8f85e0edb4a0c965d9618d03fb4d",
-  "total_offers": 4607,
+  "content_hash": "7c57842782ebcd4133b0e4abf2af2d62",
+  "total_offers": 4615,
   "promo_offers": 1771,
-  "assortment_offers": 2836,
+  "assortment_offers": 2844,
   "stores": [
     "Billa",
     "Dar",
@@ -12030,7 +12030,7 @@
         "f": 3.6,
         "c": 0
       },
-      "avg_price": 11.49,
+      "avg_price": 12.02,
       "lowest_price": 9.76,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -12051,9 +12051,15 @@
           9.76,
           13.59,
           28
+        ],
+        [
+          "2026-12-01",
+          13.59,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
+      "price_seen_count": 4,
       "price_signal": "wait"
     },
     {
@@ -13937,7 +13943,7 @@
         "f": 8,
         "c": 0
       },
-      "avg_price": 4.97,
+      "avg_price": 5.14,
       "lowest_price": 3.89,
       "lowest_price_date": "2026-11-09",
       "price_history": [
@@ -13970,9 +13976,15 @@
           4.5,
           5.98,
           25
+        ],
+        [
+          "2026-12-01",
+          5.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -14028,7 +14040,7 @@
         "f": 8,
         "c": 0
       },
-      "avg_price": 5.24,
+      "avg_price": 5.49,
       "lowest_price": 4.5,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -14043,9 +14055,15 @@
           4.5,
           5.98,
           25
+        ],
+        [
+          "2026-12-01",
+          5.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 3,
       "price_signal": "wait"
     },
     {
@@ -14100,7 +14118,7 @@
         "f": 8,
         "c": 0
       },
-      "avg_price": 5.04,
+      "avg_price": 5.18,
       "lowest_price": 3.89,
       "lowest_price_date": "2026-11-17",
       "price_history": [
@@ -14145,9 +14163,15 @@
           4.6,
           6.12,
           25
+        ],
+        [
+          "2026-12-01",
+          6.12,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 7,
+      "price_seen_count": 8,
       "price_signal": "wait"
     },
     {
@@ -14596,7 +14620,7 @@
         "f": 8,
         "c": 0
       },
-      "avg_price": 18.62,
+      "avg_price": 19.1,
       "lowest_price": 15.74,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -14623,9 +14647,15 @@
           15.74,
           20.99,
           25
+        ],
+        [
+          "2026-12-01",
+          20.99,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -21335,7 +21365,7 @@
         "f": 0.4,
         "c": 14
       },
-      "avg_price": 2.24,
+      "avg_price": 2.34,
       "lowest_price": 1.94,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -21350,9 +21380,15 @@
           1.94,
           2.54,
           24
+        ],
+        [
+          "2026-12-01",
+          2.54,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 3,
       "price_signal": "wait"
     },
     {
@@ -22211,7 +22247,7 @@
         "f": 0.1,
         "c": 12
       },
-      "avg_price": 2.75,
+      "avg_price": 2.83,
       "lowest_price": 2.52,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -22226,10 +22262,16 @@
           2.52,
           2.99,
           16
+        ],
+        [
+          "2026-12-01",
+          2.99,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 2,
-      "price_signal": "wait"
+      "price_seen_count": 3,
+      "price_signal": "normal"
     },
     {
       "store": "T-Market",
@@ -35860,16 +35902,10 @@
       "diet_tags": [
         "budget"
       ],
-      "avg_price": 1.44,
-      "lowest_price": 1.0,
-      "lowest_price_date": "2026-08-10",
+      "avg_price": 1.36,
+      "lowest_price": 0.71,
+      "lowest_price_date": "2026-12-01",
       "price_history": [
-        [
-          "2026-05-11",
-          1.94,
-          2.89,
-          33
-        ],
         [
           "2026-06-22",
           2.25,
@@ -35911,9 +35947,15 @@
           1.07,
           1.53,
           30
+        ],
+        [
+          "2026-12-01",
+          0.71,
+          1.02,
+          30
         ]
       ],
-      "price_seen_count": 8,
+      "price_seen_count": 9,
       "price_signal": "buy"
     },
     {
@@ -57830,7 +57872,7 @@
         "f": 9,
         "c": 0
       },
-      "avg_price": 13.23,
+      "avg_price": 13.58,
       "lowest_price": 11.25,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -57857,9 +57899,15 @@
           11.25,
           14.98,
           25
+        ],
+        [
+          "2026-12-01",
+          14.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -63318,7 +63366,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 4.37,
+      "avg_price": 4.57,
       "lowest_price": 3.74,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -63333,9 +63381,15 @@
           3.74,
           4.99,
           25
+        ],
+        [
+          "2026-12-01",
+          4.99,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 3,
       "price_signal": "wait"
     },
     {
@@ -63928,7 +63982,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 4.95,
+      "avg_price": 5.18,
       "lowest_price": 4.24,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -63943,9 +63997,15 @@
           4.24,
           5.65,
           25
+        ],
+        [
+          "2026-12-01",
+          5.65,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 3,
       "price_signal": "wait"
     },
     {
@@ -63994,7 +64054,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 4.72,
+      "avg_price": 4.88,
       "lowest_price": 4.09,
       "lowest_price_date": "2026-05-16",
       "price_history": [
@@ -64027,9 +64087,15 @@
           4.24,
           5.65,
           25
+        ],
+        [
+          "2026-12-01",
+          5.65,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -64078,7 +64144,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.16,
+      "avg_price": 5.25,
       "lowest_price": 4.28,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -64111,9 +64177,15 @@
           4.28,
           5.71,
           25
+        ],
+        [
+          "2026-12-01",
+          5.71,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -64162,7 +64234,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.16,
+      "avg_price": 5.25,
       "lowest_price": 4.28,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -64195,9 +64267,15 @@
           4.28,
           5.71,
           25
+        ],
+        [
+          "2026-12-01",
+          5.71,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -64246,7 +64324,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.16,
+      "avg_price": 5.25,
       "lowest_price": 4.28,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -64279,9 +64357,15 @@
           4.28,
           5.71,
           25
+        ],
+        [
+          "2026-12-01",
+          5.71,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -64472,7 +64556,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.31,
+      "avg_price": 5.45,
       "lowest_price": 4.5,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -64499,9 +64583,15 @@
           4.5,
           5.98,
           25
+        ],
+        [
+          "2026-12-01",
+          5.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -64626,7 +64716,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 6.09,
+      "avg_price": 6.2,
       "lowest_price": 5.07,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -64659,9 +64749,15 @@
           5.07,
           6.75,
           25
+        ],
+        [
+          "2026-12-01",
+          6.75,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -64710,7 +64806,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 6.14,
+      "avg_price": 6.3,
       "lowest_price": 5.09,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -64731,10 +64827,16 @@
           5.09,
           6.77,
           25
+        ],
+        [
+          "2026-12-01",
+          6.77,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
+      "price_seen_count": 4,
+      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -64852,7 +64954,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 6.2,
+      "avg_price": 6.35,
       "lowest_price": 5.24,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -64879,9 +64981,15 @@
           5.24,
           6.98,
           25
+        ],
+        [
+          "2026-12-01",
+          6.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -64928,7 +65036,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 6.11,
+      "avg_price": 6.4,
       "lowest_price": 5.24,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -64943,9 +65051,15 @@
           5.24,
           6.98,
           25
+        ],
+        [
+          "2026-12-01",
+          6.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 3,
       "price_signal": "wait"
     },
     {
@@ -65066,7 +65180,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 6.53,
+      "avg_price": 6.7,
       "lowest_price": 5.67,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -65099,9 +65213,15 @@
           5.67,
           7.55,
           25
+        ],
+        [
+          "2026-12-01",
+          7.55,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -65150,7 +65270,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 6.53,
+      "avg_price": 6.7,
       "lowest_price": 5.67,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -65183,9 +65303,15 @@
           5.67,
           7.55,
           25
+        ],
+        [
+          "2026-12-01",
+          7.55,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -65316,7 +65442,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 6.8,
+      "avg_price": 6.94,
       "lowest_price": 5.85,
       "lowest_price_date": "2026-11-17",
       "price_history": [
@@ -65361,9 +65487,15 @@
           5.93,
           7.9,
           25
+        ],
+        [
+          "2026-12-01",
+          7.9,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 7,
+      "price_seen_count": 8,
       "price_signal": "wait"
     },
     {
@@ -65410,7 +65542,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 6.7,
+      "avg_price": 6.98,
       "lowest_price": 5.85,
       "lowest_price_date": "2026-05-16",
       "price_history": [
@@ -65437,9 +65569,15 @@
           6.06,
           8.08,
           25
+        ],
+        [
+          "2026-12-01",
+          8.08,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -65564,7 +65702,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 7.54,
+      "avg_price": 7.7,
       "lowest_price": 6.22,
       "lowest_price_date": "2026-10-22",
       "price_history": [
@@ -65597,9 +65735,15 @@
           6.38,
           8.51,
           25
+        ],
+        [
+          "2026-12-01",
+          8.51,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -65646,7 +65790,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 7.69,
+      "avg_price": 7.85,
       "lowest_price": 6.36,
       "lowest_price_date": "2026-10-22",
       "price_history": [
@@ -65679,9 +65823,15 @@
           6.49,
           8.64,
           25
+        ],
+        [
+          "2026-12-01",
+          8.64,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -65728,7 +65878,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 7.13,
+      "avg_price": 7.42,
       "lowest_price": 5.85,
       "lowest_price_date": "2026-04-20",
       "price_history": [
@@ -65761,9 +65911,15 @@
           6.63,
           8.84,
           25
+        ],
+        [
+          "2026-12-01",
+          8.84,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -65810,7 +65966,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 7.88,
+      "avg_price": 8.25,
       "lowest_price": 6.75,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -65825,9 +65981,15 @@
           6.75,
           9.0,
           25
+        ],
+        [
+          "2026-12-01",
+          9.0,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 3,
       "price_signal": "wait"
     },
     {
@@ -65876,7 +66038,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 7.5,
+      "avg_price": 7.88,
       "lowest_price": 6.75,
       "lowest_price_date": "2026-05-16",
       "price_history": [
@@ -65897,9 +66059,15 @@
           6.75,
           9.0,
           25
+        ],
+        [
+          "2026-12-01",
+          9.0,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
+      "price_seen_count": 4,
       "price_signal": "wait"
     },
     {
@@ -66008,7 +66176,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 7.94,
+      "avg_price": 8.15,
       "lowest_price": 6.75,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -66035,9 +66203,15 @@
           6.75,
           9.0,
           25
+        ],
+        [
+          "2026-12-01",
+          9.0,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -66084,7 +66258,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 8.42,
+      "avg_price": 8.63,
       "lowest_price": 6.96,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -66105,10 +66279,16 @@
           6.96,
           9.29,
           25
+        ],
+        [
+          "2026-12-01",
+          9.29,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
+      "price_seen_count": 4,
+      "price_signal": "normal"
     },
     {
       "store": "T-Market",
@@ -66156,7 +66336,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 7.51,
+      "avg_price": 7.88,
       "lowest_price": 5.85,
       "lowest_price_date": "2026-11-09",
       "price_history": [
@@ -66189,9 +66369,15 @@
           7.28,
           9.7,
           25
+        ],
+        [
+          "2026-12-01",
+          9.7,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -66322,7 +66508,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 8.78,
+      "avg_price": 8.92,
       "lowest_price": 7.31,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -66361,9 +66547,15 @@
           7.31,
           9.76,
           25
+        ],
+        [
+          "2026-12-01",
+          9.76,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 6,
+      "price_seen_count": 7,
       "price_signal": "wait"
     },
     {
@@ -66412,7 +66604,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 8.5,
+      "avg_price": 8.75,
       "lowest_price": 7.02,
       "lowest_price_date": "2026-05-16",
       "price_history": [
@@ -66445,9 +66637,15 @@
           7.49,
           9.99,
           25
+        ],
+        [
+          "2026-12-01",
+          9.99,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -66552,7 +66750,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 9.48,
+      "avg_price": 9.64,
       "lowest_price": 7.86,
       "lowest_price_date": "2026-10-22",
       "price_history": [
@@ -66597,9 +66795,15 @@
           8.06,
           10.74,
           25
+        ],
+        [
+          "2026-12-01",
+          10.74,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 7,
+      "price_seen_count": 8,
       "price_signal": "wait"
     },
     {
@@ -66728,7 +66932,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 10.04,
+      "avg_price": 10.32,
       "lowest_price": 8.37,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -66749,9 +66953,15 @@
           8.37,
           11.17,
           25
+        ],
+        [
+          "2026-12-01",
+          11.17,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
+      "price_seen_count": 4,
       "price_signal": "wait"
     },
     {
@@ -66798,7 +67008,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 10.5,
+      "avg_price": 10.99,
       "lowest_price": 9.0,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -66813,9 +67023,15 @@
           9.0,
           11.99,
           25
+        ],
+        [
+          "2026-12-01",
+          11.99,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 3,
       "price_signal": "wait"
     },
     {
@@ -67014,7 +67230,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 11.1,
+      "avg_price": 11.35,
       "lowest_price": 9.43,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -67047,9 +67263,15 @@
           9.43,
           12.56,
           25
+        ],
+        [
+          "2026-12-01",
+          12.56,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -67294,7 +67516,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 12.25,
+      "avg_price": 12.6,
       "lowest_price": 10.15,
       "lowest_price_date": "2026-05-16",
       "price_history": [
@@ -67327,9 +67549,15 @@
           10.8,
           14.39,
           25
+        ],
+        [
+          "2026-12-01",
+          14.39,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -67506,7 +67734,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 14.06,
+      "avg_price": 14.33,
       "lowest_price": 12.01,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -67545,9 +67773,15 @@
           12.01,
           16.0,
           25
+        ],
+        [
+          "2026-12-01",
+          16.0,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 6,
+      "price_seen_count": 7,
       "price_signal": "wait"
     },
     {
@@ -67594,7 +67828,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 14.2,
+      "avg_price": 14.56,
       "lowest_price": 12.01,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -67621,9 +67855,15 @@
           12.01,
           16.0,
           25
+        ],
+        [
+          "2026-12-01",
+          16.0,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -67672,7 +67912,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 14.32,
+      "avg_price": 14.66,
       "lowest_price": 12.01,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -67699,9 +67939,15 @@
           12.01,
           16.0,
           25
+        ],
+        [
+          "2026-12-01",
+          16.0,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -67748,7 +67994,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 14.2,
+      "avg_price": 14.56,
       "lowest_price": 12.01,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -67775,9 +68021,15 @@
           12.01,
           16.0,
           25
+        ],
+        [
+          "2026-12-01",
+          16.0,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -67824,7 +68076,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 14.92,
+      "avg_price": 15.19,
       "lowest_price": 12.38,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -67857,9 +68109,15 @@
           12.38,
           16.51,
           25
+        ],
+        [
+          "2026-12-01",
+          16.51,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -67906,7 +68164,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 14.98,
+      "avg_price": 15.37,
       "lowest_price": 12.4,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -67927,10 +68185,16 @@
           12.4,
           16.53,
           25
+        ],
+        [
+          "2026-12-01",
+          16.53,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
+      "price_seen_count": 4,
+      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -68128,7 +68392,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 14.62,
+      "avg_price": 15.09,
       "lowest_price": 11.72,
       "lowest_price_date": "2026-11-17",
       "price_history": [
@@ -68155,9 +68419,15 @@
           12.75,
           17.0,
           25
+        ],
+        [
+          "2026-12-01",
+          17.0,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -68204,7 +68474,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 15.03,
+      "avg_price": 15.37,
       "lowest_price": 11.72,
       "lowest_price_date": "2026-11-09",
       "price_history": [
@@ -68243,9 +68513,15 @@
           13.06,
           17.43,
           25
+        ],
+        [
+          "2026-12-01",
+          17.43,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 6,
+      "price_seen_count": 7,
       "price_signal": "wait"
     },
     {
@@ -68292,7 +68568,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 15.25,
+      "avg_price": 15.61,
       "lowest_price": 11.72,
       "lowest_price_date": "2026-11-09",
       "price_history": [
@@ -68325,9 +68601,15 @@
           13.06,
           17.43,
           25
+        ],
+        [
+          "2026-12-01",
+          17.43,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -68374,7 +68656,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 14.96,
+      "avg_price": 15.46,
       "lowest_price": 12.3,
       "lowest_price_date": "2026-11-10",
       "price_history": [
@@ -68407,9 +68689,15 @@
           13.5,
           17.99,
           25
+        ],
+        [
+          "2026-12-01",
+          17.99,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -68456,7 +68744,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 16.0,
+      "avg_price": 16.76,
       "lowest_price": 13.71,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -68471,9 +68759,15 @@
           13.71,
           18.29,
           25
+        ],
+        [
+          "2026-12-01",
+          18.29,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 3,
       "price_signal": "wait"
     },
     {
@@ -68660,7 +68954,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 19.51,
+      "avg_price": 20.0,
       "lowest_price": 16.49,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -68687,9 +68981,15 @@
           16.49,
           21.98,
           25
+        ],
+        [
+          "2026-12-01",
+          21.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -68806,7 +69106,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 22.48,
+      "avg_price": 23.06,
       "lowest_price": 18.62,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -68827,10 +69127,16 @@
           18.62,
           24.82,
           25
+        ],
+        [
+          "2026-12-01",
+          24.82,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
+      "price_seen_count": 4,
+      "price_signal": "normal"
     },
     {
       "store": "T-Market",
@@ -68876,7 +69182,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 22.79,
+      "avg_price": 23.82,
       "lowest_price": 20.79,
       "lowest_price_date": "2026-05-16",
       "price_history": [
@@ -68903,9 +69209,15 @@
           20.95,
           27.93,
           25
+        ],
+        [
+          "2026-12-01",
+          27.93,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -68952,7 +69264,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 23.25,
+      "avg_price": 24.43,
       "lowest_price": 20.79,
       "lowest_price_date": "2026-05-16",
       "price_history": [
@@ -68973,9 +69285,15 @@
           20.99,
           27.97,
           25
+        ],
+        [
+          "2026-12-01",
+          27.97,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
+      "price_seen_count": 4,
       "price_signal": "wait"
     },
     {
@@ -69022,7 +69340,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 26.09,
+      "avg_price": 26.75,
       "lowest_price": 21.55,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -69043,10 +69361,16 @@
           21.55,
           28.73,
           25
+        ],
+        [
+          "2026-12-01",
+          28.73,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
+      "price_seen_count": 4,
+      "price_signal": "normal"
     },
     {
       "store": "T-Market",
@@ -69092,7 +69416,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 24.07,
+      "avg_price": 25.28,
       "lowest_price": 21.59,
       "lowest_price_date": "2026-05-16",
       "price_history": [
@@ -69113,9 +69437,15 @@
           21.69,
           28.93,
           25
+        ],
+        [
+          "2026-12-01",
+          28.93,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
+      "price_seen_count": 4,
       "price_signal": "wait"
     },
     {
@@ -69162,7 +69492,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 24.23,
+      "avg_price": 25.48,
       "lowest_price": 21.59,
       "lowest_price_date": "2026-05-16",
       "price_history": [
@@ -69183,9 +69513,15 @@
           21.91,
           29.2,
           25
+        ],
+        [
+          "2026-12-01",
+          29.2,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
+      "price_seen_count": 4,
       "price_signal": "wait"
     },
     {
@@ -69232,7 +69568,7 @@
       "is_good_fat": true,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 31.11,
+      "avg_price": 31.88,
       "lowest_price": 24.04,
       "lowest_price_date": "2026-05-16",
       "price_history": [
@@ -69277,9 +69613,15 @@
           27.97,
           37.3,
           25
+        ],
+        [
+          "2026-12-01",
+          37.3,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 7,
+      "price_seen_count": 8,
       "price_signal": "wait"
     },
     {
@@ -69326,7 +69668,7 @@
       "is_good_fat": true,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 31.11,
+      "avg_price": 31.88,
       "lowest_price": 24.04,
       "lowest_price_date": "2026-05-16",
       "price_history": [
@@ -69371,9 +69713,15 @@
           27.97,
           37.3,
           25
+        ],
+        [
+          "2026-12-01",
+          37.3,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 7,
+      "price_seen_count": 8,
       "price_signal": "wait"
     },
     {
@@ -91818,6 +92166,93 @@
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.55,
+      "new_price_eur": 1.3,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.55,
+          "price_eur": 1.3,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.55,
+      "comparison_count": 1,
+      "product_id": "kaufland-каланхое-ø10-5-см",
+      "name": "Каланхое Ø10,5 см",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/09902124_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 3.89,
+      "lowest_price": 1.99,
+      "lowest_price_date": "2026-08-25",
+      "price_history": [
+        [
+          "2026-04-30",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-06-02",
+          4.48,
+          null,
+          null
+        ],
+        [
+          "2026-06-30",
+          5.85,
+          null,
+          null
+        ],
+        [
+          "2026-08-25",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-09-15",
+          2.49,
+          null,
+          null
+        ],
+        [
+          "2026-12-01",
+          2.55,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "good"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 2.56,
@@ -92053,6 +92488,81 @@
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.59,
+      "new_price_eur": 1.32,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.59,
+          "price_eur": 1.32,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-роза-микс-ø10-5-см",
+      "name": "Роза микс Ø10,5 см",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/09902226M_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 4.4,
+      "lowest_price": 2.49,
+      "lowest_price_date": "2026-08-25",
+      "price_history": [
+        [
+          "2026-04-25",
+          6.28,
+          null,
+          null
+        ],
+        [
+          "2026-06-29",
+          6.24,
+          null,
+          null
+        ],
+        [
+          "2026-08-25",
+          2.49,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          2.59,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "good"
     },
     {
       "store": "T-Market",
@@ -105720,6 +106230,63 @@
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.59,
+      "new_price_eur": 2.35,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.59,
+          "price_eur": 2.35,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-коледна-звезда-12-см",
+      "name": "Коледна звезда 12 см",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800224560017_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 4.59,
+      "lowest_price": 4.59,
+      "lowest_price_date": "2026-12-01",
+      "price_history": [
+        [
+          "2026-12-01",
+          4.59,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 4.67,
@@ -108096,6 +108663,63 @@
           4.99,
           7.66,
           35
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.99,
+      "new_price_eur": 2.55,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-коледна-звезда-princettia-ø10-5-см",
+      "name": "Коледна звезда Princettia Ø10,5 см",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00106146_P-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 4.99,
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-11-03",
+      "price_history": [
+        [
+          "2026-11-03",
+          4.99,
+          null,
+          null
         ]
       ],
       "price_seen_count": 1,
@@ -110681,7 +111305,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 4.97,
+      "avg_price": 5.14,
       "lowest_price": 3.89,
       "lowest_price_date": "2026-11-09",
       "price_history": [
@@ -110714,9 +111338,15 @@
           4.5,
           5.98,
           25
+        ],
+        [
+          "2026-12-01",
+          5.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait",
       "image": "https://tmarketonline.bg/cdn/img/products/39482/kolbas-tandem-kamcia-300-g-69834297c3c12.jpeg?width=600&height=600&v=1777590031"
     },
@@ -110764,7 +111394,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 4.97,
+      "avg_price": 5.14,
       "lowest_price": 3.89,
       "lowest_price_date": "2026-11-09",
       "price_history": [
@@ -110797,9 +111427,15 @@
           4.5,
           5.98,
           25
+        ],
+        [
+          "2026-12-01",
+          5.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait",
       "image": "https://tmarketonline.bg/cdn/img/products/39485/kolbas-tandem-hamburgski-300-g-698342bf822e5.jpeg?width=600&height=600&v=1777590031"
     },
@@ -110845,7 +111481,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.24,
+      "avg_price": 5.49,
       "lowest_price": 4.5,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -110860,9 +111496,15 @@
           4.5,
           5.98,
           25
+        ],
+        [
+          "2026-12-01",
+          5.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 3,
       "price_signal": "wait",
       "image": "https://tmarketonline.bg/cdn/img/products/52074/kolbas-miti-kamcia-kg-64b51cdba1412.png?width=1920&height=1920&v=1777589983"
     },
@@ -110909,7 +111551,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.24,
+      "avg_price": 5.49,
       "lowest_price": 4.5,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -110924,9 +111566,15 @@
           4.5,
           5.98,
           25
+        ],
+        [
+          "2026-12-01",
+          5.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 3,
       "price_signal": "wait"
     },
     {
@@ -112539,7 +113187,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.04,
+      "avg_price": 5.18,
       "lowest_price": 3.89,
       "lowest_price_date": "2026-11-17",
       "price_history": [
@@ -112584,9 +113232,15 @@
           4.6,
           6.12,
           25
+        ],
+        [
+          "2026-12-01",
+          6.12,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 7,
+      "price_seen_count": 8,
       "price_signal": "wait",
       "image": "https://tmarketonline.bg/cdn/img/products/55708/kolbas-kolbaso-hamburski-500-g-6857b1923648c.jpeg?width=600&height=600&v=1777590015"
     },
@@ -112634,7 +113288,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.04,
+      "avg_price": 5.18,
       "lowest_price": 3.89,
       "lowest_price_date": "2026-11-17",
       "price_history": [
@@ -112679,9 +113333,15 @@
           4.6,
           6.12,
           25
+        ],
+        [
+          "2026-12-01",
+          6.12,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 7,
+      "price_seen_count": 8,
       "price_signal": "wait",
       "image": "https://tmarketonline.bg/cdn/img/products/55705/kolbas-kolbaso-kamcia-500-g-6857b208470ea.jpeg?width=600&height=600&v=1777590015"
     },
@@ -118942,6 +119602,63 @@
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.99,
+      "new_price_eur": 3.57,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.99,
+          "price_eur": 3.57,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-коледниче-шлумбергера-ø13-см",
+      "name": "Коледниче (Шлумбергера) Ø13 см",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00086489-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 6.99,
+      "lowest_price": 6.99,
+      "lowest_price_date": "2026-11-03",
+      "price_history": [
+        [
+          "2026-11-03",
+          6.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 7.02,
@@ -120445,6 +121162,69 @@
       ],
       "price_seen_count": 8,
       "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.66,
+      "new_price_eur": 3.92,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.66,
+          "price_eur": 3.92,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.66,
+      "comparison_count": 1,
+      "product_id": "kaufland-шефлера-ø13-см",
+      "name": "Шефлера Ø13 см",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4025019011263_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 11.32,
+      "lowest_price": 7.66,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-04-30",
+          14.98,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          7.66,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -124359,7 +125139,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 7.44,
+      "avg_price": 7.79,
       "lowest_price": 6.38,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -124374,9 +125154,15 @@
           6.38,
           8.49,
           25
+        ],
+        [
+          "2026-12-01",
+          8.49,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 3,
       "price_signal": "wait"
     },
     {
@@ -128154,7 +128940,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 8.38,
+      "avg_price": 8.65,
       "lowest_price": 7.02,
       "lowest_price_date": "2026-05-16",
       "price_history": [
@@ -128181,9 +128967,15 @@
           7.28,
           9.7,
           25
+        ],
+        [
+          "2026-12-01",
+          9.7,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -130763,6 +131555,105 @@
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 9.99,
+      "new_price_eur": 5.11,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 9.99,
+          "price_eur": 5.11,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 9.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-орхидея-фаленопсис-ø12-см",
+      "name": "Орхидея Фаленопсис Ø12 см",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00018777D_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 14.37,
+      "lowest_price": 7.66,
+      "lowest_price_date": "2026-08-25",
+      "price_history": [
+        [
+          "2026-05-07",
+          14.98,
+          null,
+          null
+        ],
+        [
+          "2026-05-12",
+          21.49,
+          null,
+          null
+        ],
+        [
+          "2026-05-19",
+          14.98,
+          null,
+          null
+        ],
+        [
+          "2026-06-30",
+          17.19,
+          21.49,
+          20
+        ],
+        [
+          "2026-07-06",
+          13.67,
+          null,
+          null
+        ],
+        [
+          "2026-07-28",
+          14.98,
+          null,
+          null
+        ],
+        [
+          "2026-08-25",
+          7.66,
+          null,
+          null
+        ],
+        [
+          "2026-12-01",
+          9.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "good"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 10.03,
@@ -132977,6 +133868,62 @@
           10.99,
           14.99,
           27
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 10.99,
+      "new_price_eur": 5.62,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 10.99,
+          "price_eur": 5.62,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 10.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-пицея-коника-ø13-см",
+      "name": "Пицея коника Ø13 см",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 10.99,
+      "lowest_price": 10.99,
+      "lowest_price_date": "2026-12-01",
+      "price_history": [
+        [
+          "2026-12-01",
+          10.99,
+          null,
+          null
         ]
       ],
       "price_seen_count": 1,
@@ -139033,7 +139980,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 12.84,
+      "avg_price": 13.27,
       "lowest_price": 10.15,
       "lowest_price_date": "2026-10-22",
       "price_history": [
@@ -139060,9 +140007,15 @@
           11.25,
           14.98,
           25
+        ],
+        [
+          "2026-12-01",
+          14.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "wait",
       "image": "https://tmarketonline.bg/cdn/img/products/48622/kolbas-delikates-zitnica-hambur--nas-kg-62ac4852e5784.jpeg?width=600&height=600&v=1777589954"
     },
@@ -141253,18 +142206,24 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 34.99,
-      "lowest_price": 34.99,
-      "lowest_price_date": "2026-11-30",
+      "avg_price": 25.74,
+      "lowest_price": 16.49,
+      "lowest_price_date": "2026-12-01",
       "price_history": [
         [
           "2026-11-30",
           34.99,
           null,
           null
+        ],
+        [
+          "2026-12-01",
+          16.49,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 1,
+      "price_seen_count": 2,
       "price_signal": "buy"
     },
     {
@@ -141366,7 +142325,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 14.4,
+      "avg_price": 14.76,
       "lowest_price": 12.42,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -141399,9 +142358,15 @@
           12.42,
           16.55,
           25
+        ],
+        [
+          "2026-12-01",
+          16.55,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "wait",
       "image": "https://tmarketonline.bg/cdn/img/products/46643/kolbas-ken-hamburgski-nas-kg-image_604b4d2d5d202.jpeg?width=600&height=600&v=1777589936"
     },
@@ -144693,7 +145658,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 18.94,
+      "avg_price": 19.46,
       "lowest_price": 15.78,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -144714,9 +145679,15 @@
           15.78,
           21.04,
           25
+        ],
+        [
+          "2026-12-01",
+          21.04,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
+      "price_seen_count": 4,
       "price_signal": "wait",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00091195_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
     },
@@ -145964,7 +146935,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.49,
+      "avg_price": 14.24,
       "lowest_price": 5.49,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -145973,9 +146944,15 @@
           5.49,
           null,
           null
+        ],
+        [
+          "2026-12-01",
+          22.99,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 1,
+      "price_seen_count": 2,
       "price_signal": "wait"
     },
     {
@@ -146651,7 +147628,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 23.15,
+      "avg_price": 23.72,
       "lowest_price": 19.05,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -146672,10 +147649,16 @@
           19.05,
           25.41,
           25
+        ],
+        [
+          "2026-12-01",
+          25.41,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
-      "price_signal": "wait",
+      "price_seen_count": 4,
+      "price_signal": "normal",
       "image": "https://tmarketonline.bg/cdn/img/products/56138/spek-ta̱rnov-gastro-slajs-170g-686c365026b96.png?width=600&height=600&v=1777590021"
     },
     {
@@ -147433,7 +148416,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 26.44,
+      "avg_price": 27.17,
       "lowest_price": 22.0,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -147454,10 +148437,16 @@
           22.0,
           29.34,
           25
+        ],
+        [
+          "2026-12-01",
+          29.34,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
+      "price_seen_count": 4,
+      "price_signal": "normal"
     },
     {
       "store": "T-Market",
@@ -147501,7 +148490,7 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 26.44,
+      "avg_price": 27.17,
       "lowest_price": 22.0,
       "lowest_price_date": "2026-11-30",
       "price_history": [
@@ -147522,10 +148511,16 @@
           22.0,
           29.34,
           25
+        ],
+        [
+          "2026-12-01",
+          29.34,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 3,
-      "price_signal": "wait",
+      "price_seen_count": 4,
+      "price_signal": "normal",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00045136_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
