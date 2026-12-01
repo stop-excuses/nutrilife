@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-01T05:37:16.138403Z",
+  "generated_at": "2026-12-01T22:26:16.750419Z",
   "store_last_scraped": {
     "Billa": "2026-11-27",
     "Dar": "2026-11-27",
@@ -9,10 +9,10 @@ const OFFERS_DATA = {
     "T-Market": "2026-12-01"
   },
   "unavailable_stores": [],
-  "content_hash": "28f39510ed959b353e5fc7e53c8cf231",
-  "total_offers": 4616,
-  "promo_offers": 1771,
-  "assortment_offers": 2845,
+  "content_hash": "f78eb903fc55bee10e950fef669b185e",
+  "total_offers": 4609,
+  "promo_offers": 1767,
+  "assortment_offers": 2842,
   "stores": [
     "Billa",
     "Dar",
@@ -10353,117 +10353,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 5.69,
-      "new_price_eur": 2.91,
-      "old_price": 7.66,
-      "old_price_eur": 3.92,
-      "discount_pct": 26,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": 5.69,
-      "price_per_kg_eur": 2.91,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 5.69,
-          "price_eur": 2.91,
-          "old_price": 7.66,
-          "old_price_eur": 3.92,
-          "discount_pct": 26,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 5.69,
-      "comparison_count": 1,
-      "product_id": "kaufland-пилешко-филе-от-гърди-от-свежата-витрина",
-      "name": "Пилешко филе от гърди от свежата витрина",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_01000437_P.jpg",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 165,
-        "p": 31,
-        "f": 3.6,
-        "c": 0
-      },
-      "avg_price": 8.67,
-      "lowest_price": 5.39,
-      "lowest_price_date": "2026-08-24",
-      "price_history": [
-        [
-          "2026-05-04",
-          10.99,
-          14.98,
-          27
-        ],
-        [
-          "2026-06-15",
-          10.93,
-          14.98,
-          27
-        ],
-        [
-          "2026-06-29",
-          11.13,
-          14.98,
-          26
-        ],
-        [
-          "2026-07-13",
-          10.74,
-          14.98,
-          28
-        ],
-        [
-          "2026-08-10",
-          5.69,
-          7.66,
-          26
-        ],
-        [
-          "2026-08-24",
-          5.39,
-          7.66,
-          30
-        ],
-        [
-          "2026-09-07",
-          5.49,
-          7.66,
-          28
-        ],
-        [
-          "2026-09-20",
-          5.69,
-          7.66,
-          26
-        ]
-      ],
-      "price_seen_count": 9,
-      "price_signal": "good"
     },
     {
       "store": "Kaufland",
@@ -49957,82 +49846,6 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 5.49,
       "new_price_eur": 2.81,
-      "old_price": 7.15,
-      "old_price_eur": 3.66,
-      "discount_pct": 23,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 5.49,
-          "price_eur": 2.81,
-          "old_price": 7.15,
-          "old_price_eur": 3.66,
-          "discount_pct": 23,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 5.49,
-      "comparison_count": 1,
-      "product_id": "kaufland-рибно-филе-панирано",
-      "name": "Рибно филе панирано",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20757651__D0_90?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 110,
-        "p": 23,
-        "f": 2,
-        "c": 0
-      },
-      "avg_price": 6.98,
-      "lowest_price": 5.29,
-      "lowest_price_date": "2026-08-24",
-      "price_history": [
-        [
-          "2026-07-27",
-          10.15,
-          13.98,
-          27
-        ],
-        [
-          "2026-08-24",
-          5.29,
-          7.15,
-          26
-        ],
-        [
-          "2026-11-30",
-          5.49,
-          7.15,
-          23
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "good"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 5.49,
-      "new_price_eur": 2.81,
       "old_price": 9.71,
       "old_price_eur": 4.96,
       "discount_pct": 43,
@@ -51573,112 +51386,6 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 6.59,
       "new_price_eur": 3.37,
-      "old_price": 9.2,
-      "old_price_eur": 4.7,
-      "discount_pct": 28,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 6.59,
-          "price_eur": 3.37,
-          "old_price": 9.2,
-          "old_price_eur": 4.7,
-          "discount_pct": 28,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 6.59,
-      "comparison_count": 1,
-      "product_id": "kaufland-хек-филе",
-      "name": "Хек филе",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/2879340000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 110,
-        "p": 23,
-        "f": 2,
-        "c": 0
-      },
-      "avg_price": 10.14,
-      "lowest_price": 6.59,
-      "lowest_price_date": "2026-09-14",
-      "price_history": [
-        [
-          "2026-05-25",
-          12.89,
-          17.99,
-          28
-        ],
-        [
-          "2026-06-22",
-          12.99,
-          17.99,
-          28
-        ],
-        [
-          "2026-07-13",
-          13.01,
-          17.99,
-          28
-        ],
-        [
-          "2026-07-27",
-          12.89,
-          17.99,
-          28
-        ],
-        [
-          "2026-08-10",
-          6.65,
-          9.2,
-          28
-        ],
-        [
-          "2026-09-14",
-          6.59,
-          9.2,
-          28
-        ],
-        [
-          "2026-09-28",
-          6.65,
-          9.2,
-          28
-        ],
-        [
-          "2026-11-30",
-          6.59,
-          9.2,
-          28
-        ]
-      ],
-      "price_seen_count": 9,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 6.59,
-      "new_price_eur": 3.37,
       "old_price": 11.69,
       "old_price_eur": 5.98,
       "discount_pct": 44,
@@ -52563,7 +52270,7 @@ const OFFERS_DATA = {
       "weight_grams": 600,
       "weight_raw": "600 г",
       "name": "Саяна Кашкавал от краве мляко",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00100265_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00049185_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "dairy",
       "emoji": "🥛",
       "health_score": 5,
@@ -80077,7 +79784,7 @@ const OFFERS_DATA = {
       "weight_grams": 2000,
       "weight_raw": "2 л",
       "name": "Coca-Cola",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00019003_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5449000131843_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "other",
       "emoji": "🛒",
       "is_food": false,
@@ -97688,10 +97395,10 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 3.32,
       "comparison_count": 1,
-      "product_id": "kaufland-karras-мариновани-рибни-специалитет-специалитети-200g",
+      "product_id": "kaufland-karras-мариновани-рибни-специалитети-200g",
       "weight_grams": 200,
       "weight_raw": "200 г",
-      "name": "Karras Мариновани рибни специалитет специалитети",
+      "name": "Karras Мариновани рибни специалитети",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/263_00108137_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "other",
       "emoji": "🛒",
@@ -97703,30 +97410,18 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.11,
+      "avg_price": 3.32,
       "lowest_price": 3.32,
-      "lowest_price_date": "2026-11-30",
+      "lowest_price_date": "2026-12-01",
       "price_history": [
         [
-          "2026-04-27",
-          5.98,
-          7.69,
-          22
-        ],
-        [
-          "2026-08-03",
-          6.04,
-          7.69,
-          21
-        ],
-        [
-          "2026-11-30",
+          "2026-12-01",
           3.32,
           4.15,
           20
         ]
       ],
-      "price_seen_count": 3,
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -101652,141 +101347,9 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 3.99,
       "comparison_count": 1,
-      "product_id": "kaufland-esmara-men-тениска-m-xl",
-      "name": "ESMARA MEN Тениска M - XL",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627997082_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.02,
-      "lowest_price": 3.49,
-      "lowest_price_date": "2026-10-19",
-      "price_history": [
-        [
-          "2026-08-31",
-          5.62,
-          null,
-          null
-        ],
-        [
-          "2026-09-14",
-          6.99,
-          null,
-          null
-        ],
-        [
-          "2026-10-19",
-          3.49,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          3.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "good"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 3.99,
-      "new_price_eur": 2.04,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 3.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-esmara-men-тениска-l-xl",
-      "name": "ESMARA MEN Тениска L - XL",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627997112_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 3.99,
-      "lowest_price": 3.99,
-      "lowest_price_date": "2026-11-30",
-      "price_history": [
-        [
-          "2026-11-30",
-          3.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 3.99,
-      "new_price_eur": 2.04,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 3.99,
-      "comparison_count": 1,
       "product_id": "kaufland-esmara-men-тениска-m-xxl",
       "name": "ESMARA MEN Тениска M - XXL",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627997044_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627997082_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "other",
       "emoji": "🛒",
       "is_food": false,
@@ -118846,10 +118409,10 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 6.99,
       "comparison_count": 1,
-      "product_id": "kaufland-gourmandise-mediterranee-igp-бяло-вино-или-розе-различни-сортове-750g",
+      "product_id": "kaufland-gourmandise-mediterranee-бяло-вино-или-розе-различни-сортове-750g",
       "weight_grams": 750,
       "weight_raw": "0,75 л",
-      "name": "Gourmandise Mediterranee IGP Бяло вино или Розе различни сортове",
+      "name": "Gourmandise Mediterranee Бяло вино или Розе различни сортове",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3245020003670_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "category": "drinks",
       "emoji": "🍺",
@@ -118861,89 +118424,18 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 10.98,
+      "avg_price": 6.99,
       "lowest_price": 6.99,
-      "lowest_price_date": "2026-11-23",
+      "lowest_price_date": "2026-12-01",
       "price_history": [
         [
-          "2026-06-15",
-          14.96,
-          23.78,
-          37
-        ],
-        [
-          "2026-11-23",
+          "2026-12-01",
           6.99,
           12.16,
           43
         ]
       ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 6.99,
-      "new_price_eur": 3.57,
-      "old_price": 12.16,
-      "old_price_eur": 6.22,
-      "discount_pct": 43,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": 9.32,
-      "price_per_kg_eur": 4.77,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 6.99,
-          "price_eur": 3.57,
-          "old_price": 12.16,
-          "old_price_eur": 6.22,
-          "discount_pct": 43,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 6.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-gourmandise-mediterranee-blanc-igp-бяло-вино-750g",
-      "weight_grams": 750,
-      "weight_raw": "0,75 л",
-      "name": "Gourmandise Mediterranee Blanc IGP Бяло вино",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00090387_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 10.98,
-      "lowest_price": 6.99,
-      "lowest_price_date": "2026-11-23",
-      "price_history": [
-        [
-          "2026-07-20",
-          14.96,
-          23.78,
-          37
-        ],
-        [
-          "2026-11-23",
-          6.99,
-          12.16,
-          43
-        ]
-      ],
-      "price_seen_count": 2,
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -127486,63 +126978,6 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 8.99,
       "comparison_count": 1,
-      "product_id": "kaufland-esmara-дамска-пижама-s-l",
-      "name": "ESMARA Дамска пижама S - L",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628123398_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 8.99,
-      "lowest_price": 8.99,
-      "lowest_price_date": "2026-11-30",
-      "price_history": [
-        [
-          "2026-11-30",
-          8.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 8.99,
-      "new_price_eur": 4.6,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 8.99,
-          "price_eur": 4.6,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 8.99,
-      "comparison_count": 1,
       "product_id": "kaufland-esmara-esmara-men-пижама-s-xxl",
       "name": "ESMARA/ ESMARA MEN Пижама S - XXL",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628123367_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
@@ -127606,8 +127041,8 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 8.99,
       "comparison_count": 1,
-      "product_id": "kaufland-esmara-мъжка-пижама-m-xl",
-      "name": "ESMARA Мъжка пижама M - XL",
+      "product_id": "kaufland-esmara-пижама-m-xl",
+      "name": "ESMARA Пижама M - XL",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628127013_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "other",
       "emoji": "🛒",
@@ -127621,10 +127056,10 @@ const OFFERS_DATA = {
       "is_long_lasting": false,
       "avg_price": 8.99,
       "lowest_price": 8.99,
-      "lowest_price_date": "2026-11-30",
+      "lowest_price_date": "2026-12-01",
       "price_history": [
         [
-          "2026-11-30",
+          "2026-12-01",
           8.99,
           null,
           null
@@ -127663,8 +127098,8 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 8.99,
       "comparison_count": 1,
-      "product_id": "kaufland-esmara-мъжка-пижама-m-xxl",
-      "name": "ESMARA Мъжка пижама M - XXL",
+      "product_id": "kaufland-esmara-пижама-m-xxl",
+      "name": "ESMARA Пижама M - XXL",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628126948_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "other",
       "emoji": "🛒",
@@ -127678,10 +127113,10 @@ const OFFERS_DATA = {
       "is_long_lasting": false,
       "avg_price": 8.99,
       "lowest_price": 8.99,
-      "lowest_price_date": "2026-11-30",
+      "lowest_price_date": "2026-12-01",
       "price_history": [
         [
-          "2026-11-30",
+          "2026-12-01",
           8.99,
           null,
           null
@@ -128267,40 +127702,34 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 9.49,
       "comparison_count": 1,
-      "product_id": "kaufland-absolut-водка-промопакет-700g",
+      "product_id": "kaufland-absolut-водка-700g",
       "weight_grams": 700,
       "weight_raw": "0,7 л",
-      "name": "Absolut Водка промопакет",
+      "name": "Absolut Водка",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00052219_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
+      "category": "drinks",
+      "emoji": "🍺",
       "is_food": false,
       "is_junk": false,
       "is_healthy": false,
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 9.24,
-      "lowest_price": 8.99,
-      "lowest_price_date": "2026-08-17",
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 9.49,
+      "lowest_price": 9.49,
+      "lowest_price_date": "2026-12-01",
       "price_history": [
         [
-          "2026-08-17",
-          8.99,
-          12.78,
-          30
-        ],
-        [
-          "2026-11-23",
+          "2026-12-01",
           9.49,
           12.94,
           27
         ]
       ],
-      "price_seen_count": 2,
-      "price_signal": "normal"
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -133573,8 +133002,8 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 10.99,
       "comparison_count": 1,
-      "product_id": "kaufland-esmara-men-мъжки-пуловер-m-xl",
-      "name": "ESMARA MEN Мъжки пуловер M - XL",
+      "product_id": "kaufland-esmara-men-пуловер-m-xl",
+      "name": "ESMARA MEN Пуловер M - XL",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628100085_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "other",
       "emoji": "🛒",
@@ -133588,10 +133017,10 @@ const OFFERS_DATA = {
       "is_long_lasting": false,
       "avg_price": 10.99,
       "lowest_price": 10.99,
-      "lowest_price_date": "2026-11-30",
+      "lowest_price_date": "2026-12-01",
       "price_history": [
         [
-          "2026-11-30",
+          "2026-12-01",
           10.99,
           null,
           null
@@ -139117,45 +138546,33 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 13.79,
       "comparison_count": 1,
-      "product_id": "kaufland-grant-s-шотландско-уиски-промопакет-700g",
+      "product_id": "kaufland-grant-s-шотландско-уиски-40-vol-700g",
       "weight_grams": 700,
       "weight_raw": "0,7 л",
-      "name": "Grant's Шотландско уиски промопакет",
+      "name": "Grant's Шотландско уиски 40% vol",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5010327257839_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
+      "category": "drinks",
+      "emoji": "🍺",
       "is_food": false,
       "is_junk": false,
       "is_healthy": false,
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 18.27,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 13.79,
       "lowest_price": 13.79,
-      "lowest_price_date": "2026-11-23",
+      "lowest_price_date": "2026-12-01",
       "price_history": [
         [
-          "2026-06-08",
-          25.99,
-          41.99,
-          38
-        ],
-        [
-          "2026-10-26",
-          15.02,
-          21.47,
-          30
-        ],
-        [
-          "2026-11-23",
+          "2026-12-01",
           13.79,
           21.47,
           36
         ]
       ],
-      "price_seen_count": 3,
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -150000,46 +149417,34 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 37.29,
       "comparison_count": 1,
-      "product_id": "kaufland-beluga-водка-промопакет-700g",
+      "product_id": "kaufland-beluga-водка-40-vol-700g",
       "weight_grams": 700,
       "weight_raw": "0,7 л",
-      "name": "Beluga Водка промопакет",
+      "name": "Beluga Водка 40% vol",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4604958032975_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
+      "category": "drinks",
+      "emoji": "🍺",
       "is_food": false,
       "is_junk": false,
       "is_healthy": false,
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 36.53,
-      "lowest_price": 34.99,
-      "lowest_price_date": "2026-09-14",
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 37.29,
+      "lowest_price": 37.29,
+      "lowest_price_date": "2026-12-01",
       "price_history": [
         [
-          "2026-08-17",
-          37.32,
-          48.57,
-          23
-        ],
-        [
-          "2026-09-14",
-          34.99,
-          48.57,
-          28
-        ],
-        [
-          "2026-11-23",
+          "2026-12-01",
           37.29,
           48.49,
           23
         ]
       ],
-      "price_seen_count": 3,
-      "price_signal": "normal"
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -392619,5 +392024,5 @@ const OFFERS_DATA = {
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800032070272_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     }
   ],
-  "catalog_products": 62668
+  "catalog_products": 62676
 };
