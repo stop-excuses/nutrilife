@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:31:43.479816Z",
+  "generated_at": "2026-12-02T13:00:56.229374Z",
   "store_last_scraped": {
     "Billa": "2026-12-02",
     "Dar": "2026-12-02",
@@ -9,9 +9,9 @@
     "T-Market": "2026-12-02"
   },
   "unavailable_stores": [],
-  "content_hash": "4722c611a4e5b279dc63b880ee491ec7",
-  "total_offers": 4651,
-  "promo_offers": 1807,
+  "content_hash": "51967ace8322d086adda65e9580aefc6",
+  "total_offers": 4648,
+  "promo_offers": 1804,
   "assortment_offers": 2844,
   "stores": [
     "Billa",
@@ -2984,7 +2984,7 @@
       "weight_grams": 240,
       "weight_raw": "3 x 80 г",
       "name": "Rio Mare Риба тон в маслинено масло",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20065394_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00140100_P-3?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "protein",
       "emoji": "🍗",
       "health_score": 10,
@@ -12280,7 +12280,7 @@
       "comparison_count": 1,
       "product_id": "kaufland-рибанов-червен-крем",
       "name": "РИБАНОВ Червен крем",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/DE1348751-P-6?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/263_00106438_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "protein",
       "emoji": "🍗",
       "health_score": 9,
@@ -22655,117 +22655,6 @@
       ],
       "price_seen_count": 17,
       "price_signal": "wait"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 3.29,
-      "new_price_eur": 1.68,
-      "old_price": 4.09,
-      "old_price_eur": 2.09,
-      "discount_pct": 20,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": 3.29,
-      "price_per_kg_eur": 1.68,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 3.29,
-          "price_eur": 1.68,
-          "old_price": 4.09,
-          "old_price_eur": 2.09,
-          "discount_pct": 20,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 3.29,
-      "comparison_count": 1,
-      "product_id": "kaufland-пилешки-крила-мариновани-от-свежата-витрина-2",
-      "name": "Пилешки крила мариновани от свежата витрина",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20276513_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 165,
-        "p": 31,
-        "f": 3.6,
-        "c": 0
-      },
-      "avg_price": 4.39,
-      "lowest_price": 2.99,
-      "lowest_price_date": "2026-09-07",
-      "price_history": [
-        [
-          "2026-04-20",
-          6.4,
-          8.0,
-          20
-        ],
-        [
-          "2026-05-11",
-          5.85,
-          8.0,
-          27
-        ],
-        [
-          "2026-08-03",
-          6.83,
-          8.0,
-          15
-        ],
-        [
-          "2026-08-17",
-          3.49,
-          4.09,
-          15
-        ],
-        [
-          "2026-09-07",
-          2.99,
-          4.09,
-          27
-        ],
-        [
-          "2026-09-28",
-          3.29,
-          4.09,
-          20
-        ],
-        [
-          "2026-10-26",
-          2.99,
-          4.09,
-          27
-        ],
-        [
-          "2026-11-16",
-          3.29,
-          4.09,
-          20
-        ]
-      ],
-      "price_seen_count": 8,
-      "price_signal": "good"
     },
     {
       "store": "Kaufland",
@@ -166424,66 +166313,6 @@
       "address": null,
       "new_price": 7.99,
       "new_price_eur": 4.09,
-      "old_price": 9.71,
-      "old_price_eur": 4.96,
-      "discount_pct": 18,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": 10.65,
-      "price_per_kg_eur": 5.45,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 7.99,
-          "price_eur": 4.09,
-          "old_price": 9.71,
-          "old_price_eur": 4.96,
-          "discount_pct": 18,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 7.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-едоардо-миролио-червено-бяло-вино-или-розе-750g",
-      "weight_grams": 750,
-      "weight_raw": "0,75 л",
-      "name": "Едоардо Миролио Червено, бяло вино или розе",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/572_00064892?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "fat",
-      "emoji": "🫒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 7.99,
-      "lowest_price": 7.99,
-      "lowest_price_date": "2026-11-23",
-      "price_history": [
-        [
-          "2026-11-23",
-          7.99,
-          9.71,
-          18
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 7.99,
-      "new_price_eur": 4.09,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
@@ -216744,7 +216573,7 @@
       "weight_grams": 100,
       "weight_raw": "100 г",
       "name": "Хотдог от нашата пекарна",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/2414_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4618_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "other",
       "emoji": "🛒",
       "is_food": false,
@@ -235735,6 +235564,7 @@
       "comparison_count": 1,
       "product_id": "kaufland-unicart-салфетки-33-х-33-см",
       "name": "UNICART Салфетки 33 х 33 см",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/21000240%282%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "other",
       "emoji": "🛒",
       "is_food": false,
@@ -240522,6 +240352,65 @@
         ]
       ],
       "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.49,
+      "new_price_eur": 0.76,
+      "old_price": 2.25,
+      "old_price_eur": 1.15,
+      "discount_pct": 34,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 11.46,
+      "price_per_kg_eur": 5.86,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.49,
+          "price_eur": 0.76,
+          "old_price": 2.25,
+          "old_price_eur": 1.15,
+          "discount_pct": 34,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.49,
+      "comparison_count": 1,
+      "product_id": "kaufland-maggi-кореиски-нудли-различни-видове-130g",
+      "weight_grams": 130,
+      "weight_raw": "130 г",
+      "name": "MAGGI Корейски нудли различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8445292966320_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.49,
+      "lowest_price": 1.49,
+      "lowest_price_date": "2026-12-02",
+      "price_history": [
+        [
+          "2026-12-02",
+          1.49,
+          2.25,
+          34
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -292687,6 +292576,75 @@
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.83,
+      "new_price_eur": 1.96,
+      "old_price": 5.11,
+      "old_price_eur": 2.61,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.83,
+          "price_eur": 1.96,
+          "old_price": 5.11,
+          "old_price_eur": 2.61,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.83,
+      "comparison_count": 1,
+      "product_id": "kaufland-palette-deluxe-боя-за-коса-различни-цветове",
+      "name": "Palette Deluxe Боя за коса различни цветове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/9000101714579_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 5.12,
+      "lowest_price": 3.83,
+      "lowest_price_date": "2026-12-02",
+      "price_history": [
+        [
+          "2026-07-20",
+          6.43,
+          9.99,
+          36
+        ],
+        [
+          "2026-09-14",
+          5.11,
+          10.22,
+          50
+        ],
+        [
+          "2026-12-02",
+          3.83,
+          5.11,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 3.83,
@@ -307431,7 +307389,7 @@
       "comparison_count": 1,
       "product_id": "kaufland-merci-бонбони-lovelies-различни-видове",
       "name": "Merci Бонбони Lovelies различни видове",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20544690_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20544690?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "grain",
       "emoji": "🌾",
       "is_food": false,
@@ -314537,6 +314495,63 @@
       "address": null,
       "new_price": 4.99,
       "new_price_eur": 2.55,
+      "old_price": 7.66,
+      "old_price_eur": 3.92,
+      "discount_pct": 35,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": 7.66,
+          "old_price_eur": 3.92,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-шаран-пресен",
+      "name": "Шаран пресен",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/AdobeStock_952019473?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 4.99,
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-11-30",
+      "price_history": [
+        [
+          "2026-11-30",
+          4.99,
+          7.66,
+          35
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.99,
+      "new_price_eur": 2.55,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
@@ -315717,63 +315732,6 @@
           4.99,
           null,
           null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 4.99,
-      "new_price_eur": 2.55,
-      "old_price": 7.66,
-      "old_price_eur": 3.92,
-      "discount_pct": 35,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 4.99,
-          "price_eur": 2.55,
-          "old_price": 7.66,
-          "old_price_eur": 3.92,
-          "discount_pct": 35,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 4.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-шаран-пресен",
-      "name": "Шаран пресен",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/AdobeStock_952019473?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 4.99,
-      "lowest_price": 4.99,
-      "lowest_price_date": "2026-11-30",
-      "price_history": [
-        [
-          "2026-11-30",
-          4.99,
-          7.66,
-          35
         ]
       ],
       "price_seen_count": 1,
@@ -322184,231 +322142,6 @@
         ]
       ],
       "price_seen_count": 5,
-      "price_signal": "good"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 5.39,
-      "new_price_eur": 2.76,
-      "old_price": 7.63,
-      "old_price_eur": 3.9,
-      "discount_pct": 29,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": 7.19,
-      "price_per_kg_eur": 3.68,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 5.39,
-          "price_eur": 2.76,
-          "old_price": 7.63,
-          "old_price_eur": 3.9,
-          "discount_pct": 29,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 5.39,
-      "comparison_count": 1,
-      "product_id": "kaufland-mezzek-бяло-червено-вино-или-розе-различни-сортове-750g",
-      "weight_grams": 750,
-      "weight_raw": "0,75 л",
-      "name": "Mezzek Бяло, червено вино или розе различни сортове",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218580052_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 7.9,
-      "lowest_price": 5.19,
-      "lowest_price_date": "2026-08-17",
-      "price_history": [
-        [
-          "2026-05-07",
-          10.93,
-          14.3,
-          24
-        ],
-        [
-          "2026-06-22",
-          10.07,
-          14.3,
-          30
-        ],
-        [
-          "2026-08-17",
-          5.19,
-          7.63,
-          32
-        ],
-        [
-          "2026-11-23",
-          5.39,
-          7.63,
-          29
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "good"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 5.39,
-      "new_price_eur": 2.76,
-      "old_price": 7.63,
-      "old_price_eur": 3.9,
-      "discount_pct": 29,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": 7.19,
-      "price_per_kg_eur": 3.68,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 5.39,
-          "price_eur": 2.76,
-          "old_price": 7.63,
-          "old_price_eur": 3.9,
-          "discount_pct": 29,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 5.39,
-      "comparison_count": 1,
-      "product_id": "kaufland-mezzek-червено-вино-различни-сортове-750g",
-      "weight_grams": 750,
-      "weight_raw": "0.75 л",
-      "name": "Mezzek Червено вино различни сортове",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/01700961_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 7.17,
-      "lowest_price": 5.19,
-      "lowest_price_date": "2026-08-17",
-      "price_history": [
-        [
-          "2026-05-07",
-          10.93,
-          14.3,
-          24
-        ],
-        [
-          "2026-08-17",
-          5.19,
-          7.63,
-          32
-        ],
-        [
-          "2026-11-23",
-          5.39,
-          7.63,
-          29
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "good"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 5.39,
-      "new_price_eur": 2.76,
-      "old_price": 7.63,
-      "old_price_eur": 3.9,
-      "discount_pct": 29,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": 7.19,
-      "price_per_kg_eur": 3.68,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 5.39,
-          "price_eur": 2.76,
-          "old_price": 7.63,
-          "old_price_eur": 3.9,
-          "discount_pct": 29,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 5.39,
-      "comparison_count": 1,
-      "product_id": "kaufland-mezzek-вино-750g",
-      "weight_grams": 750,
-      "weight_raw": "0,75 л",
-      "name": "Mezzek Вино",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/mezzek_ROSE_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 7.9,
-      "lowest_price": 5.19,
-      "lowest_price_date": "2026-08-17",
-      "price_history": [
-        [
-          "2026-05-07",
-          10.93,
-          14.3,
-          24
-        ],
-        [
-          "2026-06-22",
-          10.07,
-          14.3,
-          30
-        ],
-        [
-          "2026-08-17",
-          5.19,
-          7.63,
-          32
-        ],
-        [
-          "2026-11-23",
-          5.39,
-          7.63,
-          29
-        ]
-      ],
-      "price_seen_count": 4,
       "price_signal": "good"
     },
     {
@@ -350406,6 +350139,65 @@
       "best_price_store": "Kaufland",
       "best_price": 7.99,
       "comparison_count": 1,
+      "product_id": "kaufland-em-червено-бяло-вино-или-розе-750g",
+      "weight_grams": 750,
+      "weight_raw": "0,75 л",
+      "name": "EM Червено, Бяло вино или Розе",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/572_00064892?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 7.99,
+      "lowest_price": 7.99,
+      "lowest_price_date": "2026-12-02",
+      "price_history": [
+        [
+          "2026-12-02",
+          7.99,
+          9.71,
+          18
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.99,
+      "new_price_eur": 4.09,
+      "old_price": 9.71,
+      "old_price_eur": 4.96,
+      "discount_pct": 18,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 10.65,
+      "price_per_kg_eur": 5.45,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.99,
+          "price_eur": 4.09,
+          "old_price": 9.71,
+          "old_price_eur": 4.96,
+          "discount_pct": 18,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.99,
+      "comparison_count": 1,
       "product_id": "kaufland-em-червено-вино-мавруд-750g",
       "weight_grams": 750,
       "weight_raw": "0,75 л",
@@ -358278,7 +358070,7 @@
       "comparison_count": 1,
       "product_id": "kaufland-crivit-спортна-чанта-или-раница",
       "name": "CRIVIT Спортна чанта или Раница",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627629648_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20884738_P.jpg",
       "category": "other",
       "emoji": "🛒",
       "is_food": false,
@@ -375967,52 +375759,34 @@
       "best_price_store": "Kaufland",
       "best_price": 12.79,
       "comparison_count": 1,
-      "product_id": "kaufland-martini-пенливо-вино-промопакет-750g",
+      "product_id": "kaufland-martini-пенливо-вино-750g",
       "weight_grams": 750,
       "weight_raw": "0,75 л",
-      "name": "Martini Пенливо вино промопакет",
+      "name": "Martini Пенливо вино",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20899088?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
+      "category": "drinks",
+      "emoji": "🍺",
       "is_food": false,
       "is_junk": false,
       "is_healthy": false,
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 15.03,
-      "lowest_price": 11.62,
-      "lowest_price_date": "2026-08-17",
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 12.79,
+      "lowest_price": 12.79,
+      "lowest_price_date": "2026-12-02",
       "price_history": [
         [
-          "2026-04-27",
-          22.73,
-          32.49,
-          30
-        ],
-        [
-          "2026-08-17",
-          11.62,
-          16.61,
-          30
-        ],
-        [
-          "2026-09-14",
-          12.99,
-          16.61,
-          22
-        ],
-        [
-          "2026-11-23",
+          "2026-12-02",
           12.79,
           16.61,
           23
         ]
       ],
-      "price_seen_count": 4,
-      "price_signal": "good"
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -387103,57 +386877,33 @@
       "best_price_store": "Kaufland",
       "best_price": 20.49,
       "comparison_count": 1,
-      "product_id": "kaufland-jack-daniel-s-coca-cola-tennessee-уиски-промопакет-1320g",
+      "product_id": "kaufland-jack-daniel-s-coca-cola-tennessee-уиски-40-vol-1320g",
       "weight_grams": 1320,
       "weight_raw": "4 x 330 мл",
-      "name": "Jack Daniel's + Coca Cola Tennessee уиски промопакет",
+      "name": "Jack Daniel's + Coca-Cola Tennessee уиски 40% vol",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00074710_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "household",
-      "emoji": "🧹",
+      "category": "drinks",
+      "emoji": "🍺",
       "is_food": false,
       "is_junk": true,
       "is_healthy": false,
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 28.01,
-      "lowest_price": 19.99,
-      "lowest_price_date": "2026-08-17",
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 20.49,
+      "lowest_price": 20.49,
+      "lowest_price_date": "2026-12-02",
       "price_history": [
         [
-          "2026-05-25",
-          40.0,
-          52.98,
-          24
-        ],
-        [
-          "2026-06-22",
-          39.1,
-          52.98,
-          26
-        ],
-        [
-          "2026-08-17",
-          19.99,
-          27.09,
-          26
-        ],
-        [
-          "2026-09-14",
-          20.45,
-          27.09,
-          25
-        ],
-        [
-          "2026-11-23",
+          "2026-12-02",
           20.49,
           26.99,
           24
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -389958,65 +389708,6 @@
           24.99,
           null,
           null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 24.99,
-      "new_price_eur": 12.78,
-      "old_price": 31.99,
-      "old_price_eur": 16.36,
-      "discount_pct": 22,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": 35.7,
-      "price_per_kg_eur": 18.25,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 24.99,
-          "price_eur": 12.78,
-          "old_price": 31.99,
-          "old_price_eur": 16.36,
-          "discount_pct": 22,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 24.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-bushmills-ирландско-уиски-промопакет-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Bushmills Ирландско уиски промопакет",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00094489_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 24.99,
-      "lowest_price": 24.99,
-      "lowest_price_date": "2026-11-23",
-      "price_history": [
-        [
-          "2026-11-23",
-          24.99,
-          31.99,
-          22
         ]
       ],
       "price_seen_count": 1,
@@ -393897,7 +393588,7 @@
       "weight_grams": 700,
       "weight_raw": "0,7 л",
       "name": "ARDBEG Шотландско уиски + 2 чаши",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20869684_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20869684_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "drinks",
       "emoji": "🍺",
       "is_food": false,
