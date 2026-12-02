@@ -1,5 +1,5 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-12-02T07:36:49.897772Z",
+  "generated_at": "2026-12-02T10:31:40.943930Z",
   "total_products": 62683,
   "products": [
     {
@@ -621688,7 +621688,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": true,
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20273824_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800024035975_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pufies-пелени-или-гащички-sensitive",
       "last_seen": "2026-12-02",
       "first_seen": "2026-05-04",
@@ -775020,7 +775020,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4618_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/2414_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-хотдог-от-нашата-пекарна-100g",
       "last_seen": "2026-12-02",
       "first_seen": "2026-04-27",
@@ -2263323,7 +2263323,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20884738_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627629648_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-crivit-спортна-чанта-или-раница",
       "last_seen": "2026-12-02",
       "first_seen": "2026-08-17",
@@ -2526772,7 +2526772,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": true,
       "is_good_carb": false,
       "is_good_fat": true,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00140100_P-3?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20065394_P.jpg",
       "product_id": "kaufland-rio-mare-риба-тон-в-маслинено-масло-240g",
       "last_seen": "2026-12-02",
       "first_seen": "2026-11-23",
@@ -2532186,7 +2532186,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/21000240%282%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/fallback-2afd874ba0.png",
       "product_id": "kaufland-unicart-салфетки-33-х-33-см",
       "last_seen": "2026-12-02",
       "first_seen": "2026-11-23",
@@ -2542278,7 +2542278,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20544690?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20544690_P.jpg",
       "product_id": "kaufland-merci-бонбони-lovelies-различни-видове",
       "last_seen": "2026-12-02",
       "first_seen": "2026-11-23",
@@ -2550758,99 +2550758,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 6.99,
       "lowest_price_date": "2026-11-29",
       "avg_price": 6.99
-    },
-    {
-      "name": "Десерт",
-      "store": "Lidl",
-      "emoji": "🛒",
-      "category": "other",
-      "weight_raw": "180 g",
-      "weight_grams": 180,
-      "shelf_life": null,
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp3bca597256794841be58421f9175305f.jpg",
-      "product_id": "lidl-десерт-180g",
-      "last_seen": "2026-12-02",
-      "first_seen": "2026-07-19",
-      "price_history": [
-        {
-          "date": "2026-07-19",
-          "store": "Lidl",
-          "price": 7.59,
-          "price_eur": 3.88,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-23",
-          "store": "Lidl",
-          "price": 1.79,
-          "price_eur": 0.92,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-09-13",
-          "store": "Lidl",
-          "price": 3.88,
-          "price_eur": 1.98,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-04",
-          "store": "Lidl",
-          "price": 1.79,
-          "price_eur": 0.92,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-18",
-          "store": "Lidl",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-01",
-          "store": "Lidl",
-          "price": 2.55,
-          "price_eur": 1.3,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-22",
-          "store": "Lidl",
-          "price": 1.78,
-          "price_eur": 0.91,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-29",
-          "store": "Lidl",
-          "price": 2.04,
-          "price_eur": 1.04,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 1.78,
-      "lowest_price_date": "2026-11-22",
-      "avg_price": 3.18
     },
     {
       "name": "Гурме пастет",
@@ -2570664,7 +2570571,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20869684_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20869684_P.jpg",
       "product_id": "kaufland-ardbeg-шотландско-уиски-2-чаши-700g",
       "last_seen": "2026-12-02",
       "first_seen": "2026-11-30",
@@ -2571159,7 +2571066,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": true,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/263_00106438_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/DE1348751-P-6?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-рибанов-червен-крем",
       "last_seen": "2026-12-02",
       "first_seen": "2026-11-30",
@@ -2574665,6 +2574572,107 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 2.99,
       "lowest_price_date": "2026-10-11",
       "avg_price": 5.07
+    },
+    {
+      "name": "Десерт",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "110 g",
+      "weight_grams": 110,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp6f31918e682c4e0eaed007703d0b2c34.png",
+      "product_id": "lidl-десерт-110g",
+      "last_seen": "2026-12-02",
+      "first_seen": "2026-07-19",
+      "price_history": [
+        {
+          "date": "2026-07-19",
+          "store": "Lidl",
+          "price": 7.59,
+          "price_eur": 3.88,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-23",
+          "store": "Lidl",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-09-13",
+          "store": "Lidl",
+          "price": 3.88,
+          "price_eur": 1.98,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-04",
+          "store": "Lidl",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-18",
+          "store": "Lidl",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-01",
+          "store": "Lidl",
+          "price": 2.55,
+          "price_eur": 1.3,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-22",
+          "store": "Lidl",
+          "price": 1.78,
+          "price_eur": 0.91,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-29",
+          "store": "Lidl",
+          "price": 2.04,
+          "price_eur": 1.04,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-02",
+          "store": "Lidl",
+          "price": 1.78,
+          "price_eur": 0.91,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.78,
+      "lowest_price_date": "2026-11-22",
+      "avg_price": 3.02
     }
   ]
 };
