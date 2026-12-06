@@ -1,6 +1,6 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-12-06T17:40:52.183272Z",
-  "total_products": 62720,
+  "generated_at": "2026-12-06T19:01:44.816645Z",
+  "total_products": 62727,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -810973,9 +810973,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": true,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://imgproxy-retcat.assets.schwarz/KKrHkiABE54lMav_R7AQ3i8FCbWz1CfGsjwYiLA57Dg/sm:1/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS84NEQwNEIzNTMzQjU0QjI2NDY3MDBDM0U/1NzlENzI0RTAxRUU5NkI4MjZBRjY3RDBFOThDNDAzQTlBOTVFNTJCLnBuZw.png",
+      "image": "https://www.lidl.bg/assets/gcpcd3f3e0884d44c7a82054e7f82f554a8.png",
       "product_id": "lidl-прясно-цяло-пиле-плюс-две-четвъртинки-и-бутчета-2100g",
-      "last_seen": "2026-05-31",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-05-24",
       "price_history": [
         {
@@ -810985,11 +810985,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.49,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 2.45,
+          "price_eur": 1.25,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 4.87,
-      "lowest_price_date": "2026-05-24",
-      "avg_price": 4.87
+      "lowest_price": 2.45,
+      "lowest_price_date": "2026-12-06",
+      "avg_price": 3.66
     },
     {
       "name": "Маринована херинга",
@@ -2164492,7 +2164500,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp28bf1dbd59b84912a92041b1a8d6ad65.png",
       "product_id": "lidl-биренки-800g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-07-05",
       "price_history": [
         {
@@ -2228359,7 +2228367,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp631a95d186c3407f9777d58767799057.png",
       "product_id": "lidl-деликатесен-салам-xxl-170g-2",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-08-02",
       "price_history": [
         {
@@ -2296501,67 +2296509,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 6.43,
       "lowest_price_date": "2026-07-19",
       "avg_price": 6.46
-    },
-    {
-      "name": "Македонска наденица",
-      "store": "Lidl",
-      "emoji": "🍗",
-      "category": "protein",
-      "weight_raw": "1 kg",
-      "weight_grams": 1000,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 3,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://imgproxy-retcat.assets.schwarz/xHR3PpIvvbsOUjG60nVqGNGAVkC9k8gQg3N9DiiXyr0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS8xRUM5NEQ4QjRCNDM3NDJEOTY0Mjg4MEY/3Mjg5RDYxRUUxQjAwNzMwQUY3QjUxREM2NzcxRjVFOTVDQ0E2NDhGLnBuZw.png",
-      "product_id": "lidl-македонска-наденица-1000g",
-      "last_seen": "2026-09-13",
-      "first_seen": "2026-06-21",
-      "price_history": [
-        {
-          "date": "2026-06-21",
-          "store": "Lidl",
-          "price": 5.5,
-          "price_eur": 2.81,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-02",
-          "store": "Lidl",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": 5.79,
-          "discount_pct": 31
-        },
-        {
-          "date": "2026-08-30",
-          "store": "Lidl",
-          "price": 2.81,
-          "price_eur": 1.44,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-09-06",
-          "store": "Lidl",
-          "price": 6.13,
-          "price_eur": 3.13,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 2.81,
-      "lowest_price_date": "2026-08-30",
-      "avg_price": 4.61
     },
     {
       "name": "K-BLUE BAY Сьомга филе",
@@ -2377923,9 +2377870,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://imgproxy-retcat.assets.schwarz/3V2gJWnXD5PVzaL9nVW7S2_d_WyX_8EQMGnyflWdrIw/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS9DRTI2MzBEN0U1QUEyQkUxRkQ2NkRFMjM/xMUJBMzNCNjg1RUNEQkI5MUEyMkMzMkE4NjUwOTMzNEY2RUNDQjZGLnBuZw.png",
+      "image": "https://www.lidl.bg/assets/gcpeb778f87553240cd9e074e0e8fa78637.png",
       "product_id": "lidl-шунка-виенска-200g",
-      "last_seen": "2026-09-27",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-09-20",
       "price_history": [
         {
@@ -2460089,7 +2460036,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp3c98b66c8d734731a49bd892dd308422.png",
       "product_id": "lidl-пражка-шунка-1250g",
-      "last_seen": "2026-10-25",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-06-28",
       "price_history": [
         {
@@ -2475688,7 +2475635,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpe03831de8bcb4c04b4f8c9cc859a963d.png",
       "product_id": "lidl-пъдпъдъци-600g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-11-01",
       "price_history": [
         {
@@ -2490998,7 +2490945,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpb940aa9bc0f3464abb1a792ae549fb11.png",
       "product_id": "lidl-свински-гърди-700g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-06-21",
       "price_history": [
         {
@@ -2491473,7 +2491420,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp6ee75f6acef9474b82e9ebca7f633dd2.png",
       "product_id": "lidl-салам-100g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-06-28",
       "price_history": [
         {
@@ -2491550,7 +2491497,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpdee7290d056d4a7eb1671c8aa412000c.png",
       "product_id": "lidl-кренвирши-180g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-06-28",
       "price_history": [
         {
@@ -2491627,7 +2491574,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp7f1f66ba878c4cd49563f68e57f1ec51.png",
       "product_id": "lidl-тиролска-шунка-100g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-11-08",
       "price_history": [
         {
@@ -2491701,7 +2491648,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp93e0f10e4c134c0a8cecf0df90c16f62.png",
       "product_id": "lidl-салам-спианата-120g",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-11-08",
       "price_history": [
         {
@@ -2491738,7 +2491685,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcped4ce8e882a843dfbb46adcd4eb8e4a3.jpg",
       "product_id": "lidl-шунка-300g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-06-21",
       "price_history": [
         {
@@ -2491860,7 +2491807,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpa847401db02a47a99f2ce901be4ee6a4.png",
       "product_id": "lidl-наденица-1000g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-11-08",
       "price_history": [
         {
@@ -2492353,7 +2492300,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpeebb3b20c9ac44869c166bb6cd23e441.png",
       "product_id": "lidl-кюфте-за-хамбургер-200g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-11-08",
       "price_history": [
         {
@@ -2492724,7 +2492671,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp2839aacdfb9349a598486a480c4d7386.png",
       "product_id": "lidl-болярски-пръчици-170g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-09-27",
       "price_history": [
         {
@@ -2492822,7 +2492769,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp325ffea9a8034d44a570c3f62b9e96bd.png",
       "product_id": "lidl-лонганиса-250g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "first_seen": "2026-11-08",
       "price_history": [
         {
@@ -2514263,59 +2514210,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 2.55
     },
     {
-      "name": "Деликатесен салам",
-      "store": "Lidl",
-      "emoji": "🍗",
-      "category": "protein",
-      "weight_raw": "100 g",
-      "weight_grams": 100,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 3,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp7cadd69b6f5746eaad4b2bedd6a68152.png",
-      "product_id": "lidl-деликатесен-салам-100g",
-      "last_seen": "2026-11-22",
-      "first_seen": "2026-06-28",
-      "price_history": [
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 3.48,
-          "price_eur": 1.78,
-          "old_price": 3.99,
-          "discount_pct": 13
-        },
-        {
-          "date": "2026-10-04",
-          "store": "Lidl",
-          "price": 2.55,
-          "price_eur": 1.3,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-15",
-          "store": "Lidl",
-          "price": 2.45,
-          "price_eur": 1.25,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 2.45,
-      "lowest_price_date": "2026-11-15",
-      "avg_price": 2.83
-    },
-    {
       "name": "Копмлект за домашна луканка",
       "store": "Lidl",
       "emoji": "🍗",
@@ -2530826,67 +2530720,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 5.29,
       "lowest_price_date": "2026-09-06",
       "avg_price": 9.73
-    },
-    {
-      "name": "Луканка",
-      "store": "Lidl",
-      "emoji": "🍗",
-      "category": "protein",
-      "weight_raw": "340 g",
-      "weight_grams": 340,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 3,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp3b3d32b9ca4742e9adc0f67d51ae59e0.png",
-      "product_id": "lidl-луканка-340g",
-      "last_seen": "2026-11-22",
-      "first_seen": "2026-07-05",
-      "price_history": [
-        {
-          "date": "2026-07-05",
-          "store": "Lidl",
-          "price": 15.84,
-          "price_eur": 8.1,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-09-20",
-          "store": "Lidl",
-          "price": 1.49,
-          "price_eur": 0.76,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-09-27",
-          "store": "Lidl",
-          "price": 7.47,
-          "price_eur": 3.82,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-22",
-          "store": "Lidl",
-          "price": 4.39,
-          "price_eur": 2.24,
-          "old_price": 8.78,
-          "discount_pct": 50
-        }
-      ],
-      "lowest_price": 1.49,
-      "lowest_price_date": "2026-09-20",
-      "avg_price": 7.3
     },
     {
       "name": "Сос за паста",
@@ -2557280,7 +2557113,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/638_04805340?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/638_04805343?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-palmolive-тоалетен-сапун-различни-видове-90g",
       "last_seen": "2026-12-06",
       "first_seen": "2026-04-20",
@@ -2580316,59 +2580149,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 0.39
     },
     {
-      "name": "Фокача",
-      "store": "Lidl",
-      "emoji": "🍞",
-      "category": "bread",
-      "weight_raw": "150 g",
-      "weight_grams": 150,
-      "shelf_life": "малотраен",
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp326081acb3cd43a696aef474db0f6aaf.jpg",
-      "product_id": "lidl-фокача-150g",
-      "last_seen": "2026-12-06",
-      "first_seen": "2026-06-28",
-      "price_history": [
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 7.49,
-          "price_eur": 3.83,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-18",
-          "store": "Lidl",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-06",
-          "store": "Lidl",
-          "price": 0.39,
-          "price_eur": 0.2,
-          "old_price": 0.49,
-          "discount_pct": 20
-        }
-      ],
-      "lowest_price": 0.39,
-      "lowest_price_date": "2026-12-06",
-      "avg_price": 3.96
-    },
-    {
       "name": "Кърпички за очила",
       "store": "Lidl",
       "emoji": "🧴",
@@ -2581631,6 +2581411,524 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 26.99,
       "lowest_price_date": "2026-12-06",
       "avg_price": 26.99
+    },
+    {
+      "name": "Пуешкo филе",
+      "store": "Lidl",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "400 g",
+      "weight_grams": 400,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 8,
+      "diet_tags": [
+        "high_protein"
+      ],
+      "macros": {
+        "kcal": 189,
+        "p": 29,
+        "f": 7,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp27cced92b10248eba2ffa28f7f161d5d.png",
+      "product_id": "lidl-пуешкo-филе-400g",
+      "last_seen": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "price_history": [
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 4.59,
+          "price_eur": 2.35,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 4.59,
+      "lowest_price_date": "2026-12-06",
+      "avg_price": 4.59
+    },
+    {
+      "name": "Деликатесен салам",
+      "store": "Lidl",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "200 g",
+      "weight_grams": 200,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp159cac87d83942c8a8734475a66178c4.png",
+      "product_id": "lidl-деликатесен-салам-200g-2",
+      "last_seen": "2026-12-06",
+      "first_seen": "2026-06-28",
+      "price_history": [
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 3.48,
+          "price_eur": 1.78,
+          "old_price": 3.99,
+          "discount_pct": 13
+        },
+        {
+          "date": "2026-10-04",
+          "store": "Lidl",
+          "price": 2.55,
+          "price_eur": 1.3,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-15",
+          "store": "Lidl",
+          "price": 2.45,
+          "price_eur": 1.25,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 3.55,
+          "price_eur": 1.82,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.45,
+      "lowest_price_date": "2026-11-15",
+      "avg_price": 3.01
+    },
+    {
+      "name": "Македонска наденица",
+      "store": "Lidl",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "850 g",
+      "weight_grams": 850,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpb7784c2aed6847b38611b769525e55f0.png",
+      "product_id": "lidl-македонска-наденица-850g",
+      "last_seen": "2026-12-06",
+      "first_seen": "2026-06-21",
+      "price_history": [
+        {
+          "date": "2026-06-21",
+          "store": "Lidl",
+          "price": 5.5,
+          "price_eur": 2.81,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-02",
+          "store": "Lidl",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": 5.79,
+          "discount_pct": 31
+        },
+        {
+          "date": "2026-08-30",
+          "store": "Lidl",
+          "price": 2.81,
+          "price_eur": 1.44,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-09-06",
+          "store": "Lidl",
+          "price": 6.13,
+          "price_eur": 3.13,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": 8.18,
+          "discount_pct": 27
+        }
+      ],
+      "lowest_price": 2.81,
+      "lowest_price_date": "2026-08-30",
+      "avg_price": 4.88
+    },
+    {
+      "name": "Луканка",
+      "store": "Lidl",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "240 g",
+      "weight_grams": 240,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp34b0691e74484c4bb558411cf023248a.png",
+      "product_id": "lidl-луканка-240g",
+      "last_seen": "2026-12-06",
+      "first_seen": "2026-07-05",
+      "price_history": [
+        {
+          "date": "2026-07-05",
+          "store": "Lidl",
+          "price": 15.84,
+          "price_eur": 8.1,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-09-20",
+          "store": "Lidl",
+          "price": 1.49,
+          "price_eur": 0.76,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-09-27",
+          "store": "Lidl",
+          "price": 7.47,
+          "price_eur": 3.82,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-22",
+          "store": "Lidl",
+          "price": 4.39,
+          "price_eur": 2.24,
+          "old_price": 8.78,
+          "discount_pct": 50
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 6.49,
+          "price_eur": 3.32,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.49,
+      "lowest_price_date": "2026-09-20",
+      "avg_price": 7.14
+    },
+    {
+      "name": "Фует от Турон",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "160 g",
+      "weight_grams": 160,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpcd072b38d56b4f3b98e3ba3ad1062253.png",
+      "product_id": "lidl-фует-от-турон-160g",
+      "last_seen": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "price_history": [
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 2.55,
+          "price_eur": 1.3,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.55,
+      "lowest_price_date": "2026-12-06",
+      "avg_price": 2.55
+    },
+    {
+      "name": "Охладена цяла патица",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "3 kg",
+      "weight_grams": 3000,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp211e6d927a6c40cda2768673154d2932.png",
+      "product_id": "lidl-охладена-цяла-патица-3000g",
+      "last_seen": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "price_history": [
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 3.69,
+          "price_eur": 1.89,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 3.69,
+      "lowest_price_date": "2026-12-06",
+      "avg_price": 3.69
+    },
+    {
+      "name": "Суджук",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "170 g",
+      "weight_grams": 170,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpbdc849ce0a324f21aaadc4c31603d551.png",
+      "product_id": "lidl-суджук-170g",
+      "last_seen": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "price_history": [
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 3.79,
+          "price_eur": 1.94,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 3.79,
+      "lowest_price_date": "2026-12-06",
+      "avg_price": 3.79
+    },
+    {
+      "name": "Кайсерован врат Тракия",
+      "store": "Lidl",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": "200 g",
+      "weight_grams": 200,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp315004ec47b14fcdaed87f383de4be12.png",
+      "product_id": "lidl-каисерован-врат-тракия-200g",
+      "last_seen": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "price_history": [
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 3.99,
+      "lowest_price_date": "2026-12-06",
+      "avg_price": 3.99
+    },
+    {
+      "name": "Фокача",
+      "store": "Lidl",
+      "emoji": "🍞",
+      "category": "bread",
+      "weight_raw": "330 g",
+      "weight_grams": 330,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp16bfe68691724c4c9e3a635bb0fa8df9.png",
+      "product_id": "lidl-фокача-330g",
+      "last_seen": "2026-12-06",
+      "first_seen": "2026-06-28",
+      "price_history": [
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 7.49,
+          "price_eur": 3.83,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-18",
+          "store": "Lidl",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 0.39,
+          "price_eur": 0.2,
+          "old_price": 0.49,
+          "discount_pct": 20
+        }
+      ],
+      "lowest_price": 0.39,
+      "lowest_price_date": "2026-12-06",
+      "avg_price": 3.96
+    },
+    {
+      "name": "Карпачо",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "120 g",
+      "weight_grams": 120,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp88a096e1c7144ae5ab5d2487e00bdc26.jpg",
+      "product_id": "lidl-карпачо-120g",
+      "last_seen": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "price_history": [
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 4.39,
+          "price_eur": 2.24,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 4.39,
+      "lowest_price_date": "2026-12-06",
+      "avg_price": 4.39
+    },
+    {
+      "name": "Бански старец",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "300 g",
+      "weight_grams": 300,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp3113dc74dd33456ebaecbe463a715e5b.png",
+      "product_id": "lidl-бански-старец-300g",
+      "last_seen": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "price_history": [
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 4.49,
+          "price_eur": 2.3,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 4.49,
+      "lowest_price_date": "2026-12-06",
+      "avg_price": 4.49
     }
   ]
 };
