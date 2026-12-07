@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-07T14:54:21.168018Z",
+  "generated_at": "2026-12-07T16:35:18.960152Z",
   "store_last_scraped": {
     "Billa": "2026-12-02",
     "Dar": "2026-12-04",
@@ -12,7 +12,7 @@ const OFFERS_DATA = {
     "Billa",
     "Lidl"
   ],
-  "content_hash": "b81dac148b9f0d94d6200b8fd74948f4",
+  "content_hash": "326889849ecb8d7f60e97c523fded61d",
   "total_offers": 4538,
   "promo_offers": 1849,
   "assortment_offers": 2689,
@@ -2594,81 +2594,6 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
-      "new_price": 1.65,
-      "new_price_eur": 0.84,
-      "old_price": 3.06,
-      "old_price_eur": 1.56,
-      "discount_pct": 46,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": 1.65,
-      "price_per_kg_eur": 0.84,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 1.65,
-          "price_eur": 0.84,
-          "old_price": 3.06,
-          "old_price_eur": 1.56,
-          "discount_pct": 46,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 1.65,
-      "comparison_count": 1,
-      "product_id": "kaufland-пилешко-бутче-от-свежата-витрина",
-      "name": "Пилешко бутче от свежата витрина",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/01000431_A?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 165,
-        "p": 31,
-        "f": 3.6,
-        "c": 0
-      },
-      "avg_price": 1.82,
-      "lowest_price": 1.65,
-      "lowest_price_date": "2026-12-07",
-      "price_history": [
-        [
-          "2026-11-23",
-          1.99,
-          3.06,
-          35
-        ],
-        [
-          "2026-12-07",
-          1.65,
-          3.06,
-          46
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
       "new_price": 1.69,
       "new_price_eur": 0.86,
       "old_price": 2.04,
@@ -3510,6 +3435,81 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.99,
+      "new_price_eur": 1.02,
+      "old_price": 3.06,
+      "old_price_eur": 1.56,
+      "discount_pct": 35,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 1.99,
+      "price_per_kg_eur": 1.02,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": 3.06,
+          "old_price_eur": 1.56,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-пилешко-бутче-от-свежата-витрина",
+      "name": "Пилешко бутче от свежата витрина",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01000431_A?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 165,
+        "p": 31,
+        "f": 3.6,
+        "c": 0
+      },
+      "avg_price": 1.82,
+      "lowest_price": 1.65,
+      "lowest_price_date": "2026-12-07",
+      "price_history": [
+        [
+          "2026-11-23",
+          1.99,
+          3.06,
+          35
+        ],
+        [
+          "2026-12-07",
+          1.65,
+          3.06,
+          46
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -145267,8 +145267,8 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 19.93,
       "comparison_count": 1,
-      "product_id": "kaufland-finish-таблетки-за-съдомиялна-100-и-120бр-различни-видове",
-      "name": "Finish Таблетки за съдомиялна 100 и 120бр. различни видове",
+      "product_id": "kaufland-finish-таблетки-за-съдомиялна-различни-видове",
+      "name": "Finish Таблетки за съдомиялна различни видове",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20098972_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "household",
       "emoji": "🧹",
@@ -145280,24 +145280,18 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": true,
       "is_long_lasting": true,
-      "avg_price": 29.45,
+      "avg_price": 19.93,
       "lowest_price": 19.93,
-      "lowest_price_date": "2026-09-07",
+      "lowest_price_date": "2026-12-07",
       "price_history": [
         [
-          "2026-04-27",
-          38.98,
-          null,
-          null
-        ],
-        [
-          "2026-09-07",
+          "2026-12-07",
           19.93,
           null,
           null
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -388724,5 +388718,5 @@ const OFFERS_DATA = {
       "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/f6983cb7-44ff-40ef-b101-b6b57d3d4858.png"
     }
   ],
-  "catalog_products": 62987
+  "catalog_products": 62988
 };

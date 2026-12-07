@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T14:54:18.023674Z",
-  "total_products": 62987,
+  "generated_at": "2026-12-07T16:35:17.039942Z",
+  "total_products": 62988,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -2596887,6 +2596887,43 @@
       "lowest_price": 219.9,
       "lowest_price_date": "2026-12-07",
       "avg_price": 219.9
+    },
+    {
+      "name": "Finish Таблетки за съдомиялна различни видове",
+      "store": "Kaufland",
+      "emoji": "🧹",
+      "category": "household",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20098972_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-finish-таблетки-за-съдомиялна-различни-видове",
+      "last_seen": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "price_history": [
+        {
+          "date": "2026-12-07",
+          "store": "Kaufland",
+          "price": 19.93,
+          "price_eur": 10.19,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 19.93,
+      "lowest_price_date": "2026-12-07",
+      "avg_price": 19.93
     }
   ]
 }
