@@ -1,6 +1,6 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-12-08T04:07:56.855747Z",
-  "total_products": 62988,
+  "generated_at": "2026-12-08T05:32:11.331825Z",
+  "total_products": 63003,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -157254,11 +157254,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.61,
           "old_price": 1.41,
           "discount_pct": 16
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.41,
+          "price_eur": 0.72,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.19,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 1.3
+      "avg_price": 1.34
     },
     {
       "name": "ДОМАТИ THE CHEFS НА КУБЧЕТА 400 ГР КОНСЕРВА",
@@ -184686,11 +184694,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.37,
           "old_price": 5.46,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.46,
+          "price_eur": 2.79,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.64,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 5.05
+      "avg_price": 5.11
     },
     {
       "name": "Сок QUEENS портокал 50% 2л",
@@ -275232,11 +275248,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.35,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.57,
+          "price_eur": 2.85,
+          "old_price": 6.55,
+          "discount_pct": 15
         }
       ],
-      "lowest_price": 5.65,
-      "lowest_price_date": "2026-10-22",
-      "avg_price": 6.19
+      "lowest_price": 5.57,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 6.07
     },
     {
       "name": "Кашкавал от краве мляко МЕРОНЕ 200 г",
@@ -305662,11 +305686,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 12.04,
           "old_price": 27.69,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 27.69,
+          "price_eur": 14.16,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 23.54,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 25.62
+      "avg_price": 25.92
     },
     {
       "name": "Кафе BIANCHI silver 1кг",
@@ -307922,7 +307954,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://tmarketonline.bg/cdn/img/products/43530/kafe-santos-emotion-zarna-1-kg-image_5f4cdcb14b2ad.png?width=600&height=600&v=1777589920",
       "product_id": "tmarket-кафе-santos-emotion-зърна-1-кг-1000g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -308348,7 +308380,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://tmarketonline.bg/cdn/img/products/41816/kafe-na-zarna-tchibo-family-1-kg-image_5f27c0e811f75.jpeg?width=600&height=600&v=1777589894",
       "product_id": "tmarket-кафе-на-зърна-tchibo-family-1-кг-1000g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -317515,10 +317547,11 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 6.69
     },
     {
-      "name": "Кренвирши Бистрица вак.кг",
+      "name": "Кренвирши БИСТРИЦА вак.кг",
+      "store": "T-Market",
       "emoji": "🍗",
       "category": "protein",
-      "weight_raw": null,
+      "weight_raw": "на кг",
       "weight_grams": null,
       "shelf_life": "малотраен",
       "is_food": true,
@@ -317534,7 +317567,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://tmarketonline.bg/cdn/img/products/56233/krenvirsi-bistrica-vak-kg-699374d038f96.png?width=600&height=600&v=1777590034",
       "product_id": "tmarket-кренвирши-бистрица-вак-кг-2",
-      "last_seen": "2026-05-07",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -317544,12 +317577,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.93,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 6.83,
+          "price_eur": 3.49,
+          "old_price": 8.08,
+          "discount_pct": 15
         }
       ],
-      "lowest_price": 7.69,
-      "lowest_price_date": "2026-04-20",
-      "avg_price": 7.69,
-      "store": "T-Market"
+      "lowest_price": 6.83,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 7.26
     },
     {
       "name": "КИСЕЛОВО БЯЛО САЛАМУРЕНО СИРЕНЕ ОТ КРАВЕ МЛЯКО Б-Я",
@@ -322822,11 +322862,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 8.18,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 11.72,
+          "price_eur": 5.99,
+          "old_price": 16.0,
+          "discount_pct": 27
         }
       ],
-      "lowest_price": 12.01,
-      "lowest_price_date": "2026-11-30",
-      "avg_price": 14.33
+      "lowest_price": 11.72,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 14.01
     },
     {
       "name": "Салам KOSTELEC Ловджийски 500гр",
@@ -375292,11 +375340,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.85,
           "old_price": 2.33,
           "discount_pct": 29
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 2.33,
+          "price_eur": 1.19,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.55,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 1.9
+      "avg_price": 1.96
     },
     {
       "name": "Едрозърнеста горчица WELL DONE 180 г",
@@ -469738,11 +469794,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.26,
           "old_price": 8.49,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 8.49,
+          "price_eur": 4.34,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 6.38,
       "lowest_price_date": "2026-11-30",
-      "avg_price": 7.43
+      "avg_price": 7.65
     },
     {
       "name": "Бирени пръчици БОНИ 280 г",
@@ -492099,11 +492163,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 7.1,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 7.8,
+          "price_eur": 3.99,
+          "old_price": 13.89,
+          "discount_pct": 44
         }
       ],
       "lowest_price": 7.8,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 12.81
+      "avg_price": 11.97
     },
     {
       "name": "Вино EMINE Каберне Сов.&Мерло12%750мл",
@@ -492168,11 +492240,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 7.1,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 7.8,
+          "price_eur": 3.99,
+          "old_price": 13.89,
+          "discount_pct": 44
         }
       ],
       "lowest_price": 7.8,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 12.81
+      "avg_price": 11.97
     },
     {
       "name": "Вино EMINE Шардоне резерва 13.5% 750мл",
@@ -492195,7 +492275,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://tmarketonline.bg/cdn/img/products/55859/vino-emine-sardone-rezerva-13-5--750ml-68684a184bf90.png?width=600&height=600&v=1777590024",
       "product_id": "tmarket-вино-emine-шардоне-резерва-13-5-750мл-750g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -492237,11 +492317,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 7.1,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 7.8,
+          "price_eur": 3.99,
+          "old_price": 13.89,
+          "discount_pct": 44
         }
       ],
       "lowest_price": 7.8,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 12.81
+      "avg_price": 11.97
     },
     {
       "name": "Вино EMINE Розе резерва Cabernet & Syrah 12% алк. 750 мл",
@@ -729356,11 +729444,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.5,
           "old_price": 1.96,
           "discount_pct": 50
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.96,
+          "price_eur": 1.0,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.98,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 1.46
+      "avg_price": 1.56
     },
     {
       "name": "Оцет КУЛИНАР ябълков 700мл",
@@ -730989,11 +731085,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.82,
           "old_price": 4.46,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.46,
+          "price_eur": 2.28,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.56,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 4.01
+      "avg_price": 4.16
     },
     {
       "name": "Пюре GERBER Пиле със Зеленчуци 190г",
@@ -731042,11 +731146,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.82,
           "old_price": 4.46,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.46,
+          "price_eur": 2.28,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.56,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 4.01
+      "avg_price": 4.16
     },
     {
       "name": "Пюре GERBER Junior Фрикасе с Пиле 250гр",
@@ -731095,11 +731207,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.16,
           "old_price": 5.28,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.28,
+          "price_eur": 2.7,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.22,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 4.75
+      "avg_price": 4.93
     },
     {
       "name": "Пюре HIPP Bio домат/картоф/пилешко 220г",
@@ -731156,11 +731276,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.7,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.61,
+          "price_eur": 2.87,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.22,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 4.93
+      "avg_price": 5.1
     },
     {
       "name": "Яйца МИЗИЯ М 10 бр",
@@ -731346,11 +731474,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.49,
           "old_price": 6.83,
           "discount_pct": 29
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 6.83,
+          "price_eur": 3.49,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.87,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 5.85
+      "avg_price": 6.18
     },
     {
       "name": "*Пиле тарелка охл, кг",
@@ -731475,7 +731611,8 @@ const ALL_PRODUCTS_DATA = {
       "health_score": 9,
       "diet_tags": [
         "high_protein",
-        "keto"
+        "keto",
+        "budget"
       ],
       "macros": {
         "kcal": 165,
@@ -731499,11 +731636,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.6,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 7.02,
+          "price_eur": 3.59,
+          "old_price": 9.0,
+          "discount_pct": 22
         }
       ],
-      "lowest_price": 9.0,
-      "lowest_price_date": "2026-05-16",
-      "avg_price": 9.0
+      "lowest_price": 7.02,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 8.01
     },
     {
       "name": "Пиле Лудогорско, каш.,кг",
@@ -731520,7 +731665,8 @@ const ALL_PRODUCTS_DATA = {
       "health_score": 9,
       "diet_tags": [
         "high_protein",
-        "keto"
+        "keto",
+        "budget"
       ],
       "macros": {
         "kcal": 165,
@@ -731544,11 +731690,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.6,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 7.02,
+          "price_eur": 3.59,
+          "old_price": 9.0,
+          "discount_pct": 22
         }
       ],
-      "lowest_price": 9.0,
-      "lowest_price_date": "2026-05-16",
-      "avg_price": 9.0
+      "lowest_price": 7.02,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 8.01
     },
     {
       "name": "Пилешко филе нас.кг",
@@ -731827,11 +731981,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.46,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 0.68,
+          "price_eur": 0.35,
+          "old_price": 0.9,
+          "discount_pct": 24
         }
       ],
       "lowest_price": 0.68,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 0.83
+      "avg_price": 0.79
     },
     {
       "name": "Кроасан ELMAS ван&череша 60г",
@@ -732099,7 +732261,9 @@ const ALL_PRODUCTS_DATA = {
       "is_bulk_worthy": false,
       "is_long_lasting": false,
       "health_score": 8,
-      "diet_tags": [],
+      "diet_tags": [
+        "budget"
+      ],
       "macros": {
         "kcal": 172,
         "p": 24,
@@ -732178,11 +732342,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.13,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 6.12,
+          "discount_pct": 36
         }
       ],
       "lowest_price": 3.89,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 5.18
+      "avg_price": 5.03
     },
     {
       "name": "Колбас ТАНДЕМ телешки 300гр",
@@ -732260,11 +732432,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.06,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.5,
+          "price_eur": 2.3,
+          "old_price": 5.98,
+          "discount_pct": 25
         }
       ],
       "lowest_price": 3.89,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 5.14
+      "avg_price": 5.05
     },
     {
       "name": "Пюре HIPP ризото,брок.&заешко месо 220гр",
@@ -732318,11 +732498,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.7,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.61,
+          "price_eur": 2.87,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.22,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 4.93
+      "avg_price": 5.1
     },
     {
       "name": "Пюре HIPP Bio ориз/зеленчуци/пуешко 220г",
@@ -732379,11 +732567,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.7,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.61,
+          "price_eur": 2.87,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.22,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 4.93
+      "avg_price": 5.1
     },
     {
       "name": "Извара МАДЖАРОВ нас.кг",
@@ -732880,11 +733076,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.63,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 0.61,
+          "price_eur": 0.31,
+          "old_price": 1.23,
+          "discount_pct": 50
         }
       ],
       "lowest_price": 0.61,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 1.02
+      "avg_price": 0.96
     },
     {
       "name": "Кроасан 7DAYS Double ванилия&ягода 92гр",
@@ -732954,11 +733158,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.65,
           "old_price": 1.58,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.58,
+          "price_eur": 0.81,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.15,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 1.35
+      "avg_price": 1.39
     },
     {
       "name": "Кисело мляко БУЛГАРЧЕ 2% 400гр",
@@ -733032,11 +733244,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.73,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.08,
+          "price_eur": 0.55,
+          "old_price": 1.43,
+          "discount_pct": 24
         }
       ],
       "lowest_price": 1.08,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 1.25
+      "avg_price": 1.22
     },
     {
       "name": "Кисело мляко 3.6% 400гр",
@@ -733370,11 +733590,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.49,
           "old_price": 1.29,
           "discount_pct": 26
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.29,
+          "price_eur": 0.66,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.96,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 1.12
+      "avg_price": 1.15
     },
     {
       "name": "Кисело мляко ВЕРЕЯ Чудно 2.5% 400гр",
@@ -733910,11 +734138,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.29,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.55,
+          "price_eur": 0.79,
+          "old_price": 2.52,
+          "discount_pct": 38
         }
       ],
       "lowest_price": 1.35,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 1.86
+      "avg_price": 1.81
     },
     {
       "name": "Кисело мляко ВЕРЕЯ 3.6% ЗНП 400г",
@@ -734384,11 +734620,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.69,
           "old_price": 1.62,
           "discount_pct": 17
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.62,
+          "price_eur": 0.83,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.35,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 1.48
+      "avg_price": 1.51
     },
     {
       "name": "Кисело мляко КАЙМАКАНИ 3.6% 400г",
@@ -735153,11 +735397,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.5,
           "old_price": 1.96,
           "discount_pct": 50
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.96,
+          "price_eur": 1.0,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.98,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 1.46
+      "avg_price": 1.56
     },
     {
       "name": "Ябълки Шарени, Полша кг.",
@@ -736197,7 +736449,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://tmarketonline.bg/cdn/img/products/54045/bio-pure-bebivita-morkovorizpujka-190-gr-65e07bff8827a.jpeg?width=1920&height=1920&v=1777589997",
       "product_id": "tmarket-био-пюре-bebivita-морков-ориз-пуика-190г-190g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -736437,11 +736689,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.22,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.42,
+          "price_eur": 2.26,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.48,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 4.05
+      "avg_price": 4.14
     },
     {
       "name": "Пюре HIPP Bio различни зеленчуци 190гр",
@@ -736495,11 +736755,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.22,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.65,
+          "price_eur": 2.38,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.48,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 4.05
+      "avg_price": 4.2
     },
     {
       "name": "Пюре GERBER Свинско/Зеленчуци/Сливи 190г",
@@ -736548,11 +736816,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.82,
           "old_price": 4.46,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.46,
+          "price_eur": 2.28,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.56,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 4.01
+      "avg_price": 4.16
     },
     {
       "name": "Картофи сладки,Египет,кг(Клас II)",
@@ -736642,11 +736918,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.16,
           "old_price": 5.28,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.28,
+          "price_eur": 2.7,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.22,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 4.75
+      "avg_price": 4.93
     },
     {
       "name": "Пюре HIPP Bio зеленч/ориз/телеш. 220гр",
@@ -736702,11 +736986,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.7,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.61,
+          "price_eur": 2.87,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.22,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 4.93
+      "avg_price": 5.1
     },
     {
       "name": "Каша СЛЪНЧО Млечна Банан от 4м 200гр",
@@ -736950,11 +737242,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.99,
           "old_price": 4.48,
           "discount_pct": 13
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.48,
+          "price_eur": 2.29,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.03,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 4.34
+      "avg_price": 4.37
     },
     {
       "name": "Краве сирене ВЕРЕЯ 400г",
@@ -737027,11 +737327,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.62,
           "old_price": 8.33,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 8.33,
+          "price_eur": 4.26,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 7.08,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 7.58
+      "avg_price": 7.7
     },
     {
       "name": "Краве сирене РАЛИЦА 400гр",
@@ -737539,11 +737847,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.4,
           "old_price": 10.13,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 10.13,
+          "price_eur": 5.18,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 8.61,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 9.22
+      "avg_price": 9.37
     },
     {
       "name": "Краве сирене LACRIMA екстра 350гр",
@@ -738417,11 +738733,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.13,
           "old_price": 14.98,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 14.98,
+          "price_eur": 7.66,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 10.93,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 12.54
+      "avg_price": 12.85
     },
     {
       "name": "Краве сирене ВЕРЕЯ 700г",
@@ -738494,11 +738818,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.26,
           "old_price": 14.41,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 14.41,
+          "price_eur": 7.37,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 12.24,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 13.11
+      "avg_price": 13.33
     },
     {
       "name": "*Краве сирене СОКОЛОВО, обезмасл, вак,кг",
@@ -739081,11 +739413,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.19,
           "old_price": 15.29,
           "discount_pct": 21
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 15.29,
+          "price_eur": 7.82,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 12.11,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 13.7
+      "avg_price": 14.02
     },
     {
       "name": "*Краве сирене ЕЛИ вак,кг",
@@ -739134,11 +739474,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.65,
           "old_price": 15.29,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 15.29,
+          "price_eur": 7.82,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 13.01,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 14.15
+      "avg_price": 14.53
     },
     {
       "name": "Краве сирене LACRIMA ЗНП 700гр",
@@ -739463,11 +739811,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 8.5,
           "old_price": 19.56,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 19.56,
+          "price_eur": 10.0,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 16.62,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 17.8
+      "avg_price": 18.09
     },
     {
       "name": "*Краве сирене ЕЛИТ вак, кг",
@@ -739561,11 +739917,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 7.49,
           "old_price": 17.09,
           "discount_pct": 14
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 17.09,
+          "price_eur": 8.74,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 14.65,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 15.87
+      "avg_price": 16.28
     },
     {
       "name": "Краве сирене САЯНА ЗНП кутия 800гр",
@@ -742271,11 +742635,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.82,
           "old_price": 4.46,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.46,
+          "price_eur": 2.28,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.56,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 4.01
+      "avg_price": 4.16
     },
     {
       "name": "Грах BONDUELLE 400гр",
@@ -742329,11 +742701,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.3,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.31,
+          "price_eur": 1.69,
+          "old_price": 4.5,
+          "discount_pct": 26
         }
       ],
-      "lowest_price": 3.5,
-      "lowest_price_date": "2026-11-10",
-      "avg_price": 4.17
+      "lowest_price": 3.31,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 3.95
     },
     {
       "name": "Ориз FIORRE Бисерен 1кг",
@@ -742374,11 +742754,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.55,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.5,
+          "price_eur": 1.79,
+          "old_price": 4.99,
+          "discount_pct": 30
         }
       ],
-      "lowest_price": 4.99,
-      "lowest_price_date": "2026-05-16",
-      "avg_price": 4.99
+      "lowest_price": 3.5,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 4.25
     },
     {
       "name": "Ориз IZZI бисерен екстра кач.1кг",
@@ -742792,11 +743180,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.65,
           "old_price": 1.58,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.58,
+          "price_eur": 0.81,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.15,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 1.35
+      "avg_price": 1.39
     },
     {
       "name": "Макарони ЗЛАТЕН КЛАС звездички 400г",
@@ -743963,11 +744359,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.85,
           "old_price": 2.15,
           "discount_pct": 23
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 2.15,
+          "price_eur": 1.1,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.66,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 1.92
+      "avg_price": 1.97
     },
     {
       "name": "Чай БИОПРОГРАМА студ и зима 20x1.5гр",
@@ -745197,11 +745601,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.56,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 2.72,
+          "price_eur": 1.39,
+          "old_price": 3.05,
+          "discount_pct": 11
         }
       ],
       "lowest_price": 2.72,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 2.94
+      "avg_price": 2.89
     },
     {
       "name": "Прясно мляко САЯНА 3% 1л",
@@ -745361,11 +745773,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.35,
           "old_price": 3.44,
           "discount_pct": 23
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.44,
+          "price_eur": 1.76,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.64,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 3.04
+      "avg_price": 3.17
     },
     {
       "name": "Спагети DIVELLA ristorante 500г",
@@ -745437,11 +745857,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.82,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.74,
+          "price_eur": 0.89,
+          "old_price": 3.56,
+          "discount_pct": 51
         }
       ],
-      "lowest_price": 1.78,
-      "lowest_price_date": "2026-10-22",
-      "avg_price": 2.85
+      "lowest_price": 1.74,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 2.66
     },
     {
       "name": "Макарони DIVELLA Pene Rigate 500г",
@@ -745513,11 +745941,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.82,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.74,
+          "price_eur": 0.89,
+          "old_price": 3.56,
+          "discount_pct": 51
         }
       ],
-      "lowest_price": 1.78,
-      "lowest_price_date": "2026-10-22",
-      "avg_price": 2.85
+      "lowest_price": 1.74,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 2.66
     },
     {
       "name": "Макарони DIVELLA Gomiti 500г",
@@ -745589,11 +746025,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.82,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.74,
+          "price_eur": 0.89,
+          "old_price": 3.56,
+          "discount_pct": 51
         }
       ],
-      "lowest_price": 1.78,
-      "lowest_price_date": "2026-10-22",
-      "avg_price": 2.85
+      "lowest_price": 1.74,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 2.66
     },
     {
       "name": "Макарони DIVELLA Steline 500г",
@@ -745709,11 +746153,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.82,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.74,
+          "price_eur": 0.89,
+          "old_price": 3.56,
+          "discount_pct": 51
         }
       ],
-      "lowest_price": 1.78,
-      "lowest_price_date": "2026-10-22",
-      "avg_price": 2.85
+      "lowest_price": 1.74,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 2.66
     },
     {
       "name": "Макарони DIVELLA пълнозърнести 500 гр",
@@ -745769,11 +746221,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.82,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 2.33,
+          "price_eur": 1.19,
+          "old_price": 3.56,
+          "discount_pct": 35
         }
       ],
       "lowest_price": 1.78,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 2.97
+      "avg_price": 2.81
     },
     {
       "name": "Макарони BARILLA fusilli 500г",
@@ -745837,11 +746297,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.19,
           "old_price": 3.66,
           "discount_pct": 36
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.66,
+          "price_eur": 1.87,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.33,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 3.19
+      "avg_price": 3.28
     },
     {
       "name": "Спагети BARILLA No5 500г",
@@ -745905,11 +746373,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.19,
           "old_price": 3.66,
           "discount_pct": 36
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.66,
+          "price_eur": 1.87,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.33,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 3.19
+      "avg_price": 3.28
     },
     {
       "name": "Макарони BARILLA Penne Rigate 500г",
@@ -745973,11 +746449,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.19,
           "old_price": 3.66,
           "discount_pct": 36
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.66,
+          "price_eur": 1.87,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.33,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 3.19
+      "avg_price": 3.28
     },
     {
       "name": "Краве масло САЯНА 82%, 125гр",
@@ -746223,11 +746707,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.03,
           "old_price": 4.67,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.67,
+          "price_eur": 2.39,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.97,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 4.25
+      "avg_price": 4.32
     },
     {
       "name": "Олио КАЛИАКРА слънчогледово 1л",
@@ -746283,11 +746775,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.04,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.5,
+          "price_eur": 1.79,
+          "old_price": 3.99,
+          "discount_pct": 12
         }
       ],
       "lowest_price": 3.42,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 3.8
+      "avg_price": 3.73
     },
     {
       "name": "Кафе SANTOS Nova мляно 200 гр",
@@ -746357,11 +746857,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.21,
           "old_price": 5.09,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.09,
+          "price_eur": 2.6,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.32,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 4.63
+      "avg_price": 4.71
     },
     {
       "name": "Пюре GERBER Пролетна супа с пуйка 190г",
@@ -746407,11 +746915,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.82,
           "old_price": 4.46,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.46,
+          "price_eur": 2.28,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.56,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 4.01
+      "avg_price": 4.16
     },
     {
       "name": "Пюре GERBER Йогурт плодове 190г",
@@ -746457,11 +746973,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.82,
           "old_price": 4.46,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.46,
+          "price_eur": 2.28,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.56,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 4.01
+      "avg_price": 4.16
     },
     {
       "name": "Пюре GERBER зел/тел/макарони 190г",
@@ -746975,11 +747499,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.03,
           "old_price": 6.96,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 6.96,
+          "price_eur": 3.56,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 5.92,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 6.34
+      "avg_price": 6.44
     },
     {
       "name": "Кашкавал от краве мляко MILKI DREAM 250г",
@@ -747033,11 +747565,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.36,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 6.79,
+          "price_eur": 3.47,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 5.85,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 6.13
+      "avg_price": 6.29
     },
     {
       "name": "Кашкавал от краве мляко МЕРОНЕ 200гр",
@@ -747231,11 +747771,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.48,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.26,
+          "price_eur": 2.69,
+          "old_price": 6.81,
+          "discount_pct": 23
         }
       ],
       "lowest_price": 4.99,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 6.14
+      "avg_price": 5.99
     },
     {
       "name": "Кафе NOVA BRASILIA джезве 200гр",
@@ -747300,11 +747848,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.48,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.26,
+          "price_eur": 2.69,
+          "old_price": 6.81,
+          "discount_pct": 23
         }
       ],
       "lowest_price": 4.99,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 6.14
+      "avg_price": 5.99
     },
     {
       "name": "Кафе NOVA BRASILIA Espresso Gold 200гр",
@@ -747369,11 +747925,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.48,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.26,
+          "price_eur": 2.69,
+          "old_price": 6.81,
+          "discount_pct": 23
         }
       ],
       "lowest_price": 4.99,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 6.14
+      "avg_price": 5.99
     },
     {
       "name": "Св.бут без кост нас.кг пр. Испания",
@@ -747723,11 +748287,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.91,
           "old_price": 9.0,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 9.0,
+          "price_eur": 4.6,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 7.65,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 8.19
+      "avg_price": 8.32
     },
     {
       "name": "Краве масло DEUTSCHE MARKENBUTTER 250гр",
@@ -747905,11 +748477,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.41,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 8.63,
+          "discount_pct": 32
         }
       ],
       "lowest_price": 5.85,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 7.52
+      "avg_price": 7.24
     },
     {
       "name": "Кафе BIANCHI Fam.D'oro Intense 250г",
@@ -747977,7 +748557,9 @@ const ALL_PRODUCTS_DATA = {
       "is_bulk_worthy": true,
       "is_long_lasting": true,
       "health_score": 5,
-      "diet_tags": [],
+      "diet_tags": [
+        "budget"
+      ],
       "macros": {
         "kcal": 115,
         "p": 0.8,
@@ -748040,11 +748622,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.55,
           "old_price": 11.13,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 7.41,
+          "price_eur": 3.79,
+          "old_price": 11.13,
+          "discount_pct": 33
         }
       ],
-      "lowest_price": 8.39,
-      "lowest_price_date": "2026-10-22",
-      "avg_price": 9.56
+      "lowest_price": 7.41,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 9.25
     },
     {
       "name": "Масл. масло COSTA D'ORO Pomace 1л",
@@ -748507,11 +749097,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.01,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 8.0,
+          "price_eur": 4.09,
+          "old_price": 9.8,
+          "discount_pct": 18
         }
       ],
       "lowest_price": 8.0,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 9.2
+      "avg_price": 8.9
     },
     {
       "name": "Маслини черни Турски Услу 301-360 нас.кг",
@@ -748589,11 +749187,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.05,
           "old_price": 12.34,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 12.34,
+          "price_eur": 6.31,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 7.8,
       "lowest_price_date": "2026-11-24",
-      "avg_price": 10.35
+      "avg_price": 10.64
     },
     {
       "name": "Кафе LAVAZZA crema gusto 250 гр",
@@ -748666,11 +749272,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.99,
           "old_price": 12.32,
           "discount_pct": 21
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 12.32,
+          "price_eur": 6.3,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 9.76,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 10.94
+      "avg_price": 11.14
     },
     {
       "name": "Маслини червени Услу нас.кг",
@@ -748756,11 +749370,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.31,
           "old_price": 12.99,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 12.99,
+          "price_eur": 6.64,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 7.8,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 10.39
+      "avg_price": 10.72
     },
     {
       "name": "Кашкавал ВЕРЕЯ 400г",
@@ -748830,11 +749452,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.34,
           "old_price": 12.28,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 12.28,
+          "price_eur": 6.28,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 10.44,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 11.18
+      "avg_price": 11.36
     },
     {
       "name": "Кашкавал от кр. мляко БЕЛИИСА 400г",
@@ -748904,11 +749534,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.44,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 7.02,
+          "price_eur": 3.59,
+          "old_price": 12.6,
+          "discount_pct": 44
         }
       ],
-      "lowest_price": 10.7,
-      "lowest_price_date": "2026-10-22",
-      "avg_price": 11.46
+      "lowest_price": 7.02,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 10.72
     },
     {
       "name": "Кашкавал от краве мляко ГАЙДА 400гр",
@@ -749094,11 +749732,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.99,
           "old_price": 11.85,
           "discount_pct": 18
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 11.85,
+          "price_eur": 6.06,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 8.98,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 10.38
+      "avg_price": 10.63
     },
     {
       "name": "Кашкавал от краве мляко САЯНА БДС 400гр",
@@ -749672,11 +750318,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.13,
           "old_price": 14.98,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 14.98,
+          "price_eur": 7.66,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 9.37,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 12.55
+      "avg_price": 12.9
     },
     {
       "name": "Св.месо за готвене нас.кг пр.България",
@@ -749783,11 +750437,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.15,
           "old_price": 15.04,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 15.04,
+          "price_eur": 7.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 12.03,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 13.23
+      "avg_price": 13.54
     },
     {
       "name": "Св.бут без кост нас.кг пр.България",
@@ -749949,11 +750611,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.59,
           "old_price": 12.6,
           "discount_pct": 13
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 12.6,
+          "price_eur": 6.44,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 10.7,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 11.71
+      "avg_price": 11.89
     },
     {
       "name": "Ръчен кашкавал ЗДРАВЕЦ 520г",
@@ -750110,11 +750780,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.82,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 11.72,
+          "price_eur": 5.99,
+          "old_price": 13.34,
+          "discount_pct": 12
         }
       ],
       "lowest_price": 11.72,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 12.8
+      "avg_price": 12.53
     },
     {
       "name": "Кашкавал от кр. мляко LACRIMA БДС 400гр",
@@ -750382,11 +751060,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.95,
           "old_price": 17.0,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 17.0,
+          "price_eur": 8.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 10.15,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 14.15
+      "avg_price": 14.56
     },
     {
       "name": "Кашкавал ЗЛАТНА СЕЛЕКЦИЯ Маджаров 380гр",
@@ -750514,11 +751200,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 7.19,
           "old_price": 17.58,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 10.74,
+          "price_eur": 5.49,
+          "old_price": 17.58,
+          "discount_pct": 39
         }
       ],
-      "lowest_price": 14.06,
-      "lowest_price_date": "2026-05-16",
-      "avg_price": 15.47
+      "lowest_price": 10.74,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 14.68
     },
     {
       "name": "Кашкавал от кр.мляко VEDRARE 400г",
@@ -750886,11 +751580,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.99,
           "old_price": 16.9,
           "discount_pct": 31
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 16.9,
+          "price_eur": 8.64,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 11.72,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 14.47
+      "avg_price": 14.82
     },
     {
       "name": "*Кашкавал ЕЛИ вак. кг",
@@ -750968,11 +751670,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.99,
           "old_price": 16.9,
           "discount_pct": 31
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 16.9,
+          "price_eur": 8.64,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 11.72,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 14.47
+      "avg_price": 14.82
     },
     {
       "name": "Кашкавал от краве мляко БУЛГАРЧЕ 800гр",
@@ -751192,11 +751902,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 9.2,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 11.32,
+          "price_eur": 5.79,
+          "old_price": 17.99,
+          "discount_pct": 37
         }
       ],
-      "lowest_price": 17.99,
-      "lowest_price_date": "2026-05-16",
-      "avg_price": 17.99
+      "lowest_price": 11.32,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 14.65
     },
     {
       "name": "Кашкавал ДОМЛЯН за ценители 600г",
@@ -751818,11 +752536,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 7.49,
           "old_price": 27.67,
           "discount_pct": 47
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 27.67,
+          "price_eur": 14.15,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 14.65,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 21.16
+      "avg_price": 22.46
     },
     {
       "name": "Кафе BIANCHI Fam.D'oro Intense 1 кг",
@@ -752059,11 +752785,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 17.38,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 23.45,
+          "price_eur": 11.99,
+          "old_price": 33.99,
+          "discount_pct": 31
         }
       ],
       "lowest_price": 23.45,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 30.48
+      "avg_price": 28.72
     },
     {
       "name": "Мляко за малки деца NAN OP 3 12+м800г",
@@ -752254,11 +752988,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 21.99,
           "old_price": 49.29,
           "discount_pct": 13
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 49.29,
+          "price_eur": 25.2,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 43.01,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 46.15
+      "avg_price": 46.78
     },
     {
       "name": "Кафе на зърна EDUSCHO espresso 1кг",
@@ -752649,11 +753391,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.99,
           "old_price": 5.71,
           "discount_pct": 32
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.71,
+          "price_eur": 2.92,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.89,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 5.05
+      "avg_price": 5.14
     },
     {
       "name": "Салам НАРОДЕН хамбургски 320 г",
@@ -752734,11 +753484,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.99,
           "old_price": 5.71,
           "discount_pct": 32
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.71,
+          "price_eur": 2.92,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.89,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 5.05
+      "avg_price": 5.14
     },
     {
       "name": "Салам НАРОДЕН камчия 320 г",
@@ -752819,11 +753577,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.99,
           "old_price": 5.71,
           "discount_pct": 32
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.71,
+          "price_eur": 2.92,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.89,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 5.05
+      "avg_price": 5.14
     },
     {
       "name": "Кренвирш СИТИ пушен нас.кг",
@@ -753071,11 +753837,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.06,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.87,
+          "price_eur": 2.49,
+          "old_price": 5.98,
+          "discount_pct": 19
         }
       ],
       "lowest_price": 4.5,
       "lowest_price_date": "2026-11-30",
-      "avg_price": 5.45
+      "avg_price": 5.35
     },
     {
       "name": "Салам НАШАТА ТРАПЕЗА Шпек Бургас 300г",
@@ -753278,11 +754052,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.25,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 8.31,
+          "discount_pct": 30
         }
       ],
       "lowest_price": 5.85,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 7.26
+      "avg_price": 6.97
     },
     {
       "name": "Салам ТЪРНОВ Бургас 300 г",
@@ -753400,11 +754182,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.6,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 6.75,
+          "price_eur": 3.45,
+          "old_price": 9.0,
+          "discount_pct": 25
         }
       ],
       "lowest_price": 6.75,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 7.88
+      "avg_price": 7.65
     },
     {
       "name": "Кренвирши ТАНДЕМ Стара планина, 320г",
@@ -753461,11 +754251,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.6,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 6.75,
+          "price_eur": 3.45,
+          "old_price": 9.0,
+          "discount_pct": 25
         }
       ],
       "lowest_price": 5.85,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 7.65
+      "avg_price": 7.47
     },
     {
       "name": "Шунка KEN 300 гр.",
@@ -753557,7 +754355,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://tmarketonline.bg/cdn/img/products/48165/nadenica-boni-lukankova-kg-677676740e050.jpeg?width=1920&height=1920&v=1777590015",
       "product_id": "tmarket-наденица-бони-луканкова-удивителна-330гр-330g",
-      "last_seen": "2026-11-17",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -754411,11 +755209,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.99,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 7.8,
+          "price_eur": 3.99,
+          "old_price": 9.76,
+          "discount_pct": 20
         }
       ],
       "lowest_price": 7.31,
       "lowest_price_date": "2026-11-30",
-      "avg_price": 8.92
+      "avg_price": 8.78
     },
     {
       "name": "Кренвирши KEN нас.кг",
@@ -754608,7 +755414,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "tmarket-бяло-саламурено-сирене-балканджииско-кг",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -755141,11 +755947,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.9,
           "old_price": 17.99,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 17.99,
+          "price_eur": 9.2,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 12.3,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 15.18
+      "avg_price": 15.53
     },
     {
       "name": "Бяло саламурено сирене СИТОВО, кг",
@@ -755292,11 +756106,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.19,
           "old_price": 15.29,
           "discount_pct": 21
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 15.29,
+          "price_eur": 7.82,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 12.11,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 13.7
+      "avg_price": 14.02
     },
     {
       "name": "Бяло саламурено сирене ЕЛИ кг",
@@ -755337,11 +756159,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.65,
           "old_price": 15.29,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 15.29,
+          "price_eur": 7.82,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 13.01,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 14.15
+      "avg_price": 14.53
     },
     {
       "name": "Бяло саламурено сирене БЕЛИИСА,кг",
@@ -755613,11 +756443,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.99,
           "old_price": 16.51,
           "discount_pct": 29
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 16.51,
+          "price_eur": 8.44,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 11.72,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 14.69
+      "avg_price": 14.92
     },
     {
       "name": "Наденица KEN лионска нас.кг",
@@ -756011,11 +756849,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 8.91,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 11.72,
+          "price_eur": 5.99,
+          "old_price": 17.43,
+          "discount_pct": 33
         }
       ],
       "lowest_price": 11.72,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 15.37
+      "avg_price": 14.91
     },
     {
       "name": "*Наденица Леки пак.кг",
@@ -756165,11 +757011,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.51,
           "old_price": 17.0,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 11.52,
+          "price_eur": 5.89,
+          "old_price": 17.0,
+          "discount_pct": 32
         }
       ],
-      "lowest_price": 11.72,
-      "lowest_price_date": "2026-11-17",
-      "avg_price": 14.7
+      "lowest_price": 11.52,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 14.25
     },
     {
       "name": "Наденица БОНИ луканкова удивителн нас.кг",
@@ -757075,11 +757929,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.39,
           "old_price": 1.15,
           "discount_pct": 34
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.15,
+          "price_eur": 0.59,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.76,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 0.89
+      "avg_price": 0.95
     },
     {
       "name": "Кроасан WELL DONE какао 60г",
@@ -757128,11 +757990,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.46,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 0.68,
+          "price_eur": 0.35,
+          "old_price": 0.9,
+          "discount_pct": 24
         }
       ],
       "lowest_price": 0.68,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 0.83
+      "avg_price": 0.79
     },
     {
       "name": "Сол IZZI Трапезна 1 кг.",
@@ -757684,11 +758554,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.65,
           "old_price": 1.58,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.58,
+          "price_eur": 0.81,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.15,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 1.35
+      "avg_price": 1.39
     },
     {
       "name": "Кроасан 7DAYS Double какао&ванилия 92гр",
@@ -757753,11 +758631,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.65,
           "old_price": 1.58,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.58,
+          "price_eur": 0.81,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.15,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 1.35
+      "avg_price": 1.39
     },
     {
       "name": "Сапун ТЕО Rich Milk Soft Care 90гр",
@@ -758349,11 +759235,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.86,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 0.84,
+          "price_eur": 0.43,
+          "old_price": 1.68,
+          "discount_pct": 50
         }
       ],
       "lowest_price": 0.84,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 1.41
+      "avg_price": 1.33
     },
     {
       "name": "Точени кори EXTRA LINE 400 г",
@@ -758402,11 +759296,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.99,
           "old_price": 2.6,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 2.6,
+          "price_eur": 1.33,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.94,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 2.16
+      "avg_price": 2.27
     },
     {
       "name": "Кроасан MILKA шоколад 50г",
@@ -759221,11 +760123,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.08,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.47,
+          "price_eur": 0.75,
+          "old_price": 2.11,
+          "discount_pct": 30
         }
       ],
-      "lowest_price": 1.55,
-      "lowest_price_date": "2026-11-17",
-      "avg_price": 1.92
+      "lowest_price": 1.47,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 1.81
     },
     {
       "name": "Бисквити ДЕТСТВО МОЕ обикновени, 200гр",
@@ -759311,11 +760221,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.15,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 2.52,
+          "price_eur": 1.29,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.8,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 2.1
+      "avg_price": 2.21
     },
     {
       "name": "Сапун ТЕО БЕБЕ Lavender 75гр",
@@ -759401,11 +760319,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.15,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 2.52,
+          "price_eur": 1.29,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.8,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 2.1
+      "avg_price": 2.21
     },
     {
       "name": "Бира ZAGORKA PET 2л",
@@ -759621,11 +760547,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.89,
           "old_price": 2.46,
           "discount_pct": 29
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 2.46,
+          "price_eur": 1.26,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.74,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 2.17
+      "avg_price": 2.21
     },
     {
       "name": "Мокри кърпи BABY CREMA Play time 72бр",
@@ -759751,11 +760685,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.75,
           "old_price": 2.72,
           "discount_pct": 46
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.74,
+          "price_eur": 0.89,
+          "old_price": 2.72,
+          "discount_pct": 36
         }
       ],
       "lowest_price": 1.47,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 2.17
+      "avg_price": 2.12
     },
     {
       "name": "Каша BEBIVITA BIO мл. грис/ванилия 190г",
@@ -760239,11 +761181,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.59,
           "old_price": 4.24,
           "discount_pct": 27
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.24,
+          "price_eur": 2.17,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.11,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 3.49
+      "avg_price": 3.67
     },
     {
       "name": "Препарат за съдове FAIRY Pom.&Oran.450мл",
@@ -760292,11 +761242,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.59,
           "old_price": 4.24,
           "discount_pct": 27
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.24,
+          "price_eur": 2.17,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.11,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 3.49
+      "avg_price": 3.67
     },
     {
       "name": "Препарат за съдове FAIRY Sensitive 450мл",
@@ -760345,11 +761303,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.59,
           "old_price": 4.24,
           "discount_pct": 27
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.24,
+          "price_eur": 2.17,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.11,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 3.49
+      "avg_price": 3.67
     },
     {
       "name": "Паста за зъби COLGATE  Whitening 75мл",
@@ -760597,7 +761563,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "tmarket-сапун-dove-pink-90г-90g",
-      "last_seen": "2026-05-16",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -760607,11 +761573,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.63,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.31,
+          "price_eur": 1.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.19,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 3.19
+      "avg_price": 3.25
     },
     {
       "name": "Сапун DOVE Coconut 90г",
@@ -760644,11 +761618,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.63,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.31,
+          "price_eur": 1.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.19,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 3.19
+      "avg_price": 3.25
     },
     {
       "name": "Сапун DOVE Original 90гр",
@@ -760697,11 +761679,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.99,
           "old_price": 3.31,
           "discount_pct": 41
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.31,
+          "price_eur": 1.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.94,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 2.81
+      "avg_price": 2.94
     },
     {
       "name": "Сапун DOVE Refreshing 90г",
@@ -760734,11 +761724,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.63,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.31,
+          "price_eur": 1.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.19,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 3.19
+      "avg_price": 3.25
     },
     {
       "name": "Сапун DOVE Nourishing argan oil 90г",
@@ -760771,11 +761769,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.63,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.31,
+          "price_eur": 1.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.19,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 3.19
+      "avg_price": 3.25
     },
     {
       "name": "Преп.за съд. MEDIX PB Lilac 415мл",
@@ -760840,11 +761846,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.63,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.38,
+          "price_eur": 1.73,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.44,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 2.91
+      "avg_price": 2.99
     },
     {
       "name": "Преп.за съд. MEDIX PB Spring Fresh 415мл",
@@ -760909,11 +761923,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.63,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.38,
+          "price_eur": 1.73,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.44,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 2.91
+      "avg_price": 2.99
     },
     {
       "name": "Бира ШУМЕНСКО РЕТ 2л",
@@ -760962,11 +761984,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.42,
           "old_price": 3.46,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.46,
+          "price_eur": 1.77,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.78,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 3.16
+      "avg_price": 3.24
     },
     {
       "name": "Шоколад LACMI млечен 90г",
@@ -761031,11 +762061,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.67,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 2.44,
+          "price_eur": 1.25,
+          "old_price": 3.27,
+          "discount_pct": 25
         }
       ],
       "lowest_price": 1.55,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 2.8
+      "avg_price": 2.74
     },
     {
       "name": "Варен колбас ФЕРМАТА 300 г",
@@ -762062,11 +763100,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.13,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 6.12,
+          "discount_pct": 36
         }
       ],
       "lowest_price": 3.89,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 5.18
+      "avg_price": 5.03
     },
     {
       "name": "Колбас КОЛБАСО камчия 750гр",
@@ -762155,11 +763201,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.13,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 6.12,
+          "discount_pct": 36
         }
       ],
       "lowest_price": 3.89,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 5.18
+      "avg_price": 5.03
     },
     {
       "name": "Преп. за съдове ЕХО Балсам Лайка 400мл",
@@ -762611,11 +763665,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.06,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.5,
+          "price_eur": 2.3,
+          "old_price": 5.98,
+          "discount_pct": 25
         }
       ],
       "lowest_price": 3.89,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 5.14
+      "avg_price": 5.05
     },
     {
       "name": "Колбас ТАНДЕМ хамбургски 300гр",
@@ -762688,11 +763750,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.06,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.5,
+          "price_eur": 2.3,
+          "old_price": 5.98,
+          "discount_pct": 25
         }
       ],
       "lowest_price": 3.89,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 5.14
+      "avg_price": 5.05
     },
     {
       "name": "Лютеница СЕЛЦЕ традиционна 580гр",
@@ -762794,11 +763864,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.43,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.7,
+          "price_eur": 1.89,
+          "old_price": 4.75,
+          "discount_pct": 22
         }
       ],
       "lowest_price": 3.11,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 4.2
+      "avg_price": 4.08
     },
     {
       "name": "Шоколад MERCI млечен 100 гр",
@@ -763101,11 +764179,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.7,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.59,
+          "price_eur": 2.86,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.22,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 4.93
+      "avg_price": 5.09
     },
     {
       "name": "Лютеница BULCONS Първомай БДС 400гр",
@@ -763374,11 +764460,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.69,
           "old_price": 5.79,
           "discount_pct": 43
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.79,
+          "price_eur": 2.96,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.23,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 4.53
+      "avg_price": 4.78
     },
     {
       "name": "Паста за зъби AQUAFRESH Mild&Minty 125мл",
@@ -763435,11 +764529,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.69,
           "old_price": 5.79,
           "discount_pct": 43
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.79,
+          "price_eur": 2.96,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.23,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 4.53
+      "avg_price": 4.78
     },
     {
       "name": "Паста за зъби AQUAFRESH Act.white 125мл",
@@ -763496,11 +764598,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.69,
           "old_price": 5.79,
           "discount_pct": 43
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.79,
+          "price_eur": 2.96,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.23,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 4.53
+      "avg_price": 4.78
     },
     {
       "name": "Шампоан WASH&GO п/в пърхут 360мл",
@@ -764609,11 +765719,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.29,
           "old_price": 6.4,
           "discount_pct": 30
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 6.4,
+          "price_eur": 3.27,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.48,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 5.44
+      "avg_price": 5.76
     },
     {
       "name": "Цигари WINSTON classic 100's",
@@ -765460,7 +766578,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "tmarket-тоал-хартия-maliva-atlantic-3пл-8бр",
-      "last_seen": "2026-05-16",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -765690,11 +766808,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.01,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.57,
+          "price_eur": 2.85,
+          "old_price": 7.84,
+          "discount_pct": 29
         }
       ],
       "lowest_price": 5.57,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 7.08
+      "avg_price": 6.71
     },
     {
       "name": "Препарат за съдове FAIRY Lemon 900мл",
@@ -765743,11 +766869,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.01,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.57,
+          "price_eur": 2.85,
+          "old_price": 7.84,
+          "discount_pct": 29
         }
       ],
       "lowest_price": 5.57,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 7.08
+      "avg_price": 6.71
     },
     {
       "name": "Лютеница DERONI домашна едросмл. 520гр",
@@ -765947,11 +767081,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.06,
           "old_price": 8.55,
           "discount_pct": 30
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 8.55,
+          "price_eur": 4.37,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 5.98,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 7.27
+      "avg_price": 7.69
     },
     {
       "name": "Тоал.хартия EMEKA MountainFresh 3пл 8бр",
@@ -766228,11 +767370,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.99,
           "old_price": 16.0,
           "discount_pct": 39
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 16.0,
+          "price_eur": 8.18,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 8.98,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 11.71
+      "avg_price": 12.32
     },
     {
       "name": "Св. врат без кост пр. Испания вак. кг",
@@ -766305,11 +767455,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.99,
           "old_price": 16.0,
           "discount_pct": 39
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 16.0,
+          "price_eur": 8.18,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 8.98,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 11.71
+      "avg_price": 12.32
     },
     {
       "name": "Вино MENADA Совиньон бланк 750мл",
@@ -767008,7 +768166,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "tmarket-паста-зъби-parodontax-active-repair-75мл-75g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -767212,7 +768370,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "tmarket-вино-quantum-шардоне-750мл-750g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -767736,11 +768894,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.99,
           "old_price": 12.56,
           "discount_pct": 38
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 12.56,
+          "discount_pct": 53
         }
       ],
       "lowest_price": 5.85,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 9.53
+      "avg_price": 9.0
     },
     {
       "name": "Св. плешка без кост пр. Испания вак.кг",
@@ -767813,11 +768979,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.99,
           "old_price": 12.56,
           "discount_pct": 38
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 12.56,
+          "discount_pct": 53
         }
       ],
       "lowest_price": 5.85,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 9.53
+      "avg_price": 9.0
     },
     {
       "name": "Св. врат с кост нас.кг пр.България",
@@ -768391,11 +769565,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.74,
           "old_price": 14.98,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 14.98,
+          "price_eur": 7.66,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 10.15,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 12.93
+      "avg_price": 13.22
     },
     {
       "name": "Св. врат с кост зeл. мар. нас.кг, пр.БГ",
@@ -768481,11 +769663,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.79,
           "old_price": 17.23,
           "discount_pct": 23
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 17.23,
+          "price_eur": 8.81,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 13.28,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 15.72
+      "avg_price": 16.1
     },
     {
       "name": "Вино MIDALIDARE Каберне&Петит Вердо750мл",
@@ -799442,7 +800632,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/5000267013602_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_02100650_P.jpg",
       "product_id": "kaufland-johnnie-walker-шотландско-уиски-40-vol-1000g",
       "last_seen": "2026-12-08",
       "first_seen": "2026-04-20",
@@ -2459000,11 +2460190,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.59,
           "old_price": 1.29,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.53,
+          "price_eur": 0.78,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.88,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 1.09
+      "avg_price": 1.15
     },
     {
       "name": "Кисело мляко БАЛКАН 3,6% 400г",
@@ -2459070,11 +2460268,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.92,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.27,
+          "price_eur": 0.65,
+          "old_price": 1.8,
+          "discount_pct": 29
         }
       ],
       "lowest_price": 1.27,
       "lowest_price_date": "2026-11-10",
-      "avg_price": 1.63
+      "avg_price": 1.56
     },
     {
       "name": "Кисело мляко ЕЛЕНА 3.6% 400гр",
@@ -2460249,7 +2461455,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "tmarket-хляб-аетос-бял-700г-700g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-10-22",
       "price_history": [
         {
@@ -2460794,11 +2462000,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.79,
           "old_price": 19.99,
           "discount_pct": 43
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 19.99,
+          "price_eur": 10.22,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 11.32,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 15.65
+      "avg_price": 17.1
     },
     {
       "name": "*Кашкавал ПЕНЧЕВ-ЧИРПАН,вак.кг",
@@ -2461011,7 +2462225,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "tmarket-св-плешка-без-кост-нас-кг",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-10-22",
       "price_history": [
         {
@@ -2500705,11 +2501919,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.99,
           "old_price": 6.2,
           "discount_pct": 69
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 6.2,
+          "price_eur": 3.17,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.94,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 3.72
+      "avg_price": 4.14
     },
     {
       "name": "Денито Бургер салата",
@@ -2513245,7 +2514467,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "tmarket-краве-сирене-борино-улан-вак-кг",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-11-10",
       "price_history": [
         {
@@ -2527616,11 +2528838,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.09,
           "old_price": 3.99,
           "discount_pct": 47
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.13,
       "lowest_price_date": "2026-11-17",
-      "avg_price": 2.75
+      "avg_price": 3.06
     },
     {
       "name": "Ябълки Шарени кг. Полша ОПС",
@@ -2527674,11 +2528904,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.53,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.94,
+          "price_eur": 0.99,
+          "old_price": 2.99,
+          "discount_pct": 35
         }
       ],
       "lowest_price": 1.86,
       "lowest_price_date": "2026-11-24",
-      "avg_price": 2.61
+      "avg_price": 2.45
     },
     {
       "name": "Банани, кг.(Клас I)",
@@ -2546437,7 +2547675,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "tmarket-кисело-мляко-harmonica-bio-2-400г-400g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "first_seen": "2026-11-24",
       "price_history": [
         {
@@ -2546513,11 +2547751,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.99,
           "old_price": 2.99,
           "discount_pct": 35
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.94,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 2.61
+      "avg_price": 2.69
     },
     {
       "name": "Картофи сладки,Египет,кг(Клас I)",
@@ -2571908,7 +2573154,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987625_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20976425_P.jpg",
       "product_id": "kaufland-lupilu-маса-или-играчка-за-развитие-на-моториката",
       "last_seen": "2026-12-08",
       "first_seen": "2026-11-30",
@@ -2581201,11 +2582447,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.02,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": 1.99,
+          "discount_pct": 32
         }
       ],
-      "lowest_price": 1.99,
-      "lowest_price_date": "2026-12-07",
-      "avg_price": 1.99
+      "lowest_price": 1.35,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 1.67
     },
     {
       "name": "Кисело мляко HARMONICA bio 3,6% 400г",
@@ -2581326,11 +2582580,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.09,
           "old_price": 2.95,
           "discount_pct": 28
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 2.95,
+          "price_eur": 1.51,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.13,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 2.13
+      "avg_price": 2.54
     },
     {
       "name": "Бира ASTIKA PET 3.3% 2л",
@@ -2581400,11 +2582662,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.68,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 2.25,
+          "price_eur": 1.15,
+          "old_price": 3.29,
+          "discount_pct": 32
         }
       ],
-      "lowest_price": 3.29,
-      "lowest_price_date": "2026-12-07",
-      "avg_price": 3.29
+      "lowest_price": 2.25,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 2.77
     },
     {
       "name": "Бира БУРГАСКО pet 4.2% 2л",
@@ -2597228,6 +2598498,589 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 19.93,
       "lowest_price_date": "2026-12-07",
       "avg_price": 19.93
+    },
+    {
+      "name": "Пъстърва с глава кг",
+      "store": "T-Market",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "на кг",
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 10,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 119,
+        "p": 20,
+        "f": 3.5,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/salmon.svg",
+      "product_id": "tmarket-пъстърва-с-глава-кг",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 16.59,
+          "price_eur": 8.48,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 16.59,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 16.59
+    },
+    {
+      "name": "Краставици кг. Гърция ОПС",
+      "store": "T-Market",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 7,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 15,
+        "p": 0.7,
+        "f": 0.1,
+        "c": 3.6
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/apple.svg",
+      "product_id": "tmarket-краставици-кг-гърция-опс",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 5.42,
+          "price_eur": 2.77,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 5.42,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 5.42
+    },
+    {
+      "name": "Вита баница със сирене ТТ 460г",
+      "store": "T-Market",
+      "emoji": "🥛",
+      "category": "dairy",
+      "weight_raw": "460г",
+      "weight_grams": 460,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 7,
+      "diet_tags": [
+        "keto",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/cheese.svg",
+      "product_id": "tmarket-вита-баница-със-сирене-тт-460г-460g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 6.71,
+          "price_eur": 3.43,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 6.71,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 6.71
+    },
+    {
+      "name": "Вита баница с тиква ТТ 460 г",
+      "store": "T-Market",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": "460 г",
+      "weight_grams": 460,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 26,
+        "p": 1,
+        "f": 0.1,
+        "c": 7
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/apple.svg",
+      "product_id": "tmarket-вита-баница-с-тиква-тт-460-г-460g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.75,
+          "price_eur": 2.43,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 4.75,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 4.75
+    },
+    {
+      "name": "Кафе LAVAZZA Qualita Oro мляно 250гр",
+      "store": "T-Market",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "250гр",
+      "weight_grams": 250,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 250,
+        "p": 18,
+        "f": 20,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "tmarket-кафе-lavazza-qualita-oro-мляно-250гр-250g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 16.57,
+          "price_eur": 8.47,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 16.57,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 16.57
+    },
+    {
+      "name": "Наденица Родопска ЧЕХ вак,480 гр",
+      "store": "T-Market",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "480 гр",
+      "weight_grams": 480,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "tmarket-наденица-родопска-чех-вак-480-гр-480g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 4.99
+    },
+    {
+      "name": "Наденица БОНИ македонска 350 гр",
+      "store": "T-Market",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "350 гр",
+      "weight_grams": 350,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "tmarket-наденица-бони-македонска-350-гр-350g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 6.43,
+          "price_eur": 3.29,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 6.43,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 6.43
+    },
+    {
+      "name": "Наденица KEN лионска вак.,390 гр",
+      "store": "T-Market",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "390 гр",
+      "weight_grams": 390,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "tmarket-наденица-ken-лионска-вак-390-гр-390g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 7.55,
+          "price_eur": 3.86,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 7.55,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 7.55
+    },
+    {
+      "name": "Наденица КEN Македонска вак,390 гр",
+      "store": "T-Market",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "390 гр",
+      "weight_grams": 390,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "tmarket-наденица-кen-македонска-вак-390-гр-390g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 7.55,
+          "price_eur": 3.86,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 7.55,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 7.55
+    },
+    {
+      "name": "Наденица ЛЕКИ пак.кг",
+      "store": "T-Market",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "на кг",
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "tmarket-наденица-леки-пак-кг-2",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 11.72,
+          "price_eur": 5.99,
+          "old_price": 17.43,
+          "discount_pct": 33
+        }
+      ],
+      "lowest_price": 11.72,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 11.72
+    },
+    {
+      "name": "Македонска наденица KEN пак.кг",
+      "store": "T-Market",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "на кг",
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "tmarket-македонска-наденица-ken-пак-кг",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 16.0,
+          "price_eur": 8.18,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 16.0,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 16.0
+    },
+    {
+      "name": "Лионска наденица KEN пак.кг",
+      "store": "T-Market",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "на кг",
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "tmarket-лионска-наденица-ken-пак-кг",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 16.0,
+          "price_eur": 8.18,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 16.0,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 16.0
+    },
+    {
+      "name": "Кренвирш ЛЕКИ пак.кг",
+      "store": "T-Market",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "на кг",
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "tmarket-кренвирш-леки-пак-кг-2",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 16.53,
+          "price_eur": 8.45,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 16.53,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 16.53
+    },
+    {
+      "name": "Паста за зъби SENSODYNE Clinic Rep 75мл",
+      "store": "T-Market",
+      "emoji": "🧴",
+      "category": "hygiene",
+      "weight_raw": "75мл",
+      "weight_grams": 75,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "image": "images/fallback-hygiene.svg",
+      "product_id": "tmarket-паста-за-зъби-sensodyne-clinic-rep-75мл-75g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 9.99,
+          "price_eur": 5.11,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 9.99,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 9.99
+    },
+    {
+      "name": "Паста за зъби SENSODYNE ClinicWhite 75мл",
+      "store": "T-Market",
+      "emoji": "🧴",
+      "category": "hygiene",
+      "weight_raw": "75мл",
+      "weight_grams": 75,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "image": "images/fallback-hygiene.svg",
+      "product_id": "tmarket-паста-за-зъби-sensodyne-clinicwhite-75мл-75g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "T-Market",
+          "price": 14.69,
+          "price_eur": 7.51,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 14.69,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 14.69
     }
   ]
 };
