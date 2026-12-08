@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T15:21:31.308414Z",
-  "total_products": 63003,
+  "generated_at": "2026-12-08T18:04:16.663238Z",
+  "total_products": 63007,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -800632,7 +800632,7 @@
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_02100650_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5000267013602_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-johnnie-walker-шотландско-уиски-40-vol-1000g",
       "last_seen": "2026-12-08",
       "first_seen": "2026-04-20",
@@ -2254960,59 +2254960,6 @@
       "avg_price": 2.29
     },
     {
-      "name": "Derby Газирана напитка различни вкусове",
-      "store": "Kaufland",
-      "emoji": "🍞",
-      "category": "bread",
-      "weight_raw": "0,5 л",
-      "weight_grams": 500,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 2,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800103431421_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "product_id": "kaufland-derby-газирана-напитка-различни-вкусове-500g",
-      "last_seen": "2026-11-08",
-      "first_seen": "2026-04-27",
-      "price_history": [
-        {
-          "date": "2026-04-27",
-          "store": "Kaufland",
-          "price": 0.47,
-          "price_eur": 0.24,
-          "old_price": 0.94,
-          "discount_pct": 50
-        },
-        {
-          "date": "2026-08-10",
-          "store": "Kaufland",
-          "price": 0.24,
-          "price_eur": 0.12,
-          "old_price": 0.48,
-          "discount_pct": 50
-        },
-        {
-          "date": "2026-10-11",
-          "store": "Kaufland",
-          "price": 0.48,
-          "price_eur": 0.25,
-          "old_price": 0.96,
-          "discount_pct": 50
-        }
-      ],
-      "lowest_price": 0.24,
-      "lowest_price_date": "2026-08-10",
-      "avg_price": 0.4
-    },
-    {
       "name": "K-Classic Картофен чипс различни вкусове",
       "store": "Kaufland",
       "emoji": "🥦",
@@ -2573154,7 +2573101,7 @@
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20976425_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987625_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-маса-или-играчка-за-развитие-на-моториката",
       "last_seen": "2026-12-08",
       "first_seen": "2026-11-30",
@@ -2599081,6 +2599028,215 @@
       "lowest_price": 14.69,
       "lowest_price_date": "2026-12-08",
       "avg_price": 14.69
+    },
+    {
+      "name": "Derby Газирирана напитка различни вкусове",
+      "store": "Kaufland",
+      "emoji": "🍞",
+      "category": "bread",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02303413_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-derby-газирирана-напитка-различни-вкусове",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "Kaufland",
+          "price": 0.75,
+          "price_eur": 0.38,
+          "old_price": 1.02,
+          "discount_pct": 26
+        }
+      ],
+      "lowest_price": 0.75,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 0.75
+    },
+    {
+      "name": "Derby Газирана напитка различни вкусове",
+      "store": "Kaufland",
+      "emoji": "🍞",
+      "category": "bread",
+      "weight_raw": "3 л",
+      "weight_grams": 3000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 2,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/538_02303414?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-derby-газирана-напитка-различни-вкусове-3000g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-04-27",
+      "price_history": [
+        {
+          "date": "2026-04-27",
+          "store": "Kaufland",
+          "price": 0.47,
+          "price_eur": 0.24,
+          "old_price": 0.94,
+          "discount_pct": 50
+        },
+        {
+          "date": "2026-08-10",
+          "store": "Kaufland",
+          "price": 0.24,
+          "price_eur": 0.12,
+          "old_price": 0.48,
+          "discount_pct": 50
+        },
+        {
+          "date": "2026-10-11",
+          "store": "Kaufland",
+          "price": 0.48,
+          "price_eur": 0.25,
+          "old_price": 0.96,
+          "discount_pct": 50
+        },
+        {
+          "date": "2026-12-08",
+          "store": "Kaufland",
+          "price": 0.75,
+          "price_eur": 0.38,
+          "old_price": 1.02,
+          "discount_pct": 26
+        }
+      ],
+      "lowest_price": 0.24,
+      "lowest_price_date": "2026-08-10",
+      "avg_price": 0.48
+    },
+    {
+      "name": "Coca Cola Газирана напитка различни видове",
+      "store": "Kaufland",
+      "emoji": "🍞",
+      "category": "bread",
+      "weight_raw": "2 x 1,5 л",
+      "weight_grams": 3000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 2,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5449000018496_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-coca-cola-газирана-напитка-различни-видове-3000g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "Kaufland",
+          "price": 2.16,
+          "price_eur": 1.1,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.16,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 2.16
+    },
+    {
+      "name": "Zlaten Rozhen Червено вино",
+      "store": "Kaufland",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": "0,75 л",
+      "weight_grams": 750,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800500042145_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-zlaten-rozhen-червено-вино-750g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "Kaufland",
+          "price": 5.29,
+          "price_eur": 2.7,
+          "old_price": 7.39,
+          "discount_pct": 28
+        }
+      ],
+      "lowest_price": 5.29,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 5.29
+    },
+    {
+      "name": "Lindt Lindor Бонбони корнет тирамису",
+      "store": "Kaufland",
+      "emoji": "🌾",
+      "category": "grain",
+      "weight_raw": "200 г",
+      "weight_grams": 200,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20894069_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-lindt-lindor-бонбони-корнет-тирамису-200g",
+      "last_seen": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "store": "Kaufland",
+          "price": 5.29,
+          "price_eur": 2.7,
+          "old_price": 7.15,
+          "discount_pct": 26
+        }
+      ],
+      "lowest_price": 5.29,
+      "lowest_price_date": "2026-12-08",
+      "avg_price": 5.29
     }
   ]
 }
