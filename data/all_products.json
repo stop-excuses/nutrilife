@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T03:00:00.592808Z",
-  "total_products": 63042,
+  "generated_at": "2026-12-11T05:32:44.593696Z",
+  "total_products": 63043,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -105451,11 +105451,19 @@
           "price_eur": 0.51,
           "old_price": 1.32,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-11",
+          "store": "Fantastico",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "discount_pct": 33
         }
       ],
       "lowest_price": 0.89,
       "lowest_price_date": "2026-06-25",
-      "avg_price": 1.12
+      "avg_price": 1.1
     },
     {
       "name": "БОБ CAMPESE ЧЕРЕН 400 ГР КОНСЕРВА",
@@ -105568,11 +105576,19 @@
           "price_eur": 0.51,
           "old_price": 1.32,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-11",
+          "store": "Fantastico",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "discount_pct": 33
         }
       ],
       "lowest_price": 0.89,
       "lowest_price_date": "2026-06-25",
-      "avg_price": 1.12
+      "avg_price": 1.1
     },
     {
       "name": "ДОМАТИ DEL MONTE НАРЯЗАНИ 400 ГР КОНСЕРВА",
@@ -105745,11 +105761,19 @@
           "price_eur": 0.51,
           "old_price": 1.32,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-11",
+          "store": "Fantastico",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "discount_pct": 33
         }
       ],
       "lowest_price": 0.89,
       "lowest_price_date": "2026-06-25",
-      "avg_price": 1.12
+      "avg_price": 1.1
     },
     {
       "name": "БОБ CAMPESE МАСЛЕН 400 ГР КОНСЕРВА",
@@ -105862,11 +105886,19 @@
           "price_eur": 0.51,
           "old_price": 1.32,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-11",
+          "store": "Fantastico",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "discount_pct": 33
         }
       ],
       "lowest_price": 0.89,
       "lowest_price_date": "2026-06-25",
-      "avg_price": 1.12
+      "avg_price": 1.1
     },
     {
       "name": "БОБ CAMPESE МИКС 4 ВИДА 400 ГР КОНСЕРВА",
@@ -105979,11 +106011,19 @@
           "price_eur": 0.51,
           "old_price": 1.32,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-11",
+          "store": "Fantastico",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "discount_pct": 33
         }
       ],
       "lowest_price": 0.89,
       "lowest_price_date": "2026-06-25",
-      "avg_price": 1.12
+      "avg_price": 1.1
     },
     {
       "name": "Йогурт JOGOBELLA плодов (ягода, боровинка, череша, праскова, маракуя) 150 г",
@@ -157583,11 +157623,19 @@
           "price_eur": 0.51,
           "old_price": 1.32,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-11",
+          "store": "Fantastico",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "discount_pct": 33
         }
       ],
       "lowest_price": 0.79,
       "lowest_price_date": "2026-04-25",
-      "avg_price": 1.15
+      "avg_price": 1.11
     },
     {
       "name": "Кисело мляко",
@@ -202113,11 +202161,19 @@
           "price_eur": 0.6,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-11",
+          "store": "Fantastico",
+          "price": 0.69,
+          "price_eur": 0.35,
+          "old_price": 1.17,
+          "discount_pct": 41
         }
       ],
-      "lowest_price": 0.75,
-      "lowest_price_date": "2026-06-11",
-      "avg_price": 1.04
+      "lowest_price": 0.69,
+      "lowest_price_date": "2026-12-11",
+      "avg_price": 1.01
     },
     {
       "name": "ГРАХ ФАМИЛЕКС 800 ГР КОНСЕРВА",
@@ -245721,11 +245777,19 @@
           "price_eur": 1.04,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-11",
+          "store": "Fantastico",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": 2.04,
+          "discount_pct": 12
         }
       ],
       "lowest_price": 1.42,
       "lowest_price_date": "2026-06-18",
-      "avg_price": 1.83
+      "avg_price": 1.82
     },
     {
       "name": "МЛЯКО ПРЯСНО БАЛКАН 3% 1 Л",
@@ -2429798,11 +2429862,19 @@
           "price_eur": 0.64,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-11",
+          "store": "Fantastico",
+          "price": 1.43,
+          "price_eur": 0.73,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.99,
       "lowest_price_date": "2026-11-19",
-      "avg_price": 1.16
+      "avg_price": 1.23
     },
     {
       "name": "Жълт лук",
@@ -2605279,6 +2605351,43 @@
       "lowest_price": 39.99,
       "lowest_price_date": "2026-12-10",
       "avg_price": 39.99
+    },
+    {
+      "name": "ЛЮТЕНИЦА ПЪРВОМАЙ 400 ГР БУЛКОНС",
+      "store": "Fantastico",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "400 гр",
+      "weight_grams": 400,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "fantastico-лютеница-първомаи-400-гр-булконс-400g",
+      "last_seen": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "store": "Fantastico",
+          "price": 1.59,
+          "price_eur": 0.81,
+          "old_price": 2.65,
+          "discount_pct": 40
+        }
+      ],
+      "lowest_price": 1.59,
+      "lowest_price_date": "2026-12-11",
+      "avg_price": 1.59
     }
   ]
 }

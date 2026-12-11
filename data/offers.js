@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-11T01:08:22.999971Z",
+  "generated_at": "2026-12-11T05:32:46.527884Z",
   "store_last_scraped": {
     "Billa": "2026-12-11",
     "Dar": "2026-12-11",
@@ -11,10 +11,10 @@ const OFFERS_DATA = {
   "unavailable_stores": [
     "Lidl"
   ],
-  "content_hash": "2bdb44d281cb5fc753e4f491e01da932",
+  "content_hash": "01c0b34f03d0b22ffa2c574c3fdff2b7",
   "total_offers": 4533,
-  "promo_offers": 1841,
-  "assortment_offers": 2692,
+  "promo_offers": 1843,
+  "assortment_offers": 2690,
   "stores": [
     "Billa",
     "Dar",
@@ -4243,6 +4243,586 @@ const OFFERS_DATA = {
     {
       "store": "Fantastico",
       "address": null,
+      "new_price": 0.89,
+      "new_price_eur": 0.46,
+      "old_price": 1.32,
+      "old_price_eur": 0.67,
+      "discount_pct": 33,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 2.23,
+      "price_per_kg_eur": 1.14,
+      "source_type": "promo",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "old_price_eur": 0.67,
+          "discount_pct": 33,
+          "source_type": "promo"
+        },
+        {
+          "store": "Fantastico",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "old_price_eur": 0.67,
+          "discount_pct": 33,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 0.89,
+      "comparison_count": 2,
+      "product_id": "fantastico-боб-campese-червен-400-гр-консерва-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 гр",
+      "name": "БОБ CAMPESE ЧЕРВЕН 400 ГР КОНСЕРВА",
+      "image": "https://cdn.metro-group.com/bg/bg_pim_289078001001_01.png?format=jpg&quality=80&dpi=72",
+      "category": "canned",
+      "emoji": "🥫",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 100,
+        "p": 15,
+        "f": 3,
+        "c": 2
+      },
+      "avg_price": 1.1,
+      "lowest_price": 0.89,
+      "lowest_price_date": "2026-06-25",
+      "price_history": [
+        [
+          "2026-06-25",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-07-02",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-10-08",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-10-15",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-11-19",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-11-26",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-12-10",
+          0.99,
+          1.32,
+          25
+        ],
+        [
+          "2026-12-11",
+          0.89,
+          1.32,
+          33
+        ]
+      ],
+      "price_seen_count": 11,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 0.89,
+      "new_price_eur": 0.46,
+      "old_price": 1.32,
+      "old_price_eur": 0.67,
+      "discount_pct": 33,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 2.23,
+      "price_per_kg_eur": 1.14,
+      "source_type": "promo",
+      "available_stores": [
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Fantastico",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "old_price_eur": 0.67,
+          "discount_pct": 33,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Fantastico",
+      "best_price": 0.89,
+      "comparison_count": 1,
+      "product_id": "fantastico-боб-campese-черен-400-гр-консерва-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 гр",
+      "name": "БОБ CAMPESE ЧЕРЕН 400 ГР КОНСЕРВА",
+      "image": "https://cdn.metro-group.com/bg/bg_pim_339412001001_01.png?format=jpg&quality=80&dpi=72",
+      "category": "canned",
+      "emoji": "🥫",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 100,
+        "p": 15,
+        "f": 3,
+        "c": 2
+      },
+      "avg_price": 1.1,
+      "lowest_price": 0.89,
+      "lowest_price_date": "2026-06-25",
+      "price_history": [
+        [
+          "2026-06-25",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-07-02",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-10-08",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-10-15",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-11-19",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-11-26",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-12-10",
+          0.99,
+          1.32,
+          25
+        ],
+        [
+          "2026-12-11",
+          0.89,
+          1.32,
+          33
+        ]
+      ],
+      "price_seen_count": 11,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 0.89,
+      "new_price_eur": 0.46,
+      "old_price": 1.32,
+      "old_price_eur": 0.67,
+      "discount_pct": 33,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 2.23,
+      "price_per_kg_eur": 1.14,
+      "source_type": "promo",
+      "available_stores": [
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Fantastico",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "old_price_eur": 0.67,
+          "discount_pct": 33,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Fantastico",
+      "best_price": 0.89,
+      "comparison_count": 1,
+      "product_id": "fantastico-боб-campese-печен-в-доматен-сос-400-гр-консерва-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 гр",
+      "name": "БОБ CAMPESE ПЕЧЕН В ДОМАТЕН СОС 400 ГР КОНСЕРВА",
+      "image": "https://cdn.metro-group.com/bg/bg_pim_317247001001_01.png?format=jpg&quality=80&dpi=72",
+      "category": "canned",
+      "emoji": "🥫",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 100,
+        "p": 15,
+        "f": 3,
+        "c": 2
+      },
+      "avg_price": 1.1,
+      "lowest_price": 0.89,
+      "lowest_price_date": "2026-06-25",
+      "price_history": [
+        [
+          "2026-06-25",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-07-02",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-10-08",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-10-15",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-11-19",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-11-26",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-12-10",
+          0.99,
+          1.32,
+          25
+        ],
+        [
+          "2026-12-11",
+          0.89,
+          1.32,
+          33
+        ]
+      ],
+      "price_seen_count": 11,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 0.89,
+      "new_price_eur": 0.46,
+      "old_price": 1.32,
+      "old_price_eur": 0.67,
+      "discount_pct": 33,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 2.23,
+      "price_per_kg_eur": 1.14,
+      "source_type": "promo",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "old_price_eur": 0.67,
+          "discount_pct": 33,
+          "source_type": "promo"
+        },
+        {
+          "store": "Fantastico",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "old_price_eur": 0.67,
+          "discount_pct": 33,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 0.89,
+      "comparison_count": 2,
+      "product_id": "fantastico-боб-campese-маслен-400-гр-консерва-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 гр",
+      "name": "БОБ CAMPESE МАСЛЕН 400 ГР КОНСЕРВА",
+      "image": "https://cdn.metro-group.com/bg/bg_pim_289080001001_01.png?format=jpg&quality=80&dpi=72",
+      "category": "canned",
+      "emoji": "🥫",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": true,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 100,
+        "p": 15,
+        "f": 3,
+        "c": 2
+      },
+      "avg_price": 1.1,
+      "lowest_price": 0.89,
+      "lowest_price_date": "2026-06-25",
+      "price_history": [
+        [
+          "2026-06-25",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-07-02",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-10-08",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-10-15",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-11-19",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-11-26",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-12-10",
+          0.99,
+          1.32,
+          25
+        ],
+        [
+          "2026-12-11",
+          0.89,
+          1.32,
+          33
+        ]
+      ],
+      "price_seen_count": 11,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 0.89,
+      "new_price_eur": 0.46,
+      "old_price": 1.32,
+      "old_price_eur": 0.67,
+      "discount_pct": 33,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 2.23,
+      "price_per_kg_eur": 1.14,
+      "source_type": "promo",
+      "available_stores": [
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Fantastico",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "old_price_eur": 0.67,
+          "discount_pct": 33,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Fantastico",
+      "best_price": 0.89,
+      "comparison_count": 1,
+      "product_id": "fantastico-боб-campese-микс-4-вида-400-гр-консерва-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 гр",
+      "name": "БОБ CAMPESE МИКС 4 ВИДА 400 ГР КОНСЕРВА",
+      "image": "https://cdn.metro-group.com/bg/bg_pim_265718001001_01.png?format=jpg&quality=80&dpi=72",
+      "category": "canned",
+      "emoji": "🥫",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 100,
+        "p": 15,
+        "f": 3,
+        "c": 2
+      },
+      "avg_price": 1.1,
+      "lowest_price": 0.89,
+      "lowest_price_date": "2026-06-25",
+      "price_history": [
+        [
+          "2026-06-25",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-07-02",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-10-08",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-10-15",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-11-19",
+          0.89,
+          1.32,
+          33
+        ],
+        [
+          "2026-11-26",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-12-10",
+          0.99,
+          1.32,
+          25
+        ],
+        [
+          "2026-12-11",
+          0.89,
+          1.32,
+          33
+        ]
+      ],
+      "price_seen_count": 11,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
       "new_price": 0.91,
       "new_price_eur": 0.47,
       "old_price": null,
@@ -4559,240 +5139,6 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 0.99,
       "new_price_eur": 0.51,
-      "old_price": 1.32,
-      "old_price_eur": 0.67,
-      "discount_pct": 25,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 2.47,
-      "price_per_kg_eur": 1.26,
-      "source_type": "promo",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.32,
-          "old_price_eur": 0.67,
-          "discount_pct": 25,
-          "source_type": "promo"
-        },
-        {
-          "store": "Fantastico",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.32,
-          "old_price_eur": 0.67,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 0.99,
-      "comparison_count": 2,
-      "product_id": "fantastico-боб-campese-червен-400-гр-консерва-400g",
-      "weight_grams": 400,
-      "weight_raw": "400 гр",
-      "name": "БОБ CAMPESE ЧЕРВЕН 400 ГР КОНСЕРВА",
-      "image": "https://cdn.metro-group.com/bg/bg_pim_289078001001_01.png?format=jpg&quality=80&dpi=72",
-      "category": "canned",
-      "emoji": "🥫",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 100,
-        "p": 15,
-        "f": 3,
-        "c": 2
-      },
-      "avg_price": 1.12,
-      "lowest_price": 0.89,
-      "lowest_price_date": "2026-06-25",
-      "price_history": [
-        [
-          "2026-04-30",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-06-25",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-07-02",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-10-08",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-10-15",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-11-19",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-11-26",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-12-10",
-          0.99,
-          1.32,
-          25
-        ]
-      ],
-      "price_seen_count": 10,
-      "price_signal": "good"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 0.99,
-      "new_price_eur": 0.51,
-      "old_price": 1.32,
-      "old_price_eur": 0.67,
-      "discount_pct": 25,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 2.47,
-      "price_per_kg_eur": 1.26,
-      "source_type": "promo",
-      "available_stores": [
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Fantastico",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.32,
-          "old_price_eur": 0.67,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Fantastico",
-      "best_price": 0.99,
-      "comparison_count": 1,
-      "product_id": "fantastico-боб-campese-черен-400-гр-консерва-400g",
-      "weight_grams": 400,
-      "weight_raw": "400 гр",
-      "name": "БОБ CAMPESE ЧЕРЕН 400 ГР КОНСЕРВА",
-      "image": "https://cdn.metro-group.com/bg/bg_pim_339412001001_01.png?format=jpg&quality=80&dpi=72",
-      "category": "canned",
-      "emoji": "🥫",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 100,
-        "p": 15,
-        "f": 3,
-        "c": 2
-      },
-      "avg_price": 1.12,
-      "lowest_price": 0.89,
-      "lowest_price_date": "2026-06-25",
-      "price_history": [
-        [
-          "2026-04-30",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-06-25",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-07-02",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-10-08",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-10-15",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-11-19",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-11-26",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-12-10",
-          0.99,
-          1.32,
-          25
-        ]
-      ],
-      "price_seen_count": 10,
-      "price_signal": "good"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 0.99,
-      "new_price_eur": 0.51,
       "old_price": 1.48,
       "old_price_eur": 0.76,
       "discount_pct": 33,
@@ -4863,352 +5209,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 0.99,
-      "new_price_eur": 0.51,
-      "old_price": 1.32,
-      "old_price_eur": 0.67,
-      "discount_pct": 25,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 2.47,
-      "price_per_kg_eur": 1.26,
-      "source_type": "promo",
-      "available_stores": [
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Fantastico",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.32,
-          "old_price_eur": 0.67,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Fantastico",
-      "best_price": 0.99,
-      "comparison_count": 1,
-      "product_id": "fantastico-боб-campese-печен-в-доматен-сос-400-гр-консерва-400g",
-      "weight_grams": 400,
-      "weight_raw": "400 гр",
-      "name": "БОБ CAMPESE ПЕЧЕН В ДОМАТЕН СОС 400 ГР КОНСЕРВА",
-      "image": "https://cdn.metro-group.com/bg/bg_pim_317247001001_01.png?format=jpg&quality=80&dpi=72",
-      "category": "canned",
-      "emoji": "🥫",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 100,
-        "p": 15,
-        "f": 3,
-        "c": 2
-      },
-      "avg_price": 1.12,
-      "lowest_price": 0.89,
-      "lowest_price_date": "2026-06-25",
-      "price_history": [
-        [
-          "2026-04-30",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-06-25",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-07-02",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-10-08",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-10-15",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-11-19",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-11-26",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-12-10",
-          0.99,
-          1.32,
-          25
-        ]
-      ],
-      "price_seen_count": 10,
-      "price_signal": "good"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 0.99,
-      "new_price_eur": 0.51,
-      "old_price": 1.32,
-      "old_price_eur": 0.67,
-      "discount_pct": 25,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 2.47,
-      "price_per_kg_eur": 1.26,
-      "source_type": "promo",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.32,
-          "old_price_eur": 0.67,
-          "discount_pct": 25,
-          "source_type": "promo"
-        },
-        {
-          "store": "Fantastico",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.32,
-          "old_price_eur": 0.67,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 0.99,
-      "comparison_count": 2,
-      "product_id": "fantastico-боб-campese-маслен-400-гр-консерва-400g",
-      "weight_grams": 400,
-      "weight_raw": "400 гр",
-      "name": "БОБ CAMPESE МАСЛЕН 400 ГР КОНСЕРВА",
-      "image": "https://cdn.metro-group.com/bg/bg_pim_289080001001_01.png?format=jpg&quality=80&dpi=72",
-      "category": "canned",
-      "emoji": "🥫",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": true,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 100,
-        "p": 15,
-        "f": 3,
-        "c": 2
-      },
-      "avg_price": 1.12,
-      "lowest_price": 0.89,
-      "lowest_price_date": "2026-06-25",
-      "price_history": [
-        [
-          "2026-04-30",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-06-25",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-07-02",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-10-08",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-10-15",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-11-19",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-11-26",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-12-10",
-          0.99,
-          1.32,
-          25
-        ]
-      ],
-      "price_seen_count": 10,
-      "price_signal": "good"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 0.99,
-      "new_price_eur": 0.51,
-      "old_price": 1.32,
-      "old_price_eur": 0.67,
-      "discount_pct": 25,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 2.47,
-      "price_per_kg_eur": 1.26,
-      "source_type": "promo",
-      "available_stores": [
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Fantastico",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.32,
-          "old_price_eur": 0.67,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Fantastico",
-      "best_price": 0.99,
-      "comparison_count": 1,
-      "product_id": "fantastico-боб-campese-микс-4-вида-400-гр-консерва-400g",
-      "weight_grams": 400,
-      "weight_raw": "400 гр",
-      "name": "БОБ CAMPESE МИКС 4 ВИДА 400 ГР КОНСЕРВА",
-      "image": "https://cdn.metro-group.com/bg/bg_pim_265718001001_01.png?format=jpg&quality=80&dpi=72",
-      "category": "canned",
-      "emoji": "🥫",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 100,
-        "p": 15,
-        "f": 3,
-        "c": 2
-      },
-      "avg_price": 1.12,
-      "lowest_price": 0.89,
-      "lowest_price_date": "2026-06-25",
-      "price_history": [
-        [
-          "2026-04-30",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-06-25",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-07-02",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-10-08",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-10-15",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-11-19",
-          0.89,
-          1.32,
-          33
-        ],
-        [
-          "2026-11-26",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-12-10",
-          0.99,
-          1.32,
-          25
-        ]
-      ],
-      "price_seen_count": 10,
-      "price_signal": "good"
     },
     {
       "store": "Fantastico",
@@ -34327,6 +34327,121 @@ const OFFERS_DATA = {
     {
       "store": "Fantastico",
       "address": null,
+      "new_price": 0.89,
+      "new_price_eur": 0.46,
+      "old_price": 1.32,
+      "old_price_eur": 0.67,
+      "discount_pct": 33,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 2.23,
+      "price_per_kg_eur": 1.14,
+      "source_type": "promo",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "old_price_eur": 0.67,
+          "discount_pct": 33,
+          "source_type": "promo"
+        },
+        {
+          "store": "Fantastico",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.32,
+          "old_price_eur": 0.67,
+          "discount_pct": 33,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 0.89,
+      "comparison_count": 2,
+      "product_id": "fantastico-домати-campese-на-кубчета-400-гр-консерва-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 гр",
+      "name": "ДОМАТИ CAMPESE НА КУБЧЕТА 400 ГР КОНСЕРВА",
+      "image": "https://cdn.metro-group.com/bg/bg_pim_350836001001_01.png?format=jpg&quality=80&dpi=72",
+      "category": "canned",
+      "emoji": "🥫",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 100,
+        "p": 15,
+        "f": 3,
+        "c": 2
+      },
+      "avg_price": 1.11,
+      "lowest_price": 0.79,
+      "lowest_price_date": "2026-04-25",
+      "price_history": [
+        [
+          "2026-04-20",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-04-25",
+          0.79,
+          1.32,
+          40
+        ],
+        [
+          "2026-04-30",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-10-29",
+          1.15,
+          1.32,
+          13
+        ],
+        [
+          "2026-11-19",
+          1.32,
+          null,
+          null
+        ],
+        [
+          "2026-12-10",
+          0.99,
+          1.32,
+          25
+        ],
+        [
+          "2026-12-11",
+          0.89,
+          1.32,
+          33
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "good"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
       "new_price": 0.92,
       "new_price_eur": 0.47,
       "old_price": 1.02,
@@ -34812,115 +34927,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 8,
       "price_signal": "normal"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 0.99,
-      "new_price_eur": 0.51,
-      "old_price": 1.32,
-      "old_price_eur": 0.67,
-      "discount_pct": 25,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 2.47,
-      "price_per_kg_eur": 1.26,
-      "source_type": "promo",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.32,
-          "old_price_eur": 0.67,
-          "discount_pct": 25,
-          "source_type": "promo"
-        },
-        {
-          "store": "Fantastico",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.32,
-          "old_price_eur": 0.67,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 0.99,
-      "comparison_count": 2,
-      "product_id": "fantastico-домати-campese-на-кубчета-400-гр-консерва-400g",
-      "weight_grams": 400,
-      "weight_raw": "400 гр",
-      "name": "ДОМАТИ CAMPESE НА КУБЧЕТА 400 ГР КОНСЕРВА",
-      "image": "https://cdn.metro-group.com/bg/bg_pim_350836001001_01.png?format=jpg&quality=80&dpi=72",
-      "category": "canned",
-      "emoji": "🥫",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 100,
-        "p": 15,
-        "f": 3,
-        "c": 2
-      },
-      "avg_price": 1.15,
-      "lowest_price": 0.79,
-      "lowest_price_date": "2026-04-25",
-      "price_history": [
-        [
-          "2026-04-20",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-04-25",
-          0.79,
-          1.32,
-          40
-        ],
-        [
-          "2026-04-30",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-10-29",
-          1.15,
-          1.32,
-          13
-        ],
-        [
-          "2026-11-19",
-          1.32,
-          null,
-          null
-        ],
-        [
-          "2026-12-10",
-          0.99,
-          1.32,
-          25
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "good"
     },
     {
       "store": "Fantastico",
@@ -37741,92 +37747,6 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.25,
       "new_price_eur": 0.64,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 1.25,
-          "price_eur": 0.64,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 1.25,
-          "price_eur": 0.64,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 1.25,
-      "comparison_count": 2,
-      "product_id": "fantastico-ябълки-зелени-пр-д-българия-клас-i",
-      "name": "ЯБЪЛКИ ЗЕЛЕНИ ПР-Д  БЪЛГАРИЯ  КЛАС I",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00078285_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 52,
-        "p": 0.3,
-        "f": 0.2,
-        "c": 14
-      },
-      "avg_price": 1.16,
-      "lowest_price": 0.99,
-      "lowest_price_date": "2026-11-19",
-      "price_history": [
-        [
-          "2026-10-08",
-          1.25,
-          null,
-          null
-        ],
-        [
-          "2026-11-19",
-          0.99,
-          1.25,
-          21
-        ],
-        [
-          "2026-12-02",
-          1.25,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "normal"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 1.25,
-      "new_price_eur": 0.64,
       "old_price": 1.48,
       "old_price_eur": 0.76,
       "discount_pct": 16,
@@ -40631,6 +40551,98 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "normal"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 1.43,
+      "new_price_eur": 0.73,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 1.43,
+          "price_eur": 0.73,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
+        {
+          "store": "Fantastico",
+          "price": 1.43,
+          "price_eur": 0.73,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 1.43,
+      "comparison_count": 2,
+      "product_id": "fantastico-ябълки-зелени-пр-д-българия-клас-i",
+      "name": "ЯБЪЛКИ ЗЕЛЕНИ ПР-Д  БЪЛГАРИЯ  КЛАС I",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00078285_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 52,
+        "p": 0.3,
+        "f": 0.2,
+        "c": 14
+      },
+      "avg_price": 1.23,
+      "lowest_price": 0.99,
+      "lowest_price_date": "2026-11-19",
+      "price_history": [
+        [
+          "2026-10-08",
+          1.25,
+          null,
+          null
+        ],
+        [
+          "2026-11-19",
+          0.99,
+          1.25,
+          21
+        ],
+        [
+          "2026-12-02",
+          1.25,
+          null,
+          null
+        ],
+        [
+          "2026-12-11",
+          1.43,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "wait"
     },
     {
       "store": "Dar",
@@ -63318,6 +63330,127 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 0.69,
+      "new_price_eur": 0.35,
+      "old_price": 1.17,
+      "old_price_eur": 0.6,
+      "discount_pct": 41,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 1.15,
+      "price_per_kg_eur": 0.59,
+      "source_type": "promo",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 0.69,
+          "price_eur": 0.35,
+          "old_price": 1.17,
+          "old_price_eur": 0.6,
+          "discount_pct": 41,
+          "source_type": "promo"
+        },
+        {
+          "store": "Fantastico",
+          "price": 0.69,
+          "price_eur": 0.35,
+          "old_price": 1.17,
+          "old_price_eur": 0.6,
+          "discount_pct": 41,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 0.69,
+      "comparison_count": 2,
+      "product_id": "fantastico-хляб-ръжено-пшеничен-600-гр-симид-600g",
+      "weight_grams": 600,
+      "weight_raw": "600 гр",
+      "name": "ХЛЯБ РЪЖЕНО - ПШЕНИЧЕН 600 ГР СИМИД",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8767_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "bread",
+      "emoji": "🍞",
+      "health_score": 6,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 265,
+        "p": 9,
+        "f": 3.2,
+        "c": 49
+      },
+      "avg_price": 1.01,
+      "lowest_price": 0.69,
+      "lowest_price_date": "2026-12-11",
+      "price_history": [
+        [
+          "2026-06-18",
+          1.17,
+          null,
+          null
+        ],
+        [
+          "2026-09-03",
+          0.89,
+          1.17,
+          24
+        ],
+        [
+          "2026-09-10",
+          1.17,
+          null,
+          null
+        ],
+        [
+          "2026-10-15",
+          0.95,
+          1.17,
+          19
+        ],
+        [
+          "2026-10-22",
+          1.17,
+          null,
+          null
+        ],
+        [
+          "2026-11-12",
+          0.95,
+          1.17,
+          19
+        ],
+        [
+          "2026-11-19",
+          1.17,
+          null,
+          null
+        ],
+        [
+          "2026-12-11",
+          0.69,
+          1.17,
+          41
+        ]
+      ],
+      "price_seen_count": 12,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 0.75,
@@ -64885,127 +65018,6 @@ const OFFERS_DATA = {
     {
       "store": "Fantastico",
       "address": null,
-      "new_price": 1.17,
-      "new_price_eur": 0.6,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 1.95,
-      "price_per_kg_eur": 1.0,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 1.17,
-          "price_eur": 0.6,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 1.17,
-          "price_eur": 0.6,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 1.17,
-      "comparison_count": 2,
-      "product_id": "fantastico-хляб-ръжено-пшеничен-600-гр-симид-600g",
-      "weight_grams": 600,
-      "weight_raw": "600 гр",
-      "name": "ХЛЯБ РЪЖЕНО - ПШЕНИЧЕН 600 ГР СИМИД",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/8767_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "bread",
-      "emoji": "🍞",
-      "health_score": 6,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 265,
-        "p": 9,
-        "f": 3.2,
-        "c": 49
-      },
-      "avg_price": 1.04,
-      "lowest_price": 0.75,
-      "lowest_price_date": "2026-06-11",
-      "price_history": [
-        [
-          "2026-06-11",
-          0.75,
-          1.17,
-          36
-        ],
-        [
-          "2026-06-18",
-          1.17,
-          null,
-          null
-        ],
-        [
-          "2026-09-03",
-          0.89,
-          1.17,
-          24
-        ],
-        [
-          "2026-09-10",
-          1.17,
-          null,
-          null
-        ],
-        [
-          "2026-10-15",
-          0.95,
-          1.17,
-          19
-        ],
-        [
-          "2026-10-22",
-          1.17,
-          null,
-          null
-        ],
-        [
-          "2026-11-12",
-          0.95,
-          1.17,
-          19
-        ],
-        [
-          "2026-11-19",
-          1.17,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 11,
-      "price_signal": "wait"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
       "new_price": 1.19,
       "new_price_eur": 0.61,
       "old_price": 1.47,
@@ -66044,9 +66056,19 @@ const OFFERS_DATA = {
       "price_per_kg_eur": 1.56,
       "source_type": "assortment",
       "available_stores": [
+        "Dar",
         "Fantastico"
       ],
       "store_prices": [
+        {
+          "store": "Dar",
+          "price": 1.53,
+          "price_eur": 0.78,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
         {
           "store": "Fantastico",
           "price": 1.53,
@@ -66057,9 +66079,9 @@ const OFFERS_DATA = {
           "source_type": "assortment"
         }
       ],
-      "best_price_store": "Fantastico",
+      "best_price_store": "Dar",
       "best_price": 1.53,
-      "comparison_count": 1,
+      "comparison_count": 2,
       "product_id": "fantastico-хляб-бял-с-квас-500-гр-симид-500g",
       "weight_grams": 500,
       "weight_raw": "500 гр",
@@ -101772,6 +101794,103 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.79,
       "new_price_eur": 0.92,
+      "old_price": 2.04,
+      "old_price_eur": 1.04,
+      "discount_pct": 12,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 1.79,
+      "price_per_kg_eur": 0.92,
+      "source_type": "promo",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": 2.04,
+          "old_price_eur": 1.04,
+          "discount_pct": 12,
+          "source_type": "promo"
+        },
+        {
+          "store": "Fantastico",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": 2.04,
+          "old_price_eur": 1.04,
+          "discount_pct": 12,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 1.79,
+      "comparison_count": 2,
+      "product_id": "fantastico-олио-слънчогледово-калиакра-първа-преса-1-л-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 л",
+      "name": "ОЛИО СЛЪНЧОГЛЕДОВО КАЛИАКРА ПЪРВА ПРЕСА 1 Л",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00039341_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "fat",
+      "emoji": "🫒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 584,
+        "p": 21,
+        "f": 51,
+        "c": 20
+      },
+      "avg_price": 1.82,
+      "lowest_price": 1.42,
+      "lowest_price_date": "2026-06-18",
+      "price_history": [
+        [
+          "2026-04-20",
+          2.04,
+          null,
+          null
+        ],
+        [
+          "2026-06-18",
+          1.42,
+          2.04,
+          30
+        ],
+        [
+          "2026-06-25",
+          2.04,
+          null,
+          null
+        ],
+        [
+          "2026-12-11",
+          1.79,
+          2.04,
+          12
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 1.79,
+      "new_price_eur": 0.92,
       "old_price": 3.19,
       "old_price_eur": 1.63,
       "discount_pct": 44,
@@ -104910,97 +105029,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "normal"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 2.04,
-      "new_price_eur": 1.04,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 2.04,
-      "price_per_kg_eur": 1.04,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 2.04,
-          "price_eur": 1.04,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 2.04,
-          "price_eur": 1.04,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 2.04,
-      "comparison_count": 2,
-      "product_id": "fantastico-олио-слънчогледово-калиакра-първа-преса-1-л-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 л",
-      "name": "ОЛИО СЛЪНЧОГЛЕДОВО КАЛИАКРА ПЪРВА ПРЕСА 1 Л",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00039341_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "fat",
-      "emoji": "🫒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 584,
-        "p": 21,
-        "f": 51,
-        "c": 20
-      },
-      "avg_price": 1.83,
-      "lowest_price": 1.42,
-      "lowest_price_date": "2026-06-18",
-      "price_history": [
-        [
-          "2026-04-20",
-          2.04,
-          null,
-          null
-        ],
-        [
-          "2026-06-18",
-          1.42,
-          2.04,
-          30
-        ],
-        [
-          "2026-06-25",
-          2.04,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
     },
     {
       "store": "Fantastico",
@@ -128553,9 +128581,19 @@ const OFFERS_DATA = {
       "price_per_kg_eur": 13.89,
       "source_type": "assortment",
       "available_stores": [
+        "Dar",
         "Fantastico"
       ],
       "store_prices": [
+        {
+          "store": "Dar",
+          "price": 6.79,
+          "price_eur": 3.47,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
         {
           "store": "Fantastico",
           "price": 6.79,
@@ -128566,9 +128604,9 @@ const OFFERS_DATA = {
           "source_type": "assortment"
         }
       ],
-      "best_price_store": "Fantastico",
+      "best_price_store": "Dar",
       "best_price": 6.79,
-      "comparison_count": 1,
+      "comparison_count": 2,
       "product_id": "fantastico-кафе-melitta-espresso-250-г-мляно-250g",
       "weight_grams": 250,
       "weight_raw": "250 г",
@@ -196687,8 +196725,8 @@ const OFFERS_DATA = {
       "discount_pct": 40,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
+      "price_per_kg": 3.98,
+      "price_per_kg_eur": 2.03,
       "source_type": "promo",
       "available_stores": [
         "Dar",
@@ -196717,8 +196755,10 @@ const OFFERS_DATA = {
       "best_price_store": "Dar",
       "best_price": 1.59,
       "comparison_count": 2,
-      "product_id": "fantastico-лютеница-първомаи-по-бдс-400-грбулконс",
-      "name": "ЛЮТЕНИЦА ПЪРВОМАЙ ПО БДС 400 ГРБУЛКОНС",
+      "product_id": "fantastico-лютеница-първомаи-400-гр-булконс-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 гр",
+      "name": "ЛЮТЕНИЦА ПЪРВОМАЙ 400 ГР БУЛКОНС",
       "category": "other",
       "emoji": "🛒",
       "is_food": false,
@@ -196729,48 +196769,18 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 2.5,
+      "avg_price": 1.59,
       "lowest_price": 1.59,
-      "lowest_price_date": "2026-12-10",
+      "lowest_price_date": "2026-12-11",
       "price_history": [
         [
-          "2026-05-07",
-          2.8,
-          null,
-          null
-        ],
-        [
-          "2026-05-21",
-          2.98,
-          null,
-          null
-        ],
-        [
-          "2026-05-28",
-          1.99,
-          2.98,
-          33
-        ],
-        [
-          "2026-06-25",
-          2.98,
-          null,
-          null
-        ],
-        [
-          "2026-08-27",
-          2.65,
-          null,
-          null
-        ],
-        [
-          "2026-12-10",
+          "2026-12-11",
           1.59,
           2.65,
           40
         ]
       ],
-      "price_seen_count": 6,
+      "price_seen_count": 1,
       "price_signal": "buy",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20833383_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
@@ -389596,5 +389606,5 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     }
   ],
-  "catalog_products": 63042
+  "catalog_products": 63043
 };
