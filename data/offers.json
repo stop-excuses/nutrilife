@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:07:10.933818Z",
+  "generated_at": "2026-12-12T05:36:51.856192Z",
   "store_last_scraped": {
     "Billa": "2026-12-12",
     "Dar": "2026-12-12",
@@ -9,10 +9,10 @@
     "T-Market": "2026-12-12"
   },
   "unavailable_stores": [],
-  "content_hash": "1c2cb1fed9fd900794dc98b4ef981132",
-  "total_offers": 4584,
-  "promo_offers": 1881,
-  "assortment_offers": 2703,
+  "content_hash": "98120d30174d6eaf9a5ea07ff2923ef0",
+  "total_offers": 4578,
+  "promo_offers": 1868,
+  "assortment_offers": 2710,
   "stores": [
     "Billa",
     "Dar",
@@ -1319,6 +1319,112 @@
       "price_signal": "buy"
     },
     {
+      "store": "Dar",
+      "address": null,
+      "new_price": 6.99,
+      "new_price_eur": 3.57,
+      "old_price": 12.01,
+      "old_price_eur": 6.14,
+      "discount_pct": 42,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Dar"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 6.99,
+          "price_eur": 3.57,
+          "old_price": 12.01,
+          "old_price_eur": 6.14,
+          "discount_pct": 42,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 6.99,
+      "comparison_count": 1,
+      "product_id": "dar-ципура-чистена-пр-д-турция-кг-f-риба-дар",
+      "name": "ЦИПУРА ЧИСТЕНА ПР-Д ТУРЦИЯ КГ F РИБА ДАР",
+      "image": "https://tmarketonline.bg/cdn/img/products/47142/riba-cipura-cistena-na-kg-image_60b6117a5f589.jpeg?width=600&height=600&v=1777589943",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 10,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 96,
+        "p": 19,
+        "f": 2,
+        "c": 0
+      },
+      "avg_price": 10.58,
+      "lowest_price": 6.99,
+      "lowest_price_date": "2026-12-12",
+      "price_history": [
+        [
+          "2026-10-23",
+          12.01,
+          null,
+          null
+        ],
+        [
+          "2026-10-29",
+          10.79,
+          12.01,
+          10
+        ],
+        [
+          "2026-11-06",
+          12.01,
+          null,
+          null
+        ],
+        [
+          "2026-11-19",
+          9.59,
+          12.01,
+          20
+        ],
+        [
+          "2026-11-26",
+          12.01,
+          null,
+          null
+        ],
+        [
+          "2026-12-04",
+          9.59,
+          12.01,
+          20
+        ],
+        [
+          "2026-12-09",
+          8.99,
+          12.01,
+          25
+        ],
+        [
+          "2026-12-12",
+          6.99,
+          12.01,
+          42
+        ]
+      ],
+      "price_seen_count": 22,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 8.19,
@@ -1599,112 +1705,6 @@
         ]
       ],
       "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Dar",
-      "address": null,
-      "new_price": 8.99,
-      "new_price_eur": 4.6,
-      "old_price": 12.01,
-      "old_price_eur": 6.14,
-      "discount_pct": 25,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Dar"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 8.99,
-          "price_eur": 4.6,
-          "old_price": 12.01,
-          "old_price_eur": 6.14,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 8.99,
-      "comparison_count": 1,
-      "product_id": "dar-ципура-чистена-пр-д-турция-кг-f-риба-дар",
-      "name": "ЦИПУРА ЧИСТЕНА ПР-Д ТУРЦИЯ КГ F РИБА ДАР",
-      "image": "https://tmarketonline.bg/cdn/img/products/47142/riba-cipura-cistena-na-kg-image_60b6117a5f589.jpeg?width=600&height=600&v=1777589943",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 10,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 96,
-        "p": 19,
-        "f": 2,
-        "c": 0
-      },
-      "avg_price": 10.75,
-      "lowest_price": 8.99,
-      "lowest_price_date": "2026-12-09",
-      "price_history": [
-        [
-          "2026-10-15",
-          9.19,
-          12.01,
-          23
-        ],
-        [
-          "2026-10-23",
-          12.01,
-          null,
-          null
-        ],
-        [
-          "2026-10-29",
-          10.79,
-          12.01,
-          10
-        ],
-        [
-          "2026-11-06",
-          12.01,
-          null,
-          null
-        ],
-        [
-          "2026-11-19",
-          9.59,
-          12.01,
-          20
-        ],
-        [
-          "2026-11-26",
-          12.01,
-          null,
-          null
-        ],
-        [
-          "2026-12-04",
-          9.59,
-          12.01,
-          20
-        ],
-        [
-          "2026-12-09",
-          8.99,
-          12.01,
-          25
-        ]
-      ],
-      "price_seen_count": 21,
       "price_signal": "buy"
     },
     {
@@ -20413,130 +20413,6 @@
       "price_signal": "good"
     },
     {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 3.22,
-      "new_price_eur": 1.65,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 3.22,
-      "price_per_kg_eur": 1.65,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 3.22,
-          "price_eur": 1.65,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 3.22,
-          "price_eur": 1.65,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 3.22,
-      "comparison_count": 2,
-      "product_id": "fantastico-леща-оро-наслада-1-кг-пакет-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 кг",
-      "name": "ЛЕЩА ОРО НАСЛАДА 1 КГ ПАКЕТ",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20921041_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "legume",
-      "emoji": "🫘",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "high_protein",
-        "mediterranean",
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 116,
-        "p": 9,
-        "f": 0.4,
-        "c": 20
-      },
-      "avg_price": 2.97,
-      "lowest_price": 2.59,
-      "lowest_price_date": "2026-09-03",
-      "price_history": [
-        [
-          "2026-06-11",
-          2.75,
-          3.22,
-          15
-        ],
-        [
-          "2026-07-02",
-          3.22,
-          null,
-          null
-        ],
-        [
-          "2026-08-13",
-          2.69,
-          3.22,
-          16
-        ],
-        [
-          "2026-08-27",
-          3.22,
-          null,
-          null
-        ],
-        [
-          "2026-09-03",
-          2.59,
-          3.22,
-          20
-        ],
-        [
-          "2026-10-15",
-          3.22,
-          null,
-          null
-        ],
-        [
-          "2026-11-05",
-          2.59,
-          3.22,
-          20
-        ],
-        [
-          "2026-11-19",
-          3.22,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 9,
-      "price_signal": "wait"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 3.26,
@@ -21920,122 +21796,6 @@
       ],
       "price_seen_count": 4,
       "price_signal": "good"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 3.93,
-      "new_price_eur": 2.01,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 3.93,
-      "price_per_kg_eur": 2.01,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 3.93,
-          "price_eur": 2.01,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 3.93,
-          "price_eur": 2.01,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 3.93,
-      "comparison_count": 2,
-      "product_id": "fantastico-боб-оро-бял-добруджанка-1-кг-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 кг",
-      "name": "БОБ ОРО БЯЛ ДОБРУДЖАНКА 1 КГ",
-      "image": "https://imgproxy-retcat.assets.schwarz/M9AvTn8p8WyysAkeOm8yWBA7QHjtsTViiHEkT1GXsmQ/sm:1/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS85RDM0NTA3NzBGOTA0NDNEOUNFMDQ2RkE/yNkRDMEJCQTM1RjhERjJBMUJGNzBBRTlEMjUwNTA5RURBOEI3MjU1LnBuZw.png",
-      "category": "legume",
-      "emoji": "🫘",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 139,
-        "p": 9,
-        "f": 0.5,
-        "c": 25
-      },
-      "avg_price": 3.65,
-      "lowest_price": 3.19,
-      "lowest_price_date": "2026-09-03",
-      "price_history": [
-        [
-          "2026-04-20",
-          3.93,
-          null,
-          null
-        ],
-        [
-          "2026-06-11",
-          3.35,
-          3.93,
-          15
-        ],
-        [
-          "2026-07-02",
-          3.93,
-          null,
-          null
-        ],
-        [
-          "2026-08-13",
-          3.29,
-          3.93,
-          16
-        ],
-        [
-          "2026-08-27",
-          3.93,
-          null,
-          null
-        ],
-        [
-          "2026-09-03",
-          3.19,
-          3.93,
-          19
-        ],
-        [
-          "2026-10-15",
-          3.93,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -25792,9 +25552,19 @@
       "price_per_kg_eur": null,
       "source_type": "assortment",
       "available_stores": [
+        "Dar",
         "Fantastico"
       ],
       "store_prices": [
+        {
+          "store": "Dar",
+          "price": 6.59,
+          "price_eur": 3.37,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
         {
           "store": "Fantastico",
           "price": 6.59,
@@ -25805,9 +25575,9 @@
           "source_type": "assortment"
         }
       ],
-      "best_price_store": "Fantastico",
+      "best_price_store": "Dar",
       "best_price": 6.59,
-      "comparison_count": 1,
+      "comparison_count": 2,
       "product_id": "fantastico-пиле-хранено-предимно-с-царевица-прясно-т-ка-la-pr-a-import",
       "name": "ПИЛЕ ХРАНЕНО ПРЕДИМНО С ЦАРЕВИЦА ПРЯСНО Т-КА LA PR-A IMPORT",
       "image": "https://imgproxy-retcat.assets.schwarz/eeWiKuAVzYQsWUxV7ls6KWCIzp8VZBT4naEXaiY-0Ug/sm:1/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS81MDBGMUM4RjNGMjAzQ0IwQzdBQjM0Njg/xRkFGRUZFRDRDRDBFMkFFOUQ0QzA4MDJCQ0E5MzhBMDZBMTVDQjlBLnBuZw.png",
@@ -27670,9 +27440,19 @@
       "price_per_kg_eur": null,
       "source_type": "assortment",
       "available_stores": [
+        "Dar",
         "Fantastico"
       ],
       "store_prices": [
+        {
+          "store": "Dar",
+          "price": 9.71,
+          "price_eur": 4.96,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
         {
           "store": "Fantastico",
           "price": 9.71,
@@ -27683,9 +27463,9 @@
           "source_type": "assortment"
         }
       ],
-      "best_price_store": "Fantastico",
+      "best_price_store": "Dar",
       "best_price": 9.71,
-      "comparison_count": 1,
+      "comparison_count": 2,
       "product_id": "fantastico-филе-без-кожа-от-пиле-хранено-предм-с-ц-ца-т-ка-la-p-a-imr-t",
       "name": "ФИЛЕ БЕЗ КОЖА ОТ ПИЛЕ ХРАНЕНО ПРЕДМ С Ц-ЦА Т-КА LA P-A IMR-T",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/256_2020925289_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
@@ -37387,9 +37167,19 @@
       "price_per_kg_eur": null,
       "source_type": "assortment",
       "available_stores": [
+        "Dar",
         "Fantastico"
       ],
       "store_prices": [
+        {
+          "store": "Dar",
+          "price": 15.59,
+          "price_eur": 7.97,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
         {
           "store": "Fantastico",
           "price": 15.59,
@@ -37400,9 +37190,9 @@
           "source_type": "assortment"
         }
       ],
-      "best_price_store": "Fantastico",
+      "best_price_store": "Dar",
       "best_price": 15.59,
-      "comparison_count": 1,
+      "comparison_count": 2,
       "product_id": "fantastico-месо-телешко-за-готвене-ферматъ-произход-българия",
       "name": "МЕСО ТЕЛЕШКО ЗА ГОТВЕНЕ ФЕРМАТЪ ПРОИЗХОД БЪЛГАРИЯ",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/147_2020896129_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
@@ -38031,93 +37821,6 @@
         ]
       ],
       "price_seen_count": 3,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 0.39,
-      "new_price_eur": 0.2,
-      "old_price": 0.51,
-      "old_price_eur": 0.26,
-      "discount_pct": 24,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-11",
-      "price_per_kg": 7.09,
-      "price_per_kg_eur": 3.63,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 0.39,
-          "price_eur": 0.2,
-          "old_price": 0.51,
-          "old_price_eur": 0.26,
-          "discount_pct": 24,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 0.39,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-breamore-ягода-55г-55g",
-      "weight_grams": 55,
-      "weight_raw": "55г",
-      "name": "Кроасан BREAMORE ягода 55г",
-      "image": "https://tmarketonline.bg/cdn/img/products/51192/kroasan-breamore-agoda-55-gr-64799c3ed88dd.jpeg?width=1920&height=1920&v=1777589976",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 32,
-        "p": 0.7,
-        "f": 0.3,
-        "c": 7.7
-      },
-      "avg_price": 0.45,
-      "lowest_price": 0.39,
-      "lowest_price_date": "2026-12-12",
-      "price_history": [
-        [
-          "2026-05-16",
-          0.45,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          0.43,
-          0.51,
-          16
-        ],
-        [
-          "2026-11-09",
-          0.51,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          0.39,
-          0.51,
-          24
-        ]
-      ],
-      "price_seen_count": 4,
       "price_signal": "buy"
     },
     {
@@ -38821,6 +38524,90 @@
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 0.51,
+      "new_price_eur": 0.26,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 9.27,
+      "price_per_kg_eur": 4.74,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 0.51,
+          "price_eur": 0.26,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 0.51,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-breamore-ягода-55г-55g",
+      "weight_grams": 55,
+      "weight_raw": "55г",
+      "name": "Кроасан BREAMORE ягода 55г",
+      "image": "https://tmarketonline.bg/cdn/img/products/51192/kroasan-breamore-agoda-55-gr-64799c3ed88dd.jpeg?width=1920&height=1920&v=1777589976",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "macros": {
+        "kcal": 32,
+        "p": 0.7,
+        "f": 0.3,
+        "c": 7.7
+      },
+      "avg_price": 0.45,
+      "lowest_price": 0.39,
+      "lowest_price_date": "2026-12-12",
+      "price_history": [
+        [
+          "2026-05-16",
+          0.45,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          0.43,
+          0.51,
+          16
+        ],
+        [
+          "2026-11-09",
+          0.51,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          0.39,
+          0.51,
+          24
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -45467,108 +45254,6 @@
       "price_signal": "normal"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.19,
-      "new_price_eur": 0.61,
-      "old_price": 1.58,
-      "old_price_eur": 0.81,
-      "discount_pct": 25,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-11",
-      "price_per_kg": 12.93,
-      "price_per_kg_eur": 6.61,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.19,
-          "price_eur": 0.61,
-          "old_price": 1.58,
-          "old_price_eur": 0.81,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.19,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-7days-double-ванилия-ягода-92гр-92g",
-      "weight_grams": 92,
-      "weight_raw": "92гр",
-      "name": "Кроасан 7DAYS Double ванилия&ягода 92гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/47697/kroasan-7days-double-vaniliaagoda-110g-6229c0c93ddeb.jpeg?width=1920&height=1920&v=1777589952",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "macros": {
-        "kcal": 32,
-        "p": 0.7,
-        "f": 0.3,
-        "c": 7.7
-      },
-      "avg_price": 1.36,
-      "lowest_price": 1.15,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.19,
-          1.58,
-          25
-        ],
-        [
-          "2026-10-22",
-          1.58,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.15,
-          1.58,
-          27
-        ],
-        [
-          "2026-11-24",
-          1.58,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          1.27,
-          1.58,
-          20
-        ],
-        [
-          "2026-12-08",
-          1.58,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          1.19,
-          1.58,
-          25
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "good"
-    },
-    {
       "store": "Fantastico",
       "address": null,
       "new_price": 1.2,
@@ -49655,19 +49340,9 @@
       "price_per_kg_eur": null,
       "source_type": "assortment",
       "available_stores": [
-        "Dar",
         "Fantastico"
       ],
       "store_prices": [
-        {
-          "store": "Dar",
-          "price": 1.43,
-          "price_eur": 0.73,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
         {
           "store": "Fantastico",
           "price": 1.43,
@@ -49678,9 +49353,9 @@
           "source_type": "assortment"
         }
       ],
-      "best_price_store": "Dar",
+      "best_price_store": "Fantastico",
       "best_price": 1.43,
-      "comparison_count": 2,
+      "comparison_count": 1,
       "product_id": "fantastico-ябълки-зелени-пр-д-българия-клас-i",
       "name": "ЯБЪЛКИ ЗЕЛЕНИ ПР-Д  БЪЛГАРИЯ  КЛАС I",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00078285_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
@@ -52440,6 +52115,108 @@
       ],
       "price_seen_count": 3,
       "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.58,
+      "new_price_eur": 0.81,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 17.17,
+      "price_per_kg_eur": 8.78,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.58,
+          "price_eur": 0.81,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.58,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-7days-double-ванилия-ягода-92гр-92g",
+      "weight_grams": 92,
+      "weight_raw": "92гр",
+      "name": "Кроасан 7DAYS Double ванилия&ягода 92гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/47697/kroasan-7days-double-vaniliaagoda-110g-6229c0c93ddeb.jpeg?width=1920&height=1920&v=1777589952",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "macros": {
+        "kcal": 32,
+        "p": 0.7,
+        "f": 0.3,
+        "c": 7.7
+      },
+      "avg_price": 1.36,
+      "lowest_price": 1.15,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.19,
+          1.58,
+          25
+        ],
+        [
+          "2026-10-22",
+          1.58,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.15,
+          1.58,
+          27
+        ],
+        [
+          "2026-11-24",
+          1.58,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          1.27,
+          1.58,
+          20
+        ],
+        [
+          "2026-12-08",
+          1.58,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          1.19,
+          1.58,
+          25
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -93279,6 +93056,116 @@
       "price_signal": "wait"
     },
     {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 5.32,
+      "new_price_eur": 2.72,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Fantastico",
+          "price": 5.32,
+          "price_eur": 2.72,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Fantastico",
+      "best_price": 5.32,
+      "comparison_count": 1,
+      "product_id": "fantastico-шол-свински-произход-българия",
+      "name": "ШОЛ СВИНСКИ ПРОИЗХОД БЪЛГАРИЯ",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20843602_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 6,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto"
+      ],
+      "macros": {
+        "kcal": 242,
+        "p": 27,
+        "f": 14,
+        "c": 0
+      },
+      "avg_price": 5.8,
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-06-04",
+      "price_history": [
+        [
+          "2026-07-23",
+          6.64,
+          null,
+          null
+        ],
+        [
+          "2026-08-27",
+          4.99,
+          6.64,
+          25
+        ],
+        [
+          "2026-09-03",
+          6.64,
+          null,
+          null
+        ],
+        [
+          "2026-10-08",
+          4.99,
+          6.64,
+          25
+        ],
+        [
+          "2026-10-15",
+          6.64,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          5.6,
+          null,
+          null
+        ],
+        [
+          "2026-10-29",
+          5.54,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          5.32,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 12,
+      "price_signal": "good"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 5.4,
@@ -93640,116 +93527,6 @@
         ]
       ],
       "price_seen_count": 13,
-      "price_signal": "normal"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 5.54,
-      "new_price_eur": 2.83,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Fantastico",
-          "price": 5.54,
-          "price_eur": 2.83,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Fantastico",
-      "best_price": 5.54,
-      "comparison_count": 1,
-      "product_id": "fantastico-шол-свински-произход-българия",
-      "name": "ШОЛ СВИНСКИ ПРОИЗХОД БЪЛГАРИЯ",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20843602_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 6,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto"
-      ],
-      "macros": {
-        "kcal": 242,
-        "p": 27,
-        "f": 14,
-        "c": 0
-      },
-      "avg_price": 5.85,
-      "lowest_price": 4.99,
-      "lowest_price_date": "2026-06-04",
-      "price_history": [
-        [
-          "2026-07-16",
-          4.99,
-          6.64,
-          25
-        ],
-        [
-          "2026-07-23",
-          6.64,
-          null,
-          null
-        ],
-        [
-          "2026-08-27",
-          4.99,
-          6.64,
-          25
-        ],
-        [
-          "2026-09-03",
-          6.64,
-          null,
-          null
-        ],
-        [
-          "2026-10-08",
-          4.99,
-          6.64,
-          25
-        ],
-        [
-          "2026-10-15",
-          6.64,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          5.6,
-          null,
-          null
-        ],
-        [
-          "2026-10-29",
-          5.54,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 11,
       "price_signal": "normal"
     },
     {
@@ -114814,108 +114591,6 @@
       "image": "https://tmarketonline.bg/cdn/img/products/50311/aktimel-gorski-plodove-4h100g-64183515855c1.jpeg?width=600&height=600&v=1777589968"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.19,
-      "new_price_eur": 0.61,
-      "old_price": 1.58,
-      "old_price_eur": 0.81,
-      "discount_pct": 25,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-11",
-      "price_per_kg": 12.93,
-      "price_per_kg_eur": 6.61,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.19,
-          "price_eur": 0.61,
-          "old_price": 1.58,
-          "old_price_eur": 0.81,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.19,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-7days-max-лешник-92гр-92g",
-      "weight_grams": 92,
-      "weight_raw": "92гр",
-      "name": "Кроасан 7DAYS max Лешник 92гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/40390/kroasan-7days-max-lesnik-80-g-6229c081a87a6.jpeg?width=1920&height=1920&v=1777589951",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "macros": {
-        "kcal": 628,
-        "p": 15,
-        "f": 61,
-        "c": 17
-      },
-      "avg_price": 1.36,
-      "lowest_price": 1.15,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.19,
-          1.58,
-          25
-        ],
-        [
-          "2026-10-22",
-          1.58,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.15,
-          1.58,
-          27
-        ],
-        [
-          "2026-11-24",
-          1.58,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          1.27,
-          1.58,
-          20
-        ],
-        [
-          "2026-12-08",
-          1.58,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          1.19,
-          1.58,
-          25
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "good"
-    },
-    {
       "store": "Fantastico",
       "address": null,
       "new_price": 1.2,
@@ -116765,6 +116440,124 @@
           1.26,
           null,
           null
+        ]
+      ],
+      "price_seen_count": 12,
+      "price_signal": "good"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 1.27,
+      "new_price_eur": 0.65,
+      "old_price": 1.82,
+      "old_price_eur": 0.93,
+      "discount_pct": 30,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 10.16,
+      "price_per_kg_eur": 5.19,
+      "source_type": "promo",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 1.27,
+          "price_eur": 0.65,
+          "old_price": 1.82,
+          "old_price_eur": 0.93,
+          "discount_pct": 30,
+          "source_type": "promo"
+        },
+        {
+          "store": "Fantastico",
+          "price": 1.27,
+          "price_eur": 0.65,
+          "old_price": 1.82,
+          "old_price_eur": 0.93,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 1.27,
+      "comparison_count": 2,
+      "product_id": "fantastico-масло-краве-саяна-125-гр-125g",
+      "weight_grams": 125,
+      "weight_raw": "125 гр",
+      "name": "МАСЛО КРАВЕ САЯНА 125 ГР",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/2058fdf8-806c-47c0-8752-d6485d055dad.png",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 717,
+        "p": 0.9,
+        "f": 81,
+        "c": 0.1
+      },
+      "avg_price": 1.5,
+      "lowest_price": 0.92,
+      "lowest_price_date": "2026-05-21",
+      "price_history": [
+        [
+          "2026-08-06",
+          1.45,
+          1.84,
+          21
+        ],
+        [
+          "2026-08-27",
+          1.47,
+          1.82,
+          19
+        ],
+        [
+          "2026-09-03",
+          1.82,
+          null,
+          null
+        ],
+        [
+          "2026-09-24",
+          1.53,
+          1.82,
+          16
+        ],
+        [
+          "2026-10-08",
+          1.82,
+          null,
+          null
+        ],
+        [
+          "2026-11-05",
+          1.25,
+          1.82,
+          31
+        ],
+        [
+          "2026-11-19",
+          1.82,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          1.27,
+          1.82,
+          30
         ]
       ],
       "price_seen_count": 12,
@@ -121531,102 +121324,6 @@
       "price_signal": "wait"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.51,
-      "new_price_eur": 0.77,
-      "old_price": 1.99,
-      "old_price_eur": 1.02,
-      "discount_pct": 24,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-11",
-      "price_per_kg": 13.73,
-      "price_per_kg_eur": 7.02,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.51,
-          "price_eur": 0.77,
-          "old_price": 1.99,
-          "old_price_eur": 1.02,
-          "discount_pct": 24,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.51,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-7dayssuperdouble-ван-вишна-110г-110g",
-      "weight_grams": 110,
-      "weight_raw": "110г",
-      "name": "Кроасан 7DAYSSuperDouble ван.&вишна 110г",
-      "image": "https://tmarketonline.bg/cdn/img/products/50067/kroasan-patisserie-family-van--300g-63d3d1223c8f7.jpeg?width=600&height=600&v=1777589966",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "macros": {
-        "kcal": 63,
-        "p": 1.1,
-        "f": 0.3,
-        "c": 16
-      },
-      "avg_price": 1.76,
-      "lowest_price": 1.51,
-      "lowest_price_date": "2026-12-12",
-      "price_history": [
-        [
-          "2026-10-22",
-          1.74,
-          1.99,
-          13
-        ],
-        [
-          "2026-11-10",
-          1.66,
-          1.99,
-          17
-        ],
-        [
-          "2026-11-17",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          1.66,
-          1.99,
-          17
-        ],
-        [
-          "2026-12-07",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          1.51,
-          1.99,
-          24
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 1.53,
@@ -123876,6 +123573,108 @@
         ]
       ],
       "price_seen_count": 16,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.58,
+      "new_price_eur": 0.81,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 17.17,
+      "price_per_kg_eur": 8.78,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.58,
+          "price_eur": 0.81,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.58,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-7days-max-лешник-92гр-92g",
+      "weight_grams": 92,
+      "weight_raw": "92гр",
+      "name": "Кроасан 7DAYS max Лешник 92гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/40390/kroasan-7days-max-lesnik-80-g-6229c081a87a6.jpeg?width=1920&height=1920&v=1777589951",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "macros": {
+        "kcal": 628,
+        "p": 15,
+        "f": 61,
+        "c": 17
+      },
+      "avg_price": 1.36,
+      "lowest_price": 1.15,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.19,
+          1.58,
+          25
+        ],
+        [
+          "2026-10-22",
+          1.58,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.15,
+          1.58,
+          27
+        ],
+        [
+          "2026-11-24",
+          1.58,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          1.27,
+          1.58,
+          20
+        ],
+        [
+          "2026-12-08",
+          1.58,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          1.19,
+          1.58,
+          25
+        ]
+      ],
+      "price_seen_count": 7,
       "price_signal": "wait"
     },
     {
@@ -127664,124 +127463,6 @@
       "best_price_store": "Dar",
       "best_price": 1.82,
       "comparison_count": 2,
-      "product_id": "fantastico-масло-краве-саяна-125-гр-125g",
-      "weight_grams": 125,
-      "weight_raw": "125 гр",
-      "name": "МАСЛО КРАВЕ САЯНА 125 ГР",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/2058fdf8-806c-47c0-8752-d6485d055dad.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 717,
-        "p": 0.9,
-        "f": 81,
-        "c": 0.1
-      },
-      "avg_price": 1.52,
-      "lowest_price": 0.92,
-      "lowest_price_date": "2026-05-21",
-      "price_history": [
-        [
-          "2026-06-18",
-          1.84,
-          null,
-          null
-        ],
-        [
-          "2026-08-06",
-          1.45,
-          1.84,
-          21
-        ],
-        [
-          "2026-08-27",
-          1.47,
-          1.82,
-          19
-        ],
-        [
-          "2026-09-03",
-          1.82,
-          null,
-          null
-        ],
-        [
-          "2026-09-24",
-          1.53,
-          1.82,
-          16
-        ],
-        [
-          "2026-10-08",
-          1.82,
-          null,
-          null
-        ],
-        [
-          "2026-11-05",
-          1.25,
-          1.82,
-          31
-        ],
-        [
-          "2026-11-19",
-          1.82,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 11,
-      "price_signal": "wait"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 1.82,
-      "new_price_eur": 0.93,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 14.56,
-      "price_per_kg_eur": 7.44,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 1.82,
-          "price_eur": 0.93,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 1.82,
-          "price_eur": 0.93,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 1.82,
-      "comparison_count": 2,
       "product_id": "fantastico-масло-краве-deutsche-markenbutter-крави-125-гр-125g",
       "weight_grams": 125,
       "weight_raw": "125 гр",
@@ -131124,6 +130805,102 @@
         ]
       ],
       "price_seen_count": 3,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.99,
+      "new_price_eur": 1.02,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 18.09,
+      "price_per_kg_eur": 9.25,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.99,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-7dayssuperdouble-ван-вишна-110г-110g",
+      "weight_grams": 110,
+      "weight_raw": "110г",
+      "name": "Кроасан 7DAYSSuperDouble ван.&вишна 110г",
+      "image": "https://tmarketonline.bg/cdn/img/products/50067/kroasan-patisserie-family-van--300g-63d3d1223c8f7.jpeg?width=600&height=600&v=1777589966",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "macros": {
+        "kcal": 63,
+        "p": 1.1,
+        "f": 0.3,
+        "c": 16
+      },
+      "avg_price": 1.76,
+      "lowest_price": 1.51,
+      "lowest_price_date": "2026-12-12",
+      "price_history": [
+        [
+          "2026-10-22",
+          1.74,
+          1.99,
+          13
+        ],
+        [
+          "2026-11-10",
+          1.66,
+          1.99,
+          17
+        ],
+        [
+          "2026-11-17",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          1.66,
+          1.99,
+          17
+        ],
+        [
+          "2026-12-07",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          1.51,
+          1.99,
+          24
+        ]
+      ],
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -152138,114 +151915,6 @@
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 20.4,
-      "price_per_kg_eur": 10.43,
-      "source_type": "assortment",
-      "available_stores": [
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Fantastico",
-          "price": 5.1,
-          "price_eur": 2.61,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Fantastico",
-      "best_price": 5.1,
-      "comparison_count": 1,
-      "product_id": "fantastico-масло-краве-боровица-250-гр-farm-250g",
-      "weight_grams": 250,
-      "weight_raw": "250 гр",
-      "name": "МАСЛО КРАВЕ БОРОВИЦА 250 ГР FARM",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/2058fdf8-806c-47c0-8752-d6485d055dad.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 717,
-        "p": 0.9,
-        "f": 81,
-        "c": 0.1
-      },
-      "avg_price": 4.69,
-      "lowest_price": 3.99,
-      "lowest_price_date": "2026-10-29",
-      "price_history": [
-        [
-          "2026-07-02",
-          4.29,
-          5.1,
-          16
-        ],
-        [
-          "2026-07-16",
-          5.1,
-          null,
-          null
-        ],
-        [
-          "2026-09-24",
-          4.28,
-          5.1,
-          16
-        ],
-        [
-          "2026-10-08",
-          5.1,
-          null,
-          null
-        ],
-        [
-          "2026-10-29",
-          3.99,
-          5.1,
-          22
-        ],
-        [
-          "2026-11-05",
-          5.1,
-          null,
-          null
-        ],
-        [
-          "2026-11-12",
-          4.29,
-          5.1,
-          16
-        ],
-        [
-          "2026-12-04",
-          5.1,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 13,
-      "price_signal": "wait"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 5.1,
-      "new_price_eur": 2.61,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
       "price_per_kg": 12.75,
       "price_per_kg_eur": 6.52,
       "source_type": "assortment",
@@ -152352,6 +152021,114 @@
         ]
       ],
       "price_seen_count": 8,
+      "price_signal": "wait"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 5.1,
+      "new_price_eur": 2.61,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 20.4,
+      "price_per_kg_eur": 10.43,
+      "source_type": "assortment",
+      "available_stores": [
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Fantastico",
+          "price": 5.1,
+          "price_eur": 2.61,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Fantastico",
+      "best_price": 5.1,
+      "comparison_count": 1,
+      "product_id": "fantastico-масло-краве-боровица-250-гр-farm-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 гр",
+      "name": "МАСЛО КРАВЕ БОРОВИЦА 250 ГР FARM",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/2058fdf8-806c-47c0-8752-d6485d055dad.png",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 717,
+        "p": 0.9,
+        "f": 81,
+        "c": 0.1
+      },
+      "avg_price": 4.69,
+      "lowest_price": 3.99,
+      "lowest_price_date": "2026-10-29",
+      "price_history": [
+        [
+          "2026-07-02",
+          4.29,
+          5.1,
+          16
+        ],
+        [
+          "2026-07-16",
+          5.1,
+          null,
+          null
+        ],
+        [
+          "2026-09-24",
+          4.28,
+          5.1,
+          16
+        ],
+        [
+          "2026-10-08",
+          5.1,
+          null,
+          null
+        ],
+        [
+          "2026-10-29",
+          3.99,
+          5.1,
+          22
+        ],
+        [
+          "2026-11-05",
+          5.1,
+          null,
+          null
+        ],
+        [
+          "2026-11-12",
+          4.29,
+          5.1,
+          16
+        ],
+        [
+          "2026-12-04",
+          5.1,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 13,
       "price_signal": "wait"
     },
     {
@@ -158987,84 +158764,6 @@
       ],
       "price_seen_count": 5,
       "price_signal": "wait"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 6.59,
-      "new_price_eur": 3.37,
-      "old_price": 11.69,
-      "old_price_eur": 5.98,
-      "discount_pct": 44,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": 26.36,
-      "price_per_kg_eur": 13.48,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 6.59,
-          "price_eur": 3.37,
-          "old_price": 11.69,
-          "old_price_eur": 5.98,
-          "discount_pct": 44,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 6.59,
-      "comparison_count": 1,
-      "product_id": "kaufland-davidoff-мляно-кафе-различни-видове-250g",
-      "weight_grams": 250,
-      "weight_raw": "250 г",
-      "name": "Davidoff Мляно кафе различни видове",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/491_02402950?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 250,
-        "p": 18,
-        "f": 20,
-        "c": 0
-      },
-      "avg_price": 7.59,
-      "lowest_price": 6.59,
-      "lowest_price_date": "2026-11-23",
-      "price_history": [
-        [
-          "2026-09-14",
-          6.99,
-          12.27,
-          43
-        ],
-        [
-          "2026-10-22",
-          9.2,
-          12.27,
-          25
-        ],
-        [
-          "2026-11-23",
-          6.59,
-          11.69,
-          44
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -166216,88 +165915,6 @@
         ]
       ],
       "price_seen_count": 14,
-      "price_signal": "normal"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 8.29,
-      "new_price_eur": 4.24,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 8.29,
-      "price_per_kg_eur": 4.24,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 8.29,
-          "price_eur": 4.24,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 8.29,
-          "price_eur": 4.24,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 8.29,
-      "comparison_count": 2,
-      "product_id": "fantastico-маслин-масло-екстра-върдж-achille-clemente-1-л-import-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 л",
-      "name": "МАСЛИН. МАСЛО ЕКСТРА ВЪРДЖ.  ACHILLE CLEMENTE 1 Л IMPORT",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/10d44d70-bfbf-4b29-88b2-9829f4cb37bf.png",
-      "category": "fat",
-      "emoji": "🫒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "macros": {
-        "kcal": 115,
-        "p": 0.8,
-        "f": 11,
-        "c": 6
-      },
-      "avg_price": 7.87,
-      "lowest_price": 7.45,
-      "lowest_price_date": "2026-09-03",
-      "price_history": [
-        [
-          "2026-09-03",
-          7.45,
-          8.29,
-          10
-        ],
-        [
-          "2026-11-12",
-          8.29,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
       "price_signal": "normal"
     },
     {
@@ -176491,124 +176108,6 @@
       ],
       "price_seen_count": 15,
       "price_signal": "normal"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 11.69,
-      "new_price_eur": 5.98,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 11.69,
-      "price_per_kg_eur": 5.98,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 11.69,
-          "price_eur": 5.98,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 11.69,
-          "price_eur": 5.98,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 11.69,
-      "comparison_count": 2,
-      "product_id": "fantastico-маслин-масло-екстра-върдж-fruttato-1-л-farchioni-import-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 л",
-      "name": "МАСЛИН. МАСЛО ЕКСТРА ВЪРДЖ. FRUTTATO 1 Л FARCHIONI IMPORT",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/10d44d70-bfbf-4b29-88b2-9829f4cb37bf.png",
-      "category": "fat",
-      "emoji": "🫒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "macros": {
-        "kcal": 115,
-        "p": 0.8,
-        "f": 11,
-        "c": 6
-      },
-      "avg_price": 10.27,
-      "lowest_price": 7.99,
-      "lowest_price_date": "2026-09-17",
-      "price_history": [
-        [
-          "2026-05-07",
-          8.99,
-          11.69,
-          23
-        ],
-        [
-          "2026-05-14",
-          11.69,
-          null,
-          null
-        ],
-        [
-          "2026-06-18",
-          8.99,
-          11.69,
-          23
-        ],
-        [
-          "2026-06-25",
-          11.69,
-          null,
-          null
-        ],
-        [
-          "2026-07-16",
-          8.99,
-          11.69,
-          23
-        ],
-        [
-          "2026-08-06",
-          11.69,
-          null,
-          null
-        ],
-        [
-          "2026-09-17",
-          7.99,
-          11.69,
-          32
-        ],
-        [
-          "2026-10-22",
-          11.69,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 10,
-      "price_signal": "wait"
     },
     {
       "store": "Fantastico",
@@ -198377,106 +197876,6 @@
       "address": null,
       "new_price": 5.29,
       "new_price_eur": 2.7,
-      "old_price": 5.99,
-      "old_price_eur": 3.06,
-      "discount_pct": 12,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Fantastico",
-          "price": 5.29,
-          "price_eur": 2.7,
-          "old_price": 5.99,
-          "old_price_eur": 3.06,
-          "discount_pct": 12,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Fantastico",
-      "best_price": 5.29,
-      "comparison_count": 1,
-      "product_id": "fantastico-сирене-краве-ф-вкус-вакуум-бяло-саламурено",
-      "name": "СИРЕНЕ КРАВЕ Ф ВКУС ВАКУУМ БЯЛО САЛАМУРЕНО",
-      "image": "https://imgproxy-retcat.assets.schwarz/qj5wgP7NZYVBeP3jmfROvrpN6Y7uVjjDOdZf3Od0CAA/sm:1/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS9DQTFENjIxM0RGNDI5RDYzNDA0NzE5RDN/CQkVBMkRCMjVBNUZGNzQ2RDlBMTg0NkQwMzgwODMyNUZCQzJGQTFELnBuZw.png",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.64,
-      "lowest_price": 5.19,
-      "lowest_price_date": "2026-09-24",
-      "price_history": [
-        [
-          "2026-04-20",
-          5.99,
-          null,
-          null
-        ],
-        [
-          "2026-08-27",
-          5.31,
-          5.99,
-          11
-        ],
-        [
-          "2026-09-17",
-          5.99,
-          null,
-          null
-        ],
-        [
-          "2026-09-24",
-          5.19,
-          5.99,
-          13
-        ],
-        [
-          "2026-10-08",
-          5.99,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          5.39,
-          5.99,
-          10
-        ],
-        [
-          "2026-11-19",
-          5.99,
-          null,
-          null
-        ],
-        [
-          "2026-12-02",
-          5.29,
-          5.99,
-          12
-        ]
-      ],
-      "price_seen_count": 8,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 5.29,
-      "new_price_eur": 2.7,
       "old_price": 7.56,
       "old_price_eur": 3.87,
       "discount_pct": 30,
@@ -214003,83 +213402,6 @@
       "price_signal": "wait"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 0.39,
-      "new_price_eur": 0.2,
-      "old_price": 0.51,
-      "old_price_eur": 0.26,
-      "discount_pct": 24,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-11",
-      "price_per_kg": 7.09,
-      "price_per_kg_eur": 3.63,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 0.39,
-          "price_eur": 0.2,
-          "old_price": 0.51,
-          "old_price_eur": 0.26,
-          "discount_pct": 24,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 0.39,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-breamore-какао-55г-55g",
-      "weight_grams": 55,
-      "weight_raw": "55г",
-      "name": "Кроасан BREAMORE какао 55г",
-      "image": "https://tmarketonline.bg/cdn/img/products/51193/kroasan-breamore-kakao-55-gr-64799cc2ba3a4.png?width=1920&height=1920&v=1777589977",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 0.45,
-      "lowest_price": 0.39,
-      "lowest_price_date": "2026-12-12",
-      "price_history": [
-        [
-          "2026-05-16",
-          0.45,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          0.43,
-          0.51,
-          16
-        ],
-        [
-          "2026-11-09",
-          0.51,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          0.39,
-          0.51,
-          24
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 0.41,
@@ -215835,6 +215157,83 @@
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 0.51,
+      "new_price_eur": 0.26,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 9.27,
+      "price_per_kg_eur": 4.74,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 0.51,
+          "price_eur": 0.26,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 0.51,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-breamore-какао-55г-55g",
+      "weight_grams": 55,
+      "weight_raw": "55г",
+      "name": "Кроасан BREAMORE какао 55г",
+      "image": "https://tmarketonline.bg/cdn/img/products/51193/kroasan-breamore-kakao-55-gr-64799cc2ba3a4.png?width=1920&height=1920&v=1777589977",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.45,
+      "lowest_price": 0.39,
+      "lowest_price_date": "2026-12-12",
+      "price_history": [
+        [
+          "2026-05-16",
+          0.45,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          0.43,
+          0.51,
+          16
+        ],
+        [
+          "2026-11-09",
+          0.51,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          0.39,
+          0.51,
+          24
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -225982,148 +225381,6 @@
       ],
       "price_seen_count": 13,
       "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 0.9,
-      "new_price_eur": 0.46,
-      "old_price": 1.19,
-      "old_price_eur": 0.61,
-      "discount_pct": 24,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-11",
-      "price_per_kg": 12.86,
-      "price_per_kg_eur": 6.58,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 0.9,
-          "price_eur": 0.46,
-          "old_price": 1.19,
-          "old_price_eur": 0.61,
-          "discount_pct": 24,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 0.9,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-dolce-fiore-крем-брюле-70г-70g",
-      "weight_grams": 70,
-      "weight_raw": "70г",
-      "name": "Кроасан DOLCE FIORE крем брюле 70г",
-      "image": "https://tmarketonline.bg/cdn/img/products/43548/kroasan-bauli-krem-vanilia-6x50-g-image_5f4ce09eb4b94.png?width=600&height=600&v=1777589917",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.02,
-      "lowest_price": 0.9,
-      "lowest_price_date": "2026-12-12",
-      "price_history": [
-        [
-          "2026-05-16",
-          0.98,
-          1.19,
-          18
-        ],
-        [
-          "2026-10-22",
-          1.19,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          0.9,
-          1.19,
-          24
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 0.9,
-      "new_price_eur": 0.46,
-      "old_price": 1.19,
-      "old_price_eur": 0.61,
-      "discount_pct": 24,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-11",
-      "price_per_kg": 12.86,
-      "price_per_kg_eur": 6.58,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 0.9,
-          "price_eur": 0.46,
-          "old_price": 1.19,
-          "old_price_eur": 0.61,
-          "discount_pct": 24,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 0.9,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-dolce-fiore-какаово-леш-крем-70г-70g",
-      "weight_grams": 70,
-      "weight_raw": "70г",
-      "name": "Кроасан DOLCE FIORE какаово-леш.крем 70г",
-      "image": "https://tmarketonline.bg/cdn/img/products/43548/kroasan-bauli-krem-vanilia-6x50-g-image_5f4ce09eb4b94.png?width=600&height=600&v=1777589917",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.02,
-      "lowest_price": 0.9,
-      "lowest_price_date": "2026-12-12",
-      "price_history": [
-        [
-          "2026-05-16",
-          0.98,
-          1.19,
-          18
-        ],
-        [
-          "2026-10-22",
-          1.19,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          0.9,
-          1.19,
-          24
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "buy"
     },
     {
       "store": "Fantastico",
@@ -236411,14 +235668,14 @@
       "address": null,
       "new_price": 1.19,
       "new_price_eur": 0.61,
-      "old_price": 1.58,
-      "old_price_eur": 0.81,
-      "discount_pct": 25,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-11",
-      "price_per_kg": 12.93,
-      "price_per_kg_eur": 6.61,
-      "source_type": "promo",
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 17.0,
+      "price_per_kg_eur": 8.69,
+      "source_type": "assortment",
       "available_stores": [
         "T-Market"
       ],
@@ -236427,20 +235684,20 @@
           "store": "T-Market",
           "price": 1.19,
           "price_eur": 0.61,
-          "old_price": 1.58,
-          "old_price_eur": 0.81,
-          "discount_pct": 25,
-          "source_type": "promo"
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 1.19,
       "comparison_count": 1,
-      "product_id": "tmarket-кроасан-7days-max-крем-брюле-92гр-92g",
-      "weight_grams": 92,
-      "weight_raw": "92гр",
-      "name": "Кроасан 7DAYS max крем брюле 92гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/40263/kroasan-7days-max-krem-brule-80-g-6229be93eb4c3.jpeg?width=1920&height=1920&v=1777589951",
+      "product_id": "tmarket-кроасан-dolce-fiore-крем-брюле-70г-70g",
+      "weight_grams": 70,
+      "weight_raw": "70г",
+      "name": "Кроасан DOLCE FIORE крем брюле 70г",
+      "image": "https://tmarketonline.bg/cdn/img/products/43548/kroasan-bauli-krem-vanilia-6x50-g-image_5f4ce09eb4b94.png?width=600&height=600&v=1777589917",
       "category": "grain",
       "emoji": "🌾",
       "is_food": false,
@@ -236451,69 +235708,45 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": true,
-      "avg_price": 1.36,
-      "lowest_price": 1.15,
-      "lowest_price_date": "2026-11-17",
+      "avg_price": 1.02,
+      "lowest_price": 0.9,
+      "lowest_price_date": "2026-12-12",
       "price_history": [
         [
           "2026-05-16",
+          0.98,
           1.19,
-          1.58,
-          25
+          18
         ],
         [
           "2026-10-22",
-          1.58,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.15,
-          1.58,
-          27
-        ],
-        [
-          "2026-11-24",
-          1.58,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          1.27,
-          1.58,
-          20
-        ],
-        [
-          "2026-12-08",
-          1.58,
+          1.19,
           null,
           null
         ],
         [
           "2026-12-12",
+          0.9,
           1.19,
-          1.58,
-          25
+          24
         ]
       ],
-      "price_seen_count": 7,
-      "price_signal": "good"
+      "price_seen_count": 3,
+      "price_signal": "wait"
     },
     {
       "store": "T-Market",
       "address": null,
       "new_price": 1.19,
       "new_price_eur": 0.61,
-      "old_price": 1.58,
-      "old_price_eur": 0.81,
-      "discount_pct": 25,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-11",
-      "price_per_kg": 12.93,
-      "price_per_kg_eur": 6.61,
-      "source_type": "promo",
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 17.0,
+      "price_per_kg_eur": 8.69,
+      "source_type": "assortment",
       "available_stores": [
         "T-Market"
       ],
@@ -236522,20 +235755,20 @@
           "store": "T-Market",
           "price": 1.19,
           "price_eur": 0.61,
-          "old_price": 1.58,
-          "old_price_eur": 0.81,
-          "discount_pct": 25,
-          "source_type": "promo"
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 1.19,
       "comparison_count": 1,
-      "product_id": "tmarket-кроасан-7days-double-какао-ванилия-92гр-92g",
-      "weight_grams": 92,
-      "weight_raw": "92гр",
-      "name": "Кроасан 7DAYS Double какао&ванилия 92гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/47696/kroasan-7days-double-kakaovanilia-110g-6229c0221e41d.jpeg?width=1920&height=1920&v=1777589951",
+      "product_id": "tmarket-кроасан-dolce-fiore-какаово-леш-крем-70г-70g",
+      "weight_grams": 70,
+      "weight_raw": "70г",
+      "name": "Кроасан DOLCE FIORE какаово-леш.крем 70г",
+      "image": "https://tmarketonline.bg/cdn/img/products/43548/kroasan-bauli-krem-vanilia-6x50-g-image_5f4ce09eb4b94.png?width=600&height=600&v=1777589917",
       "category": "grain",
       "emoji": "🌾",
       "is_food": false,
@@ -236546,55 +235779,31 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": true,
-      "avg_price": 1.36,
-      "lowest_price": 1.15,
-      "lowest_price_date": "2026-11-17",
+      "avg_price": 1.02,
+      "lowest_price": 0.9,
+      "lowest_price_date": "2026-12-12",
       "price_history": [
         [
           "2026-05-16",
+          0.98,
           1.19,
-          1.58,
-          25
+          18
         ],
         [
           "2026-10-22",
-          1.58,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.15,
-          1.58,
-          27
-        ],
-        [
-          "2026-11-24",
-          1.58,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          1.27,
-          1.58,
-          20
-        ],
-        [
-          "2026-12-08",
-          1.58,
+          1.19,
           null,
           null
         ],
         [
           "2026-12-12",
+          0.9,
           1.19,
-          1.58,
-          25
+          24
         ]
       ],
-      "price_seen_count": 7,
-      "price_signal": "good"
+      "price_seen_count": 3,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -242776,184 +241985,6 @@
       "address": null,
       "new_price": 1.51,
       "new_price_eur": 0.77,
-      "old_price": 1.99,
-      "old_price_eur": 1.02,
-      "discount_pct": 24,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-11",
-      "price_per_kg": 30.2,
-      "price_per_kg_eur": 15.44,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.51,
-          "price_eur": 0.77,
-          "old_price": 1.99,
-          "old_price_eur": 1.02,
-          "discount_pct": 24,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.51,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-milka-шоколад-50г-50g",
-      "weight_grams": 50,
-      "weight_raw": "50г",
-      "name": "Кроасан MILKA шоколад 50г",
-      "image": "https://tmarketonline.bg/cdn/img/products/55664/kroasan-milka-sokolad-50-g-680f89729e24c.jpeg?width=1920&height=1920&v=1777590015",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": true,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.79,
-      "lowest_price": 1.51,
-      "lowest_price_date": "2026-12-12",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.55,
-          1.99,
-          22
-        ],
-        [
-          "2026-11-09",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          1.74,
-          1.99,
-          13
-        ],
-        [
-          "2026-12-07",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          1.51,
-          1.99,
-          24
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.51,
-      "new_price_eur": 0.77,
-      "old_price": 1.99,
-      "old_price_eur": 1.02,
-      "discount_pct": 24,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-11",
-      "price_per_kg": 30.2,
-      "price_per_kg_eur": 15.44,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.51,
-          "price_eur": 0.77,
-          "old_price": 1.99,
-          "old_price_eur": 1.02,
-          "discount_pct": 24,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.51,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-milka-ванилия-50г-50g",
-      "weight_grams": 50,
-      "weight_raw": "50г",
-      "name": "Кроасан MILKA ванилия 50г",
-      "image": "https://tmarketonline.bg/cdn/img/products/55665/kroasan-milka-vanilia-50-g-680f89b6254f7.png?width=1920&height=1920&v=1777590015",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.79,
-      "lowest_price": 1.51,
-      "lowest_price_date": "2026-12-12",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.55,
-          1.99,
-          22
-        ],
-        [
-          "2026-11-09",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          1.74,
-          1.99,
-          13
-        ],
-        [
-          "2026-12-07",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          1.51,
-          1.99,
-          24
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.51,
-      "new_price_eur": 0.77,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
@@ -243011,101 +242042,6 @@
       ],
       "price_seen_count": 2,
       "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.51,
-      "new_price_eur": 0.77,
-      "old_price": 1.99,
-      "old_price_eur": 1.02,
-      "discount_pct": 24,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-11",
-      "price_per_kg": 13.73,
-      "price_per_kg_eur": 7.02,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.51,
-          "price_eur": 0.77,
-          "old_price": 1.99,
-          "old_price_eur": 1.02,
-          "discount_pct": 24,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.51,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-7days-super-max-какао-110г-110g",
-      "weight_grams": 110,
-      "weight_raw": "110г",
-      "name": "Кроасан 7DAYS Super max какао 110г",
-      "image": "https://tmarketonline.bg/cdn/img/products/40382/kroasan-7days-super-max-kakao-127-g-646607b0b7e09.jpeg?width=1920&height=1920&v=1777589977",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.79,
-      "lowest_price": 1.51,
-      "lowest_price_date": "2026-12-12",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.74,
-          1.99,
-          13
-        ],
-        [
-          "2026-11-10",
-          1.66,
-          1.99,
-          17
-        ],
-        [
-          "2026-11-17",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          1.66,
-          1.99,
-          17
-        ],
-        [
-          "2026-12-07",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          1.51,
-          1.99,
-          24
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -244239,6 +243175,196 @@
         ]
       ],
       "price_seen_count": 5,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.58,
+      "new_price_eur": 0.81,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 17.17,
+      "price_per_kg_eur": 8.78,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.58,
+          "price_eur": 0.81,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.58,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-7days-max-крем-брюле-92гр-92g",
+      "weight_grams": 92,
+      "weight_raw": "92гр",
+      "name": "Кроасан 7DAYS max крем брюле 92гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/40263/kroasan-7days-max-krem-brule-80-g-6229be93eb4c3.jpeg?width=1920&height=1920&v=1777589951",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.36,
+      "lowest_price": 1.15,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.19,
+          1.58,
+          25
+        ],
+        [
+          "2026-10-22",
+          1.58,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.15,
+          1.58,
+          27
+        ],
+        [
+          "2026-11-24",
+          1.58,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          1.27,
+          1.58,
+          20
+        ],
+        [
+          "2026-12-08",
+          1.58,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          1.19,
+          1.58,
+          25
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.58,
+      "new_price_eur": 0.81,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 17.17,
+      "price_per_kg_eur": 8.78,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.58,
+          "price_eur": 0.81,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.58,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-7days-double-какао-ванилия-92гр-92g",
+      "weight_grams": 92,
+      "weight_raw": "92гр",
+      "name": "Кроасан 7DAYS Double какао&ванилия 92гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/47696/kroasan-7days-double-kakaovanilia-110g-6229c0221e41d.jpeg?width=1920&height=1920&v=1777589951",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.36,
+      "lowest_price": 1.15,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.19,
+          1.58,
+          25
+        ],
+        [
+          "2026-10-22",
+          1.58,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.15,
+          1.58,
+          27
+        ],
+        [
+          "2026-11-24",
+          1.58,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          1.27,
+          1.58,
+          20
+        ],
+        [
+          "2026-12-08",
+          1.58,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          1.19,
+          1.58,
+          25
+        ]
+      ],
+      "price_seen_count": 7,
       "price_signal": "wait"
     },
     {
@@ -252012,6 +251138,184 @@
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
+      "price_per_kg": 39.8,
+      "price_per_kg_eur": 20.35,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.99,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-milka-шоколад-50г-50g",
+      "weight_grams": 50,
+      "weight_raw": "50г",
+      "name": "Кроасан MILKA шоколад 50г",
+      "image": "https://tmarketonline.bg/cdn/img/products/55664/kroasan-milka-sokolad-50-g-680f89729e24c.jpeg?width=1920&height=1920&v=1777590015",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.79,
+      "lowest_price": 1.51,
+      "lowest_price_date": "2026-12-12",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.55,
+          1.99,
+          22
+        ],
+        [
+          "2026-11-09",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          1.74,
+          1.99,
+          13
+        ],
+        [
+          "2026-12-07",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          1.51,
+          1.99,
+          24
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.99,
+      "new_price_eur": 1.02,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 39.8,
+      "price_per_kg_eur": 20.35,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.99,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-milka-ванилия-50г-50g",
+      "weight_grams": 50,
+      "weight_raw": "50г",
+      "name": "Кроасан MILKA ванилия 50г",
+      "image": "https://tmarketonline.bg/cdn/img/products/55665/kroasan-milka-vanilia-50-g-680f89b6254f7.png?width=1920&height=1920&v=1777590015",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.79,
+      "lowest_price": 1.51,
+      "lowest_price_date": "2026-12-12",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.55,
+          1.99,
+          22
+        ],
+        [
+          "2026-11-09",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          1.74,
+          1.99,
+          13
+        ],
+        [
+          "2026-12-07",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          1.51,
+          1.99,
+          24
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.99,
+      "new_price_eur": 1.02,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
       "price_per_kg": 22.11,
       "price_per_kg_eur": 11.3,
       "source_type": "assortment",
@@ -252161,6 +251465,101 @@
       ],
       "price_seen_count": 5,
       "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.99,
+      "new_price_eur": 1.02,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 18.09,
+      "price_per_kg_eur": 9.25,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.99,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-7days-super-max-какао-110г-110g",
+      "weight_grams": 110,
+      "weight_raw": "110г",
+      "name": "Кроасан 7DAYS Super max какао 110г",
+      "image": "https://tmarketonline.bg/cdn/img/products/40382/kroasan-7days-super-max-kakao-127-g-646607b0b7e09.jpeg?width=1920&height=1920&v=1777589977",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.79,
+      "lowest_price": 1.51,
+      "lowest_price_date": "2026-12-12",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.74,
+          1.99,
+          13
+        ],
+        [
+          "2026-11-10",
+          1.66,
+          1.99,
+          17
+        ],
+        [
+          "2026-11-17",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          1.66,
+          1.99,
+          17
+        ],
+        [
+          "2026-12-07",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          1.51,
+          1.99,
+          24
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -256531,15 +255930,15 @@
     {
       "store": "Fantastico",
       "address": null,
-      "new_price": 2.2,
+      "new_price": 2.19,
       "new_price_eur": 1.12,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 22.0,
-      "price_per_kg_eur": 11.25,
+      "price_per_kg": 21.9,
+      "price_per_kg_eur": 11.2,
       "source_type": "assortment",
       "available_stores": [
         "Fantastico"
@@ -256547,7 +255946,7 @@
       "store_prices": [
         {
           "store": "Fantastico",
-          "price": 2.2,
+          "price": 2.19,
           "price_eur": 1.12,
           "old_price": null,
           "old_price_eur": null,
@@ -256556,7 +255955,7 @@
         }
       ],
       "best_price_store": "Fantastico",
-      "best_price": 2.2,
+      "best_price": 2.19,
       "comparison_count": 1,
       "product_id": "fantastico-шоколад-ion-млечен-100-гр-100g",
       "weight_grams": 100,
@@ -256573,16 +255972,10 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": true,
-      "avg_price": 2.11,
+      "avg_price": 2.12,
       "lowest_price": 1.59,
       "lowest_price_date": "2026-04-30",
       "price_history": [
-        [
-          "2026-08-06",
-          2.55,
-          null,
-          null
-        ],
         [
           "2026-08-27",
           2.27,
@@ -256624,9 +256017,15 @@
           2.2,
           null,
           null
+        ],
+        [
+          "2026-12-12",
+          2.19,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 14,
+      "price_seen_count": 15,
       "price_signal": "normal"
     },
     {
@@ -300901,10 +300300,10 @@
       "best_price_store": "Fantastico",
       "best_price": 4.09,
       "comparison_count": 1,
-      "product_id": "fantastico-кори-био-за-баница-harmonica-400-гр-400g",
+      "product_id": "fantastico-кори-био-за-баница-harmonica-400-г-400g",
       "weight_grams": 400,
-      "weight_raw": "400 гр",
-      "name": "КОРИ БИО ЗА БАНИЦА HARMONICA 400 ГР",
+      "weight_raw": "400 г",
+      "name": "КОРИ БИО ЗА БАНИЦА HARMONICA 400 Г",
       "category": "other",
       "emoji": "🛒",
       "is_food": false,
@@ -300915,43 +300314,19 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 3.87,
-      "lowest_price": 3.45,
-      "lowest_price_date": "2026-07-09",
+      "avg_price": 4.09,
+      "lowest_price": 4.09,
+      "lowest_price_date": "2026-12-12",
       "price_history": [
         [
-          "2026-04-20",
-          4.09,
-          null,
-          null
-        ],
-        [
-          "2026-07-09",
-          3.45,
-          4.09,
-          16
-        ],
-        [
-          "2026-08-06",
-          4.09,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          3.65,
-          4.09,
-          11
-        ],
-        [
-          "2026-11-12",
+          "2026-12-12",
           4.09,
           null,
           null
         ]
       ],
-      "price_seen_count": 5,
-      "price_signal": "normal",
+      "price_seen_count": 1,
+      "price_signal": "buy",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/254_01201720_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
@@ -319932,228 +319307,6 @@
       "price_signal": "buy"
     },
     {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 5.09,
-      "new_price_eur": 2.6,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 6.79,
-      "price_per_kg_eur": 3.47,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 5.09,
-          "price_eur": 2.6,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 5.09,
-          "price_eur": 2.6,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 5.09,
-      "comparison_count": 2,
-      "product_id": "fantastico-вино-траминер-домеин-боиар-селекшън-750-мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750 мл",
-      "name": "ВИНО ТРАМИНЕР ДОМЕЙН БОЙАР СЕЛЕКШЪН 750 МЛ",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.1,
-      "lowest_price": 4.49,
-      "lowest_price_date": "2026-06-25",
-      "price_history": [
-        [
-          "2026-04-20",
-          5.49,
-          null,
-          null
-        ],
-        [
-          "2026-06-25",
-          4.49,
-          5.49,
-          18
-        ],
-        [
-          "2026-07-16",
-          5.49,
-          null,
-          null
-        ],
-        [
-          "2026-07-23",
-          5.69,
-          null,
-          null
-        ],
-        [
-          "2026-08-27",
-          4.89,
-          null,
-          null
-        ],
-        [
-          "2026-08-28",
-          5.09,
-          null,
-          null
-        ],
-        [
-          "2026-09-24",
-          4.59,
-          5.09,
-          10
-        ],
-        [
-          "2026-10-15",
-          5.09,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 8,
-      "price_signal": "normal",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/571_01800702?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 5.09,
-      "new_price_eur": 2.6,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 6.79,
-      "price_per_kg_eur": 3.47,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 5.09,
-          "price_eur": 2.6,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 5.09,
-          "price_eur": 2.6,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 5.09,
-      "comparison_count": 2,
-      "product_id": "fantastico-вино-шардоне-домеин-боиар-селекшън-750-мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750 мл",
-      "name": "ВИНО ШАРДОНЕ ДОМЕЙН БОЙАР СЕЛЕКШЪН 750 МЛ",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.1,
-      "lowest_price": 4.49,
-      "lowest_price_date": "2026-06-25",
-      "price_history": [
-        [
-          "2026-04-20",
-          5.49,
-          null,
-          null
-        ],
-        [
-          "2026-06-25",
-          4.49,
-          5.49,
-          18
-        ],
-        [
-          "2026-07-16",
-          5.49,
-          null,
-          null
-        ],
-        [
-          "2026-07-23",
-          5.69,
-          null,
-          null
-        ],
-        [
-          "2026-08-27",
-          4.89,
-          null,
-          null
-        ],
-        [
-          "2026-08-28",
-          5.09,
-          null,
-          null
-        ],
-        [
-          "2026-09-24",
-          4.59,
-          5.09,
-          10
-        ],
-        [
-          "2026-10-15",
-          5.09,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 8,
-      "price_signal": "normal",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218581288_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 5.11,
@@ -321461,15 +320614,15 @@
     {
       "store": "Fantastico",
       "address": null,
-      "new_price": 5.15,
-      "new_price_eur": 2.63,
+      "new_price": 5.21,
+      "new_price_eur": 2.66,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 6.87,
-      "price_per_kg_eur": 3.51,
+      "price_per_kg": 6.95,
+      "price_per_kg_eur": 3.55,
       "source_type": "assortment",
       "available_stores": [
         "Dar",
@@ -321478,8 +320631,8 @@
       "store_prices": [
         {
           "store": "Dar",
-          "price": 5.15,
-          "price_eur": 2.63,
+          "price": 5.21,
+          "price_eur": 2.66,
           "old_price": null,
           "old_price_eur": null,
           "discount_pct": null,
@@ -321487,8 +320640,8 @@
         },
         {
           "store": "Fantastico",
-          "price": 5.15,
-          "price_eur": 2.63,
+          "price": 5.21,
+          "price_eur": 2.66,
           "old_price": null,
           "old_price_eur": null,
           "discount_pct": null,
@@ -321496,12 +320649,12 @@
         }
       ],
       "best_price_store": "Dar",
-      "best_price": 5.15,
+      "best_price": 5.21,
       "comparison_count": 2,
-      "product_id": "fantastico-вино-каберне-сов-резерва-750-мл-домеин-боиар-750g",
+      "product_id": "fantastico-вино-траминер-домеин-боиар-селекшън-750-мл-750g",
       "weight_grams": 750,
       "weight_raw": "750 мл",
-      "name": "ВИНО КАБЕРНЕ СОВ. РЕЗЕРВА 750 МЛ ДОМЕЙН БОЙАР",
+      "name": "ВИНО ТРАМИНЕР ДОМЕЙН БОЙАР СЕЛЕКШЪН 750 МЛ",
       "category": "drinks",
       "emoji": "🍺",
       "is_food": false,
@@ -321512,16 +320665,10 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.12,
+      "avg_price": 5.11,
       "lowest_price": 4.49,
       "lowest_price_date": "2026-06-25",
       "price_history": [
-        [
-          "2026-04-20",
-          5.49,
-          null,
-          null
-        ],
         [
           "2026-06-25",
           4.49,
@@ -321548,39 +320695,45 @@
         ],
         [
           "2026-08-28",
-          5.15,
+          5.09,
           null,
           null
         ],
         [
           "2026-09-24",
           4.59,
-          5.15,
-          11
+          5.09,
+          10
         ],
         [
           "2026-10-15",
-          5.15,
+          5.09,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          5.21,
           null,
           null
         ]
       ],
-      "price_seen_count": 8,
+      "price_seen_count": 9,
       "price_signal": "normal",
-      "image": "https://tmarketonline.bg/cdn/img/products/56219/vino-emine-kaberne-sov-merlo12-750ml-6981dc7056b07.webp?width=600&height=600&v=1777590031"
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/571_01800702?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
     },
     {
       "store": "Fantastico",
       "address": null,
-      "new_price": 5.15,
-      "new_price_eur": 2.63,
+      "new_price": 5.21,
+      "new_price_eur": 2.66,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 6.87,
-      "price_per_kg_eur": 3.51,
+      "price_per_kg": 6.95,
+      "price_per_kg_eur": 3.55,
       "source_type": "assortment",
       "available_stores": [
         "Dar",
@@ -321589,8 +320742,8 @@
       "store_prices": [
         {
           "store": "Dar",
-          "price": 5.15,
-          "price_eur": 2.63,
+          "price": 5.21,
+          "price_eur": 2.66,
           "old_price": null,
           "old_price_eur": null,
           "discount_pct": null,
@@ -321598,8 +320751,8 @@
         },
         {
           "store": "Fantastico",
-          "price": 5.15,
-          "price_eur": 2.63,
+          "price": 5.21,
+          "price_eur": 2.66,
           "old_price": null,
           "old_price_eur": null,
           "discount_pct": null,
@@ -321607,12 +320760,12 @@
         }
       ],
       "best_price_store": "Dar",
-      "best_price": 5.15,
+      "best_price": 5.21,
       "comparison_count": 2,
-      "product_id": "fantastico-вино-мерло-резерва-750-мл-домеин-боиар-750g",
+      "product_id": "fantastico-вино-шардоне-домеин-боиар-селекшън-750-мл-750g",
       "weight_grams": 750,
       "weight_raw": "750 мл",
-      "name": "ВИНО МЕРЛО РЕЗЕРВА 750 МЛ ДОМЕЙН БОЙАР",
+      "name": "ВИНО ШАРДОНЕ ДОМЕЙН БОЙАР СЕЛЕКШЪН 750 МЛ",
       "category": "drinks",
       "emoji": "🍺",
       "is_food": false,
@@ -321623,16 +320776,10 @@
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.12,
+      "avg_price": 5.11,
       "lowest_price": 4.49,
       "lowest_price_date": "2026-06-25",
       "price_history": [
-        [
-          "2026-04-20",
-          5.49,
-          null,
-          null
-        ],
         [
           "2026-06-25",
           4.49,
@@ -321659,26 +320806,32 @@
         ],
         [
           "2026-08-28",
-          5.15,
+          5.09,
           null,
           null
         ],
         [
           "2026-09-24",
           4.59,
-          5.15,
-          11
+          5.09,
+          10
         ],
         [
           "2026-10-15",
-          5.15,
+          5.09,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          5.21,
           null,
           null
         ]
       ],
-      "price_seen_count": 8,
+      "price_seen_count": 9,
       "price_signal": "normal",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218585729_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218581288_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
     },
     {
       "store": "Kaufland",
@@ -321738,6 +320891,228 @@
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 5.27,
+      "new_price_eur": 2.69,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 7.03,
+      "price_per_kg_eur": 3.59,
+      "source_type": "assortment",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 5.27,
+          "price_eur": 2.69,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
+        {
+          "store": "Fantastico",
+          "price": 5.27,
+          "price_eur": 2.69,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 5.27,
+      "comparison_count": 2,
+      "product_id": "fantastico-вино-каберне-сов-резерва-750-мл-домеин-боиар-750g",
+      "weight_grams": 750,
+      "weight_raw": "750 мл",
+      "name": "ВИНО КАБЕРНЕ СОВ. РЕЗЕРВА 750 МЛ ДОМЕЙН БОЙАР",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.13,
+      "lowest_price": 4.49,
+      "lowest_price_date": "2026-06-25",
+      "price_history": [
+        [
+          "2026-06-25",
+          4.49,
+          5.49,
+          18
+        ],
+        [
+          "2026-07-16",
+          5.49,
+          null,
+          null
+        ],
+        [
+          "2026-07-23",
+          5.69,
+          null,
+          null
+        ],
+        [
+          "2026-08-27",
+          4.89,
+          null,
+          null
+        ],
+        [
+          "2026-08-28",
+          5.15,
+          null,
+          null
+        ],
+        [
+          "2026-09-24",
+          4.59,
+          5.15,
+          11
+        ],
+        [
+          "2026-10-15",
+          5.15,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          5.27,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 9,
+      "price_signal": "normal",
+      "image": "https://tmarketonline.bg/cdn/img/products/56219/vino-emine-kaberne-sov-merlo12-750ml-6981dc7056b07.webp?width=600&height=600&v=1777590031"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 5.27,
+      "new_price_eur": 2.69,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 7.03,
+      "price_per_kg_eur": 3.59,
+      "source_type": "assortment",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 5.27,
+          "price_eur": 2.69,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
+        {
+          "store": "Fantastico",
+          "price": 5.27,
+          "price_eur": 2.69,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 5.27,
+      "comparison_count": 2,
+      "product_id": "fantastico-вино-мерло-резерва-750-мл-домеин-боиар-750g",
+      "weight_grams": 750,
+      "weight_raw": "750 мл",
+      "name": "ВИНО МЕРЛО РЕЗЕРВА 750 МЛ ДОМЕЙН БОЙАР",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.13,
+      "lowest_price": 4.49,
+      "lowest_price_date": "2026-06-25",
+      "price_history": [
+        [
+          "2026-06-25",
+          4.49,
+          5.49,
+          18
+        ],
+        [
+          "2026-07-16",
+          5.49,
+          null,
+          null
+        ],
+        [
+          "2026-07-23",
+          5.69,
+          null,
+          null
+        ],
+        [
+          "2026-08-27",
+          4.89,
+          null,
+          null
+        ],
+        [
+          "2026-08-28",
+          5.15,
+          null,
+          null
+        ],
+        [
+          "2026-09-24",
+          4.59,
+          5.15,
+          11
+        ],
+        [
+          "2026-10-15",
+          5.15,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          5.27,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 9,
+      "price_signal": "normal",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218585729_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
     },
     {
       "store": "Kaufland",
@@ -327056,551 +326431,6 @@
       "price_signal": "buy"
     },
     {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 5.79,
-      "new_price_eur": 2.96,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 7.72,
-      "price_per_kg_eur": 3.95,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 5.79,
-          "price_eur": 2.96,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 5.79,
-          "price_eur": 2.96,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 5.79,
-      "comparison_count": 2,
-      "product_id": "fantastico-вино-совиньон-блан-quantum-750-мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750 мл",
-      "name": "ВИНО СОВИНЬОН БЛАН QUANTUM 750 МЛ",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.31,
-      "lowest_price": 4.29,
-      "lowest_price_date": "2026-04-14",
-      "price_history": [
-        [
-          "2026-05-28",
-          5.99,
-          null,
-          null
-        ],
-        [
-          "2026-07-23",
-          6.19,
-          null,
-          null
-        ],
-        [
-          "2026-08-27",
-          5.49,
-          null,
-          null
-        ],
-        [
-          "2026-08-28",
-          5.79,
-          null,
-          null
-        ],
-        [
-          "2026-09-17",
-          4.29,
-          5.79,
-          26
-        ],
-        [
-          "2026-09-24",
-          5.79,
-          null,
-          null
-        ],
-        [
-          "2026-12-04",
-          4.49,
-          5.79,
-          22
-        ],
-        [
-          "2026-12-10",
-          5.79,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 11,
-      "price_signal": "wait",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800234271194_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 5.79,
-      "new_price_eur": 2.96,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 7.72,
-      "price_per_kg_eur": 3.95,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 5.79,
-          "price_eur": 2.96,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 5.79,
-          "price_eur": 2.96,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 5.79,
-      "comparison_count": 2,
-      "product_id": "fantastico-вино-траминер-quantum-750-мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750 мл",
-      "name": "ВИНО ТРАМИНЕР QUANTUM 750 МЛ",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.31,
-      "lowest_price": 4.29,
-      "lowest_price_date": "2026-04-14",
-      "price_history": [
-        [
-          "2026-05-28",
-          5.99,
-          null,
-          null
-        ],
-        [
-          "2026-07-23",
-          6.19,
-          null,
-          null
-        ],
-        [
-          "2026-08-27",
-          5.49,
-          null,
-          null
-        ],
-        [
-          "2026-08-28",
-          5.79,
-          null,
-          null
-        ],
-        [
-          "2026-09-17",
-          4.29,
-          5.79,
-          26
-        ],
-        [
-          "2026-09-24",
-          5.79,
-          null,
-          null
-        ],
-        [
-          "2026-12-04",
-          4.49,
-          5.79,
-          22
-        ],
-        [
-          "2026-12-10",
-          5.79,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 11,
-      "price_signal": "wait",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/571_01800702?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 5.79,
-      "new_price_eur": 2.96,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 7.72,
-      "price_per_kg_eur": 3.95,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 5.79,
-          "price_eur": 2.96,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 5.79,
-          "price_eur": 2.96,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 5.79,
-      "comparison_count": 2,
-      "product_id": "fantastico-вино-сира-и-каберне-сов-quantum-750-мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750 мл",
-      "name": "ВИНО СИРА И КАБЕРНЕ СОВ QUANTUM 750 МЛ",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.31,
-      "lowest_price": 4.29,
-      "lowest_price_date": "2026-04-14",
-      "price_history": [
-        [
-          "2026-05-28",
-          5.99,
-          null,
-          null
-        ],
-        [
-          "2026-07-23",
-          6.19,
-          null,
-          null
-        ],
-        [
-          "2026-08-27",
-          5.49,
-          null,
-          null
-        ],
-        [
-          "2026-08-28",
-          5.79,
-          null,
-          null
-        ],
-        [
-          "2026-09-17",
-          4.29,
-          5.79,
-          26
-        ],
-        [
-          "2026-09-24",
-          5.79,
-          null,
-          null
-        ],
-        [
-          "2026-12-04",
-          4.49,
-          5.79,
-          22
-        ],
-        [
-          "2026-12-10",
-          5.79,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 11,
-      "price_signal": "wait",
-      "image": "https://tmarketonline.bg/cdn/img/products/43498/vino-tt-merlo--sira--kaberne-750-ml-image_5f4cb963e0d33.jpeg?width=600&height=600&v=1777589906"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 5.79,
-      "new_price_eur": 2.96,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 7.72,
-      "price_per_kg_eur": 3.95,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 5.79,
-          "price_eur": 2.96,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 5.79,
-          "price_eur": 2.96,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 5.79,
-      "comparison_count": 2,
-      "product_id": "fantastico-вино-пино-ноар-и-мерло-quantum-750-мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750 мл",
-      "name": "ВИНО ПИНО НОАР И МЕРЛО QUANTUM 750 МЛ",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.31,
-      "lowest_price": 4.29,
-      "lowest_price_date": "2026-04-14",
-      "price_history": [
-        [
-          "2026-05-28",
-          5.99,
-          null,
-          null
-        ],
-        [
-          "2026-07-23",
-          6.19,
-          null,
-          null
-        ],
-        [
-          "2026-08-27",
-          5.49,
-          null,
-          null
-        ],
-        [
-          "2026-08-28",
-          5.79,
-          null,
-          null
-        ],
-        [
-          "2026-09-17",
-          4.29,
-          5.79,
-          26
-        ],
-        [
-          "2026-09-24",
-          5.79,
-          null,
-          null
-        ],
-        [
-          "2026-12-04",
-          4.49,
-          5.79,
-          22
-        ],
-        [
-          "2026-12-10",
-          5.79,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 11,
-      "price_signal": "wait",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218585729_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 5.79,
-      "new_price_eur": 2.96,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 7.72,
-      "price_per_kg_eur": 3.95,
-      "source_type": "assortment",
-      "available_stores": [
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Fantastico",
-          "price": 5.79,
-          "price_eur": 2.96,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Fantastico",
-      "best_price": 5.79,
-      "comparison_count": 1,
-      "product_id": "fantastico-вино-безалк-сов-блан-zero-quantum-750-мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750 мл",
-      "name": "ВИНО БЕЗАЛК. СОВ. БЛАН ZERO QUANTUM 750 МЛ",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.31,
-      "lowest_price": 4.29,
-      "lowest_price_date": "2026-04-14",
-      "price_history": [
-        [
-          "2026-05-28",
-          5.99,
-          null,
-          null
-        ],
-        [
-          "2026-07-23",
-          6.19,
-          null,
-          null
-        ],
-        [
-          "2026-08-27",
-          5.49,
-          null,
-          null
-        ],
-        [
-          "2026-08-28",
-          5.79,
-          null,
-          null
-        ],
-        [
-          "2026-09-17",
-          4.29,
-          5.79,
-          26
-        ],
-        [
-          "2026-09-24",
-          5.79,
-          null,
-          null
-        ],
-        [
-          "2026-12-04",
-          4.49,
-          5.79,
-          22
-        ],
-        [
-          "2026-12-10",
-          5.79,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 11,
-      "price_signal": "wait",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800234271194_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
-    },
-    {
       "store": "T-Market",
       "address": null,
       "new_price": 5.79,
@@ -330217,6 +329047,228 @@
       "address": null,
       "new_price": 5.99,
       "new_price_eur": 3.06,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 7.99,
+      "price_per_kg_eur": 4.09,
+      "source_type": "assortment",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
+        {
+          "store": "Fantastico",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 5.99,
+      "comparison_count": 2,
+      "product_id": "fantastico-вино-совиньон-блан-quantum-750-мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750 мл",
+      "name": "ВИНО СОВИНЬОН БЛАН QUANTUM 750 МЛ",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.36,
+      "lowest_price": 4.29,
+      "lowest_price_date": "2026-04-14",
+      "price_history": [
+        [
+          "2026-07-23",
+          6.19,
+          null,
+          null
+        ],
+        [
+          "2026-08-27",
+          5.49,
+          null,
+          null
+        ],
+        [
+          "2026-08-28",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-09-17",
+          4.29,
+          5.79,
+          26
+        ],
+        [
+          "2026-09-24",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-12-04",
+          4.49,
+          5.79,
+          22
+        ],
+        [
+          "2026-12-10",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          5.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 12,
+      "price_signal": "wait",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800234271194_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 5.99,
+      "new_price_eur": 3.06,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 7.99,
+      "price_per_kg_eur": 4.09,
+      "source_type": "assortment",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
+        {
+          "store": "Fantastico",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 5.99,
+      "comparison_count": 2,
+      "product_id": "fantastico-вино-траминер-quantum-750-мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750 мл",
+      "name": "ВИНО ТРАМИНЕР QUANTUM 750 МЛ",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.36,
+      "lowest_price": 4.29,
+      "lowest_price_date": "2026-04-14",
+      "price_history": [
+        [
+          "2026-07-23",
+          6.19,
+          null,
+          null
+        ],
+        [
+          "2026-08-27",
+          5.49,
+          null,
+          null
+        ],
+        [
+          "2026-08-28",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-09-17",
+          4.29,
+          5.79,
+          26
+        ],
+        [
+          "2026-09-24",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-12-04",
+          4.49,
+          5.79,
+          22
+        ],
+        [
+          "2026-12-10",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          5.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 12,
+      "price_signal": "wait",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/571_01800702?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 5.99,
+      "new_price_eur": 3.06,
       "old_price": 7.09,
       "old_price_eur": 3.63,
       "discount_pct": 16,
@@ -330433,6 +329485,117 @@
       "price_seen_count": 9,
       "price_signal": "good",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800234271194_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 5.99,
+      "new_price_eur": 3.06,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 7.99,
+      "price_per_kg_eur": 4.09,
+      "source_type": "assortment",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
+        {
+          "store": "Fantastico",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 5.99,
+      "comparison_count": 2,
+      "product_id": "fantastico-вино-сира-и-каберне-сов-quantum-750-мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750 мл",
+      "name": "ВИНО СИРА И КАБЕРНЕ СОВ QUANTUM 750 МЛ",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.36,
+      "lowest_price": 4.29,
+      "lowest_price_date": "2026-04-14",
+      "price_history": [
+        [
+          "2026-07-23",
+          6.19,
+          null,
+          null
+        ],
+        [
+          "2026-08-27",
+          5.49,
+          null,
+          null
+        ],
+        [
+          "2026-08-28",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-09-17",
+          4.29,
+          5.79,
+          26
+        ],
+        [
+          "2026-09-24",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-12-04",
+          4.49,
+          5.79,
+          22
+        ],
+        [
+          "2026-12-10",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          5.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 12,
+      "price_signal": "wait",
+      "image": "https://tmarketonline.bg/cdn/img/products/43498/vino-tt-merlo--sira--kaberne-750-ml-image_5f4cb963e0d33.jpeg?width=600&height=600&v=1777589906"
     },
     {
       "store": "Fantastico",
@@ -330871,6 +330034,117 @@
       "price_seen_count": 9,
       "price_signal": "good",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218581288_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 5.99,
+      "new_price_eur": 3.06,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 7.99,
+      "price_per_kg_eur": 4.09,
+      "source_type": "assortment",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
+        {
+          "store": "Fantastico",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 5.99,
+      "comparison_count": 2,
+      "product_id": "fantastico-вино-пино-ноар-и-мерло-quantum-750-мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750 мл",
+      "name": "ВИНО ПИНО НОАР И МЕРЛО QUANTUM 750 МЛ",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.36,
+      "lowest_price": 4.29,
+      "lowest_price_date": "2026-04-14",
+      "price_history": [
+        [
+          "2026-07-23",
+          6.19,
+          null,
+          null
+        ],
+        [
+          "2026-08-27",
+          5.49,
+          null,
+          null
+        ],
+        [
+          "2026-08-28",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-09-17",
+          4.29,
+          5.79,
+          26
+        ],
+        [
+          "2026-09-24",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-12-04",
+          4.49,
+          5.79,
+          22
+        ],
+        [
+          "2026-12-10",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          5.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 12,
+      "price_signal": "wait",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218585729_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
     },
     {
       "store": "Fantastico",
@@ -331571,6 +330845,107 @@
       ],
       "price_seen_count": 8,
       "price_signal": "buy",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800234271194_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 5.99,
+      "new_price_eur": 3.06,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 7.99,
+      "price_per_kg_eur": 4.09,
+      "source_type": "assortment",
+      "available_stores": [
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Fantastico",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Fantastico",
+      "best_price": 5.99,
+      "comparison_count": 1,
+      "product_id": "fantastico-вино-безалк-сов-блан-zero-quantum-750-мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750 мл",
+      "name": "ВИНО БЕЗАЛК. СОВ. БЛАН ZERO QUANTUM 750 МЛ",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.36,
+      "lowest_price": 4.29,
+      "lowest_price_date": "2026-04-14",
+      "price_history": [
+        [
+          "2026-07-23",
+          6.19,
+          null,
+          null
+        ],
+        [
+          "2026-08-27",
+          5.49,
+          null,
+          null
+        ],
+        [
+          "2026-08-28",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-09-17",
+          4.29,
+          5.79,
+          26
+        ],
+        [
+          "2026-09-24",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-12-04",
+          4.49,
+          5.79,
+          22
+        ],
+        [
+          "2026-12-10",
+          5.79,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          5.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 12,
+      "price_signal": "wait",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800234271194_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
@@ -392991,7 +392366,7 @@
       "comparison_count": 1,
       "product_id": "kaufland-игра-gta-vi-за-playstation-5",
       "name": "Игра GTA VI за Playstation 5",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/21005915_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_21005915_P.jpg",
       "category": "other",
       "emoji": "🛒",
       "is_food": false,
@@ -393174,7 +392549,7 @@
       "comparison_count": 1,
       "product_id": "kaufland-parkside-водоструика-phd-170-c2",
       "name": "Parkside® Водоструйка PHD 170 C2",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20274311_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627614361_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "other",
       "emoji": "🛒",
       "is_food": false,

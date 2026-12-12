@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T01:07:09.057499Z",
-  "total_products": 63057,
+  "generated_at": "2026-12-12T05:36:49.237482Z",
+  "total_products": 63058,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -16858,11 +16858,19 @@
           "price_eur": 0.93,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 1.27,
+          "price_eur": 0.65,
+          "old_price": 1.82,
+          "discount_pct": 30
         }
       ],
       "lowest_price": 0.92,
       "lowest_price_date": "2026-05-21",
-      "avg_price": 1.52
+      "avg_price": 1.5
     },
     {
       "name": "*МАКАРОНИ DELVERDE ПЕНЕ ЗИТА РИГАТЕ 500 ГР ПАКЕТ IMPORT",
@@ -59501,11 +59509,19 @@
           "price_eur": 2.96,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.29,
       "lowest_price_date": "2026-04-14",
-      "avg_price": 5.31
+      "avg_price": 5.36
     },
     {
       "name": "ВИНО ТРАМИНЕР QUANTUM 750 МЛ",
@@ -59618,11 +59634,19 @@
           "price_eur": 2.96,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.29,
       "lowest_price_date": "2026-04-14",
-      "avg_price": 5.31
+      "avg_price": 5.36
     },
     {
       "name": "ВИНО СИРА И КАБЕРНЕ СОВ QUANTUM 750 МЛ",
@@ -59735,11 +59759,19 @@
           "price_eur": 2.96,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.29,
       "lowest_price_date": "2026-04-14",
-      "avg_price": 5.31
+      "avg_price": 5.36
     },
     {
       "name": "ВИНО ПИНО НОАР И МЕРЛО QUANTUM 750 МЛ",
@@ -59852,11 +59884,19 @@
           "price_eur": 2.96,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.29,
       "lowest_price_date": "2026-04-14",
-      "avg_price": 5.31
+      "avg_price": 5.36
     },
     {
       "name": "ВИНО БЕЗАЛК. СОВ. БЛАН ZERO QUANTUM 750 МЛ",
@@ -59969,11 +60009,19 @@
           "price_eur": 2.96,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.29,
       "lowest_price_date": "2026-04-14",
-      "avg_price": 5.31
+      "avg_price": 5.36
     },
     {
       "name": "ПАСТА ЗА ЗЪБИ SENSODYNE COMPLETE PROTECTION 75 МЛ",
@@ -100546,11 +100594,19 @@
           "price_eur": 4.6,
           "old_price": 12.01,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Dar",
+          "price": 6.99,
+          "price_eur": 3.57,
+          "old_price": 12.01,
+          "discount_pct": 42
         }
       ],
-      "lowest_price": 8.99,
-      "lowest_price_date": "2026-12-09",
-      "avg_price": 10.75
+      "lowest_price": 6.99,
+      "lowest_price_date": "2026-12-12",
+      "avg_price": 10.58
     },
     {
       "name": "Замразена треска DANEL 97 филе на грамаж",
@@ -216927,11 +216983,19 @@
           "price_eur": 2.83,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 5.32,
+          "price_eur": 2.72,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.99,
       "lowest_price_date": "2026-06-04",
-      "avg_price": 5.85
+      "avg_price": 5.8
     },
     {
       "name": "ПЛЕШКА СВИНСКА БЕЗ КОСТ ПР-Д БЪЛГАРИЯ САРАЙ РАЗЛОГ",
@@ -391345,11 +391409,19 @@
           "price_eur": 1.12,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 2.19,
+          "price_eur": 1.12,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.59,
       "lowest_price_date": "2026-04-30",
-      "avg_price": 2.11
+      "avg_price": 2.12
     },
     {
       "name": "Stay strong",
@@ -448766,11 +448838,19 @@
           "price_eur": 2.63,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 5.27,
+          "price_eur": 2.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.49,
       "lowest_price_date": "2026-06-25",
-      "avg_price": 5.12
+      "avg_price": 5.13
     },
     {
       "name": "ВИНО МЕРЛО РЕЗЕРВА 750 МЛ ДОМЕЙН БОЙАР",
@@ -448859,11 +448939,19 @@
           "price_eur": 2.63,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 5.27,
+          "price_eur": 2.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.49,
       "lowest_price_date": "2026-06-25",
-      "avg_price": 5.12
+      "avg_price": 5.13
     },
     {
       "name": "ВИНО ТРАМИНЕР ДОМЕЙН БОЙАР СЕЛЕКШЪН 750 МЛ",
@@ -448952,11 +449040,19 @@
           "price_eur": 2.6,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 5.21,
+          "price_eur": 2.66,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.49,
       "lowest_price_date": "2026-06-25",
-      "avg_price": 5.1
+      "avg_price": 5.11
     },
     {
       "name": "ВИНО ШАРДОНЕ ДОМЕЙН БОЙАР СЕЛЕКШЪН 750 МЛ",
@@ -449045,11 +449141,19 @@
           "price_eur": 2.6,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 5.21,
+          "price_eur": 2.66,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.49,
       "lowest_price_date": "2026-06-25",
-      "avg_price": 5.1
+      "avg_price": 5.11
     },
     {
       "name": "КОЛБАС ХАМБУРГСКИ ЕСТЕСТВ.ОБВИВКА КГ ЕКСТРА-МЕС ПР-Д Б-Я ДАР",
@@ -736726,9 +736830,7 @@
       "is_bulk_worthy": false,
       "is_long_lasting": true,
       "health_score": 7,
-      "diet_tags": [
-        "budget"
-      ],
+      "diet_tags": [],
       "macros": {
         "kcal": 32,
         "p": 0.7,
@@ -2235276,7 +2235378,7 @@
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20274311_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627614361_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-водоструика-phd-170-c2",
       "last_seen": "2026-12-12",
       "first_seen": "2026-07-27",
@@ -2601650,7 +2601752,7 @@
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/21005915_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_21005915_P.jpg",
       "product_id": "kaufland-игра-gta-vi-за-playstation-5",
       "last_seen": "2026-12-12",
       "first_seen": "2026-12-07",
@@ -2606349,6 +2606451,43 @@
       "lowest_price": 15.99,
       "lowest_price_date": "2026-12-12",
       "avg_price": 15.99
+    },
+    {
+      "name": "КОРИ БИО ЗА БАНИЦА HARMONICA 400 Г",
+      "store": "Fantastico",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "400 г",
+      "weight_grams": 400,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "fantastico-кори-био-за-баница-harmonica-400-г-400g",
+      "last_seen": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "price_history": [
+        {
+          "date": "2026-12-12",
+          "store": "Fantastico",
+          "price": 4.09,
+          "price_eur": 2.09,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 4.09,
+      "lowest_price_date": "2026-12-12",
+      "avg_price": 4.09
     }
   ]
 }
