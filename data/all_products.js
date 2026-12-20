@@ -1,6 +1,6 @@
 const ALL_PRODUCTS_DATA = {
   "generated_at": "2026-12-18T17:35:18.387256Z",
-  "total_products": 63320,
+  "total_products": 63322,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -2624868,6 +2624868,76 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 7.45,
       "lowest_price_date": "2026-12-18",
       "avg_price": 7.45
+    },
+    {
+      "product_id": "metro-02л-сок-fine-life-мултив100",
+      "name": "0.2Л СОК FINE LIFE МУЛТИВ.100%",
+      "store": "Metro",
+      "emoji": "🛒",
+      "category": "drinks",
+      "weight_raw": "0.2 л",
+      "weight_grams": 200,
+      "image": "https://cdn.metro-group.com/bg/bg_pim_355774001001_01.png?format=jpg&quality=80&dpi=72",
+      "is_food": true,
+      "is_healthy": false,
+      "health_score": 5,
+      "diet_tags": [],
+      "macros": null,
+      "first_seen": "2026-12-20T11:35:05.790275+00:00",
+      "last_seen": "2026-12-20T11:35:05.790275+00:00",
+      "new_price": 29.14,
+      "new_price_eur": 14.9,
+      "price_per_kg": 145.7,
+      "price_per_kg_eur": 74.5,
+      "avg_price": 29.14,
+      "lowest_price": 29.14,
+      "lowest_price_date": "2026-12-20",
+      "price_seen_count": 1,
+      "price_history": [
+        {
+          "date": "2026-12-20",
+          "price": 29.14,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "price_signal": null,
+      "_source": "pazarko"
+    },
+    {
+      "product_id": "metro-02л-сок-fine-life-порток100",
+      "name": "0.2Л СОК FINE LIFE ПОРТОК.100%",
+      "store": "Metro",
+      "emoji": "🛒",
+      "category": "drinks",
+      "weight_raw": "0.2 л",
+      "weight_grams": 200,
+      "image": "https://cdn.metro-group.com/bg/bg_pim_355773001001_01.png?format=jpg&quality=80&dpi=72",
+      "is_food": true,
+      "is_healthy": false,
+      "health_score": 5,
+      "diet_tags": [],
+      "macros": null,
+      "first_seen": "2026-12-20T11:35:05.790275+00:00",
+      "last_seen": "2026-12-20T11:35:05.790275+00:00",
+      "new_price": 36.46,
+      "new_price_eur": 18.64,
+      "price_per_kg": 182.3,
+      "price_per_kg_eur": 93.21,
+      "avg_price": 36.46,
+      "lowest_price": 36.46,
+      "lowest_price_date": "2026-12-20",
+      "price_seen_count": 1,
+      "price_history": [
+        {
+          "date": "2026-12-20",
+          "price": 36.46,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "price_signal": null,
+      "_source": "pazarko"
     }
   ]
 };
