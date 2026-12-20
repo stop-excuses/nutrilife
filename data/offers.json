@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:04:07.463627Z",
+  "generated_at": "2026-12-20T18:58:30.870998Z",
   "store_last_scraped": {
     "Billa": "2026-12-18",
     "Dar": "2026-12-18",
@@ -13,9 +13,9 @@
     "Dar",
     "Fantastico"
   ],
-  "content_hash": "f62592d719bb6e911e6e0b73646f9fca",
-  "total_offers": 4287,
-  "promo_offers": 1630,
+  "content_hash": "92fa003248f0095745d4550e85b6acca",
+  "total_offers": 4286,
+  "promo_offers": 1629,
   "assortment_offers": 2657,
   "stores": [
     "Billa",
@@ -7238,112 +7238,6 @@
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 2.59,
-      "new_price_eur": 1.32,
-      "old_price": 3.59,
-      "old_price_eur": 1.84,
-      "discount_pct": 28,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 2.59,
-          "price_eur": 1.32,
-          "old_price": 3.59,
-          "old_price_eur": 1.84,
-          "discount_pct": 28,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 2.59,
-      "comparison_count": 1,
-      "product_id": "kaufland-червени-чушки",
-      "name": "Червени чушки",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/09700176_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 8,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 31,
-        "p": 1,
-        "f": 0.3,
-        "c": 6
-      },
-      "avg_price": 2.25,
-      "lowest_price": 1.19,
-      "lowest_price_date": "2026-08-31",
-      "price_history": [
-        [
-          "2026-07-27",
-          3.89,
-          7.8,
-          50
-        ],
-        [
-          "2026-08-10",
-          1.79,
-          3.59,
-          50
-        ],
-        [
-          "2026-08-21",
-          1.49,
-          3.59,
-          58
-        ],
-        [
-          "2026-08-31",
-          1.19,
-          2.29,
-          48
-        ],
-        [
-          "2026-09-14",
-          1.49,
-          2.29,
-          35
-        ],
-        [
-          "2026-09-24",
-          1.35,
-          2.29,
-          41
-        ],
-        [
-          "2026-10-05",
-          1.99,
-          2.95,
-          33
-        ],
-        [
-          "2026-12-14",
-          2.59,
-          3.59,
-          28
-        ]
-      ],
-      "price_seen_count": 9,
-      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
