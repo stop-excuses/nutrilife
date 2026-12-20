@@ -1,5 +1,5 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-12-20T20:30:06.518142Z",
+  "generated_at": "2026-12-20T22:12:32.890569Z",
   "total_products": 63335,
   "products": [
     {
@@ -930411,67 +930411,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 2.91,
       "lowest_price_date": "2026-06-14",
       "avg_price": 2.91
-    },
-    {
-      "name": "Кисели краставички",
-      "store": "Lidl",
-      "emoji": "🛒",
-      "category": "other",
-      "weight_raw": "360 g",
-      "weight_grams": 360,
-      "shelf_life": null,
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp5fdd0c8d8cb04c4088858338f7e5b271.png",
-      "product_id": "lidl-кисели-краставички-360g",
-      "last_seen": "2026-12-20",
-      "first_seen": "2026-04-14",
-      "price_history": [
-        {
-          "date": "2026-04-14",
-          "store": "Lidl",
-          "price": 2.84,
-          "price_eur": 1.45,
-          "old_price": 3.48,
-          "discount_pct": 18
-        },
-        {
-          "date": "2026-05-24",
-          "store": "Lidl",
-          "price": 4.28,
-          "price_eur": 2.19,
-          "old_price": 5.98,
-          "discount_pct": 28
-        },
-        {
-          "date": "2026-06-14",
-          "store": "Lidl",
-          "price": 3.79,
-          "price_eur": 1.94,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-11",
-          "store": "Lidl",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.29,
-          "discount_pct": 23
-        }
-      ],
-      "lowest_price": 0.99,
-      "lowest_price_date": "2026-10-11",
-      "avg_price": 2.98
     },
     {
       "name": "Кайсии",
@@ -2504755,7 +2504694,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": true,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp57a36d71339b422eaef6fb9162b7b855.png",
+      "image": "https://www.lidl.bg/assets/gcp47c7075f3e0f46fe814d5cb53bc74826.png",
       "product_id": "lidl-кисело-мляко-400g",
       "last_seen": "2026-12-20",
       "first_seen": "2026-05-07",
@@ -2504879,11 +2504818,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.25,
           "old_price": 0.66,
           "discount_pct": 26
+        },
+        {
+          "date": "2026-12-20",
+          "store": "Lidl",
+          "price": 0.65,
+          "price_eur": 0.33,
+          "old_price": 0.95,
+          "discount_pct": 32
         }
       ],
       "lowest_price": 0.49,
       "lowest_price_date": "2026-08-23",
-      "avg_price": 1.22
+      "avg_price": 1.18
     },
     {
       "name": "Френски мити картофи",
@@ -2505530,146 +2505477,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 17.99,
       "lowest_price_date": "2026-11-08",
       "avg_price": 17.99
-    },
-    {
-      "name": "Прясно мляко",
-      "store": "Lidl",
-      "emoji": "🥛",
-      "category": "dairy",
-      "weight_raw": "1 l",
-      "weight_grams": 1000,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 5,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 60,
-        "p": 3.2,
-        "f": 3.2,
-        "c": 4.8
-      },
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp53902d4de820405eac2888aadbbdd6ec.png",
-      "product_id": "lidl-прясно-мляко-1000g",
-      "last_seen": "2026-12-20",
-      "first_seen": "2026-05-07",
-      "price_history": [
-        {
-          "date": "2026-05-07",
-          "store": "Lidl",
-          "price": 2.15,
-          "price_eur": 1.1,
-          "old_price": 2.7,
-          "discount_pct": 20
-        },
-        {
-          "date": "2026-06-14",
-          "store": "Lidl",
-          "price": 4.28,
-          "price_eur": 2.19,
-          "old_price": 5.5,
-          "discount_pct": 22
-        },
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 4.48,
-          "price_eur": 2.29,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-07-05",
-          "store": "Lidl",
-          "price": 4.99,
-          "price_eur": 2.55,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-09",
-          "store": "Lidl",
-          "price": 3.89,
-          "price_eur": 1.99,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-23",
-          "store": "Lidl",
-          "price": 1.35,
-          "price_eur": 0.69,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-09-20",
-          "store": "Lidl",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-09-27",
-          "store": "Lidl",
-          "price": 2.55,
-          "price_eur": 1.3,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-18",
-          "store": "Lidl",
-          "price": 1.69,
-          "price_eur": 0.86,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-08",
-          "store": "Lidl",
-          "price": 1.35,
-          "price_eur": 0.69,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-15",
-          "store": "Lidl",
-          "price": 1.49,
-          "price_eur": 0.76,
-          "old_price": 1.73,
-          "discount_pct": 14
-        },
-        {
-          "date": "2026-12-06",
-          "store": "Lidl",
-          "price": 1.39,
-          "price_eur": 0.71,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-12",
-          "store": "Lidl",
-          "price": 1.35,
-          "price_eur": 0.69,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 1.35,
-      "lowest_price_date": "2026-08-23",
-      "avg_price": 2.53
     },
     {
       "name": "Протеинов сандвич",
@@ -2608117,272 +2607924,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 7.14
     },
     {
-      "name": "Изворна вода",
-      "store": "Lidl",
-      "emoji": "🍺",
-      "category": "drinks",
-      "weight_raw": "1 l",
-      "weight_grams": 1000,
-      "shelf_life": "малотраен",
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp1ac7c159cce344d2947e545e984500e8.png",
-      "product_id": "lidl-изворна-вода-1000g",
-      "last_seen": "2026-12-20",
-      "first_seen": "2026-05-16",
-      "price_history": [
-        {
-          "date": "2026-05-16",
-          "store": "Lidl",
-          "price": 4.11,
-          "price_eur": 2.1,
-          "old_price": 5.5,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-05-24",
-          "store": "Lidl",
-          "price": 0.29,
-          "price_eur": 0.15,
-          "old_price": 0.49,
-          "discount_pct": 41
-        },
-        {
-          "date": "2026-06-07",
-          "store": "Lidl",
-          "price": 3.81,
-          "price_eur": 1.95,
-          "old_price": 5.5,
-          "discount_pct": 31
-        },
-        {
-          "date": "2026-06-14",
-          "store": "Lidl",
-          "price": 0.49,
-          "price_eur": 0.25,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-07-05",
-          "store": "Lidl",
-          "price": 1.39,
-          "price_eur": 0.71,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-07-19",
-          "store": "Lidl",
-          "price": 1.0,
-          "price_eur": 0.51,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-07-26",
-          "store": "Lidl",
-          "price": 2.11,
-          "price_eur": 1.08,
-          "old_price": 4.22,
-          "discount_pct": 50
-        },
-        {
-          "date": "2026-08-09",
-          "store": "Lidl",
-          "price": 2.91,
-          "price_eur": 1.49,
-          "old_price": 3.89,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-08-23",
-          "store": "Lidl",
-          "price": 1.4,
-          "price_eur": 0.72,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-09-06",
-          "store": "Lidl",
-          "price": 1.79,
-          "price_eur": 0.92,
-          "old_price": 2.49,
-          "discount_pct": 28
-        },
-        {
-          "date": "2026-09-13",
-          "store": "Lidl",
-          "price": 1.95,
-          "price_eur": 1.0,
-          "old_price": 2.81,
-          "discount_pct": 31
-        },
-        {
-          "date": "2026-09-27",
-          "store": "Lidl",
-          "price": 1.4,
-          "price_eur": 0.72,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-04",
-          "store": "Lidl",
-          "price": 0.25,
-          "price_eur": 0.13,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-11",
-          "store": "Lidl",
-          "price": 0.21,
-          "price_eur": 0.11,
-          "old_price": 0.25,
-          "discount_pct": 16
-        },
-        {
-          "date": "2026-11-08",
-          "store": "Lidl",
-          "price": 1.12,
-          "price_eur": 0.57,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-22",
-          "store": "Lidl",
-          "price": 0.39,
-          "price_eur": 0.2,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-06",
-          "store": "Lidl",
-          "price": 0.71,
-          "price_eur": 0.36,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-12",
-          "store": "Lidl",
-          "price": 0.36,
-          "price_eur": 0.18,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 0.21,
-      "lowest_price_date": "2026-10-11",
-      "avg_price": 1.43
-    },
-    {
-      "name": "Сос за паста",
-      "store": "Lidl",
-      "emoji": "🛒",
-      "category": "other",
-      "weight_raw": "400 ml",
-      "weight_grams": 400,
-      "shelf_life": null,
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp6d30ba00a6104be98c2c8e7fe0181c49.png",
-      "product_id": "lidl-сос-за-паста-400g",
-      "last_seen": "2026-12-20",
-      "first_seen": "2026-06-28",
-      "price_history": [
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 3.89,
-          "price_eur": 1.99,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-07-12",
-          "store": "Lidl",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-23",
-          "store": "Lidl",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-30",
-          "store": "Lidl",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.27,
-          "discount_pct": 22
-        },
-        {
-          "date": "2026-09-13",
-          "store": "Lidl",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-15",
-          "store": "Lidl",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.43,
-          "discount_pct": 31
-        },
-        {
-          "date": "2026-11-22",
-          "store": "Lidl",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-12",
-          "store": "Lidl",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.43,
-          "discount_pct": 31
-        }
-      ],
-      "lowest_price": 0.99,
-      "lowest_price_date": "2026-08-30",
-      "avg_price": 2.1
-    },
-    {
       "name": "Лозови листа",
       "store": "Lidl",
       "emoji": "🛒",
@@ -2624095,80 +2623636,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 0.35
     },
     {
-      "name": "Мандарини",
-      "store": "Lidl",
-      "emoji": "🥦",
-      "category": "vegetable",
-      "weight_raw": null,
-      "weight_grams": null,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 7,
-      "diet_tags": [],
-      "macros": {
-        "kcal": 53,
-        "p": 0.8,
-        "f": 0.3,
-        "c": 13
-      },
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp1e13a507e8624244b461746d070d21cd.jpg",
-      "product_id": "lidl-мандарини",
-      "last_seen": "2026-12-20",
-      "first_seen": "2026-11-15",
-      "price_history": [
-        {
-          "date": "2026-11-15",
-          "store": "Lidl",
-          "price": 1.19,
-          "price_eur": 0.61,
-          "old_price": 1.99,
-          "discount_pct": 40
-        },
-        {
-          "date": "2026-11-22",
-          "store": "Lidl",
-          "price": 2.79,
-          "price_eur": 1.43,
-          "old_price": 3.39,
-          "discount_pct": 18
-        },
-        {
-          "date": "2026-11-29",
-          "store": "Lidl",
-          "price": 1.29,
-          "price_eur": 0.66,
-          "old_price": 1.99,
-          "discount_pct": 35
-        },
-        {
-          "date": "2026-12-06",
-          "store": "Lidl",
-          "price": 2.79,
-          "price_eur": 1.43,
-          "old_price": 3.39,
-          "discount_pct": 18
-        },
-        {
-          "date": "2026-12-20",
-          "store": "Lidl",
-          "price": 0.79,
-          "price_eur": 0.4,
-          "old_price": 1.99,
-          "discount_pct": 60
-        }
-      ],
-      "lowest_price": 0.79,
-      "lowest_price_date": "2026-12-20",
-      "avg_price": 1.77
-    },
-    {
       "name": "Топчета от крем сирене",
       "store": "Lidl",
       "emoji": "🥛",
@@ -2625733,6 +2625200,581 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 7.15,
       "lowest_price_date": "2026-12-20",
       "avg_price": 7.15
+    },
+    {
+      "name": "Мандарини",
+      "store": "Lidl",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": "2 kg",
+      "weight_grams": 2000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 7,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 53,
+        "p": 0.8,
+        "f": 0.3,
+        "c": 13
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp7f8ec4b243794277871ac22b1c0f202b.jpg",
+      "product_id": "lidl-мандарини-2000g",
+      "last_seen": "2026-12-20",
+      "first_seen": "2026-11-15",
+      "price_history": [
+        {
+          "date": "2026-11-15",
+          "store": "Lidl",
+          "price": 1.19,
+          "price_eur": 0.61,
+          "old_price": 1.99,
+          "discount_pct": 40
+        },
+        {
+          "date": "2026-11-22",
+          "store": "Lidl",
+          "price": 2.79,
+          "price_eur": 1.43,
+          "old_price": 3.39,
+          "discount_pct": 18
+        },
+        {
+          "date": "2026-11-29",
+          "store": "Lidl",
+          "price": 1.29,
+          "price_eur": 0.66,
+          "old_price": 1.99,
+          "discount_pct": 35
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 2.79,
+          "price_eur": 1.43,
+          "old_price": 3.39,
+          "discount_pct": 18
+        },
+        {
+          "date": "2026-12-20",
+          "store": "Lidl",
+          "price": 0.79,
+          "price_eur": 0.4,
+          "old_price": 1.99,
+          "discount_pct": 60
+        }
+      ],
+      "lowest_price": 0.79,
+      "lowest_price_date": "2026-12-20",
+      "avg_price": 1.77
+    },
+    {
+      "name": "Прясно мляко",
+      "store": "Lidl",
+      "emoji": "🥛",
+      "category": "dairy",
+      "weight_raw": "1.5 l",
+      "weight_grams": 1500,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 60,
+        "p": 3.2,
+        "f": 3.2,
+        "c": 4.8
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp1ed67ebe25ca45b3a3424e7714168302.png",
+      "product_id": "lidl-прясно-мляко-1500g",
+      "last_seen": "2026-12-20",
+      "first_seen": "2026-05-07",
+      "price_history": [
+        {
+          "date": "2026-05-07",
+          "store": "Lidl",
+          "price": 2.15,
+          "price_eur": 1.1,
+          "old_price": 2.7,
+          "discount_pct": 20
+        },
+        {
+          "date": "2026-06-14",
+          "store": "Lidl",
+          "price": 4.28,
+          "price_eur": 2.19,
+          "old_price": 5.5,
+          "discount_pct": 22
+        },
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 4.48,
+          "price_eur": 2.29,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-07-05",
+          "store": "Lidl",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-09",
+          "store": "Lidl",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-23",
+          "store": "Lidl",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-09-20",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-09-27",
+          "store": "Lidl",
+          "price": 2.55,
+          "price_eur": 1.3,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-18",
+          "store": "Lidl",
+          "price": 1.69,
+          "price_eur": 0.86,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-08",
+          "store": "Lidl",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-15",
+          "store": "Lidl",
+          "price": 1.49,
+          "price_eur": 0.76,
+          "old_price": 1.73,
+          "discount_pct": 14
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 1.39,
+          "price_eur": 0.71,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Lidl",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-20",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.35,
+      "lowest_price_date": "2026-08-23",
+      "avg_price": 2.5
+    },
+    {
+      "name": "Изворна вода",
+      "store": "Lidl",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": "2.5 l",
+      "weight_grams": 2500,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpcdb1ae5c7ef44171a95a1e0affe82b85.png",
+      "product_id": "lidl-изворна-вода-2500g",
+      "last_seen": "2026-12-20",
+      "first_seen": "2026-05-16",
+      "price_history": [
+        {
+          "date": "2026-05-16",
+          "store": "Lidl",
+          "price": 4.11,
+          "price_eur": 2.1,
+          "old_price": 5.5,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-05-24",
+          "store": "Lidl",
+          "price": 0.29,
+          "price_eur": 0.15,
+          "old_price": 0.49,
+          "discount_pct": 41
+        },
+        {
+          "date": "2026-06-07",
+          "store": "Lidl",
+          "price": 3.81,
+          "price_eur": 1.95,
+          "old_price": 5.5,
+          "discount_pct": 31
+        },
+        {
+          "date": "2026-06-14",
+          "store": "Lidl",
+          "price": 0.49,
+          "price_eur": 0.25,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-07-05",
+          "store": "Lidl",
+          "price": 1.39,
+          "price_eur": 0.71,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-07-19",
+          "store": "Lidl",
+          "price": 1.0,
+          "price_eur": 0.51,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-07-26",
+          "store": "Lidl",
+          "price": 2.11,
+          "price_eur": 1.08,
+          "old_price": 4.22,
+          "discount_pct": 50
+        },
+        {
+          "date": "2026-08-09",
+          "store": "Lidl",
+          "price": 2.91,
+          "price_eur": 1.49,
+          "old_price": 3.89,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-08-23",
+          "store": "Lidl",
+          "price": 1.4,
+          "price_eur": 0.72,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-09-06",
+          "store": "Lidl",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": 2.49,
+          "discount_pct": 28
+        },
+        {
+          "date": "2026-09-13",
+          "store": "Lidl",
+          "price": 1.95,
+          "price_eur": 1.0,
+          "old_price": 2.81,
+          "discount_pct": 31
+        },
+        {
+          "date": "2026-09-27",
+          "store": "Lidl",
+          "price": 1.4,
+          "price_eur": 0.72,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-04",
+          "store": "Lidl",
+          "price": 0.25,
+          "price_eur": 0.13,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-11",
+          "store": "Lidl",
+          "price": 0.21,
+          "price_eur": 0.11,
+          "old_price": 0.25,
+          "discount_pct": 16
+        },
+        {
+          "date": "2026-11-08",
+          "store": "Lidl",
+          "price": 1.12,
+          "price_eur": 0.57,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-22",
+          "store": "Lidl",
+          "price": 0.39,
+          "price_eur": 0.2,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 0.71,
+          "price_eur": 0.36,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Lidl",
+          "price": 0.36,
+          "price_eur": 0.18,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-20",
+          "store": "Lidl",
+          "price": 0.71,
+          "price_eur": 0.36,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 0.21,
+      "lowest_price_date": "2026-10-11",
+      "avg_price": 1.39
+    },
+    {
+      "name": "Кисели краставички",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "350 g",
+      "weight_grams": 350,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpcd72fcac25e04607b7dafb6deb4f2c0d.png",
+      "product_id": "lidl-кисели-краставички-350g",
+      "last_seen": "2026-12-20",
+      "first_seen": "2026-04-14",
+      "price_history": [
+        {
+          "date": "2026-04-14",
+          "store": "Lidl",
+          "price": 2.84,
+          "price_eur": 1.45,
+          "old_price": 3.48,
+          "discount_pct": 18
+        },
+        {
+          "date": "2026-05-24",
+          "store": "Lidl",
+          "price": 4.28,
+          "price_eur": 2.19,
+          "old_price": 5.98,
+          "discount_pct": 28
+        },
+        {
+          "date": "2026-06-14",
+          "store": "Lidl",
+          "price": 3.79,
+          "price_eur": 1.94,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-11",
+          "store": "Lidl",
+          "price": 0.99,
+          "price_eur": 0.51,
+          "old_price": 1.29,
+          "discount_pct": 23
+        },
+        {
+          "date": "2026-12-20",
+          "store": "Lidl",
+          "price": 1.19,
+          "price_eur": 0.61,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 0.99,
+      "lowest_price_date": "2026-10-11",
+      "avg_price": 2.62
+    },
+    {
+      "name": "Сос за паста",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "350 g",
+      "weight_grams": 350,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpd0c1c4b4ed904fe9b542f51317f267a6.png",
+      "product_id": "lidl-сос-за-паста-350g",
+      "last_seen": "2026-12-20",
+      "first_seen": "2026-06-28",
+      "price_history": [
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-07-12",
+          "store": "Lidl",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-23",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-30",
+          "store": "Lidl",
+          "price": 0.99,
+          "price_eur": 0.51,
+          "old_price": 1.27,
+          "discount_pct": 22
+        },
+        {
+          "date": "2026-09-13",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-15",
+          "store": "Lidl",
+          "price": 0.99,
+          "price_eur": 0.51,
+          "old_price": 1.43,
+          "discount_pct": 31
+        },
+        {
+          "date": "2026-11-22",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Lidl",
+          "price": 0.99,
+          "price_eur": 0.51,
+          "old_price": 1.43,
+          "discount_pct": 31
+        },
+        {
+          "date": "2026-12-20",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 0.99,
+      "lowest_price_date": "2026-08-30",
+      "avg_price": 2.09
     }
   ]
 };
