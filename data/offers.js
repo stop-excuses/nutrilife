@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-21T20:01:14.152234Z",
+  "generated_at": "2026-12-21T21:25:14.703057Z",
   "store_last_scraped": {
     "Billa": "2026-12-18",
     "Dar": "2026-12-18",
@@ -13,9 +13,9 @@ const OFFERS_DATA = {
     "Dar",
     "Fantastico"
   ],
-  "content_hash": "5980e9dd7a4ff16c3cb6ea7089021116",
-  "total_offers": 4079,
-  "promo_offers": 1471,
+  "content_hash": "e721d0c398a95f0a403b35ab7f9aa95c",
+  "total_offers": 4076,
+  "promo_offers": 1468,
   "assortment_offers": 2608,
   "stores": [
     "Billa",
@@ -117029,63 +117029,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 19.17,
-      "new_price_eur": 9.8,
-      "old_price": 25.56,
-      "old_price_eur": 13.07,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 19.17,
-          "price_eur": 9.8,
-          "old_price": 25.56,
-          "old_price_eur": 13.07,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 19.17,
-      "comparison_count": 1,
-      "product_id": "kaufland-crabbie",
-      "name": "Crabbie",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00105196_P.jpg",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 19.17,
-      "lowest_price": 19.17,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          19.17,
-          25.56,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
       "store": "T-Market",
       "address": null,
       "new_price": 19.38,
@@ -123367,65 +123310,6 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
-      "new_price": 48.69,
-      "new_price_eur": 24.89,
-      "old_price": 64.93,
-      "old_price_eur": 33.2,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 69.56,
-      "price_per_kg_eur": 35.57,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 48.69,
-          "price_eur": 24.89,
-          "old_price": 64.93,
-          "old_price_eur": 33.2,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 48.69,
-      "comparison_count": 1,
-      "product_id": "kaufland-glenmorangie-шотландско-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Glenmorangie Шотландско уиски",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20857213_P.jpg",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 48.69,
-      "lowest_price": 48.69,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          48.69,
-          64.93,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
       "new_price": 49.46,
       "new_price_eur": 25.29,
       "old_price": 65.95,
@@ -124336,65 +124220,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 99.69,
-      "new_price_eur": 50.97,
-      "old_price": 132.93,
-      "old_price_eur": 67.97,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 142.41,
-      "price_per_kg_eur": 72.81,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 99.69,
-          "price_eur": 50.97,
-          "old_price": 132.93,
-          "old_price_eur": 67.97,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 99.69,
-      "comparison_count": 1,
-      "product_id": "kaufland-lagavulin-скоч-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Lagavulin Скоч уиски",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20037910_P.jpg",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 99.69,
-      "lowest_price": 99.69,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          99.69,
-          132.93,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
