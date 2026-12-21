@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T12:32:11.403682Z",
-  "total_products": 63521,
+  "generated_at": "2026-12-21T14:52:26.052053Z",
+  "total_products": 63522,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -2635171,6 +2635171,52 @@
       "lowest_price": 79.99,
       "lowest_price_date": "2026-12-21",
       "avg_price": 79.99
+    },
+    {
+      "name": "ЛЕСНО Протеинова пуешка супа с нахут и спанак",
+      "store": "Kaufland",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "350 г",
+      "weight_grams": 350,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 6,
+      "diet_tags": [
+        "high_protein",
+        "mediterranean",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 23,
+        "p": 2.9,
+        "f": 0.4,
+        "c": 3.6
+      },
+      "is_junk": false,
+      "is_high_protein": true,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20988479_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-лесно-протеинова-пуешка-супа-с-нахут-и-спанак-350g",
+      "last_seen": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "store": "Kaufland",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": 4.99,
+          "discount_pct": 20
+        }
+      ],
+      "lowest_price": 3.99,
+      "lowest_price_date": "2026-12-21",
+      "avg_price": 3.99
     }
   ]
 }

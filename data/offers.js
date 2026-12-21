@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-21T11:38:44.764786Z",
+  "generated_at": "2026-12-21T14:52:28.754722Z",
   "store_last_scraped": {
     "Billa": "2026-12-18",
     "Dar": "2026-12-18",
@@ -13,7 +13,7 @@ const OFFERS_DATA = {
     "Dar",
     "Fantastico"
   ],
-  "content_hash": "904032e829491ba0be2c295d04e36215",
+  "content_hash": "e721d0c398a95f0a403b35ab7f9aa95c",
   "total_offers": 4076,
   "promo_offers": 1468,
   "assortment_offers": 2608,
@@ -2089,6 +2089,87 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.99,
       "new_price_eur": 1.02,
+      "old_price": 3.06,
+      "old_price_eur": 1.56,
+      "discount_pct": 35,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 1.99,
+      "price_per_kg_eur": 1.02,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": 3.06,
+          "old_price_eur": 1.56,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-пилешко-бутче-от-свежата-витрина",
+      "name": "Пилешко бутче от свежата витрина",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01000431_A?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 165,
+        "p": 31,
+        "f": 3.6,
+        "c": 0
+      },
+      "avg_price": 1.88,
+      "lowest_price": 1.65,
+      "lowest_price_date": "2026-12-07",
+      "price_history": [
+        [
+          "2026-11-23",
+          1.99,
+          3.06,
+          35
+        ],
+        [
+          "2026-12-07",
+          1.65,
+          3.06,
+          46
+        ],
+        [
+          "2026-12-08",
+          1.99,
+          3.06,
+          35
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.99,
+      "new_price_eur": 1.02,
       "old_price": 2.65,
       "old_price_eur": 1.35,
       "discount_pct": 25,
@@ -2172,87 +2253,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 5,
-      "price_signal": "normal"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 1.99,
-      "new_price_eur": 1.02,
-      "old_price": 3.06,
-      "old_price_eur": 1.56,
-      "discount_pct": 35,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 1.99,
-      "price_per_kg_eur": 1.02,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": 3.06,
-          "old_price_eur": 1.56,
-          "discount_pct": 35,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 1.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-пилешко-бутче-от-свежата-витрина",
-      "name": "Пилешко бутче от свежата витрина",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/01000431_A?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 165,
-        "p": 31,
-        "f": 3.6,
-        "c": 0
-      },
-      "avg_price": 1.88,
-      "lowest_price": 1.65,
-      "lowest_price_date": "2026-12-07",
-      "price_history": [
-        [
-          "2026-11-23",
-          1.99,
-          3.06,
-          35
-        ],
-        [
-          "2026-12-07",
-          1.65,
-          3.06,
-          46
-        ],
-        [
-          "2026-12-08",
-          1.99,
-          3.06,
-          35
-        ]
-      ],
-      "price_seen_count": 3,
       "price_signal": "normal"
     },
     {
@@ -27833,10 +27833,10 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 3.99,
       "comparison_count": 1,
-      "product_id": "kaufland-лесно-пуешка-супа-с-нахут-и-спанак-350g",
+      "product_id": "kaufland-лесно-протеинова-пуешка-супа-с-нахут-и-спанак-350g",
       "weight_grams": 350,
       "weight_raw": "350 г",
-      "name": "ЛЕСНО Пуешка супа с нахут и спанак",
+      "name": "ЛЕСНО Протеинова пуешка супа с нахут и спанак",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20988479_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "protein",
       "emoji": "🍗",
@@ -27844,7 +27844,7 @@ const OFFERS_DATA = {
       "is_food": true,
       "is_junk": false,
       "is_healthy": true,
-      "is_high_protein": false,
+      "is_high_protein": true,
       "is_good_carb": true,
       "is_good_fat": false,
       "is_bulk_worthy": false,
@@ -27862,10 +27862,10 @@ const OFFERS_DATA = {
       },
       "avg_price": 3.99,
       "lowest_price": 3.99,
-      "lowest_price_date": "2026-10-05",
+      "lowest_price_date": "2026-12-21",
       "price_history": [
         [
-          "2026-10-05",
+          "2026-12-21",
           3.99,
           4.99,
           20
@@ -359753,5 +359753,5 @@ const OFFERS_DATA = {
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800032070272_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     }
   ],
-  "catalog_products": 63521
+  "catalog_products": 63522
 };
