@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T18:42:25.424909Z",
-  "total_products": 63522,
+  "generated_at": "2026-12-21T20:01:11.503262Z",
+  "total_products": 63525,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -2635217,6 +2635217,117 @@
       "lowest_price": 3.99,
       "lowest_price_date": "2026-12-21",
       "avg_price": 3.99
+    },
+    {
+      "name": "Crabbie",
+      "store": "Kaufland",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00105196_P.jpg",
+      "product_id": "kaufland-crabbie",
+      "last_seen": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "store": "Kaufland",
+          "price": 19.17,
+          "price_eur": 9.8,
+          "old_price": 25.56,
+          "discount_pct": 25
+        }
+      ],
+      "lowest_price": 19.17,
+      "lowest_price_date": "2026-12-21",
+      "avg_price": 19.17
+    },
+    {
+      "name": "Glenmorangie Шотландско уиски",
+      "store": "Kaufland",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": "0,7 л",
+      "weight_grams": 700,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20857213_P.jpg",
+      "product_id": "kaufland-glenmorangie-шотландско-уиски-700g",
+      "last_seen": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "store": "Kaufland",
+          "price": 48.69,
+          "price_eur": 24.89,
+          "old_price": 64.93,
+          "discount_pct": 25
+        }
+      ],
+      "lowest_price": 48.69,
+      "lowest_price_date": "2026-12-21",
+      "avg_price": 48.69
+    },
+    {
+      "name": "Lagavulin Скоч уиски",
+      "store": "Kaufland",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": "0,7 л",
+      "weight_grams": 700,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20037910_P.jpg",
+      "product_id": "kaufland-lagavulin-скоч-уиски-700g",
+      "last_seen": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "store": "Kaufland",
+          "price": 99.69,
+          "price_eur": 50.97,
+          "old_price": 132.93,
+          "discount_pct": 25
+        }
+      ],
+      "lowest_price": 99.69,
+      "lowest_price_date": "2026-12-21",
+      "avg_price": 99.69
     }
   ]
 }
