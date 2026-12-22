@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-22T11:16:48.634997Z",
+  "generated_at": "2026-12-22T17:26:05.278738Z",
   "store_last_scraped": {
     "Billa": "2026-12-18",
     "Dar": "2026-12-18",
@@ -13,10 +13,10 @@ const OFFERS_DATA = {
     "Dar",
     "Fantastico"
   ],
-  "content_hash": "78c04cf5689e7625f2d4ee1533c94c5a",
-  "total_offers": 4091,
-  "promo_offers": 1511,
-  "assortment_offers": 2580,
+  "content_hash": "5ddf3850d8c3872524cf9534f5b917d5",
+  "total_offers": 4087,
+  "promo_offers": 1508,
+  "assortment_offers": 2579,
   "stores": [
     "Billa",
     "Dar",
@@ -4745,13 +4745,13 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 2.99,
       "new_price_eur": 1.53,
-      "old_price": 3.57,
-      "old_price_eur": 1.83,
-      "discount_pct": 16,
+      "old_price": 4.09,
+      "old_price_eur": 2.09,
+      "discount_pct": 27,
       "valid_from": "2026-11-30",
       "valid_until": "2026-12-27",
-      "price_per_kg": 2.99,
-      "price_per_kg_eur": 1.53,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
       "source_type": "promo",
       "available_stores": [
         "Kaufland"
@@ -4761,89 +4761,48 @@ const OFFERS_DATA = {
           "store": "Kaufland",
           "price": 2.99,
           "price_eur": 1.53,
-          "old_price": 3.57,
-          "old_price_eur": 1.83,
-          "discount_pct": 16,
+          "old_price": 4.09,
+          "old_price_eur": 2.09,
+          "discount_pct": 27,
           "source_type": "promo"
         }
       ],
       "best_price_store": "Kaufland",
       "best_price": 2.99,
       "comparison_count": 1,
-      "product_id": "kaufland-пилешки-крила-от-свежата-витрина",
-      "name": "Пилешки крила от свежата витрина",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/2810840000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
+      "product_id": "kaufland-italpizza-пица-numero-uno-прошуто-и-гъби",
+      "name": "ItalPizza Пица Numero Uno прошуто и гъби",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/273_20603407_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
       "health_score": 9,
       "is_food": true,
       "is_junk": false,
       "is_healthy": true,
-      "is_high_protein": true,
+      "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto",
-        "budget"
-      ],
       "macros": {
-        "kcal": 165,
-        "p": 31,
-        "f": 3.6,
-        "c": 0
+        "kcal": 22,
+        "p": 3.1,
+        "f": 0.3,
+        "c": 3.3
       },
-      "avg_price": 3.66,
-      "lowest_price": 2.75,
-      "lowest_price_date": "2026-10-22",
+      "avg_price": 2.99,
+      "lowest_price": 2.99,
+      "lowest_price_date": "2026-12-22",
       "price_history": [
         [
-          "2026-04-20",
-          5.57,
-          6.98,
-          20
-        ],
-        [
-          "2026-05-18",
-          5.46,
-          6.98,
-          22
-        ],
-        [
-          "2026-08-10",
-          3.06,
-          3.57,
-          14
-        ],
-        [
-          "2026-08-27",
-          2.79,
-          3.57,
-          22
-        ],
-        [
-          "2026-08-31",
+          "2026-12-22",
           2.99,
-          3.57,
-          16
-        ],
-        [
-          "2026-10-22",
-          2.75,
-          3.57,
-          23
-        ],
-        [
-          "2026-11-09",
-          2.99,
-          3.57,
-          16
+          4.09,
+          27
         ]
       ],
-      "price_seen_count": 7,
-      "price_signal": "good"
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -8169,6 +8128,70 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.89,
+      "new_price_eur": 0.97,
+      "old_price": 2.55,
+      "old_price_eur": 1.3,
+      "discount_pct": 26,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.89,
+          "price_eur": 0.97,
+          "old_price": 2.55,
+          "old_price_eur": 1.3,
+          "discount_pct": 26,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.89,
+      "comparison_count": 1,
+      "product_id": "kaufland-greno-сок-ябълка-праскова-и-каисия",
+      "name": "Greno Сок ябълка, праскова и кайсия",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20814018_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 39,
+        "p": 0.9,
+        "f": 0.3,
+        "c": 10
+      },
+      "avg_price": 1.89,
+      "lowest_price": 1.89,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          1.89,
+          2.55,
+          26
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -14656,6 +14679,73 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.89,
+      "new_price_eur": 0.97,
+      "old_price": 2.55,
+      "old_price_eur": 1.3,
+      "discount_pct": 26,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.89,
+          "price_eur": 0.97,
+          "old_price": 2.55,
+          "old_price_eur": 1.3,
+          "discount_pct": 26,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.89,
+      "comparison_count": 1,
+      "product_id": "kaufland-greno-сок-ябълка-банан-и-лимон",
+      "name": "Greno Сок ябълка, банан и лимон",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20814019_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 89,
+        "p": 1.1,
+        "f": 0.3,
+        "c": 23
+      },
+      "avg_price": 1.89,
+      "lowest_price": 1.89,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          1.89,
+          2.55,
+          26
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -23754,6 +23844,140 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 0.69,
+      "new_price_eur": 0.35,
+      "old_price": 0.92,
+      "old_price_eur": 0.47,
+      "discount_pct": 25,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.69,
+          "price_eur": 0.35,
+          "old_price": 0.92,
+          "old_price_eur": 0.47,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.69,
+      "comparison_count": 1,
+      "product_id": "kaufland-riceup-оризовки-паприка",
+      "name": "RiceUP! Оризовки паприка",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/323_2020932895_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 6,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 130,
+        "p": 2.7,
+        "f": 0.3,
+        "c": 28
+      },
+      "avg_price": 0.69,
+      "lowest_price": 0.69,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          0.69,
+          0.92,
+          25
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.69,
+      "new_price_eur": 0.35,
+      "old_price": 0.92,
+      "old_price_eur": 0.47,
+      "discount_pct": 25,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.69,
+          "price_eur": 0.35,
+          "old_price": 0.92,
+          "old_price_eur": 0.47,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.69,
+      "comparison_count": 1,
+      "product_id": "kaufland-riceup-оризовки-риган",
+      "name": "RiceUP! Оризовки риган",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/323_2020932893_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 6,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 130,
+        "p": 2.7,
+        "f": 0.3,
+        "c": 28
+      },
+      "avg_price": 0.69,
+      "lowest_price": 0.69,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          0.69,
+          0.92,
+          25
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 0.76,
       "new_price_eur": 0.39,
       "old_price": 1.02,
@@ -29665,6 +29889,70 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 0.35,
       "new_price_eur": 0.18,
+      "old_price": 0.49,
+      "old_price_eur": 0.25,
+      "discount_pct": 29,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.35,
+          "price_eur": 0.18,
+          "old_price": 0.49,
+          "old_price_eur": 0.25,
+          "discount_pct": 29,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.35,
+      "comparison_count": 1,
+      "product_id": "kaufland-xixo-студен-чаи-круша",
+      "name": "XIXO Студен чай круша",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20627084_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 57,
+        "p": 0.4,
+        "f": 0.1,
+        "c": 15
+      },
+      "avg_price": 0.35,
+      "lowest_price": 0.35,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          0.35,
+          0.49,
+          29
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.35,
+      "new_price_eur": 0.18,
       "old_price": 0.51,
       "old_price_eur": 0.26,
       "discount_pct": 31,
@@ -32117,6 +32405,128 @@ const OFFERS_DATA = {
       "discount_pct": 22,
       "valid_from": "2026-11-30",
       "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.29,
+          "price_eur": 0.66,
+          "old_price": 1.65,
+          "old_price_eur": 0.84,
+          "discount_pct": 22,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-milka-млечна-напитка-карамел",
+      "name": "MILKA Млечна напитка карамел",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5711953184857_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.29,
+      "lowest_price": 1.29,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          1.29,
+          1.65,
+          22
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.29,
+      "new_price_eur": 0.66,
+      "old_price": 1.65,
+      "old_price_eur": 0.84,
+      "discount_pct": 22,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.29,
+          "price_eur": 0.66,
+          "old_price": 1.65,
+          "old_price_eur": 0.84,
+          "discount_pct": 22,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-milka-млечна-напитка-лешник",
+      "name": "MILKA Млечна напитка лешник",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5711953184840_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "bread",
+      "emoji": "🍞",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 628,
+        "p": 15,
+        "f": 61,
+        "c": 17
+      },
+      "avg_price": 1.29,
+      "lowest_price": 1.29,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          1.29,
+          1.65,
+          22
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.29,
+      "new_price_eur": 0.66,
+      "old_price": 1.65,
+      "old_price_eur": 0.84,
+      "discount_pct": 22,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
       "price_per_kg": 5.86,
       "price_per_kg_eur": 3.0,
       "source_type": "promo",
@@ -33525,6 +33935,70 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 6,
       "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.59,
+      "new_price_eur": 0.81,
+      "old_price": 2.53,
+      "old_price_eur": 1.29,
+      "discount_pct": 37,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.59,
+          "price_eur": 0.81,
+          "old_price": 2.53,
+          "old_price_eur": 1.29,
+          "discount_pct": 37,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-ввв-плодова-напитка-ананас",
+      "name": "ВВВ Плодова напитка ананас",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20837891?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "bread",
+      "emoji": "🍞",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 50,
+        "p": 0.5,
+        "f": 0.1,
+        "c": 13
+      },
+      "avg_price": 1.59,
+      "lowest_price": 1.59,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          1.59,
+          2.53,
+          37
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -35976,6 +36450,72 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 2.31,
+      "new_price_eur": 1.18,
+      "old_price": 3.09,
+      "old_price_eur": 1.58,
+      "discount_pct": 25,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 9.24,
+      "price_per_kg_eur": 4.72,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.31,
+          "price_eur": 1.18,
+          "old_price": 3.09,
+          "old_price_eur": 1.58,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.31,
+      "comparison_count": 1,
+      "product_id": "kaufland-remia-сос-дресинг-горчица-мед-и-копър-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 мл",
+      "name": "Remia Сос-дресинг горчица, мед и копър",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00057316_P.jpg",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 304,
+        "p": 0.3,
+        "f": 0,
+        "c": 82
+      },
+      "avg_price": 2.31,
+      "lowest_price": 2.31,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          2.31,
+          3.09,
+          25
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 2.35,
       "new_price_eur": 1.2,
       "old_price": 3.37,
@@ -37814,6 +38354,64 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 2.69,
+      "new_price_eur": 1.38,
+      "old_price": 3.83,
+      "old_price_eur": 1.96,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.69,
+          "price_eur": 1.38,
+          "old_price": 3.83,
+          "old_price_eur": 1.96,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.69,
+      "comparison_count": 1,
+      "product_id": "kaufland-alpro-напитка-на-растителна-основа-матча-и-кокос",
+      "name": "Alpro Напитка на растителна основа матча и кокос",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20940396_P-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "bread",
+      "emoji": "🍞",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 2.69,
+      "lowest_price": 2.69,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          2.69,
+          3.83,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 2.79,
       "new_price_eur": 1.43,
       "old_price": 5.59,
@@ -38100,6 +38698,198 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 5,
       "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.06,
+      "new_price_eur": 1.56,
+      "old_price": 4.09,
+      "old_price_eur": 2.09,
+      "discount_pct": 25,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.06,
+          "price_eur": 1.56,
+          "old_price": 4.09,
+          "old_price_eur": 2.09,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.06,
+      "comparison_count": 1,
+      "product_id": "kaufland-remia-сос-doubleshot-duke-лютив-меден",
+      "name": "Remia Сос Doubleshot Duke лютив меден",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_21001201_P.jpg",
+      "category": "other",
+      "emoji": "🛒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 304,
+        "p": 0.3,
+        "f": 0,
+        "c": 82
+      },
+      "avg_price": 3.06,
+      "lowest_price": 3.06,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          3.06,
+          4.09,
+          25
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.24,
+      "new_price_eur": 1.66,
+      "old_price": 4.33,
+      "old_price_eur": 2.21,
+      "discount_pct": 25,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.24,
+          "price_eur": 1.66,
+          "old_price": 4.33,
+          "old_price_eur": 2.21,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.24,
+      "comparison_count": 1,
+      "product_id": "kaufland-remia-чеснов-дресинг",
+      "name": "Remia Чеснов дресинг",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20724321_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 149,
+        "p": 6.4,
+        "f": 0.5,
+        "c": 33
+      },
+      "avg_price": 3.24,
+      "lowest_price": 3.24,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          3.24,
+          4.33,
+          25
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.24,
+      "new_price_eur": 1.66,
+      "old_price": 4.33,
+      "old_price_eur": 2.21,
+      "discount_pct": 25,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.24,
+          "price_eur": 1.66,
+          "old_price": 4.33,
+          "old_price_eur": 2.21,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.24,
+      "comparison_count": 1,
+      "product_id": "kaufland-remia-сос-дресинг-мед-и-горчица",
+      "name": "Remia Сос-дресинг мед и горчица",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20685394_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 304,
+        "p": 0.3,
+        "f": 0,
+        "c": 82
+      },
+      "avg_price": 3.24,
+      "lowest_price": 3.24,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          3.24,
+          4.33,
+          25
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -60711,6 +61501,66 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 0.24,
+      "new_price_eur": 0.12,
+      "old_price": 0.35,
+      "old_price_eur": 0.18,
+      "discount_pct": 31,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 10.0,
+      "price_per_kg_eur": 5.11,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.24,
+          "price_eur": 0.12,
+          "old_price": 0.35,
+          "old_price_eur": 0.18,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.24,
+      "comparison_count": 1,
+      "product_id": "kaufland-sugar-free-вафла-лимон-24g",
+      "weight_grams": 24,
+      "weight_raw": "24 г",
+      "name": "Sugar Free Вафла лимон",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065781916_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.24,
+      "lowest_price": 0.24,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          0.24,
+          0.35,
+          31
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 0.35,
       "new_price_eur": 0.18,
       "old_price": 0.49,
@@ -60770,6 +61620,122 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.35,
+      "new_price_eur": 0.18,
+      "old_price": 0.49,
+      "old_price_eur": 0.25,
+      "discount_pct": 29,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.35,
+          "price_eur": 0.18,
+          "old_price": 0.49,
+          "old_price_eur": 0.25,
+          "discount_pct": 29,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.35,
+      "comparison_count": 1,
+      "product_id": "kaufland-xixo-газирана-напитка-тути-фрути",
+      "name": "XIXO Газирана напитка Тути Фрути",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20835344_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "bread",
+      "emoji": "🍞",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 0.35,
+      "lowest_price": 0.35,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          0.35,
+          0.49,
+          29
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.35,
+      "new_price_eur": 0.18,
+      "old_price": 0.49,
+      "old_price_eur": 0.25,
+      "discount_pct": 29,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.35,
+          "price_eur": 0.18,
+          "old_price": 0.49,
+          "old_price_eur": 0.25,
+          "discount_pct": 29,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.35,
+      "comparison_count": 1,
+      "product_id": "kaufland-xixo-газирана-напитка-розова-лимонада",
+      "name": "XIXO Газирана напитка розова лимонада",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5999571052271_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "bread",
+      "emoji": "🍞",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 0.35,
+      "lowest_price": 0.35,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          0.35,
+          0.49,
+          29
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -62768,6 +63734,122 @@ const OFFERS_DATA = {
       "discount_pct": 25,
       "valid_from": "2026-11-30",
       "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.49,
+          "price_eur": 1.27,
+          "old_price": 3.32,
+          "old_price_eur": 1.7,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.49,
+      "comparison_count": 1,
+      "product_id": "kaufland-детска-газирана-напитка-sonic",
+      "name": "Детска газирана напитка Sonic",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20781915_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "bread",
+      "emoji": "🍞",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 2.49,
+      "lowest_price": 2.49,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          2.49,
+          3.32,
+          25
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.49,
+      "new_price_eur": 1.27,
+      "old_price": 3.32,
+      "old_price_eur": 1.7,
+      "discount_pct": 25,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.49,
+          "price_eur": 1.27,
+          "old_price": 3.32,
+          "old_price_eur": 1.7,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.49,
+      "comparison_count": 1,
+      "product_id": "kaufland-детска-газирана-напитка-lol-ябълкова-лимонада",
+      "name": "Детска газирана напитка LOL ябълкова лимонада",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20781914_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "bread",
+      "emoji": "🍞",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 2.49,
+      "lowest_price": 2.49,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          2.49,
+          3.32,
+          25
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.49,
+      "new_price_eur": 1.27,
+      "old_price": 3.32,
+      "old_price_eur": 1.7,
+      "discount_pct": 25,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
       "price_per_kg": 3.32,
       "price_per_kg_eur": 1.7,
       "source_type": "promo",
@@ -62977,6 +64059,65 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 18,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.24,
+      "new_price_eur": 0.12,
+      "old_price": 0.35,
+      "old_price_eur": 0.18,
+      "discount_pct": 31,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 10.0,
+      "price_per_kg_eur": 5.11,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.24,
+          "price_eur": 0.12,
+          "old_price": 0.35,
+          "old_price_eur": 0.18,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.24,
+      "comparison_count": 1,
+      "product_id": "kaufland-sugar-free-вафла-какао-24g",
+      "weight_grams": 24,
+      "weight_raw": "24 г",
+      "name": "Sugar Free Вафла какао",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065781930_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.24,
+      "lowest_price": 0.24,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          0.24,
+          0.35,
+          31
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -63594,6 +64735,65 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 10,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.41,
+      "new_price_eur": 0.21,
+      "old_price": 0.59,
+      "old_price_eur": 0.3,
+      "discount_pct": 31,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 10.79,
+      "price_per_kg_eur": 5.52,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.41,
+          "price_eur": 0.21,
+          "old_price": 0.59,
+          "old_price_eur": 0.3,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.41,
+      "comparison_count": 1,
+      "product_id": "kaufland-чудо-тунквана-вафла-без-захар-38g",
+      "weight_grams": 38,
+      "weight_raw": "38 г",
+      "name": "Чудо Тунквана вафла без захар",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065784337_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.41,
+      "lowest_price": 0.41,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          0.41,
+          0.59,
+          31
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -66293,6 +67493,65 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 0.85,
       "new_price_eur": 0.43,
+      "old_price": 1.25,
+      "old_price_eur": 0.64,
+      "discount_pct": 32,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 0.85,
+      "price_per_kg_eur": 0.43,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.85,
+          "price_eur": 0.43,
+          "old_price": 1.25,
+          "old_price_eur": 0.64,
+          "discount_pct": 32,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.85,
+      "comparison_count": 1,
+      "product_id": "kaufland-загорка-бира-резерва-5-5-vol-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 л",
+      "name": "ЗАГОРКА Бира Резерва 5,5% vol",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20986610_P.jpg",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 0.85,
+      "lowest_price": 0.85,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          0.85,
+          1.25,
+          32
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.85,
+      "new_price_eur": 0.43,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
@@ -67779,6 +69038,65 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.07,
+      "new_price_eur": 0.55,
+      "old_price": 1.53,
+      "old_price_eur": 0.78,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 7.64,
+      "price_per_kg_eur": 3.91,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.07,
+          "price_eur": 0.55,
+          "old_price": 1.53,
+          "old_price_eur": 0.78,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.07,
+      "comparison_count": 1,
+      "product_id": "kaufland-sweet-plus-домашни-бисквити-140g",
+      "weight_grams": 140,
+      "weight_raw": "140 г",
+      "name": "Sweet Plus Домашни бисквити",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065711227_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.07,
+      "lowest_price": 1.07,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          1.07,
+          1.53,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -69402,6 +70720,63 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "wait"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.34,
+      "new_price_eur": 0.69,
+      "old_price": 1.92,
+      "old_price_eur": 0.98,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.34,
+          "price_eur": 0.69,
+          "old_price": 1.92,
+          "old_price_eur": 0.98,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.34,
+      "comparison_count": 1,
+      "product_id": "kaufland-sweet-plus-бисквити-локумки",
+      "name": "Sweet Plus Бисквити Локумки",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065711241_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.34,
+      "lowest_price": 1.34,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          1.34,
+          1.92,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -75132,6 +76507,120 @@ const OFFERS_DATA = {
       "discount_pct": 25,
       "valid_from": "2026-11-30",
       "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.18,
+          "price_eur": 1.11,
+          "old_price": 2.91,
+          "old_price_eur": 1.49,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.18,
+      "comparison_count": 1,
+      "product_id": "kaufland-bahlsen-бисквити-first-class",
+      "name": "Bahlsen Бисквити First Class",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4017100211003_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.18,
+      "lowest_price": 2.18,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          2.18,
+          2.91,
+          25
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.18,
+      "new_price_eur": 1.11,
+      "old_price": 2.91,
+      "old_price_eur": 1.49,
+      "discount_pct": 25,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.18,
+          "price_eur": 1.11,
+          "old_price": 2.91,
+          "old_price_eur": 1.49,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.18,
+      "comparison_count": 1,
+      "product_id": "kaufland-bahlsen-waffeletten-вафли-пурички",
+      "name": "Bahlsen Waffeletten Вафли-пурички",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4017100219900_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.18,
+      "lowest_price": 2.18,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          2.18,
+          2.91,
+          25
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.18,
+      "new_price_eur": 1.11,
+      "old_price": 2.91,
+      "old_price_eur": 1.49,
+      "discount_pct": 25,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
       "price_per_kg": 5.45,
       "price_per_kg_eur": 2.79,
       "source_type": "promo",
@@ -75660,6 +77149,75 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.25,
+      "new_price_eur": 1.15,
+      "old_price": 2.55,
+      "old_price_eur": 1.3,
+      "discount_pct": 12,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.25,
+          "price_eur": 1.15,
+          "old_price": 2.55,
+          "old_price_eur": 1.3,
+          "discount_pct": 12,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.25,
+      "comparison_count": 1,
+      "product_id": "kaufland-durex-презервативи-extra-safe",
+      "name": "DUREX Презервативи Extra safe",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/04600823A-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 8.07,
+      "lowest_price": 2.25,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-05-25",
+          13.98,
+          19.99,
+          30
+        ],
+        [
+          "2026-12-21",
+          7.99,
+          10.22,
+          22
+        ],
+        [
+          "2026-12-22",
+          2.25,
+          2.55,
+          12
+        ]
+      ],
+      "price_seen_count": 3,
       "price_signal": "buy"
     },
     {
@@ -80842,6 +82400,63 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.06,
+      "new_price_eur": 1.56,
+      "old_price": 4.09,
+      "old_price_eur": 2.09,
+      "discount_pct": 25,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.06,
+          "price_eur": 1.56,
+          "old_price": 4.09,
+          "old_price_eur": 2.09,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.06,
+      "comparison_count": 1,
+      "product_id": "kaufland-remia-барбекю-сос-black-jack",
+      "name": "Remia Барбекю сос Black Jack",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00057315_P.jpg",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 3.06,
+      "lowest_price": 3.06,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          3.06,
+          4.09,
+          25
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -86807,63 +88422,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 4.19,
-      "new_price_eur": 2.14,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 4.19,
-          "price_eur": 2.14,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 4.19,
-      "comparison_count": 1,
-      "product_id": "kaufland-коледна-звезда-ø13-см",
-      "name": "Коледна звезда Ø13 см",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20790112_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 4.19,
-      "lowest_price": 4.19,
-      "lowest_price_date": "2026-12-22",
-      "price_history": [
-        [
-          "2026-12-22",
-          4.19,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
       "store": "T-Market",
       "address": null,
       "new_price": 4.19,
@@ -89800,6 +91358,63 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.59,
+      "new_price_eur": 2.35,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.59,
+          "price_eur": 2.35,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-коледна-звезда-ø13-см",
+      "name": "Коледна звезда Ø13 см",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20790112_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 4.19,
+      "lowest_price": 4.19,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          4.19,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -95109,6 +96724,65 @@ const OFFERS_DATA = {
       "price_history": [
         [
           "2026-12-21",
+          5.99,
+          7.66,
+          22
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 5.99,
+      "new_price_eur": 3.06,
+      "old_price": 7.66,
+      "old_price_eur": 3.92,
+      "discount_pct": 22,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 119.8,
+      "price_per_kg_eur": 61.25,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": 7.66,
+          "old_price_eur": 3.92,
+          "discount_pct": 22,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 5.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-nature-of-agiva-тоалетна-вода-50g",
+      "weight_grams": 50,
+      "weight_raw": "50 мл",
+      "name": "Nature of Agiva Тоалетна вода",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800162525703_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.99,
+      "lowest_price": 5.99,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
           5.99,
           7.66,
           22
@@ -103042,69 +104716,6 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 7.99,
       "new_price_eur": 4.09,
-      "old_price": 10.22,
-      "old_price_eur": 5.23,
-      "discount_pct": 22,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 7.99,
-          "price_eur": 4.09,
-          "old_price": 10.22,
-          "old_price_eur": 5.23,
-          "discount_pct": 22,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 7.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-durex-презервативи-extra-safe",
-      "name": "Durex Презервативи Extra Safe",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/646_00079965_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 10.98,
-      "lowest_price": 7.99,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-05-25",
-          13.98,
-          19.99,
-          30
-        ],
-        [
-          "2026-12-21",
-          7.99,
-          10.22,
-          22
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 7.99,
-      "new_price_eur": 4.09,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
@@ -106536,6 +108147,63 @@ const OFFERS_DATA = {
       "discount_pct": 27,
       "valid_from": "2026-11-30",
       "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 8.99,
+          "price_eur": 4.6,
+          "old_price": 12.27,
+          "old_price_eur": 6.27,
+          "discount_pct": 27,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 8.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-finlandia-водка-lime",
+      "name": "Finlandia Водка Lime",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20074201_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 8.99,
+      "lowest_price": 8.99,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          8.99,
+          12.27,
+          27
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 8.99,
+      "new_price_eur": 4.6,
+      "old_price": 12.27,
+      "old_price_eur": 6.27,
+      "discount_pct": 27,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
       "price_per_kg": 12.84,
       "price_per_kg_eur": 6.56,
       "source_type": "promo",
@@ -106607,6 +108275,63 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 8.99,
+      "new_price_eur": 4.6,
+      "old_price": 12.27,
+      "old_price_eur": 6.27,
+      "discount_pct": 27,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 8.99,
+          "price_eur": 4.6,
+          "old_price": 12.27,
+          "old_price_eur": 6.27,
+          "discount_pct": 27,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 8.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-finlandia-водка-cranberry",
+      "name": "Finlandia Водка Cranberry",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02200640_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 8.99,
+      "lowest_price": 8.99,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          8.99,
+          12.27,
+          27
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -106774,6 +108499,63 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 7,
       "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 8.99,
+      "new_price_eur": 4.6,
+      "old_price": 12.27,
+      "old_price_eur": 6.27,
+      "discount_pct": 27,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 8.99,
+          "price_eur": 4.6,
+          "old_price": 12.27,
+          "old_price_eur": 6.27,
+          "discount_pct": 27,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 8.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-finlandia-водка-redberry",
+      "name": "Finlandia Водка Redberry",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20074200_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 8.99,
+      "lowest_price": 8.99,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          8.99,
+          12.27,
+          27
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -109063,6 +110845,63 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 9.99,
       "new_price_eur": 5.11,
+      "old_price": 15.84,
+      "old_price_eur": 8.1,
+      "discount_pct": 37,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 9.99,
+          "price_eur": 5.11,
+          "old_price": 15.84,
+          "old_price_eur": 8.1,
+          "discount_pct": 37,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 9.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-valdo-aquarius-розе-brut",
+      "name": "Valdo Aquarius Розе Brut",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20829973_P.jpg",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 9.99,
+      "lowest_price": 9.99,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          9.99,
+          15.84,
+          37
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 9.99,
+      "new_price_eur": 5.11,
       "old_price": 15.32,
       "old_price_eur": 7.83,
       "discount_pct": 35,
@@ -109112,6 +110951,63 @@ const OFFERS_DATA = {
           9.99,
           15.32,
           35
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 9.99,
+      "new_price_eur": 5.11,
+      "old_price": 16.35,
+      "old_price_eur": 8.36,
+      "discount_pct": 39,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 9.99,
+          "price_eur": 5.11,
+          "old_price": 16.35,
+          "old_price_eur": 8.36,
+          "discount_pct": 39,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 9.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-valdo-aquarius-розе",
+      "name": "Valdo Aquarius Розе",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20889106_P.jpg",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 9.99,
+      "lowest_price": 9.99,
+      "lowest_price_date": "2026-12-22",
+      "price_history": [
+        [
+          "2026-12-22",
+          9.99,
+          16.35,
+          39
         ]
       ],
       "price_seen_count": 1,
@@ -112432,6 +114328,107 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 11.29,
+      "new_price_eur": 5.77,
+      "old_price": 17.89,
+      "old_price_eur": 9.15,
+      "discount_pct": 37,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 16.13,
+      "price_per_kg_eur": 8.25,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 11.29,
+          "price_eur": 5.77,
+          "old_price": 17.89,
+          "old_price_eur": 9.15,
+          "discount_pct": 37,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 11.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-grant-s-шотландско-уиски-700g-2",
+      "weight_grams": 700,
+      "weight_raw": "0,7 л",
+      "name": "Grant's Шотландско уиски",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00052264_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 17.38,
+      "lowest_price": 11.29,
+      "lowest_price_date": "2026-12-07",
+      "price_history": [
+        [
+          "2026-06-08",
+          21.49,
+          41.99,
+          49
+        ],
+        [
+          "2026-07-06",
+          24.04,
+          41.99,
+          43
+        ],
+        [
+          "2026-09-07",
+          12.49,
+          21.47,
+          42
+        ],
+        [
+          "2026-09-14",
+          11.49,
+          17.89,
+          36
+        ],
+        [
+          "2026-10-26",
+          12.52,
+          17.89,
+          30
+        ],
+        [
+          "2026-12-07",
+          11.29,
+          17.89,
+          37
+        ],
+        [
+          "2026-12-21",
+          21.47,
+          28.63,
+          25
+        ],
+        [
+          "2026-12-22",
+          11.29,
+          17.89,
+          37
+        ]
+      ],
+      "price_seen_count": 10,
       "price_signal": "buy"
     },
     {
@@ -118992,63 +120989,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 19.17,
-      "new_price_eur": 9.8,
-      "old_price": 25.56,
-      "old_price_eur": 13.07,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 19.17,
-          "price_eur": 9.8,
-          "old_price": 25.56,
-          "old_price_eur": 13.07,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 19.17,
-      "comparison_count": 1,
-      "product_id": "kaufland-crabbie",
-      "name": "Crabbie",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00105196_P.jpg",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 19.17,
-      "lowest_price": 19.17,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          19.17,
-          25.56,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
       "store": "T-Market",
       "address": null,
       "new_price": 19.79,
@@ -119665,65 +121605,6 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
-      "new_price": 20.31,
-      "new_price_eur": 10.38,
-      "old_price": 27.09,
-      "old_price_eur": 13.85,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 29.01,
-      "price_per_kg_eur": 14.83,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 20.31,
-          "price_eur": 10.38,
-          "old_price": 27.09,
-          "old_price_eur": 13.85,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 20.31,
-      "comparison_count": 1,
-      "product_id": "kaufland-dewar-s-шотландско-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Dewar's Шотландско уиски",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/567_00052228?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 20.31,
-      "lowest_price": 20.31,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          20.31,
-          27.09,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
       "new_price": 20.39,
       "new_price_eur": 10.43,
       "old_price": null,
@@ -119788,65 +121669,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 3,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 20.43,
-      "new_price_eur": 10.45,
-      "old_price": 27.25,
-      "old_price_eur": 13.93,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 29.19,
-      "price_per_kg_eur": 14.92,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 20.43,
-          "price_eur": 10.45,
-          "old_price": 27.25,
-          "old_price_eur": 13.93,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 20.43,
-      "comparison_count": 1,
-      "product_id": "kaufland-ballantine-s-скоч-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Ballantine`s Скоч уиски",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/5010106114742_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 20.43,
-      "lowest_price": 20.43,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          20.43,
-          27.25,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -120033,65 +121855,6 @@ const OFFERS_DATA = {
         [
           "2026-11-30",
           20.67,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 20.7,
-      "new_price_eur": 10.58,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 29.57,
-      "price_per_kg_eur": 15.12,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 20.7,
-          "price_eur": 10.58,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 20.7,
-      "comparison_count": 1,
-      "product_id": "kaufland-singleton-шотландско-уиски-single-malt-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Singleton Шотландско уиски Single Malt",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00115487_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 20.7,
-      "lowest_price": 20.7,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          20.7,
           null,
           null
         ]
@@ -120299,190 +122062,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 4,
       "price_signal": "good"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 21.17,
-      "new_price_eur": 10.82,
-      "old_price": 28.23,
-      "old_price_eur": 14.43,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 30.24,
-      "price_per_kg_eur": 15.46,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 21.17,
-          "price_eur": 10.82,
-          "old_price": 28.23,
-          "old_price_eur": 14.43,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 21.17,
-      "comparison_count": 1,
-      "product_id": "kaufland-chivas-regal-шотландско-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Chivas Regal Шотландско уиски",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/080432402931_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 33.22,
-      "lowest_price": 21.17,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-05-18",
-          41.99,
-          55.21,
-          24
-        ],
-        [
-          "2026-08-17",
-          21.45,
-          28.23,
-          24
-        ],
-        [
-          "2026-10-05",
-          21.49,
-          28.23,
-          24
-        ],
-        [
-          "2026-12-14",
-          59.99,
-          72.99,
-          18
-        ],
-        [
-          "2026-12-21",
-          21.17,
-          28.23,
-          25
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 21.47,
-      "new_price_eur": 10.98,
-      "old_price": 28.63,
-      "old_price_eur": 14.64,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 30.67,
-      "price_per_kg_eur": 15.68,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 21.47,
-          "price_eur": 10.98,
-          "old_price": 28.63,
-          "old_price_eur": 14.64,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 21.47,
-      "comparison_count": 1,
-      "product_id": "kaufland-grant-s-шотландско-уиски-700g-2",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Grant's Шотландско уиски",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00080268_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 18.05,
-      "lowest_price": 11.29,
-      "lowest_price_date": "2026-12-07",
-      "price_history": [
-        [
-          "2026-05-18",
-          22.73,
-          34.99,
-          35
-        ],
-        [
-          "2026-06-08",
-          21.49,
-          41.99,
-          49
-        ],
-        [
-          "2026-07-06",
-          24.04,
-          41.99,
-          43
-        ],
-        [
-          "2026-09-07",
-          12.49,
-          21.47,
-          42
-        ],
-        [
-          "2026-09-14",
-          11.49,
-          17.89,
-          36
-        ],
-        [
-          "2026-10-26",
-          12.52,
-          17.89,
-          30
-        ],
-        [
-          "2026-12-07",
-          11.29,
-          17.89,
-          37
-        ],
-        [
-          "2026-12-21",
-          21.47,
-          28.63,
-          25
-        ]
-      ],
-      "price_seen_count": 9,
-      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -120906,83 +122485,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 22.62,
-      "new_price_eur": 11.57,
-      "old_price": 30.16,
-      "old_price_eur": 15.42,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 32.31,
-      "price_per_kg_eur": 16.52,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 22.62,
-          "price_eur": 11.57,
-          "old_price": 30.16,
-          "old_price_eur": 15.42,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 22.62,
-      "comparison_count": 1,
-      "product_id": "kaufland-grant-s-шотландско-уиски-промопакет-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Grant's Шотландско уиски промопакет",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/5900471025968_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 19.36,
-      "lowest_price": 13.79,
-      "lowest_price_date": "2026-11-23",
-      "price_history": [
-        [
-          "2026-06-08",
-          25.99,
-          41.99,
-          38
-        ],
-        [
-          "2026-10-26",
-          15.02,
-          21.47,
-          30
-        ],
-        [
-          "2026-11-23",
-          13.79,
-          21.47,
-          36
-        ],
-        [
-          "2026-12-21",
-          22.62,
-          30.16,
-          25
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -121440,83 +122942,6 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
-      "new_price": 23.0,
-      "new_price_eur": 11.76,
-      "old_price": 30.67,
-      "old_price_eur": 15.68,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 32.86,
-      "price_per_kg_eur": 16.8,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 23.0,
-          "price_eur": 11.76,
-          "old_price": 30.67,
-          "old_price_eur": 15.68,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 23.0,
-      "comparison_count": 1,
-      "product_id": "kaufland-johnnie-walker-шотландско-уиски-black-label-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Johnnie Walker Шотландско уиски Black label",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/5000267024233_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 26.61,
-      "lowest_price": 19.93,
-      "lowest_price_date": "2026-10-19",
-      "price_history": [
-        [
-          "2026-06-01",
-          42.03,
-          59.99,
-          30
-        ],
-        [
-          "2026-10-19",
-          19.93,
-          30.67,
-          35
-        ],
-        [
-          "2026-11-16",
-          21.49,
-          30.67,
-          30
-        ],
-        [
-          "2026-12-21",
-          23.0,
-          30.67,
-          25
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "good"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
       "new_price": 23.92,
       "new_price_eur": 12.23,
       "old_price": null,
@@ -121566,124 +122991,6 @@ const OFFERS_DATA = {
           23.92,
           null,
           null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 24.54,
-      "new_price_eur": 12.55,
-      "old_price": 32.72,
-      "old_price_eur": 16.73,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 35.06,
-      "price_per_kg_eur": 17.93,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 24.54,
-          "price_eur": 12.55,
-          "old_price": 32.72,
-          "old_price_eur": 16.73,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 24.54,
-      "comparison_count": 1,
-      "product_id": "kaufland-johnnie-walker-уиски-black-40-vol-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Johnnie Walker Уиски black 40% vol",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20890857_P.jpg",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 24.54,
-      "lowest_price": 24.54,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          24.54,
-          32.72,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 24.54,
-      "new_price_eur": 12.55,
-      "old_price": 32.72,
-      "old_price_eur": 16.73,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 245.4,
-      "price_per_kg_eur": 125.47,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 24.54,
-          "price_eur": 12.55,
-          "old_price": 32.72,
-          "old_price_eur": 16.73,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 24.54,
-      "comparison_count": 1,
-      "product_id": "kaufland-johnnie-walker-шотландско-уиски-промопакет-100g",
-      "weight_grams": 100,
-      "weight_raw": "2 х 50 мл",
-      "name": "Johnnie Walker Шотландско уиски промопакет",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20660608_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 24.54,
-      "lowest_price": 24.54,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          24.54,
-          32.72,
-          25
         ]
       ],
       "price_seen_count": 1,
@@ -122457,71 +123764,6 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
-      "new_price": 26.84,
-      "new_price_eur": 13.72,
-      "old_price": 35.79,
-      "old_price_eur": 18.3,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 38.34,
-      "price_per_kg_eur": 19.6,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 26.84,
-          "price_eur": 13.72,
-          "old_price": 35.79,
-          "old_price_eur": 18.3,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 26.84,
-      "comparison_count": 1,
-      "product_id": "kaufland-dewars-шотландско-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Dewars Шотландско уиски",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/7640171030609_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 18.56,
-      "lowest_price": 10.29,
-      "lowest_price_date": "2026-10-19",
-      "price_history": [
-        [
-          "2026-10-19",
-          10.29,
-          17.17,
-          40
-        ],
-        [
-          "2026-12-21",
-          26.84,
-          35.79,
-          25
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "wait"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
       "new_price": 26.99,
       "new_price_eur": 13.8,
       "old_price": null,
@@ -122579,15 +123821,15 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
-      "new_price": 27.41,
-      "new_price_eur": 14.01,
-      "old_price": 36.55,
-      "old_price_eur": 18.69,
-      "discount_pct": 25,
+      "new_price": 27.99,
+      "new_price_eur": 14.31,
+      "old_price": 41.67,
+      "old_price_eur": 21.31,
+      "discount_pct": 33,
       "valid_from": "2026-11-30",
       "valid_until": "2026-12-27",
-      "price_per_kg": 39.16,
-      "price_per_kg_eur": 20.02,
+      "price_per_kg": 39.99,
+      "price_per_kg_eur": 20.45,
       "source_type": "promo",
       "available_stores": [
         "Kaufland"
@@ -122595,22 +123837,22 @@ const OFFERS_DATA = {
       "store_prices": [
         {
           "store": "Kaufland",
-          "price": 27.41,
-          "price_eur": 14.01,
-          "old_price": 36.55,
-          "old_price_eur": 18.69,
-          "discount_pct": 25,
+          "price": 27.99,
+          "price_eur": 14.31,
+          "old_price": 41.67,
+          "old_price_eur": 21.31,
+          "discount_pct": 33,
           "source_type": "promo"
         }
       ],
       "best_price_store": "Kaufland",
-      "best_price": 27.41,
+      "best_price": 27.99,
       "comparison_count": 1,
-      "product_id": "kaufland-chivas-regal-шотландско-уиски-extra-700g",
+      "product_id": "kaufland-glenmorangie-шотландско-уиски-12-годишно-700g",
       "weight_grams": 700,
       "weight_raw": "0,7 л",
-      "name": "Chivas Regal Шотландско уиски Extra",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00057511_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "name": "Glenmorangie Шотландско уиски 12-годишно",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5010494990300_DE_P_-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "drinks",
       "emoji": "🍺",
       "is_food": false,
@@ -122621,18 +123863,48 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 27.41,
-      "lowest_price": 27.41,
-      "lowest_price_date": "2026-12-21",
+      "avg_price": 33.2,
+      "lowest_price": 27.99,
+      "lowest_price_date": "2026-10-19",
       "price_history": [
         [
+          "2026-05-18",
+          54.98,
+          81.5,
+          33
+        ],
+        [
+          "2026-10-19",
+          27.99,
+          41.67,
+          33
+        ],
+        [
+          "2026-11-23",
+          28.99,
+          43.69,
+          34
+        ],
+        [
+          "2026-12-14",
+          27.99,
+          41.67,
+          33
+        ],
+        [
           "2026-12-21",
-          27.41,
-          36.55,
+          31.25,
+          41.67,
           25
+        ],
+        [
+          "2026-12-22",
+          27.99,
+          41.67,
+          33
         ]
       ],
-      "price_seen_count": 1,
+      "price_seen_count": 6,
       "price_signal": "buy"
     },
     {
@@ -122809,65 +124081,6 @@ const OFFERS_DATA = {
           28.09,
           40.9,
           31
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 28.49,
-      "new_price_eur": 14.57,
-      "old_price": 37.99,
-      "old_price_eur": 19.42,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 40.7,
-      "price_per_kg_eur": 20.81,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 28.49,
-          "price_eur": 14.57,
-          "old_price": 37.99,
-          "old_price_eur": 19.42,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 28.49,
-      "comparison_count": 1,
-      "product_id": "kaufland-tullamore-dew-ирландско-уиски-12-годишно-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Tullamore Dew Ирландско уиски 12-годишно",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/02100382_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 28.49,
-      "lowest_price": 28.49,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          28.49,
-          37.99,
-          25
         ]
       ],
       "price_seen_count": 1,
@@ -123065,400 +124278,6 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
-      "new_price": 30.67,
-      "new_price_eur": 15.68,
-      "old_price": 40.9,
-      "old_price_eur": 20.91,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 43.81,
-      "price_per_kg_eur": 22.4,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 30.67,
-          "price_eur": 15.68,
-          "old_price": 40.9,
-          "old_price_eur": 20.91,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 30.67,
-      "comparison_count": 1,
-      "product_id": "kaufland-glen-grant-шотландско-уиски-промопакет-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Glen Grant Шотландско уиски промопакет",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00073451_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 30.67,
-      "lowest_price": 30.67,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          30.67,
-          40.9,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 30.67,
-      "new_price_eur": 15.68,
-      "old_price": 40.9,
-      "old_price_eur": 20.91,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 43.81,
-      "price_per_kg_eur": 22.4,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 30.67,
-          "price_eur": 15.68,
-          "old_price": 40.9,
-          "old_price_eur": 20.91,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 30.67,
-      "comparison_count": 1,
-      "product_id": "kaufland-singleton-шотландско-уиски-различни-видове-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Singleton Шотландско уиски различни видове",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00051879_New_teal_box?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 29.78,
-      "lowest_price": 27.99,
-      "lowest_price_date": "2026-12-07",
-      "price_history": [
-        [
-          "2026-10-05",
-          30.69,
-          40.9,
-          25
-        ],
-        [
-          "2026-12-07",
-          27.99,
-          40.9,
-          32
-        ],
-        [
-          "2026-12-21",
-          30.67,
-          40.9,
-          25
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "normal"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 30.98,
-      "new_price_eur": 15.84,
-      "old_price": 41.31,
-      "old_price_eur": 21.12,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 44.26,
-      "price_per_kg_eur": 22.63,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 30.98,
-          "price_eur": 15.84,
-          "old_price": 41.31,
-          "old_price_eur": 21.12,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 30.98,
-      "comparison_count": 1,
-      "product_id": "kaufland-dimple-шотландско-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "DIMPLE Шотландско уиски",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_02100640_P.jpg",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 30.98,
-      "lowest_price": 30.98,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-10-05",
-          30.99,
-          40.9,
-          24
-        ],
-        [
-          "2026-12-21",
-          30.98,
-          41.31,
-          25
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 31.25,
-      "new_price_eur": 15.98,
-      "old_price": 41.67,
-      "old_price_eur": 21.31,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 44.64,
-      "price_per_kg_eur": 22.82,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 31.25,
-          "price_eur": 15.98,
-          "old_price": 41.67,
-          "old_price_eur": 21.31,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 31.25,
-      "comparison_count": 1,
-      "product_id": "kaufland-glenmorangie-шотландско-уиски-12-годишно-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Glenmorangie Шотландско уиски 12-годишно",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/5010494990300_DE_P_-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 34.24,
-      "lowest_price": 27.99,
-      "lowest_price_date": "2026-10-19",
-      "price_history": [
-        [
-          "2026-05-18",
-          54.98,
-          81.5,
-          33
-        ],
-        [
-          "2026-10-19",
-          27.99,
-          41.67,
-          33
-        ],
-        [
-          "2026-11-23",
-          28.99,
-          43.69,
-          34
-        ],
-        [
-          "2026-12-14",
-          27.99,
-          41.67,
-          33
-        ],
-        [
-          "2026-12-21",
-          31.25,
-          41.67,
-          25
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "good"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 31.44,
-      "new_price_eur": 16.08,
-      "old_price": 41.92,
-      "old_price_eur": 21.43,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 44.91,
-      "price_per_kg_eur": 22.96,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 31.44,
-          "price_eur": 16.08,
-          "old_price": 41.92,
-          "old_price_eur": 21.43,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 31.44,
-      "comparison_count": 1,
-      "product_id": "kaufland-glenlivet-уиски-single-malt-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Glenlivet Уиски Single Malt",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00104858_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 31.44,
-      "lowest_price": 31.44,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          31.44,
-          41.92,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 31.44,
-      "new_price_eur": 16.08,
-      "old_price": 41.92,
-      "old_price_eur": 21.43,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 31.44,
-          "price_eur": 16.08,
-          "old_price": 41.92,
-          "old_price_eur": 21.43,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 31.44,
-      "comparison_count": 1,
-      "product_id": "kaufland-glenlivet-уиски-12-годишно",
-      "name": "Glenlivet Уиски 12-годишно",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00104799_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 31.44,
-      "lowest_price": 31.44,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          31.44,
-          41.92,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
       "new_price": 32.49,
       "new_price_eur": 16.61,
       "old_price": 40.9,
@@ -123510,65 +124329,6 @@ const OFFERS_DATA = {
           32.49,
           40.9,
           21
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 32.58,
-      "new_price_eur": 16.66,
-      "old_price": 43.45,
-      "old_price_eur": 22.22,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 46.54,
-      "price_per_kg_eur": 23.8,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 32.58,
-          "price_eur": 16.66,
-          "old_price": 43.45,
-          "old_price_eur": 22.22,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 32.58,
-      "comparison_count": 1,
-      "product_id": "kaufland-singleton-уиски-single-malt-промопакет-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Singleton Уиски Single Malt промопакет",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20890858?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 32.58,
-      "lowest_price": 32.58,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          32.58,
-          43.45,
-          25
         ]
       ],
       "price_seen_count": 1,
@@ -123756,65 +124516,6 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
-      "new_price": 33.36,
-      "new_price_eur": 17.06,
-      "old_price": 44.48,
-      "old_price_eur": 22.74,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 47.66,
-      "price_per_kg_eur": 24.37,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 33.36,
-          "price_eur": 17.06,
-          "old_price": 44.48,
-          "old_price_eur": 22.74,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 33.36,
-      "comparison_count": 1,
-      "product_id": "kaufland-aberfeldy-шотландско-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Aberfeldy Шотландско уиски",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/5000277000982_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 33.36,
-      "lowest_price": 33.36,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          33.36,
-          44.48,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
       "new_price": 33.49,
       "new_price_eur": 17.12,
       "old_price": 45.99,
@@ -123874,183 +124575,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "normal"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 34.2,
-      "new_price_eur": 17.49,
-      "old_price": 45.61,
-      "old_price_eur": 23.32,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 48.86,
-      "price_per_kg_eur": 24.98,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 34.2,
-          "price_eur": 17.49,
-          "old_price": 45.61,
-          "old_price_eur": 23.32,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 34.2,
-      "comparison_count": 1,
-      "product_id": "kaufland-chivas-regal-скоч-уиски-15-годишно-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Chivas Regal Скоч уиски 15-годишно",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00075746_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 34.2,
-      "lowest_price": 34.2,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          34.2,
-          45.61,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 34.5,
-      "new_price_eur": 17.64,
-      "old_price": 46.01,
-      "old_price_eur": 23.52,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 49.29,
-      "price_per_kg_eur": 25.2,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 34.5,
-          "price_eur": 17.64,
-          "old_price": 46.01,
-          "old_price_eur": 23.52,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 34.5,
-      "comparison_count": 1,
-      "product_id": "kaufland-bushmills-ирландско-уиски-malt-12-годишно-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Bushmills Ирландско уиски Malt 12-годишно",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20824922?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 34.5,
-      "lowest_price": 34.5,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          34.5,
-          46.01,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 34.5,
-      "new_price_eur": 17.64,
-      "old_price": 46.01,
-      "old_price_eur": 23.52,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 49.29,
-      "price_per_kg_eur": 25.2,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 34.5,
-          "price_eur": 17.64,
-          "old_price": 46.01,
-          "old_price_eur": 23.52,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 34.5,
-      "comparison_count": 1,
-      "product_id": "kaufland-glenlivet-шотландско-уиски-licenced-dram-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Glenlivet Шотландско уиски Licenced Dram",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20268282_p?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 34.5,
-      "lowest_price": 34.5,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          34.5,
-          46.01,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -124289,319 +124813,6 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
-      "new_price": 35.09,
-      "new_price_eur": 17.94,
-      "old_price": 46.79,
-      "old_price_eur": 23.92,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 50.13,
-      "price_per_kg_eur": 25.63,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 35.09,
-          "price_eur": 17.94,
-          "old_price": 46.79,
-          "old_price_eur": 23.92,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 35.09,
-      "comparison_count": 1,
-      "product_id": "kaufland-chivas-regal-шотландско-уиски-2-чаши-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Chivas Regal Шотландско уиски + 2 чаши",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00094526_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 37.04,
-      "lowest_price": 35.09,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-07",
-          38.99,
-          46.79,
-          17
-        ],
-        [
-          "2026-12-21",
-          35.09,
-          46.79,
-          25
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 35.27,
-      "new_price_eur": 18.03,
-      "old_price": 47.03,
-      "old_price_eur": 24.05,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 50.39,
-      "price_per_kg_eur": 25.76,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 35.27,
-          "price_eur": 18.03,
-          "old_price": 47.03,
-          "old_price_eur": 24.05,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 35.27,
-      "comparison_count": 1,
-      "product_id": "kaufland-glen-grant-скоч-уиски-single-malt-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Glen Grant Скоч уиски Single Malt",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00091682_GG_12YO-Box_07FEB20?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 35.27,
-      "lowest_price": 35.27,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          35.27,
-          47.03,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 35.76,
-      "new_price_eur": 18.28,
-      "old_price": 47.69,
-      "old_price_eur": 24.38,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 51.09,
-      "price_per_kg_eur": 26.12,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 35.76,
-          "price_eur": 18.28,
-          "old_price": 47.69,
-          "old_price_eur": 24.38,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 35.76,
-      "comparison_count": 1,
-      "product_id": "kaufland-aberlour-шотландско-уиски-single-malt-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Aberlour Шотландско уиски Single Malt",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00104844_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 37.38,
-      "lowest_price": 35.76,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-10-19",
-          38.99,
-          47.69,
-          18
-        ],
-        [
-          "2026-12-21",
-          35.76,
-          47.69,
-          25
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 36.04,
-      "new_price_eur": 18.43,
-      "old_price": 48.06,
-      "old_price_eur": 24.57,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 51.49,
-      "price_per_kg_eur": 26.33,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 36.04,
-          "price_eur": 18.43,
-          "old_price": 48.06,
-          "old_price_eur": 24.57,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 36.04,
-      "comparison_count": 1,
-      "product_id": "kaufland-cardhu-шотландско-уиски-single-malt-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Cardhu Шотландско уиски Single Malt",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/02100621_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 36.04,
-      "lowest_price": 36.04,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          36.04,
-          48.06,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 36.74,
-      "new_price_eur": 18.78,
-      "old_price": 48.99,
-      "old_price_eur": 25.05,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 52.49,
-      "price_per_kg_eur": 26.84,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 36.74,
-          "price_eur": 18.78,
-          "old_price": 48.99,
-          "old_price_eur": 25.05,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 36.74,
-      "comparison_count": 1,
-      "product_id": "kaufland-loch-lomond-шотландско-уиски-2-чаши-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "LOCH LOMOND Шотландско уиски + 2 чаши",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20997575?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 36.87,
-      "lowest_price": 36.74,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-11-30",
-          36.99,
-          48.99,
-          24
-        ],
-        [
-          "2026-12-21",
-          36.74,
-          48.99,
-          25
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
       "new_price": 37.99,
       "new_price_eur": 19.42,
       "old_price": 46.99,
@@ -124724,71 +124935,6 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
-      "new_price": 38.34,
-      "new_price_eur": 19.6,
-      "old_price": 51.12,
-      "old_price_eur": 26.14,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 54.77,
-      "price_per_kg_eur": 28.0,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 38.34,
-          "price_eur": 19.6,
-          "old_price": 51.12,
-          "old_price_eur": 26.14,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 38.34,
-      "comparison_count": 1,
-      "product_id": "kaufland-bushmills-ирландско-уиски-40-vol-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Bushmills Ирландско уиски 40% vol",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20728518_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 30.66,
-      "lowest_price": 22.99,
-      "lowest_price_date": "2026-10-19",
-      "price_history": [
-        [
-          "2026-10-19",
-          22.99,
-          30.61,
-          25
-        ],
-        [
-          "2026-12-21",
-          38.34,
-          51.12,
-          25
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "wait"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
       "new_price": 39.99,
       "new_price_eur": 20.45,
       "old_price": 81.75,
@@ -124899,189 +125045,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 40.64,
-      "new_price_eur": 20.78,
-      "old_price": 54.19,
-      "old_price_eur": 27.71,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 58.06,
-      "price_per_kg_eur": 29.69,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 40.64,
-          "price_eur": 20.78,
-          "old_price": 54.19,
-          "old_price_eur": 27.71,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 40.64,
-      "comparison_count": 1,
-      "product_id": "kaufland-johnnie-walker-шотландско-уиски-15-годишно-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Johnnie Walker Шотландско уиски 15-годишно",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00067850_P.jpg",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 40.64,
-      "lowest_price": 40.64,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          40.64,
-          54.19,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 43.49,
-      "new_price_eur": 22.24,
-      "old_price": 57.99,
-      "old_price_eur": 29.65,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 62.13,
-      "price_per_kg_eur": 31.77,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 43.49,
-          "price_eur": 22.24,
-          "old_price": 57.99,
-          "old_price_eur": 29.65,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 43.49,
-      "comparison_count": 1,
-      "product_id": "kaufland-the-glenlivet-уиски-single-malt-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "The Glenlivet Уиски Single Malt",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/5000299295021_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 43.49,
-      "lowest_price": 43.49,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          43.49,
-          57.99,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 44.24,
-      "new_price_eur": 22.62,
-      "old_price": 58.99,
-      "old_price_eur": 30.16,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 63.2,
-      "price_per_kg_eur": 32.31,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 44.24,
-          "price_eur": 22.62,
-          "old_price": 58.99,
-          "old_price_eur": 30.16,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 44.24,
-      "comparison_count": 1,
-      "product_id": "kaufland-bunnahabhain-шотландско-уиски-0-7-л-2-чаши-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Bunnahabhain Шотландско уиски 0,7 л + 2 чаши",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20999164?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 43.12,
-      "lowest_price": 41.99,
-      "lowest_price_date": "2026-11-30",
-      "price_history": [
-        [
-          "2026-11-30",
-          41.99,
-          58.99,
-          29
-        ],
-        [
-          "2026-12-21",
-          44.24,
-          58.99,
-          25
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -125200,107 +125163,6 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
-      "new_price": 45.99,
-      "new_price_eur": 23.51,
-      "old_price": 61.32,
-      "old_price_eur": 31.35,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 65.7,
-      "price_per_kg_eur": 33.59,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 45.99,
-          "price_eur": 23.51,
-          "old_price": 61.32,
-          "old_price_eur": 31.35,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 45.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-glenfiddich-шотландско-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Glenfiddich Шотландско уиски",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00057939_P.jpg",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 45.25,
-      "lowest_price": 32.32,
-      "lowest_price_date": "2026-11-16",
-      "price_history": [
-        [
-          "2026-10-05",
-          33.99,
-          45.5,
-          25
-        ],
-        [
-          "2026-10-26",
-          77.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-02",
-          41.99,
-          61.32,
-          32
-        ],
-        [
-          "2026-11-16",
-          32.32,
-          46.18,
-          30
-        ],
-        [
-          "2026-11-23",
-          33.99,
-          46.18,
-          26
-        ],
-        [
-          "2026-12-07",
-          41.99,
-          61.32,
-          32
-        ],
-        [
-          "2026-12-14",
-          33.99,
-          46.18,
-          26
-        ],
-        [
-          "2026-12-21",
-          45.99,
-          61.32,
-          25
-        ]
-      ],
-      "price_seen_count": 9,
-      "price_signal": "normal"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
       "new_price": 47.99,
       "new_price_eur": 24.54,
       "old_price": 69.99,
@@ -125415,124 +125277,6 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
-      "new_price": 48.69,
-      "new_price_eur": 24.89,
-      "old_price": 64.93,
-      "old_price_eur": 33.2,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 69.56,
-      "price_per_kg_eur": 35.57,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 48.69,
-          "price_eur": 24.89,
-          "old_price": 64.93,
-          "old_price_eur": 33.2,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 48.69,
-      "comparison_count": 1,
-      "product_id": "kaufland-glenmorangie-шотландско-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Glenmorangie Шотландско уиски",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20857213_P.jpg",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 48.69,
-      "lowest_price": 48.69,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          48.69,
-          64.93,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 49.46,
-      "new_price_eur": 25.29,
-      "old_price": 65.95,
-      "old_price_eur": 33.72,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 70.66,
-      "price_per_kg_eur": 36.13,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 49.46,
-          "price_eur": 25.29,
-          "old_price": 65.95,
-          "old_price_eur": 33.72,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 49.46,
-      "comparison_count": 1,
-      "product_id": "kaufland-dalwhinnie-шотландско-уиски-15-годишно-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Dalwhinnie Шотландско уиски 15-годишно",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00095991_P.jpg",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 49.46,
-      "lowest_price": 49.46,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          49.46,
-          65.95,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
       "new_price": 49.99,
       "new_price_eur": 25.56,
       "old_price": 69.99,
@@ -125639,124 +125383,6 @@ const OFFERS_DATA = {
           49.99,
           69.99,
           29
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 51.34,
-      "new_price_eur": 26.25,
-      "old_price": 68.46,
-      "old_price_eur": 35.0,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 73.34,
-      "price_per_kg_eur": 37.5,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 51.34,
-          "price_eur": 26.25,
-          "old_price": 68.46,
-          "old_price_eur": 35.0,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 51.34,
-      "comparison_count": 1,
-      "product_id": "kaufland-chivas-regal-шотландско-уиски-18-годишно-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Chivas Regal Шотландско уиски 18-годишно",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/5000299225004_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 51.34,
-      "lowest_price": 51.34,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          51.34,
-          68.46,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 53.29,
-      "new_price_eur": 27.25,
-      "old_price": 71.06,
-      "old_price_eur": 36.33,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 71.05,
-      "price_per_kg_eur": 36.33,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 53.29,
-          "price_eur": 27.25,
-          "old_price": 71.06,
-          "old_price_eur": 36.33,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 53.29,
-      "comparison_count": 1,
-      "product_id": "kaufland-balvenie-шотландско-уиски-single-malt-750g",
-      "weight_grams": 750,
-      "weight_raw": "0,75 л",
-      "name": "Balvenie Шотландско уиски Single Malt",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20270413_P.jpg",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 53.29,
-      "lowest_price": 53.29,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          53.29,
-          71.06,
-          25
         ]
       ],
       "price_seen_count": 1,
@@ -125892,6 +125518,95 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
+      "price_signal": "wait"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 59.99,
+      "new_price_eur": 30.67,
+      "old_price": 72.99,
+      "old_price_eur": 37.32,
+      "discount_pct": 18,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 85.7,
+      "price_per_kg_eur": 43.82,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 59.99,
+          "price_eur": 30.67,
+          "old_price": 72.99,
+          "old_price_eur": 37.32,
+          "discount_pct": 18,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 59.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-chivas-regal-шотландско-уиски-700g",
+      "weight_grams": 700,
+      "weight_raw": "0,7 л",
+      "name": "Chivas Regal Шотландско уиски",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00073470_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 37.68,
+      "lowest_price": 21.17,
+      "lowest_price_date": "2026-12-21",
+      "price_history": [
+        [
+          "2026-05-18",
+          41.99,
+          55.21,
+          24
+        ],
+        [
+          "2026-08-17",
+          21.45,
+          28.23,
+          24
+        ],
+        [
+          "2026-10-05",
+          21.49,
+          28.23,
+          24
+        ],
+        [
+          "2026-12-14",
+          59.99,
+          72.99,
+          18
+        ],
+        [
+          "2026-12-21",
+          21.17,
+          28.23,
+          25
+        ],
+        [
+          "2026-12-22",
+          59.99,
+          72.99,
+          18
+        ]
+      ],
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -126384,65 +126099,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 99.69,
-      "new_price_eur": 50.97,
-      "old_price": 132.93,
-      "old_price_eur": 67.97,
-      "discount_pct": 25,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 142.41,
-      "price_per_kg_eur": 72.81,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 99.69,
-          "price_eur": 50.97,
-          "old_price": 132.93,
-          "old_price_eur": 67.97,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 99.69,
-      "comparison_count": 1,
-      "product_id": "kaufland-lagavulin-скоч-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Lagavulin Скоч уиски",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20037910_P.jpg",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 99.69,
-      "lowest_price": 99.69,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-12-21",
-          99.69,
-          132.93,
-          25
-        ]
-      ],
-      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -361976,5 +361632,5 @@ const OFFERS_DATA = {
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800032070272_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     }
   ],
-  "catalog_products": 63529
+  "catalog_products": 63562
 };
