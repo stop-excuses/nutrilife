@@ -1,6 +1,6 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-12-24T11:02:54.062689Z",
-  "total_products": 63589,
+  "generated_at": "2026-12-24T12:52:19.723422Z",
+  "total_products": 63624,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -277,7 +277,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-крина-маслен-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -617,7 +617,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-био-manfuso-нарязани-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -1211,7 +1211,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-био-bio-gourmet-черен-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -1288,7 +1288,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-бутче-пиле-охладено-прясно-тарелка-пилко",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -1523,7 +1523,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-български-имало-едно-време-1-кг-крина-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -1960,7 +1960,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-кърнаре-400-гр-вакуум-farm-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -2106,7 +2106,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-jacobs-монарх-250-г-мляно-2201023-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -2244,7 +2244,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-jacobs-монарх-интенз-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -2528,7 +2528,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-филе-пиле-охладено-насипно-градус-произход-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -2969,7 +2969,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-вино-мерло-симбиоза-750-мл-винарна-братанови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -3107,7 +3107,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-кърнаре-400-гр-вакуум-farm-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -3615,7 +3615,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-вино-мерло-сира-келъ-марияж-750-мл-винарна-братанови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -3807,7 +3807,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-кроасан-lotto-крем-ванилия-и-череша-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -3929,7 +3929,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-кроасан-bauli-каисия-50-гр-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -4019,6 +4019,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.38,
           "old_price": 0.84,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.84,
+          "price_eur": 0.43,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.74,
@@ -4051,7 +4059,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-кроасан-bauli-череша-50-гр-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -4141,6 +4149,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.38,
           "old_price": 0.84,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.84,
+          "price_eur": 0.43,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.74,
@@ -4388,7 +4404,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-колбас-телешки-300-гр-вакуум-тандем-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -4568,7 +4584,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-каша-jotis-cremilac-пълноз-с-овес-и-мляко-200-гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -5238,7 +5254,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-septona-зелена-ябълка-антибакт-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -5360,6 +5376,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.3,
           "old_price": 0.76,
           "discount_pct": 22
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.76,
+          "price_eur": 0.39,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.59,
@@ -5496,7 +5520,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-кроасан-7-days-макс-дабъл-ванилия-и-ягода-92-гр-92g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -5674,7 +5698,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-hankies-зелена-ябълка-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -5836,7 +5860,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-hankies-портокал-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -6217,7 +6241,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-зелен-крина-420-гр-консерва-420g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -6678,7 +6702,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-piperka-на-кубчета-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -6778,7 +6802,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-домати-мисота-на-кубчета-425-мл-425g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -6931,7 +6955,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-к-т-кърпи-влажни-septona-зелена-ябълка-4х15-бр-антибакт",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -7151,7 +7175,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-rosso-цели-белени-400-гр-консерва-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -7243,7 +7267,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-зелен-leda-млечен-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -7357,7 +7381,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-антибакт-hankies-зелена-ябълка-4x15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -7535,7 +7559,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-антибакт-hankies-портокал-4x15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -7715,7 +7739,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-био-manfuso-белени-пюре-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -8151,7 +8175,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-septona-зелена-ябълка-60-бр-антибакт",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -8729,7 +8753,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-бор-чвор-без-лактоза-200-гр-вакуум-рп-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -8893,7 +8917,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-наденички-луканкови-удивителни-200-гр-вакуум-бони-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -9009,7 +9033,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-оцет-ябълков-натурален-700-мл-рет-пидакев-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -9083,7 +9107,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-каша-jotis-cremilac-пшенична-ябълка-круша-мляко-200-гр-6-м-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -9400,7 +9424,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-беленско-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -9458,11 +9482,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.9,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.39,
+          "price_eur": 1.73,
+          "old_price": 5.68,
+          "discount_pct": 40
         }
       ],
       "lowest_price": 2.99,
       "lowest_price_date": "2026-04-14",
-      "avg_price": 4.9
+      "avg_price": 4.71
     },
     {
       "name": "РОЛЦА МИНИ FILOSOPHY БУТЕР СЪС СИРЕНЕ ФЕТА 500 ГР *",
@@ -9547,7 +9579,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-lacrima-екстра-350-гр-вакуум-рп-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -10085,7 +10117,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-зелени-без-костилка-регина-гърция",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -10135,11 +10167,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.76,
           "old_price": 6.39,
           "discount_pct": 16
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.39,
+          "price_eur": 3.27,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.99,
       "lowest_price_date": "2026-04-14",
-      "avg_price": 5.82
+      "avg_price": 5.9
     },
     {
       "name": "СИРЕНЕ С ТРЮФЕЛ ФЕРМА ГЕОРГИЕВ 200 ГР FARM",
@@ -10387,7 +10427,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-лесидрен-800-г-кутия-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -10543,7 +10583,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-500-гр-маджаров-знп-кутия-рп-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -10692,7 +10732,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-саяна-знп-700-гр-вакуум-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -10894,7 +10934,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-hochland-400-гр-кутия-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -11003,7 +11043,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-сердика-700-гр-вакуум-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -11188,7 +11228,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-боженци-вакуум",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -11353,7 +11393,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-ел-би-800-гр-вакуум-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -11754,7 +11794,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-arriva-млечен-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -12116,7 +12156,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-ориз-arriva-бисерен-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -12343,7 +12383,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-каша-jotis-cremilac-оризова-с-мляко-200-гр-над-4-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -12523,7 +12563,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-брашно-doves-farm-оризово-без-глутен-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -12608,7 +12648,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-бут-свински-без-кост-произход-българия-мк-ловеч",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -12765,7 +12805,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-бут-свински-без-кост-произход-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -12914,7 +12954,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-бут-свински-без-кост-произход-българия-смм-комерс",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -13047,7 +13087,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-бут-свински-без-кост-произход-българия-сараи-разлог",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -13180,7 +13220,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-бут-свински-без-кост-произход-българия-мк-братя-радеви",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -13430,7 +13470,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-бут-свински-без-кост-произход-българия-оливия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -13563,7 +13603,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-бут-свински-без-кост-произход-българия-булмес",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -13695,7 +13735,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-брашно-doves-farm-за-бял-хляб-без-глутен-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -13771,7 +13811,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-брашно-doves-farm-за-черен-хляб-без-глутен-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -14423,7 +14463,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-саяна-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -14571,7 +14611,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кроасан-22-carats-duo-какао-и-мляко-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -14725,7 +14765,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-кроасан-7-days-макс-дабъл-ванилия-и-вишна-92-гр-92g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -14903,7 +14943,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/nuts.svg",
       "product_id": "fantastico-кроасан-7-days-макс-крем-лешник-92-гр-92g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -15076,7 +15116,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/nuts.svg",
       "product_id": "fantastico-кроасан-7-days-макс-дабъл-кокос-и-какао-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -15256,7 +15296,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/nuts.svg",
       "product_id": "fantastico-кроасан-lotto-крем-какао-и-лешник-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -15378,7 +15418,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-hankies-травел-лимон-15-бр-плътни",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -15542,7 +15582,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-верея-2-9-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -15626,7 +15666,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-елена-2-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -15766,7 +15806,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-пробиотик-3-6-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -15882,7 +15922,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/mince.svg",
       "product_id": "fantastico-мляко-кисело-каимакани-фермерско-3-6-400-гр-farm-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -16274,7 +16314,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-бор-чвор-3-6-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -16374,7 +16414,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-мургаш-по-знп-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -16540,7 +16580,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-бор-чвор-без-лактоза-3-6-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -16640,7 +16680,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-брашно-мелко-тип-500-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "ingredients_raw": "Пшенично брашно, Регулатор на киселинността: аскорбинова киселина, Ензими,",
       "ingredients_flags": [],
       "junk_count": 0,
@@ -16793,7 +16833,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-домлян-3-6-500-гр-рп-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -16912,7 +16952,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-саяна-125-гр-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -17010,11 +17050,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.65,
           "old_price": 1.82,
           "discount_pct": 30
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.82,
+          "price_eur": 0.93,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.92,
       "lowest_price_date": "2026-05-21",
-      "avg_price": 1.5
+      "avg_price": 1.53
     },
     {
       "name": "*МАКАРОНИ DELVERDE ПЕНЕ ЗИТА РИГАТЕ 500 ГР ПАКЕТ IMPORT",
@@ -17244,7 +17292,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-бисквити-роден-краи-обикновени-мед-и-масло-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -17342,11 +17390,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.52,
           "old_price": 1.19,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.19,
+          "price_eur": 0.61,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.92,
       "lowest_price_date": "2026-10-08",
-      "avg_price": 1.08
+      "avg_price": 1.09
     },
     {
       "name": "МАКАРОНИ MELISSA ФУСИЛИ 500 ГР",
@@ -17376,7 +17432,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-melissa-фусили-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -17508,7 +17564,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "fantastico-спагети-melissa-номер-10-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -17640,7 +17696,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-melissa-пене-ригате-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -17772,7 +17828,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-melissa-фарфале-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -17904,7 +17960,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-melissa-кончилиети-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -18036,7 +18092,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-melissa-звездички-500-гр-стелини-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -18168,7 +18224,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-melissa-орзо-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -18352,7 +18408,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-liguori-пене-ригате-500-гр-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -18476,7 +18532,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-liguori-фарфале-500-гр-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -18600,7 +18656,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-liguori-фусили-500-гр-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -18724,7 +18780,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-бисквити-детство-мое-petit-beurre-масло-220-гр-пакет-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -18856,7 +18912,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-маджаров-без-лактоза-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -19054,7 +19110,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-био-кисело-harmonica-3-6-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -19160,7 +19216,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-к-т-кърпи-влажни-septona-антибакт-лимон-4бр-х-15бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -19380,7 +19436,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-макарони-миско-салингари-66-мидички-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -19488,7 +19544,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-био-harmonica-2-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -19586,7 +19642,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-антибакт-hankies-лимон-4x15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -19766,7 +19822,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-стела-орзо-500-гр-арпа-фиде-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -19898,7 +19954,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-стела-пружини-500-гр-аморозо-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -20030,7 +20086,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-миско-фусили-пълнозърнести-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -20276,7 +20332,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-deutsche-markenbutter-крави-125-гр-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -20446,7 +20502,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-septona-лимон-60-бр-антибакт",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -20666,7 +20722,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-стела-трицветни-фусили-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -20806,7 +20862,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-антибакт-hankies-xl-лимон-4х15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -20922,7 +20978,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-бор-чвор-без-лактоза-3-2-1-л-рп-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -21020,7 +21076,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпички-влажни-hankies-лимон-72-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -21287,7 +21343,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-deutsche-markenbutter-крави-82-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -21706,7 +21762,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-каша-jotis-cremilac-пшенична-бисквити-с-мляко-200-гр-над-6-м-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -21828,7 +21884,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-бор-чвор-250-гр-рп-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -21936,7 +21992,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-домлян-230-гр-вакуум-рп-230g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -22164,7 +22220,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-бор-чвор-без-лактоза-200гр-вак-рп-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -22697,7 +22753,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-jacobs-brazil-colombia-200-г-мляно-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -22851,7 +22907,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-jacobs-uganda-kenya-200-г-мляно-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -23047,7 +23103,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-elle-vire-ролка-82-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -23231,7 +23287,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-каламата-стафида-печени",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -23305,7 +23361,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-саяна-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -23528,7 +23584,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-kimbo-intenso-250-г-мляно-вакуум-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -23650,11 +23706,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.99,
           "old_price": 6.9,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.9,
+          "price_eur": 3.53,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.99,
       "lowest_price_date": "2026-06-11",
-      "avg_price": 6.21
+      "avg_price": 6.25
     },
     {
       "name": "Bonavita Мюсли Granola 500 г",
@@ -23724,7 +23788,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-kimbo-classico-250-г-мляно-вакуум-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -23830,11 +23894,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.06,
           "old_price": 7.05,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 7.05,
+          "price_eur": 3.6,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.19,
       "lowest_price_date": "2026-10-08",
-      "avg_price": 6.46
+      "avg_price": 6.5
     },
     {
       "name": "КАФЕ KIMBO AROMA ITALIANO 250 Г МЛЯНО ВАКУУМ",
@@ -23862,7 +23934,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-kimbo-aroma-italiano-250-г-мляно-вакуум-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -23968,11 +24040,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.06,
           "old_price": 7.1,
           "discount_pct": 16
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 7.1,
+          "price_eur": 3.63,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.55,
       "lowest_price_date": "2026-09-10",
-      "avg_price": 6.47
+      "avg_price": 6.51
     },
     {
       "name": "Краве масло",
@@ -24097,7 +24177,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-melitta-exccelent-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -24219,7 +24299,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-лесидрен-700-г-вакуум-рп-farm-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -24425,7 +24505,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-lavazza-qualita-oro-250-г-мляно-вакуум-161-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -24539,7 +24619,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-lavazza-еспресо-100-арабика-250-г-мляно-148-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -24703,7 +24783,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-davidoff-еспресо-57-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -24949,7 +25029,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-tchibo-ексклузив-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -25095,7 +25175,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-tchibo-ексклузив-intense-250-г-мляно-пакет-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -25241,7 +25321,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-каракачанка-вакуум",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -25663,7 +25743,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-lavazza-еспресо-250-г-мляно-мет-кутия-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -25769,7 +25849,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-lavazza-qualita-oro-250-г-мляно-мет-кутия-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -25854,7 +25934,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-kimbo-aroma-gold-100-арабика-250-г-мет-кутия-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -25992,7 +26072,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-kimbo-aroma-gold-100-арабика-250-г-мляно-вакуум-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -26130,7 +26210,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-kimbo-без-кофеин-250-г-мляно-вакуум-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -26326,7 +26406,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-illy-мляно-250-г-мет-кутия-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -26464,7 +26544,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-illy-без-кофеин-мляно-250-г-метална-кутия-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -26602,7 +26682,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-kimbo-espresso-napoli-250-г-мляно-вакуум-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -26724,7 +26804,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върдж-mediterraneo-1-л-coppini-import-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -26798,11 +26878,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.6,
           "old_price": 10.99,
           "discount_pct": 18
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 10.99,
+          "price_eur": 5.62,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 8.69,
       "lowest_price_date": "2026-04-14",
-      "avg_price": 9.75
+      "avg_price": 9.87
     },
     {
       "name": "КАФЕ DABOV ETHIOPIA BY DABOV 200.8 Г МЛЯНО",
@@ -26880,7 +26968,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-bialetti-perfetto-moka-caramello-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -27222,7 +27310,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-лакта-3-toddler-за-деца-1-3-год-400-гр-кутия-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -27394,7 +27482,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-ведра-brazil-100-арабика-200-г-мляно-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -27532,7 +27620,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-саяна-насипен-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -27654,11 +27742,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.98,
           "old_price": 12.99,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 12.99,
+          "price_eur": 6.64,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 7.99,
       "lowest_price_date": "2026-08-06",
-      "avg_price": 11.42
+      "avg_price": 11.52
     },
     {
       "name": "КАФЕ KIMBO ESPRESSO NAPOLI 250 Г МЛЯНО МЕТ. КУТИЯ",
@@ -27686,7 +27782,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-kimbo-espresso-napoli-250-г-мляно-мет-кутия-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -27996,7 +28092,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-noa-arise-200-г-мляно-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -28202,7 +28298,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-ралер-насипен-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -28300,7 +28396,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-noa-all-senses-200-г-мляно-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -28589,7 +28685,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-topfer-био-за-деца-преходно-500-гр-12-м-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -28923,7 +29019,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-eduscho-espresso-classic-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -29072,7 +29168,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-eduscho-espresso-intenso-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -29226,7 +29322,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-таджaска-без-костилка-в-слънч-масло-кг-италия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -29429,7 +29525,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-melitta-bar-selection-crema-intense-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -29530,7 +29626,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-melitta-bar-selection-espresso-intense-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -29631,7 +29727,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-melitta-bar-selection-espresso-classic-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -29732,7 +29828,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-tchibo-gold-selection-1-кг-зърна-пакет-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -29857,7 +29953,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-costa-signature-medium-8-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -30014,7 +30110,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-costa-crema-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -30216,7 +30312,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-vergnano-gran-aroma-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -30349,7 +30445,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-kimbo-aroma-gold-100-арабика-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -30548,7 +30644,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-македонка-люта-360-гр-вакуум-деликатес-житница-360g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -30681,7 +30777,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-салам-бургас-нашата-трапеза-300-гр-вакуум-лалов-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -30867,7 +30963,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-салам-шпек-деликатесен-300-гр-вакуум-мк-братя-радеви-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -30944,7 +31040,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-салам-шпек-пресен-300-гр-вакуум-мк-братя-радеви-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -31021,7 +31117,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-салам-бургас-червен-етикет-260-гр-вакуум-кен-260g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -31377,7 +31473,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сердика-бяло-саламурено-сирене-от-краве-мляко-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -31518,7 +31614,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кренвирши-пуешки-витрина-браво-пр-д-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -31600,11 +31696,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.57,
           "old_price": 7.99,
           "discount_pct": 13
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 7.99,
+          "price_eur": 4.09,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 5.99,
       "lowest_price_date": "2026-11-05",
-      "avg_price": 7.14
+      "avg_price": 7.22
     },
     {
       "name": "СИТОВО БЯЛО САЛАМУРЕНО СИРЕНЕ ОТ КРАВЕ МЛЯКО Б-Я",
@@ -31627,7 +31731,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-ситово-бяло-саламурено-сирене-от-краве-мляко-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -32185,7 +32289,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-салам-шпек-московскии-сервелат-витрина-елко",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -32792,7 +32896,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-22-carats-какаов-крем-55-гр-55g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -33020,7 +33124,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-захар-1-кг-захира-кристал-пакет-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -33169,7 +33273,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-22-carats-какаов-крем-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -33482,7 +33586,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-7-days-макс-крем-брюле-92-гр-92g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -33655,7 +33759,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-7-days-макс-крем-какао-92-гр-92g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -33828,7 +33932,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-7-days-макс-дабъл-какао-и-ванилия-92-гр-92g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -34001,7 +34105,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-7-days-макс-крем-ванилия-и-бисквити-92-гр-92g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -34174,7 +34278,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-7-days-макс-горски-плодове-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -34347,7 +34451,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peanuts.svg",
       "product_id": "fantastico-кроасан-7-days-макс-фъстъци-и-какао-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -34520,7 +34624,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-lotto-вкус-италианско-пенливо-вино-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -34637,7 +34741,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-lotto-крем-какао-и-ванилия-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -34754,7 +34858,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-травел-hankies-15-бр-каси",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -35022,7 +35126,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-bauli-шоколад-50-гр-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -35112,6 +35216,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.38,
           "old_price": 0.84,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.84,
+          "price_eur": 0.43,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.74,
@@ -35139,7 +35251,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-bauli-крем-ванилия-50-гр-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -35229,6 +35341,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.38,
           "old_price": 0.84,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.84,
+          "price_eur": 0.43,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.74,
@@ -35256,7 +35376,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-роден-краи-120-гр-120g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -35338,6 +35458,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.37,
           "old_price": 0.85,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.85,
+          "price_eur": 0.43,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.68,
@@ -35492,7 +35620,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-roshen-аеро-млечен-80-гр-каси-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -35734,7 +35862,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-safeguard-класик-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -35843,7 +35971,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-safeguard-лаика-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -35952,7 +36080,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-safeguard-алое-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -36061,7 +36189,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-кристал-130-гр-пакет-130g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -36178,7 +36306,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-aquafresh-standart-medium-1бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -36287,7 +36415,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-изгрев-победа-182-гр-182g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -36707,7 +36835,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-пти-бьор-225-гр-пападополус-225g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -36816,7 +36944,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-пти-бьор-пълноз-225-гр-пападо-225g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -36925,7 +37053,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-препарат-за-съдове-фея-магнолия-балсам-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -37047,6 +37175,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.47,
           "old_price": 1.02,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.02,
+          "price_eur": 0.52,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.92,
@@ -37081,7 +37217,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "fantastico-препарат-за-съдове-фея-лимон-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -37203,6 +37339,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.47,
           "old_price": 1.02,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.02,
+          "price_eur": 0.52,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.92,
@@ -37230,7 +37374,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-препарат-за-съдове-фея-балсам-орхидея-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -37352,6 +37496,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.47,
           "old_price": 1.02,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.02,
+          "price_eur": 0.52,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.92,
@@ -37386,7 +37538,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "fantastico-препарат-за-съдове-фея-ябълка-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -37508,6 +37660,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.47,
           "old_price": 1.02,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.02,
+          "price_eur": 0.52,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.92,
@@ -38003,7 +38163,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-роден-краи-обикновени-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -38101,11 +38261,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.52,
           "old_price": 1.19,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.19,
+          "price_eur": 0.61,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.92,
       "lowest_price_date": "2026-10-08",
-      "avg_price": 1.08
+      "avg_price": 1.09
     },
     {
       "name": "CHEF CARLO",
@@ -38165,7 +38333,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-детство-мое-200-гр-кармела-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -38314,7 +38482,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-детство-мое-какао-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -38463,7 +38631,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кус-кус-melissa-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -38670,7 +38838,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-млечен-80-гр-каси-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -38824,11 +38992,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.51,
           "old_price": 1.27,
           "discount_pct": 22
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.27,
+          "price_eur": 0.65,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.69,
       "lowest_price_date": "2026-09-03",
-      "avg_price": 1.03
+      "avg_price": 1.04
     },
     {
       "name": "ШОКОЛАД LACMI МЛЕЧЕН 90 ГР",
@@ -38851,7 +39027,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-lacmi-млечен-90-гр-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -39024,7 +39200,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-ная-какао-180-гр-180g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -39122,11 +39298,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.58,
           "old_price": 1.28,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.28,
+          "price_eur": 0.65,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.96,
       "lowest_price_date": "2026-10-08",
-      "avg_price": 1.16
+      "avg_price": 1.17
     },
     {
       "name": "БИСКВИТИ ОБИКНОВЕНИ НАЯ КЛАСИК 180 ГР",
@@ -39149,7 +39333,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-ная-класик-180-гр-180g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -39247,11 +39431,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.58,
           "old_price": 1.28,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.28,
+          "price_eur": 0.65,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.96,
       "lowest_price_date": "2026-10-08",
-      "avg_price": 1.16
+      "avg_price": 1.17
     },
     {
       "name": "Хот-Дог От Billa пекарна 100 г Billa Ready",
@@ -39380,7 +39572,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-детство-мое-petit-beurre-пълнозърнести-220-гр-пакет-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -39772,7 +39964,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-своге-фин-млечен-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -39929,7 +40121,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кус-кус-миско-60-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -40112,7 +40304,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-слънце-230-гр-победа-230g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -40417,7 +40609,9 @@ const ALL_PRODUCTS_DATA = {
       "is_bulk_worthy": false,
       "is_long_lasting": true,
       "health_score": 5,
-      "diet_tags": [],
+      "diet_tags": [
+        "budget"
+      ],
       "macros": null,
       "is_junk": false,
       "is_high_protein": false,
@@ -40425,7 +40619,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/537567fa-0ec9-43b2-a7fe-45195da5bc4b.png",
       "product_id": "billa-palmolive-тоалетен-сапун-90-г-90g",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -40451,11 +40645,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.52,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 0.65,
+          "price_eur": 0.33,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.65,
       "lowest_price_date": "2026-10-08",
-      "avg_price": 0.99
+      "avg_price": 0.9
     },
     {
       "name": "КЪРПИ ВЛАЖНИ АНТИБАКТ. HANKIES 4X15 БР",
@@ -40478,7 +40680,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-антибакт-hankies-4x15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -40658,7 +40860,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-стела-тромпетини-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -40783,7 +40985,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-hankies-extra-safe-антибакт-4х12-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -41241,7 +41443,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "billa-супер-цена-milka-кроасан-50-г-50g",
-      "last_seen": "2026-07-03",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -41259,11 +41461,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.79,
           "old_price": 1.94,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 1.49,
-      "lowest_price_date": "2026-04-14",
-      "avg_price": 1.52
+      "lowest_price": 0.89,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 1.31
     },
     {
       "name": "Супер цена - Млечен шоколад 80 г Произход - България",
@@ -41397,7 +41607,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-agiva-hygiene-розови-антибакт-72-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -41474,7 +41684,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-agiva-hygiene-сини-антибакт-72-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -41551,7 +41761,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-точени-фамилия-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -41740,7 +41950,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кори-точени-фамилия-за-баклава-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -42325,7 +42535,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-idc-с-активен-въглен-75-г-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -42484,7 +42694,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-bio-care-charcoal-gold-с-активен-въглен-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -42545,7 +42755,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-bio-care-нефрит-и-сребро-medium-1-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -42606,7 +42816,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-bio-care-gold-със-злато-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -42667,7 +42877,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-bio-care-silver-със-сребро-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -42728,7 +42938,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-idc-натурален-кокос-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -42974,7 +43184,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-пенливо-la-fiesta-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -43215,7 +43425,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-антибакт-hankies-xl-4x15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -43324,7 +43534,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпички-влажни-hankies-clean-protect-72-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -44351,7 +44561,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-фреш-енд-минти-125-мл-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -44492,7 +44702,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-хамбургски-300-гр-вакуум-тандем-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -44665,7 +44875,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-камчия-300-гр-вакуум-тандем-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -44915,7 +45125,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-ф-вкус-едросмляна-560-гр-буркан-560g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -45048,7 +45258,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-active-white-125-мл-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -45173,7 +45383,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-хербал-125-мл-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -45314,7 +45524,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-маилд-енд-минти-125-мл-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -45455,7 +45665,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-active-fresh-125-мл-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -45633,7 +45843,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-закуска-с-какао-355г-победа-355g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -45766,7 +45976,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-dream-sc-anti-parodontit-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -45827,7 +46037,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-dream-sc-repair-protect-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -45888,7 +46098,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-dream-sc-sensitive-care-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -45949,7 +46159,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-dream-sc-whitening-care-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -46010,7 +46220,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-dream-sc-instant-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -46071,7 +46281,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-dream-sc-multi-protect-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -46132,7 +46342,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-charcoal-whitening-295-гр-295g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -46259,7 +46469,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-white-one-optic-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -46416,7 +46626,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-white-charcoal-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -46573,7 +46783,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-white-one-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -46730,7 +46940,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-white-purple-reveal-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -46887,7 +47097,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-white-superior-clean-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -47274,7 +47484,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-bilka-dent-expert-clean-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -47335,7 +47545,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-bilka-dent-хималаиска-сол-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -47711,7 +47921,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-aquafresh-duo-clean-and-flex-2бр-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -47828,7 +48038,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-aquafresh-flex-trio-pack-3-бр-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -47929,7 +48139,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-trapa-без-добавена-захар-млечен-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -48046,7 +48256,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-trapa-млечен-с-лешници-без-добавена-захар-100-гр-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -48147,7 +48357,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-bilka-хомеопатична-греипфрут-75-гр-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -48208,7 +48418,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-bilka-хомеопатична-лимон-75-гр-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -48417,7 +48627,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-plus-fresh-feel-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -48550,7 +48760,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-plus-visible-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -49143,7 +49353,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-himalaya-complete-care-за-комп-защи-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -49220,7 +49430,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-himalaya-sparkly-white-за-избелване-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -49297,7 +49507,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-himalaya-mint-fresh-за-освежаване-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -49374,7 +49584,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-himalaya-stain-away-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -49451,7 +49661,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-himalaya-active-white-gel-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -49528,7 +49738,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-himalaya-с-активен-въглен-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -49605,7 +49815,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-oral-b-pro-3d-white-medium-2-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -49730,7 +49940,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-oral-b-pro-3w-white-advanced-medium-2-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -49855,7 +50065,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-oral-b-pro-expert-medium-2-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -50054,7 +50264,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-финес-диетичен-млечен-80-гр-милмекс-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -50195,7 +50405,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-талиатели-de-angelis-500-гр-съхр-4-c-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -50320,7 +50530,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-за-баница-канап-пълноз-ръчно-точени-400-гр-охл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -50405,7 +50615,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-за-баница-канап-ръчно-точени-400-гр-охл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -50677,7 +50887,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-merci-млечен-100-гр-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -50947,7 +51157,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-botanic-therapy-мед-и-прополис-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -51088,7 +51298,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-botanic-therapy-рицин-масло-и-бадем-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -51221,7 +51431,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-талиатели-rana-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -51306,7 +51516,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-botanic-therapy-oat-delicacy-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -51439,7 +51649,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-botanic-therapy-magnetic-charcoal-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -51577,7 +51787,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-botanic-therapy-масло-от-авокадо-и-шии-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -51856,7 +52066,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-himalaya-ayervedic-с-естест-флуорид-100мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -51917,7 +52127,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-himalaya-dental-cream-карамфил-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -52935,7 +53145,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-lindt-линдор-млечен-100-гр-каси-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -53017,11 +53227,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.18,
           "old_price": 2.92,
           "discount_pct": 21
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.92,
+          "price_eur": 1.49,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.29,
       "lowest_price_date": "2026-12-04",
-      "avg_price": 2.97
+      "avg_price": 2.96
     },
     {
       "name": "ТХ MILDE PREMIUM RELAX PURPLE 8 БР 3 ПЛАСТА АРОМАТИЗИРАНА",
@@ -53044,7 +53262,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-milde-premium-relax-purple-8-бр-3-пласта-ароматизирана",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -53265,7 +53483,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-lindt-млечен-100-гр-490262-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -53291,11 +53509,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.61,
           "old_price": 3.93,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.93,
+          "price_eur": 2.01,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.99,
       "lowest_price_date": "2026-04-14",
-      "avg_price": 3.35
+      "avg_price": 3.5
     },
     {
       "name": "ШПЕК СУХ 260 Г ВАКУУМ ЕЛКО",
@@ -53318,7 +53544,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-шпек-сух-260-г-вакуум-елко-260g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -53427,7 +53653,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-milde-sensitive-8-бр-3-пласта-аромат",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -53648,7 +53874,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-milde-premium-cool-blue-8-бр-3-пласта-ароматизирана",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -54391,7 +54617,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-craftsmans-selection-каберне-и-гъмза-ловико-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -54532,7 +54758,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-craftsmans-selection-совиньон-и-семиион-ловико-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -54673,7 +54899,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-craftsmans-selection-шардоне-и-ризлинг-ловико-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -54814,7 +55040,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-pro-expert-clean-mint-125-мл-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -54923,7 +55149,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-3dw-pro-arctic-fresh-125-мл-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -55143,7 +55369,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-wawel-млечен-без-добавена-захар-90-гр-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -55926,7 +56152,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-himalaya-възстановяващ-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -55987,7 +56213,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-himalaya-за-обем-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -56159,7 +56385,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-гъмза-кнп-750-мл-сухиндол-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -56252,7 +56478,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-syoss-keratin-440-мл-440g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -56409,7 +56635,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-syoss-anti-dandruff-440-мл-440g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -56566,7 +56792,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-syoss-men-clean-cool-440-мл-мъжки-440g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -56723,7 +56949,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-syoss-color-440-мл-440g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -56880,7 +57106,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-syoss-full-hair-5-440-мл-440g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -57037,7 +57263,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-syoss-men-power-440-мл-мъжки-440g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -57194,7 +57420,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-syoss-repair-440-мл-440g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -57351,7 +57577,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-syoss-volume-440-мл-440g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -57508,7 +57734,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-syoss-oleo-intense-440-мл-440g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -57665,7 +57891,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-syoss-вълни-и-къдрици-440-мл-440g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -57822,7 +58048,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-syoss-intense-plex-440-мл-440g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -58875,7 +59101,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-botanic-therapy-мед-и-прополис-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -59058,7 +59284,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-botanic-therapy-рицин-масло-и-бадем-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -59159,7 +59385,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-botanic-therapy-oat-delicacy-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -59260,7 +59486,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-botanic-therapy-magnetic-charcoal-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -59366,7 +59592,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-botanic-therapy-масло-от-авокадо-и-шии-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -59845,7 +60071,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-quantum-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -59970,7 +60196,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-траминер-quantum-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -60095,7 +60321,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-и-каберне-сов-quantum-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -60220,7 +60446,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-пино-ноар-и-мерло-quantum-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -60345,7 +60571,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-безалк-сов-блан-zero-quantum-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -60470,7 +60696,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-complete-protection-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -60627,7 +60853,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-repair-and-protect-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -60784,7 +61010,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-clinical-repair-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -60941,7 +61167,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-clinical-repair-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -61098,7 +61324,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-repair-protect-избелваща-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -61255,7 +61481,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-rapid-relief-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -61412,7 +61638,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-sensitivity-gum-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -61569,7 +61795,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-nourish-healthy-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -61678,7 +61904,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-sensitive-gum-whitening-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -61835,7 +62061,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-complete-protection-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -61976,7 +62202,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мискет-сунгурларски-750-мл-славянци-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -62151,7 +62377,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каб-совиньон-и-мерло-labyrinth-750-мл-славянци-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -62220,7 +62446,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мискет-и-шардоне-labyrinth-750-мл-славянци-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -62289,7 +62515,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-yves-rocher-за-възстановяване-300-мл-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -62398,7 +62624,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-yves-rocher-за-изглаждане-300-мл-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -62507,7 +62733,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-yves-rocher-за-къдрава-коса-300-мл-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -62616,7 +62842,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-yves-rocher-за-обем-300-мл-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -62725,7 +62951,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-yves-rocher-за-омекотяване-300-мл-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -62834,7 +63060,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-yves-rocher-против-косопад-300-мл-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -62959,7 +63185,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-yves-rocher-против-пърхот-300-мл-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -63277,7 +63503,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-750-мл-менада-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -63418,7 +63644,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мускат-750-мл-менада-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -63559,7 +63785,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-750-мл-менада-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -63700,7 +63926,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-совиньон-750-мл-менада-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -63841,7 +64067,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мелнишки-рубин-и-каберне-сов-златен-рожен-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -63926,7 +64152,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сандански-мискет-и-сов-блан-златен-рожен-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -64011,7 +64237,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-траминер-хан-крум-греис-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -64152,7 +64378,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-хан-крум-греис-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -64978,7 +65204,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-ментол-500-мл-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -65103,7 +65329,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-класик-500-мл-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -65228,7 +65454,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-inovino-пино-гриджо-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -65305,7 +65531,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-цитрус-500-мл-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -65430,7 +65656,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-дълбока-хидратация-500-мл-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -65629,7 +65855,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-черга-бяло-750-мл-домеин-менада-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -65802,7 +66028,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-черга-фрагмент-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -65975,7 +66201,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-черга-червено-750-мл-домеин-менада-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -66148,7 +66374,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-гурменица-македонска-490-гр-буркан-490g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -66193,7 +66419,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-черга-фрагмент-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -67051,7 +67277,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-elseve-total-repair-5-400-мл-loreal-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -67216,7 +67442,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-elseve-dream-long-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -67381,7 +67607,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-elseve-hyaluron-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -67546,7 +67772,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-elseve-arginine-resist-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -67711,7 +67937,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-за-коса-elseve-hyaluron-pure-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -68685,7 +68911,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-болгаре-гроздова-отлежала-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -68770,7 +68996,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-резерва-emine-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -68871,7 +69097,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-emine-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -68972,7 +69198,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-essentials-750-мл-орбелия-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -69081,7 +69307,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-essentials-750-мл-орбелия-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -69190,7 +69416,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шард-вионие-и-тамянка-симбиоза-750-мл-братанови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -69701,7 +69927,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-каилъшка-гроздова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -70370,7 +70596,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-davidoff-фаин-арома-мляно-250-г-вакуум-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -70508,7 +70734,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-davidoff-рич-арома-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -70641,7 +70867,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-zitara-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -70734,7 +70960,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-блек-с-750-мл-санта-сара-бг-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -71176,7 +71402,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-сунгурларска-гроздова-класик-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -71277,7 +71503,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бял-бленд-виа-аристотелис-750-мл-орбелия-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -71767,7 +71993,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-бургас-мускатова-специална-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -72341,7 +72567,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-сунгурларска-отлежала-700-мл-славянци-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -72810,7 +73036,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-вино-совиньон-блан-750-мл-ед-миролио-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -72855,7 +73081,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-vussen-7-whitening-с-водороден-пероксид-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -72932,7 +73158,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-vussen-7-реминерализираща-против-кариес-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -73009,7 +73235,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-vussen-h-whitening-хидроксиапатит-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -73086,7 +73312,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-вино-мускат-отонел-750-мл-едоардо-миролио-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -73250,7 +73476,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-сунгурларска-отлежала-700-мл-2-чаши-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -74811,7 +75037,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-троянска-каисиева-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -74904,7 +75130,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-вила-овчарово-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -75013,7 +75239,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-oak-free-вила-овчарово-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -75122,7 +75348,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-фран-zitara-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -75215,7 +75441,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-виа-аристотелис-750-мл-орбелия-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -75414,7 +75640,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-сунгурларска-специална-700-мл-славянци-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -76690,7 +76916,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-petite-sarah-750-мл-санта-сара-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -76891,7 +77117,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-уникато-мелник-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -76936,7 +77162,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-уникато-рубин-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -78382,7 +78608,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-каб-фран-и-рубин-750-мл-братанови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -78628,7 +78854,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-редарк-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -78913,7 +79139,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-троянска-сливова-резерва-12-год-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -79315,7 +79541,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-сов-бин-40-750-мл-санта-сара-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -98501,7 +98727,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-knossos-със-зехтин-и-маслинови-листа-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -98548,7 +98774,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/salmon.svg",
       "product_id": "fantastico-пюре-bebelan-зеленчукова-смес-със-сьомга-190-гр-6-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -98682,7 +98908,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/salmon.svg",
       "product_id": "fantastico-пюре-био-bionino-зеленчуци-със-сьомга-190-гр-6-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -98816,7 +99042,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/tuna.svg",
       "product_id": "fantastico-пюре-plasmon-паста-риба-тон-и-зеленчуци-200-гр-7-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -99984,7 +100210,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/salmon.svg",
       "product_id": "fantastico-пъстърва-чистена-произход-българия-охладена-кг-морски-дар-рп",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -100138,7 +100364,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/salmon.svg",
       "product_id": "dar-пъстърва-чистена-пр-д-българия-кг-охл-морски-дар-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -100626,7 +100852,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/fatty-fish.svg",
       "product_id": "fantastico-ципура-чистена-пр-д-турция-кг-морски-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -100918,7 +101144,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/fatty-fish.svg",
       "product_id": "fantastico-ципура-чистена-произход-турция-кг-f-риба",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -101104,7 +101330,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/fatty-fish.svg",
       "product_id": "dar-ципура-чистена-пр-д-турция-кг-f-риба-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -101364,7 +101590,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/fatty-fish.svg",
       "product_id": "fantastico-лаврак-чистен-произход-турция-кг-охладен",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -101406,7 +101632,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/fatty-fish.svg",
       "product_id": "dar-лаврак-чистен-пр-д-турция-кг-f-риба-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -101600,7 +101826,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/fatty-fish.svg",
       "product_id": "fantastico-лаврак-чистен-пр-д-турция-кг-морски-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -101674,7 +101900,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/fatty-fish.svg",
       "product_id": "fantastico-лаврак-чистен-произход-турция-кг-f-риба",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -102840,7 +103066,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-арома-fresh-clean-боровинка-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -103054,7 +103280,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-ф-вкус-бял-400-г-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -103163,7 +103389,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-ф-вкус-червен-400-г-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -103269,7 +103495,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-арома-натурал-елементс-малина-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -103354,7 +103580,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-фамилекс-червен-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -103455,7 +103681,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-фамилекс-бял-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -103696,7 +103922,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-sara-бял-400-гр-консерва-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -103789,7 +104015,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-sara-червен-400-гр-консерва-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -104057,7 +104283,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-добруджа-нарязан-500-гр-симид-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -104362,7 +104588,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-баничка-със-сирене-извара-и-спанак-белла-120-гр-120g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -104587,7 +104813,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-ацидофилно-нарине-3-2-300-100-гр-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -105087,7 +105313,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-добруджа-нарязан-утвърден-стандарт-650-гр-елиаз-650g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -105228,7 +105454,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-palmolive-naturals-бадем-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -105402,7 +105628,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-пюре-слънчо-грах-броколи-и-моркови-190-гр-над-4-месеца-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -105512,7 +105738,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-пюре-слънчо-спанак-с-ориз-190-гр-над-4-месеца-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -105665,7 +105891,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-добруджа-нарязан-830-гр-симид-830g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -105775,7 +106001,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-слънчо-пилешко-със-зеленчуци-190-гр-над-4-месеца-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -105885,7 +106111,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-слънчо-пилешка-кавърма-190-гр-8-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -105991,7 +106217,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-чаи-gt-малина-и-липа-20-бр-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -106084,7 +106310,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-campese-червен-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -106217,7 +106443,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-campese-черен-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -106349,7 +106575,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-del-monte-нарязани-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -106410,7 +106636,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-campese-печен-в-доматен-сос-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -106543,7 +106769,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-campese-маслен-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -106676,7 +106902,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-campese-микс-4-вида-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -106850,7 +107076,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-bebelan-боровинки-и-ябълки-190-мл-от-5-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -106948,6 +107174,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.61,
           "old_price": 1.35,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.15,
@@ -107117,7 +107351,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-пюре-bebelan-млечна-каша-ябълки-каисии-овесени-ядки-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -107434,7 +107668,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/buckwheat.svg",
       "product_id": "fantastico-пюре-bebelan-мл-каша-ябълки-и-банани-с-елда-над-5-мес-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -107552,7 +107786,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-пюре-bebelan-мл-каша-ябълки-банан-манго-ов-ядки-190-гр-8-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -107685,7 +107919,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-ф-вкус-бял-570-гр-буркан-import-570g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -107786,7 +108020,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-ф-вкус-червен-570-гр-буркан-import-570g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -108161,7 +108395,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-био-bionino-ябълки-и-боровинки-190-гр-4-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -108264,7 +108498,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/lentils.svg",
       "product_id": "fantastico-леща-ф-вкус-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -108620,7 +108854,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-bebelan-супа-зеленч-с-пилешко-и-ориз-над-7-мес-190-гр-б-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -108754,7 +108988,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-bebelan-пилешко-със-зеленчуци-от-6-м-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -108884,7 +109118,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-колбас-тип-телешки-народен-320-гр-вакуум-белла-320g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -109038,7 +109272,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-колбас-тип-хамбургски-народен-320-гр-вакуум-белла-320g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -109192,7 +109426,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-колбас-тип-камчия-народен-320-гр-вакуум-белла-320g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -109349,7 +109583,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-ф-вкус-бял-със-зеленчуци-540-гр-буркан-import-540g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -109441,7 +109675,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-био-holle-ябълка-боровинка-190-гр-5-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -109527,7 +109761,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/potato.svg",
       "product_id": "fantastico-пюре-био-holle-спанак-и-картофи-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -110231,7 +110465,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-фамилекс-бял-570-гр-буркан-570g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -110324,7 +110558,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-от-зимника-бял-със-зеленчуци-580-гр-буркан-580g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -110393,7 +110627,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-от-зимника-бял-580-гр-буркан-580g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -110443,7 +110677,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beef.svg",
       "product_id": "fantastico-пюре-био-bionino-зеленчуци-с-елда-и-телешко-190-гр-8-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -110576,7 +110810,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-био-bionino-зеленчуци-с-паста-и-пилешко-190-гр-8-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -110709,7 +110943,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-био-bionino-крем-супа-зеленчуци-с-пилешко-190-гр-8-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -110842,7 +111076,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-био-bionino-тиква-с-картоф-и-пилешко-190-гр-6-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -110976,7 +111210,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/egg.svg",
       "product_id": "fantastico-яица-размер-m-6-бр-бели-ангелов-подово-отгл-2-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -111234,7 +111468,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-домати-mutti-ситно-нарязани-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -111343,7 +111577,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-червен-фамилекс-570-гр-буркан-570g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -111436,7 +111670,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-шарен-фамилекс-570-гр-буркан-570g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -111530,7 +111764,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/egg.svg",
       "product_id": "fantastico-яица-размер-m-6-бр-искам-яица-2-подово-отгл",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -111785,7 +112019,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-bebelan-фин-заек-и-пиле-със-зеленчуци-над-6-м-190гр-715-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -111918,7 +112152,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-campese-бял-540-гр-буркан-540g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -112240,7 +112474,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-фамилекс-бял-със-зеленчуци-540-гр-буркан-540g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -112365,7 +112599,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-fiorre-със-зеленчуци-540-гр-буркан-540g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -112711,7 +112945,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-био-holle-тиква-с-пилешко-месо-190-гр-от-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -113001,7 +113235,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-пюре-bebelan-доматена-супа-с-пиле-и-ориз-над-8мес-220гр-бурк-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -113120,7 +113354,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-пюре-bebelan-меню-спагети-с-пиле-и-сирене-над-8-мес-220-гр-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -113282,7 +113516,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-яхния-fiorre-560-гр-буркан-560g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -113352,7 +113586,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-пюре-био-bionino-лека-нощ-круши-боровинки-извара-190-гр-6-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -113471,7 +113705,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-aroma-natural-яице-и-мед-увредена-суха-коса-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -113548,7 +113782,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/egg.svg",
       "product_id": "fantastico-баница-със-сирене-и-яица-200-гр-хляб-за-живот-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -114471,7 +114705,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/egg.svg",
       "product_id": "fantastico-яица-размер-l-6-бр-от-фермата-до-трапезата-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -114608,7 +114842,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-ф-вкус-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -114669,7 +114903,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/couscous.svg",
       "product_id": "fantastico-пюре-био-holle-зеленчуци-с-пиле-и-кускус-220-гр-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -114754,7 +114988,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-plasmon-зеленчуци-и-пилешко-200-гр-7-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -114839,7 +115073,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-heinz-червен-400-гр-мк-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -115099,7 +115333,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/egg.svg",
       "product_id": "fantastico-яица-размер-l-6-бр-искам-яица-2-подово-отгл",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -115361,7 +115595,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-gerber-зеленчуци-с-пиле-190-гр-от-7-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -115518,7 +115752,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/potato.svg",
       "product_id": "fantastico-пюре-gerber-риба-с-картофи-тиквички-и-броколи-190-гр-от-7-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -116355,7 +116589,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-campese-червен-800-гр-консерва-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -117344,7 +117578,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-gerber-био-сладък-картоф-зеленчуци-и-пилешко-190гр-10-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -117877,7 +118111,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/egg.svg",
       "product_id": "fantastico-яица-размер-m-10-бр-искам-яица-2-подово-отгл",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -118066,7 +118300,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-био-bio-gourmet-канелини-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -118135,7 +118369,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-био-bio-gourmet-червен-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -118205,7 +118439,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/egg.svg",
       "product_id": "fantastico-баница-със-сирене-спанак-и-яица-220-гр-хляб-за-живот-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -118735,7 +118969,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-ma-provence-магарешко-мляко-и-бадем-75-г-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -119352,7 +119586,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/buckwheat.svg",
       "product_id": "fantastico-каша-слънчо-млечна-с-елда-и-плодове-200-гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -119485,7 +119719,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-fiorre-добруджанка-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -119909,7 +120143,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/egg.svg",
       "product_id": "fantastico-яица-размер-l-10-бр-искам-яица-2-подово-отгл",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -121309,7 +121543,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-чаи-био-h-h-ехинацея-и-черв-боровинка-20-бр-40-гр-кутия-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -121412,7 +121646,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/lentils.svg",
       "product_id": "fantastico-леща-българска-имало-едно-време-1-кг-крина-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -122180,7 +122414,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/lentils.svg",
       "product_id": "fantastico-леща-екстра-крина-1кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -122645,7 +122879,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-трапезен-1-кг-крина-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -123598,7 +123832,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-традиционен-1-кг-крина-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -124021,7 +124255,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/egg.svg",
       "product_id": "fantastico-кори-за-лазаня-barilla-с-яица-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -125116,6 +125350,7 @@ const ALL_PRODUCTS_DATA = {
     },
     {
       "name": "Creta Farms Пилешки хапки замразени 400 г",
+      "store": "Billa",
       "emoji": "🍗",
       "category": "protein",
       "weight_raw": "400 г",
@@ -125128,7 +125363,8 @@ const ALL_PRODUCTS_DATA = {
       "health_score": 9,
       "diet_tags": [
         "high_protein",
-        "keto"
+        "keto",
+        "budget"
       ],
       "macros": {
         "kcal": 165,
@@ -125142,7 +125378,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/4df7e1b3-8024-45f1-a79a-cd88aac153d6.png",
       "product_id": "billa-creta-farms-пилешки-хапки-замразени-400-г-400g",
-      "last_seen": "2026-04-20",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -125152,12 +125388,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.12,
           "old_price": 5.98,
           "discount_pct": 31
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 2.19,
+          "price_eur": 1.12,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 4.15,
-      "lowest_price_date": "2026-04-20",
-      "avg_price": 4.15,
-      "store": "Billa"
+      "lowest_price": 2.19,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 3.17
     },
     {
       "name": "Боб КРЪСТЕВ народен 500гр",
@@ -126312,7 +126555,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пиле-охладено-тарелка-лудогорско-пилко",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -126485,7 +126728,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-yves-rocher-бадем-и-портокалов-цвят-80-г-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -128986,7 +129229,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-бут-п-ки-от-пиле-хранено-пред-с-цар-ца-прясно-т-ка-pr-a-imp",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -129036,7 +129279,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-organic-shop-авокадо-и-мед-280-мл-280g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -129992,7 +130235,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/mackerel.svg",
       "product_id": "fantastico-скумрия-цяла-dagama-300-500-замр-кг-пакет",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -130469,7 +130712,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/mackerel.svg",
       "product_id": "fantastico-скумрия-чистена-пр-д-норвегия-размр-кг-морски-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -130546,7 +130789,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пиле-хранено-предимно-с-царевица-прясно-т-ка-la-pr-a-import",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -130660,7 +130903,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/mackerel.svg",
       "product_id": "dar-скумрия-чистена-пр-д-норвегия-кг-размр-морски-дар-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -131708,7 +131951,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пиле-охладено-roso-клас-а-без-вътрешности-тарелка",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -133034,7 +133277,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-филе-пилешко-без-кожа-прясно-тарелка-la-provincia-import",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -134308,7 +134551,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-филе-без-кожа-от-пиле-хранено-предм-с-ц-ца-т-ка-la-p-a-imr-t",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -135452,7 +135695,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-филе-пиле-roso-охл-тарелка-пилко",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -136859,7 +137102,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-боровица-с-манатарки-вакуум-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -138038,7 +138281,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-вино-мерло-приват-резерва-750-мл-винарна-братанови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -138407,7 +138650,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-кроасан-belino-череша-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -138561,7 +138804,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-арома-fresh-clean-череша-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -138675,7 +138918,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-кроасан-7-days-каисия-60-гр-60g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -139246,7 +139489,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-баничка-със-сирене-и-извара-белла-120-гр-120g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -139471,7 +139714,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-пюре-слънчо-ябълка-банан-праскова-190-гр-над-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -139667,7 +139910,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-palmolive-naturals-лаика-мляко-и-овес-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -139926,7 +140169,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-баница-права-със-сирене-и-извара-170-гр-софииска-баница-170g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -140082,7 +140325,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-слънчо-био-слива-190-гр-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -140193,7 +140436,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/turkey.svg",
       "product_id": "fantastico-пюре-слънчо-пуешко-с-моркови-и-ориз-190-гр-над-4-месеца-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -140303,7 +140546,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/turkey.svg",
       "product_id": "fantastico-пюре-слънчо-пуешко-с-картофи-и-карфиол-190-гр-над-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -140411,7 +140654,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beef.svg",
       "product_id": "fantastico-пюре-слънчо-телешко-със-зеленчуци-190-гр-над-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -140740,7 +140983,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-извара-мургаш-350-гр-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -140979,7 +141222,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/turkey.svg",
       "product_id": "fantastico-пюре-bebelan-пуешко-със-зеленчуци-над-6-м-190-гр-711-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -141111,7 +141354,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-нектар-слънчо-слива-200-мл-над-4-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -141236,7 +141479,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/potato.svg",
       "product_id": "fantastico-пюре-био-holle-тиква-тиквички-картофи-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -141304,7 +141547,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-био-holle-ябълка-и-слива-190-гр-от-6-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -141389,7 +141632,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-пюре-био-holle-картофи-грах-тиквички-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -141458,7 +141701,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-пюре-био-holle-ябълка-банан-каисия-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -141526,7 +141769,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-био-holle-ябълка-и-праскова-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -141732,7 +141975,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-колбас-тип-телешки-300-гр-вакуум-браво-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -141827,7 +142070,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-извара-саяна-400-гр-тарелка-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -141959,7 +142202,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beef.svg",
       "product_id": "fantastico-пюре-bebelan-телешко-със-зеленчуци-над-6-мес-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -142094,7 +142337,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-извара-жоси-350-гр-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -142280,7 +142523,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-пюре-био-holle-деметер-ябълка-круша-овес-190гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -142390,7 +142633,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-пюре-био-bionino-овесена-каша-с-мляко-190-гр-4-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -142551,7 +142794,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-извара-маджаров-350-гр-рп-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -142924,7 +143167,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-извара-домлян-450-гр-тарелка-рп-450g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -143282,7 +143525,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beef.svg",
       "product_id": "fantastico-пюре-gerber-супа-от-телешко-и-зеленчуци-190-гр-от-9-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -143436,7 +143679,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beef.svg",
       "product_id": "fantastico-пюре-gerber-зеленчуци-телешко-и-макарони-190-гр-от-9-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -143592,7 +143835,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/turkey.svg",
       "product_id": "fantastico-пюре-gerber-пролетна-супа-с-пуешко-и-копър-190-гр-след-6-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -143749,7 +143992,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/turkey.svg",
       "product_id": "fantastico-пюре-gerber-моркови-домати-с-пуешко-190-гр-от-7-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -143950,7 +144193,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-извара-olympus-400-гр-кофичка-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -144061,7 +144304,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-извара-пършевица-500-гр-рп-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -144184,7 +144427,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-каша-слънчо-царевично-оризова-банан-и-праскова-200-гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -144756,7 +144999,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-извара-сердика-насипна-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -144907,7 +145150,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-баница-със-сирене-и-извара-460-гр-белла-460g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -145023,7 +145266,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-каша-слънчо-млечна-овесена-с-банан-и-слива-над6мес-200-гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -145153,7 +145396,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-колбас-тип-телешки-350-гр-вакуум-кен-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -145310,7 +145553,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "dar-баница-с-извара-420-гр-вен-и-мар-дар-420g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -145810,7 +146053,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "dar-извара-маджаров-кг-насипна-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -147523,7 +147766,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-каша-био-holle-деметер-овесена-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -150175,7 +150418,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-колбас-телешки-витрина-тандем-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -152041,7 +152284,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beef.svg",
       "product_id": "fantastico-месо-телешко-за-готвене-ферматъ-произход-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -152202,7 +152445,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beef.svg",
       "product_id": "fantastico-месо-телешко-за-готвене-пр-д-българия-бмв",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -152601,7 +152844,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-шол-телешки-ферматъ-произход-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -152651,7 +152894,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-шол-телешки-пр-д-българия-бмв",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -153053,7 +153296,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-ф-вкус-белени-на-кубчета-400-гр-консерва-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -153185,7 +153428,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-домати-ф-вкус-белени-цели-400-гр-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -153661,7 +153904,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-antibacterial-зелени-сини-15-бр-пакет",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -154152,7 +154395,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-sara-на-кубчета-400-гр-консерва-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -154244,7 +154487,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-sara-фино-смлени-400-гр-консерва-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -154412,7 +154655,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-arriva-на-кубчета-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -154478,11 +154721,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.44,
           "old_price": 0.97,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.97,
+          "price_eur": 0.5,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.69,
       "lowest_price_date": "2026-08-27",
-      "avg_price": 0.88
+      "avg_price": 0.89
     },
     {
       "name": "ДОМАТИ ARRIVA ЦЕЛИ БЕЛЕНИ 400 ГР КОНСЕРВА",
@@ -154512,7 +154763,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-arriva-цели-белени-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -154578,11 +154829,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.44,
           "old_price": 0.97,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.97,
+          "price_eur": 0.5,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.69,
       "lowest_price_date": "2026-08-27",
-      "avg_price": 0.88
+      "avg_price": 0.89
     },
     {
       "name": "МОРКОВИ ПРОИЗХОД ГЪРЦИЯ ОПС",
@@ -154859,7 +155118,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-reggia-белени-цели-400-гр-консерва-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -154919,7 +155178,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-reggia-рязани-400-гр-консерва-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -155113,7 +155372,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-pumarro-на-кубчета-400-г-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -155245,7 +155504,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-домати-pumarro-пасирани-500-г-тетрапак-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -155423,7 +155682,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-пюре-слънчо-банан-с-грис-190-гр-над-5-месеца-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -155532,7 +155791,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-пюре-слънчо-мляко-с-ориз-и-ябълка-190-гр-над-4-месеца-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -156059,7 +156318,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-bebelan-тиква-с-ябълки-и-моркови-190-гр-над-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -156157,11 +156416,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.54,
           "old_price": 1.2,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.2,
+          "price_eur": 0.61,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.99,
       "lowest_price_date": "2026-06-11",
-      "avg_price": 1.11
+      "avg_price": 1.12
     },
     {
       "name": "ПЮРЕ BEBELAN ЯБЪЛКИ БЕЗ ЗАХАР+ВИТАМИН С НАД 4 М 190 ГР",
@@ -156191,7 +156458,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-bebelan-ябълки-без-захар-витамин-с-над-4-м-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -156289,11 +156556,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.54,
           "old_price": 1.2,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.2,
+          "price_eur": 0.61,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.99,
       "lowest_price_date": "2026-06-11",
-      "avg_price": 1.11
+      "avg_price": 1.12
     },
     {
       "name": "ПЮРЕ BEBELAN КРУШИ И ЯБЪЛКИ НАД 4 МЕС 190 ГР БУРКА",
@@ -156323,7 +156598,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-bebelan-круши-и-ябълки-над-4-мес-190-гр-бурка-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -156421,11 +156696,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.54,
           "old_price": 1.2,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.2,
+          "price_eur": 0.61,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.99,
       "lowest_price_date": "2026-06-11",
-      "avg_price": 1.11
+      "avg_price": 1.12
     },
     {
       "name": "ПЮРЕ BEBELAN ЯБЪЛКИ И МОРКОВИ СЛЕД 5 МЕС 190 ГР БУРК",
@@ -156456,7 +156739,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-bebelan-ябълки-и-моркови-след-5-мес-190-гр-бурк-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -156554,11 +156837,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.54,
           "old_price": 1.2,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.2,
+          "price_eur": 0.61,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.99,
       "lowest_price_date": "2026-06-11",
-      "avg_price": 1.11
+      "avg_price": 1.12
     },
     {
       "name": "ПЮРЕ BEBELAN КАЙСИИ И ЯБЪЛКИ 190 ГР НАД 4 МЕС",
@@ -156588,7 +156879,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-bebelan-каисии-и-ябълки-190-гр-над-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -156686,11 +156977,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.54,
           "old_price": 1.2,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.2,
+          "price_eur": 0.61,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.99,
       "lowest_price_date": "2026-06-11",
-      "avg_price": 1.11
+      "avg_price": 1.12
     },
     {
       "name": "ПЮРЕ BEBELAN ЯБЪЛКИ И ПРАСКОВИ 190 ГР НАД 4 МЕСЕЦА",
@@ -156842,7 +157141,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-palmolive-с-екстракт-зелен-чаи-и-краставица-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -157064,7 +157363,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-фамилекс-на-кубчета-400гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -157269,7 +157568,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/potato.svg",
       "product_id": "fantastico-пюре-слънчо-картофена-крем-супа-със-сухар-190-гр-8-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -157379,7 +157678,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/potato.svg",
       "product_id": "fantastico-пюре-слънчо-морков-и-картоф-190-гр-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -157765,7 +158064,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-ябълки-шарени-п-д-полша-клас-i",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -157825,7 +158124,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-домати-крина-рязани-белени-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -158009,7 +158308,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-домати-крина-цели-белени-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -158101,7 +158400,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-слънчо-био-от-зеленчуци-190-гр-над-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -158210,7 +158509,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-пюре-слънчо-био-банан-190-гр-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -158550,7 +158849,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-зелен-campese-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -158618,7 +158917,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-campese-на-кубчета-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -158818,7 +159117,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-пюре-bebelan-банани-над-4-мес-190-гр-буркан-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -158916,11 +159215,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.61,
           "old_price": 1.35,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.09,
       "lowest_price_date": "2026-09-17",
-      "avg_price": 1.26
+      "avg_price": 1.27
     },
     {
       "name": "ПЮРЕ BEBELAN БАНАНИ ЯБЪЛКИ ПРАСКОВИ 190 ГР НАД 4 МЕС",
@@ -158951,7 +159258,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-пюре-bebelan-банани-ябълки-праскови-190-гр-над-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -159049,6 +159356,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.61,
           "old_price": 1.35,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.15,
@@ -159123,7 +159438,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-портокали-клас-i-произход-гърция",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -159208,7 +159523,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-пюре-bebelan-плодов-десерт-манго-с-банан-190-гр-от-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -159306,11 +159621,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.64,
           "old_price": 1.41,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.41,
+          "price_eur": 0.72,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.19,
       "lowest_price_date": "2026-06-11",
-      "avg_price": 1.32
+      "avg_price": 1.33
     },
     {
       "name": "ПЮРЕ BEBELAN МЛЕЧНА КАША ЯБЪЛКИ БАНАН БИСКВИТИ 190 ГР",
@@ -159341,7 +159664,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-пюре-bebelan-млечна-каша-ябълки-банан-бисквити-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -159473,7 +159796,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-bebelan-млечна-каша-ябълки-круши-бисквити-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -159675,7 +159998,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-the-chefs-на-кубчета-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -160185,7 +160508,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/potato.svg",
       "product_id": "fantastico-пюре-био-bionino-тиква-и-картоф-190-гр-4-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -160302,7 +160625,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-био-bionino-тиква-и-морков-190-гр-4-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -160418,7 +160741,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-био-bionino-ябълка-190-гр-4-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -160518,7 +160841,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-био-bionino-ябълки-и-сливи-190-гр-4-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -160702,7 +161025,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "fantastico-препарат-за-съдове-ехо-гел-ябълка-и-мента-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -161140,7 +161463,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-нектар-слънчо-грозде-и-бъз-200-мл-над-4-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -161264,7 +161587,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-сок-био-слънчо-ябълка-200-мл-4-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -161388,7 +161711,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-сок-био-слънчо-ябълка-и-круша-200-мл-4-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -161512,7 +161835,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-сок-био-слънчо-ябълка-грозде-круша-200-мл-4-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -161918,7 +162241,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-rosso-рязани-400-гр-консерва-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -161986,7 +162309,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-rosso-смлени-400-гр-консерва-import-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -162062,7 +162385,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-зелен-piperka-стерилизиран-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -162154,7 +162477,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-био-holle-ябълка-и-круша-190-гр-bb210534-от-5-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -162238,7 +162561,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-домати-sara-пасирани-680-гр-бутилка-import-680g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -162347,7 +162670,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-био-holle-зеленчуков-микс-190-гр-от-6-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -162409,7 +162732,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/potato.svg",
       "product_id": "fantastico-пюре-био-holle-моркови-с-картофи-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -163330,7 +163653,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-зелен-the-chefs-800-гр-консерва-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -163398,7 +163721,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-пюре-био-holle-ябълка-банан-спелта-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -163693,7 +164016,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-домати-сторко-млени-с-магданоз-800-гр-метална-кутия-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -163839,7 +164162,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-био-bionino-ризото-със-зеленчуци-190-гр-8-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -164774,7 +165097,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-домати-the-chefs-пасирани-500-гр-тетрапак-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -164858,7 +165181,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-био-holle-ризото-със-зеленчуци-220-гр-от-8-мес-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -165006,7 +165329,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-домати-pomi-на-кубчета-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -165106,7 +165429,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-de-cecco-на-парчета-пацетоне-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -165166,7 +165489,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-de-cecco-белени-пелати-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -165772,7 +166095,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-bebelan-зеленчукова-мусака-над-8-мес-220-гр-буркан-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -166343,7 +166666,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-банани-клас-i-произход-еквадор",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -166523,7 +166846,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-оцет-ябълков-дел-алма-6-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -166831,7 +167154,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-оцет-дел-алма-ябълков-нефилтриран-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -166907,7 +167230,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-зелен-piperka-стерилизиран-690-гр-буркан-690g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -167049,7 +167372,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-пюре-био-bionino-зеленчуци-с-ориз-и-агнешко-190-гр-6-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -167748,7 +168071,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-краставици-произход-българия-опс",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -167934,11 +168257,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.46,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.97,
+          "price_eur": 1.52,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.99,
       "lowest_price_date": "2026-06-25",
-      "avg_price": 1.74
+      "avg_price": 1.79
     },
     {
       "name": "Прясно изпечен картофен хляб с лук 380 г",
@@ -168913,7 +169244,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-ябълки-червени-клас-i-пр-д-италия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -168965,7 +169296,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-campese-зелен-пресен-690-гр-буркан-690g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -169049,7 +169380,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-оцет-ябълков-с-мед-700-мл-дел-алма-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -169134,7 +169465,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/pork.svg",
       "product_id": "fantastico-пюре-plasmon-зеленчуци-паста-и-свинско-200-гр-7-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -169218,7 +169549,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-пюре-plasmon-грах-зелен-фасул-и-карт-пюре-200-гр-7-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -169346,7 +169677,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-зелен-heinz-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -170070,7 +170401,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-ябълки-златна-превъзходна-клас-i-п-д-италия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -170130,7 +170461,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-зелен-the-chefs-680-гр-буркан-680g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -170868,7 +171199,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "dar-ябълки-зелени-клас-i-пр-д-италия-кг-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -171813,7 +172144,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-campese-на-кубчета-800-гр-консерва-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -172333,7 +172664,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-gerber-био-морков-пуика-и-домат-190-гр-6-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -172707,7 +173038,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-сос-доматен-био-manfuso-пюре-680-гр-бутилка-680g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -172864,7 +173195,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "dar-сирене-краве-киселово-350-гр-вакуум-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -173732,7 +174063,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-каша-слънчо-бананова-безглутенова-200-гр-кутия-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -173864,7 +174195,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-каша-слънчо-бананово-ябълково-200-гр-кутия-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -173996,7 +174327,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-каша-слънчо-млечно-бисквитено-бананова-над-4м-200гр-кути-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -174227,7 +174558,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-заара-250-гр-вакуум-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -175045,7 +175376,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-ягода-и-чиа-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -175169,7 +175500,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-ябълка-и-коприва-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -176365,7 +176696,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-bonduelle-зелен-580-мл-буркан-580g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -176425,7 +176756,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-домати-био-harmonica-пасирани-680-гр-680g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -176501,7 +176832,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-домати-био-harmonica-пасирани-с-босилек-680-гр-бутилка-680g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -177130,7 +177461,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-доматено-био-alce-nero-500-гр-буркан-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -177632,7 +177963,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-чаи-био-h-h-зелен-с-мед-манука-20-бр-40-гр-кутия-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -177730,7 +178061,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/nuts.svg",
       "product_id": "fantastico-чаи-био-h-h-зелен-с-кокос-20-бр-40-гр-кутия-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -177788,11 +178119,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.2,
           "old_price": 3.12,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.12,
+          "price_eur": 1.6,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.34,
       "lowest_price_date": "2026-12-04",
-      "avg_price": 2.95
+      "avg_price": 2.97
     },
     {
       "name": "ЧАЙ БИО H&H ЗЕЛЕН С МАРОКАНСКА МЕНТА 20 БР 40 ГР КУТИЯ",
@@ -177820,7 +178159,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-чаи-био-h-h-зелен-с-мароканска-мента-20-бр-40-гр-кутия-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -177878,11 +178217,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.2,
           "old_price": 3.12,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.12,
+          "price_eur": 1.6,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.34,
       "lowest_price_date": "2026-12-04",
-      "avg_price": 2.95
+      "avg_price": 2.97
     },
     {
       "name": "Сирене Котидж Олимпус 4% 180г",
@@ -178047,7 +178394,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-огоста-370-гр-кутия-370g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -179742,7 +180089,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-домати-червени-произход-турция-клас-i",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -179915,7 +180262,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "dar-сирене-от-краве-мляко-дестан-стандарт-400-гр-ваккум-дар-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -181063,7 +181410,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-божана-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -182228,7 +182575,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-каракачанка-600-г-вакуум-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -182337,7 +182684,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-саяна-400-гр-кутия-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -182658,7 +183005,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пулпа-доматена-био-alce-nero-с-босилек-500-гр-буркан-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -182751,7 +183098,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-саяна-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -183098,7 +183445,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-булгарче-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -183767,7 +184114,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-president-330-гр-кутия-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -183849,11 +184196,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.06,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.73,
+          "price_eur": 2.42,
+          "old_price": 5.99,
+          "discount_pct": 21
         }
       ],
       "lowest_price": 4.39,
       "lowest_price_date": "2026-04-30",
-      "avg_price": 5.26
+      "avg_price": 5.21
     },
     {
       "name": "Маслини зелени без костилка 121/140 350 г",
@@ -184054,7 +184409,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-president-салакис-250-гр-кутия-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -184128,11 +184483,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.35,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.63,
+          "price_eur": 1.86,
+          "old_price": 4.6,
+          "discount_pct": 21
         }
       ],
       "lowest_price": 3.59,
       "lowest_price_date": "2026-06-11",
-      "avg_price": 4.23
+      "avg_price": 4.17
     },
     {
       "name": "Сладки LEADER BRAND ягода 270гр",
@@ -184202,7 +184565,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-със-суш-домати-250-гр-вакуум-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -184295,7 +184658,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-мляко-mandra-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -184750,7 +185113,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-домлян-нискомаслено-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -184847,7 +185210,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-саяна-био-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -184980,7 +185343,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-родопея-гурме-400-гр-тарелка-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -185119,7 +185482,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-zero-lact-без-лактоза-200-гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -185247,7 +185610,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-каша-био-holle-млечна-с-банан-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -185525,7 +185888,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-мургаш-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -185742,7 +186105,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-каимакани-400-гр-кутия-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -186368,7 +186731,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-верея-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -186493,7 +186856,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-домлян-400-гр-вакуум-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -186570,7 +186933,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-дунавия-400-гр-кутия-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -186886,7 +187249,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-lacrima-по-знп-350-гр-вакуум-рп-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -187168,7 +187531,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-пършевица-450-гр-кутия-рп-450g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -187574,7 +187937,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-верея-400-гр-кутия-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -188086,7 +188449,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-млечна-планета-380-гр-вакуум-380g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -188192,11 +188555,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.39,
           "old_price": 5.38,
           "discount_pct": 13
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 5.38,
+          "price_eur": 2.75,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.09,
       "lowest_price_date": "2026-09-24",
-      "avg_price": 5.1
+      "avg_price": 5.12
     },
     {
       "name": "СИРЕНЕ КРАВЕ ЕЛ БИ 400 ГР ВАКУУМ",
@@ -188227,7 +188598,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-ел-би-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -188293,11 +188664,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.56,
           "old_price": 5.62,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 5.62,
+          "price_eur": 2.87,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.99,
       "lowest_price_date": "2026-04-30",
-      "avg_price": 5.31
+      "avg_price": 5.34
     },
     {
       "name": "СИРЕНЕ ОТ КРАВЕ МЛЯКО ПАСТИР 400 ГР ВАКУУМ",
@@ -188328,7 +188707,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-пастир-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -189021,7 +189400,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-ведраре-400-гр-вакуум-рп-farm-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -189171,7 +189550,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-наборъ-бяло-сал-сирене-със-средна-масленост-б-я-кг",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -189357,7 +189736,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "dar-сирене-краве-мургаш-500-гр-мет-кутия-дар-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -189621,7 +190000,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-ситово-400-гр-мет-кутия-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -190282,7 +190661,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-био-harmonica-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -190375,7 +190754,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-маджаров-без-лактоза-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -190798,7 +191177,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-елена-500-гр-метална-кутия-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -191009,7 +191388,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-hair-food-банан-350-мл-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -191115,7 +191494,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-hair-food-диня-350-мл-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -191701,7 +192080,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-сердика-800-гр-кутия-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -191826,7 +192205,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-вакуум-зоров-600-гр-знп-рп-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -192478,7 +192857,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-700-гр-terter-вакуум-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -192813,7 +193192,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-свежо-500-гр-маджаров-кутия-рп-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -193009,7 +193388,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "dar-сирене-краве-киселово-800-гр-кутия-дар-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -193701,7 +194080,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-равдин-800-гр-вакуум-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -193985,7 +194364,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-president-салакис-500-гр-кутия-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -194075,11 +194454,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.34,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.7,
+          "price_eur": 3.43,
+          "old_price": 8.48,
+          "discount_pct": 21
         }
       ],
       "lowest_price": 5.89,
       "lowest_price_date": "2026-04-30",
-      "avg_price": 7.7
+      "avg_price": 7.61
     },
     {
       "name": "Пушено топено сирене ЗДРАВЕЦ 500 гр.",
@@ -194155,7 +194542,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-700-гр-кутия-terter-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -194250,7 +194637,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-lacrima-екстра-700-гр-вакуум-рп-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -194359,7 +194746,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-верея-700-гр-вакуум-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -194484,7 +194871,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-lacrima-по-знп-700-гр-вакуум-рп-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -195341,7 +195728,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-пастир-700-гр-вакуум-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -195471,7 +195858,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-маджаров-знп-700-гр-вакуум-рп-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -195700,7 +196087,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-здравjе-800-гр-кутия-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -195809,7 +196196,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-боровица-вакуум-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -196257,7 +196644,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-родопея-мет-кутия-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -196310,7 +196697,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-каимакани-800-гр-pvc-кутия-farm-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -196451,7 +196838,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-и-овче-мляко-здравjе-800-гр-кутия-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -196692,7 +197079,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-елена-вакуум-кг",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -196769,7 +197156,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-president-770-гр-кутия-770g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -196843,11 +197230,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.42,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 9.91,
+          "price_eur": 5.07,
+          "old_price": 12.55,
+          "discount_pct": 21
         }
       ],
       "lowest_price": 8.99,
       "lowest_price_date": "2026-06-18",
-      "avg_price": 11.4
+      "avg_price": 11.25
     },
     {
       "name": "СИРЕНЕ КРАВЕ ДОМЛЯН 800 ГР ВАКУУМ РП",
@@ -196878,7 +197273,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-домлян-800-гр-вакуум-рп-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -198254,7 +198649,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-ситово-800-гр-кутия-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -198548,7 +198943,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-зелени-ночелара-кг-италия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -199203,7 +199598,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-съединение-вакуум-рп-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -199280,7 +199675,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-боровица-пикантно-вакуум-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -202981,7 +203376,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "dar-хляб-бял-селски-топъл-600-гр-вен-и-мар-дар-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -203431,7 +203826,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-fiorre-млечен-420-гр-консерва-420g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -203481,11 +203876,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.51,
           "old_price": 1.12,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.12,
+          "price_eur": 0.57,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.85,
       "lowest_price_date": "2026-08-06",
-      "avg_price": 1.03
+      "avg_price": 1.05
     },
     {
       "name": "ROIS Печена царевица Extra със сол 90 гр.",
@@ -203565,7 +203968,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-ръжено-пшеничен-600-гр-симид-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -203705,7 +204108,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-фамилекс-800-гр-консерва-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -203909,7 +204312,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-типов-с-мая-500-гр-хляб-за-живот-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -204085,7 +204488,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "dar-хляб-бял-ръчен-700-гр-топъл-псоми-дар-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -204377,7 +204780,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-селски-бял-600-гр-симид-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -204537,7 +204940,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-сторко-стерилизиран-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -204673,7 +205076,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-от-зимника-стерилизиран-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -204807,7 +205210,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-занаятчииски-немски-ръжено-пшеничен-500-гр-добруджа-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -205198,7 +205601,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-бял-с-квас-500-гр-симид-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -205298,7 +205701,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-пюре-био-holle-тиква-с-ориз-190-гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -205358,7 +205761,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-arriva-млечен-700-гр-буркан-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -205458,7 +205861,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-ирландски-типов-400-гр-елиаз-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -205788,7 +206191,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-био-globus-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -205878,11 +206281,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.42,
           "old_price": 1.66,
           "discount_pct": 50
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.66,
+          "price_eur": 0.85,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.79,
       "lowest_price_date": "2026-09-17",
-      "avg_price": 1.41
+      "avg_price": 1.43
     },
     {
       "name": "Бял хляб, прясно изпечен в пекарната на магазина 380 г",
@@ -205998,7 +206409,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-сторко-буркан-680-гр-буркан-680g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -206090,7 +206501,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-селски-ръжен-450-гр-лагард-450g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -206134,7 +206545,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-селски-типов-450-гр-лагард-450g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -206415,7 +206826,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-ориз-fiorre-бисерен-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -206499,7 +206910,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-пюре-био-bionino-оризова-каша-с-горски-плодове-190-гр-4-м-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -207349,7 +207760,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pork.svg",
       "product_id": "fantastico-пюре-gerber-свинско-със-сушени-сливи-190-гр-от-7-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -207725,7 +208136,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-bonduelle-1-2-425-мл-консерва-425g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -208425,7 +208836,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-bonduelle-млад-425-мл-консерва-425g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -208586,7 +208997,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-био-delba-пълноз-ръжен-с-3-вида-семена-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -208874,7 +209285,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-каша-слънчо-мляко-с-ориз-11-вит-безглутен-над-4-мес-200гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -209006,7 +209417,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-пшенично-ръжен-с-квас-500-гр-хляб-за-живот-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -210573,7 +210984,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-100-ръж-с-квас-500-гр-хляб-за-живот-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -210617,7 +211028,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-пшенично-ръжен-със-семена-с-квас-500-гр-хляб-за-живот-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -212589,7 +213000,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-каша-holle-био-оризова-от-6-месеца-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -212906,7 +213317,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-без-кост-произход-българия-ф-месар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -213140,7 +213551,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-без-кост-произход-българия-м-т-ловеч",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -213265,7 +213676,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-без-кост-произход-българия-сараи-разлог",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -213390,7 +213801,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-без-кост-произход-българия-смм-комерс",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -213515,7 +213926,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-без-кост-произход-българия-мк-братя-радеви-офор",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -213757,7 +214168,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-без-кост-произход-българия-оливия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -213882,7 +214293,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-без-кост-пр-д-българия-алдагот",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -214031,7 +214442,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-без-кост-произход-българия-булмес",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -214164,7 +214575,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-хапки-свински-произход-българия-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -215080,7 +215491,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-врат-свински-без-кост-маринован-пр-д-българия-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -215704,7 +216115,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-бут-свински-без-кост-пепи-комерс-пр-д-б-я-кг-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -215802,7 +216213,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-врат-свински-с-кост-пр-д-българия-пепи-комес-дар-пр-д-бълга",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -215855,7 +216266,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-плешка-свинска-без-кост-пепи-комерс-пр-д-б-я-кг-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -216124,7 +216535,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pork.svg",
       "product_id": "fantastico-месо-свинско-за-готвене-тарелка-белла",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -216185,7 +216596,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-с-кост-произход-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -216342,7 +216753,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-с-кост-произход-българия-мк-ловеч",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -216616,7 +217027,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pork.svg",
       "product_id": "fantastico-месо-свинско-за-готвене-охладено-пр-д-българия-чех",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -216717,7 +217128,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-с-кост-охладен-пр-д-бълария-чех",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -216810,7 +217221,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pork.svg",
       "product_id": "fantastico-месо-свинско-за-готвене-произход-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -216959,7 +217370,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-с-кост-произход-българия-сараи-разлог",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -217084,7 +217495,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-с-кост-произход-българия-смм-комерс",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -217209,7 +217620,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-с-кост-произход-българия-мк-братя-радеви",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -217443,7 +217854,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-с-кост-произход-българия-оливия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -217568,7 +217979,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-бут-свински-без-кост-пр-д-българия-алдагот",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -217677,7 +218088,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-с-кост-пр-д-българия-алдагот",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -217818,7 +218229,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-врат-свински-с-кост-произход-българия-кг-булмес",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -218302,7 +218713,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-плешка-свинска-без-кост-произход-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -218512,7 +218923,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-шол-свински-произход-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -218645,7 +219056,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-плешка-свинска-без-кост-пр-д-българия-сараи-разлог",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -218770,7 +219181,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-плешка-свинска-без-кост-произход-българия-смм-комерс",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -219057,7 +219468,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-плешка-свинска-без-кост-произход-българия-оливия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -219190,7 +219601,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-плешка-свинска-без-кост-пр-д-българия-алдагот",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -219251,7 +219662,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-плешка-свинска-без-кост-произход-българия-булмес",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -223433,7 +223844,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-елена-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -224288,7 +224699,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-верея-2-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -224462,7 +224873,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-ф-вкус-спирали-малки-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -224602,7 +225013,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-ф-вкус-тръбички-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -224742,7 +225153,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-кроасан-elmas-крем-вишна-и-ванилия-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -224834,7 +225245,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-саяна-знп-2-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -225276,7 +225687,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-брашно-житко-тип-500-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -225344,7 +225755,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-наборъ-2-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -225456,7 +225867,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "dar-мляко-кисело-родопско-чудо-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -225636,7 +226047,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-наборъ-3-6-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -225772,7 +226183,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-божана-2-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -225866,7 +226277,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-брашно-класика-тип-500-1-кг-топаз-мел-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -225974,7 +226385,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-ел-би-2-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -226082,7 +226493,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-жоси-3-6-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -226222,7 +226633,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-булгарче-2-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -226344,7 +226755,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-арома-натурал-елементс-пъпеш-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -226472,7 +226883,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-божана-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -226524,7 +226935,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-пършевица-2-знп-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -226730,7 +227141,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-булгарче-3-6-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -226838,7 +227249,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-родопея-3-6-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -226898,7 +227309,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-пършевица-2-9-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -227212,7 +227623,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-ел-би-по-бдс-2-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -227380,7 +227791,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-beliisa-3-6-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -227496,7 +227907,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-огоста-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -227548,7 +227959,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-верея-чудно-2-5-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -227608,7 +228019,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-саяна-знп-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -227724,7 +228135,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-боженци-2-2-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -227888,7 +228299,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-olympus-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -227954,11 +228365,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.38,
           "old_price": 0.92,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.92,
+          "price_eur": 0.47,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.73,
       "lowest_price_date": "2026-05-07",
-      "avg_price": 0.83
+      "avg_price": 0.84
     },
     {
       "name": "МЛЯКО КИСЕЛО ЕЛ БИ ПО БДС 3.6 % 400 ГР",
@@ -227988,7 +228407,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-ел-би-по-бдс-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -228080,7 +228499,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-верея-3-6-400-гр-знп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -228328,7 +228747,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-боженци-знп-2-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -228496,7 +228915,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-домлян-2-500-гр-рп-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -228597,7 +229016,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-gt-букет-20-бр-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -228674,7 +229093,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-gt-лаика-20-бр-20-г-кутия-20g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -228735,7 +229154,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-gt-мента-20-бр-20-г-кутия-20g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -228812,7 +229231,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-gt-свежо-утро-20-бр-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -229024,7 +229443,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-боженци-знп-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -229148,7 +229567,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-здравец-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -229322,7 +229741,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-маджаров-знп-3-6-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -229446,7 +229865,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-маджаров-знп-2-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -229858,7 +230277,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-кроасан-7-days-супер-макс-ванилия-и-вишна-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -230142,7 +230561,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-reggia-пене-ригате-500-гр-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -230274,7 +230693,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-reggia-фусили-500-гр-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -230404,7 +230823,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-антибакт-hankies-xl-лимон-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -230560,7 +230979,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-балкан-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -230650,11 +231069,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.51,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.05,
+          "price_eur": 0.54,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.65,
       "lowest_price_date": "2026-08-13",
-      "avg_price": 0.87
+      "avg_price": 0.88
     },
     {
       "name": "МЛЯКО КИСЕЛО ВЕДРАРЕ 3.6 % 400 ГР РП FARM",
@@ -230684,7 +231111,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-ведраре-3-6-400-гр-рп-farm-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -231041,7 +231468,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-брашно-екстра-1-кг-топаз-мел-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -231173,7 +231600,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-слънчо-плодов-микс-с-круши-190-гр-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -231318,7 +231745,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-брашно-класик-тип-500-софия-мел-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -231500,7 +231927,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-пюре-слънчо-сладък-сън-крем-бисквити-190-гр-над-6-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -231867,7 +232294,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-пюре-слънчо-сладък-сън-крем-ванилия-190-гр-над-6-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -231975,7 +232402,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-пюре-слънчо-грис-халва-190-гр-6-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -232083,7 +232510,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-пюре-слънчо-сладък-сън-крем-рожков-190-гр-6-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -232270,7 +232697,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "fantastico-спагети-barilla-номер-3-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -232442,7 +232869,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "fantastico-спагети-barilla-номер-5-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -232830,7 +233257,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-gt-лаика-мед-и-ванилия-20-бр-25-г-кутия-25g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -232906,7 +233333,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-sole-mio-пене-ригате-500-гр-20-гратис-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -233135,7 +233562,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-пюре-bebelan-асорти-градински-плодове-над-5-м-190-гр-буркан-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -233233,11 +233660,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.54,
           "old_price": 1.2,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.2,
+          "price_eur": 0.61,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.99,
       "lowest_price_date": "2026-06-11",
-      "avg_price": 1.11
+      "avg_price": 1.12
     },
     {
       "name": "Айран БАЛКАН 330 мл",
@@ -233353,7 +233788,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-palmolive-naturals-алое-и-маслина-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -233523,7 +233958,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-palmolive-naturals-мед-и-мляко-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -233688,7 +234123,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-palmolive-naturals-жасмин-и-роза-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -233853,7 +234288,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-palmolive-черна-орхидея-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -234025,7 +234460,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-пюре-слънчо-славянски-гювеч-190-гр-над-4-месеца-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -234133,7 +234568,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-la-ruvida-касарече-500-гр-reggia-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -234241,7 +234676,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-la-ruvida-пене-ригате-500-гр-reggia-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -234349,7 +234784,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-la-ruvida-фарфале-500-гр-reggia-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -234457,7 +234892,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-la-ruvida-фусили-500-гр-reggia-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -234558,7 +234993,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-palmolive-hygiene-plus-алое-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -234783,7 +235218,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-бор-чвор-краве-варено-3-1-л-кутия-рп-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -235235,7 +235670,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-gt-гинко-билоба-20-бр-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -235312,7 +235747,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-gt-сена-20-бр-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -235695,7 +236130,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-пюре-bebelan-сини-сливи-над-4-мес-190-гр-буркан-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -235793,6 +236228,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.59,
           "old_price": 1.32,
           "discount_pct": 13
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.32,
+          "price_eur": 0.67,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.09,
@@ -235866,7 +236309,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-боженци-3-6-1-л-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -236240,7 +236683,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-la-molisana-фусили-500-гр-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -236356,7 +236799,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-la-molisana-пене-ригате-500-гр-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -236472,7 +236915,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-la-molisana-фарфале-500-гр-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -236757,7 +237200,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-бисквити-обикновени-кристал-с-масло-130-гр-130g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -236831,6 +237274,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.43,
           "old_price": 0.94,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.94,
+          "price_eur": 0.48,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.79,
@@ -236957,7 +237408,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-sole-mio-фусили-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -237001,7 +237452,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-наборъ-3-1-л-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -237125,7 +237576,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-мляко-прясно-ф-вкус-3-1-л-бутилка-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -237317,7 +237768,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "fantastico-спагети-sole-mio-номер-10-500-гр-20-гратис-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -237569,7 +238020,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-препарат-за-съдове-ехо-балсам-мляко-и-мед-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -237693,7 +238144,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "fantastico-препарат-за-съдове-ехо-гел-лимон-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -238157,7 +238608,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-нектар-био-слънчо-манго-200-мл-4-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -238281,7 +238732,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-сок-био-слънчо-круша-200-мл-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -238449,7 +238900,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "fantastico-спагети-стела-номер-10-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -238605,7 +239056,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-стела-фусили-500-гр-видес-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -238761,7 +239212,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-стела-пене-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -238917,7 +239368,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-стела-звездички-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -239073,7 +239524,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-макарони-стела-мидички-500-гр-ахивадаки-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -239229,7 +239680,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-стела-корали-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -239310,7 +239761,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-la-molisana-фусили-пълноз-500-гр-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -239426,7 +239877,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-стела-фарфали-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -239582,7 +240033,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-стела-пълнозърнести-фусили-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -239845,7 +240296,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-пършевица-2-1-л-рп-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -240438,7 +240889,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-melissa-пълнозърнести-фусили-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -240546,7 +240997,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-булгарче-3-2-1-л-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -240580,11 +241031,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.78,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.61,
+          "price_eur": 0.82,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.36,
       "lowest_price_date": "2026-09-24",
-      "avg_price": 1.51
+      "avg_price": 1.53
     },
     {
       "name": "МЛЯКО ПРЯСНО БУЛГАРЧЕ 3.2% 1 Л UHT",
@@ -240614,7 +241073,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-булгарче-3-2-1-л-uht-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -240736,11 +241195,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.77,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.54,
+          "price_eur": 0.79,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.19,
       "lowest_price_date": "2026-07-02",
-      "avg_price": 1.41
+      "avg_price": 1.42
     },
     {
       "name": "Слънчоглед OPTIMA LINIJA 200 гр.",
@@ -241218,7 +241685,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-детокс-про-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -241318,7 +241785,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-олио-слънчогледово-ф-вкус-1-л-рет-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -241520,7 +241987,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-бор-чвор-125-гр-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -241580,7 +242047,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-миско-фионгаки-83-панделки-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -241696,7 +242163,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-миско-ригатони-малки-48-прави-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -241812,7 +242279,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-миско-астраки-59-звездички-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -241928,7 +242395,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-миско-тривалаки-77-спирали-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -242153,7 +242620,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-melissa-bluey-детски-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -242976,7 +243443,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-верея-3-1-л-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -243090,7 +243557,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-deutsche-markenbutter-орел-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -243282,7 +243749,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-олио-слънчогледово-клас-1-л-рет-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -243342,7 +243809,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-barilla-пене-ригате-номер-73-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -243506,7 +243973,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-barilla-фусили-номер-98-500-гр-кутия-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -243670,7 +244137,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-barilla-тортильони-83-500-гр-кутия-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -243738,7 +244205,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-barilla-фарфале-номер-65-500-гр-кутия-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -243962,7 +244429,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-barilla-фарфалини-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -244030,7 +244497,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-melissa-пълнозърнести-пене-ригате-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -244154,7 +244621,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-пюре-bebelan-вегетарианска-лазаня-над-8-мес-220-гр-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -244974,7 +245441,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-meggle-3-2-1-л-uht-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -245056,7 +245523,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-ситово-125-гр-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -245554,7 +246021,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "fantastico-пюре-bebelan-меню-спагети-болонезе-над-8-мес-220-гр-буркан-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -245712,7 +246179,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-ел-би-3-6-1-л-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -245804,7 +246271,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-мляко-прясно-my-day-3-5-1-л-бутилка-рпк-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -245950,7 +246417,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "fantastico-пюре-био-holle-деметер-спагети-болонезе-220-гр-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -246032,7 +246499,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-пюре-био-bionino-лека-нощ-плодове-с-бисквити-и-сметана-190гр-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -246146,7 +246613,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-пюре-био-holle-мюсли-бирхер-220-гр-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -246567,7 +247034,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-mlekovita-без-лактоза-3-2-1-л-uht-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -246659,7 +247126,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-meggle-barista-3-5-1л-uht-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -247561,7 +248028,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-олио-слънчогледово-бисер-1-л-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -247587,11 +248054,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.04,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.98,
+          "price_eur": 1.01,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.69,
       "lowest_price_date": "2026-10-22",
-      "avg_price": 1.92
+      "avg_price": 1.94
     },
     {
       "name": "ОЛИО СЛЪНЧОГЛЕДОВО ПАПАС 1 Л РЕТ",
@@ -247621,7 +248096,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-олио-слънчогледово-папас-1-л-рет-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -247705,7 +248180,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-олио-слънчогледово-калиакра-първа-преса-1-л-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -247789,7 +248264,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-балкан-3-1-л-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -247911,11 +248386,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.02,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.13,
+          "price_eur": 1.09,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.2,
       "lowest_price_date": "2026-08-13",
-      "avg_price": 1.75
+      "avg_price": 1.77
     },
     {
       "name": "МЛЯКО ПРЯСНО МАДЖАРОВ 3.6% 1 Л БУТИЛКА",
@@ -247945,7 +248428,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-мляко-прясно-маджаров-3-6-1-л-бутилка-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -248163,7 +248646,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-barwa-подхранващ-вега-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -248920,7 +249403,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-пюре-gerber-супа-с-карфиол-и-заек-190-гр-от-9-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -249074,7 +249557,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-пюре-gerber-плодов-десерт-иогурт-190-гр-от-7-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -249223,7 +249706,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-phytolek-релакс-20-бр-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -249284,7 +249767,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-phytolek-слабителен-20-бр-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -249345,7 +249828,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-phytolek-гастро-20-бр-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -249406,7 +249889,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-phytolek-офталмо-20-бр-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -249451,7 +249934,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-phytolek-бронхо-20-бр-30-г-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -249512,7 +249995,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-phytolek-детокс-20-бр-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -250943,7 +251426,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-верея-82-125-гр-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -250985,7 +251468,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "dar-масло-краве-киселово-125-гр-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -251341,7 +251824,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "fantastico-спагети-barilla-100-пълнозърнести-5-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -251433,7 +251916,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-barilla-100-пълноз-пене-регате-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -251525,7 +252008,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-barilla-100-пълнозърнести-фусили-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -251741,7 +252224,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-tea-moments-букет-20-бр-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -252143,7 +252626,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-gt-липов-цвят-20-бр-30-г-пирамидки-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -252411,7 +252894,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-nova-brasilia-200-г-мляно-2501006-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -252621,7 +253104,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-nova-brasilia-еспресо-200-г-мляно-вакуум-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -252831,7 +253314,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-nova-brasilia-джезве-200-г-мляно-вакуум-2501007-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -253041,7 +253524,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-deutsche-markenbutter-250-гр-ростар-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -253358,7 +253841,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-маджаров-без-лактоза-3-6-1-л-рп-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -254222,7 +254705,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-ma-provence-арганово-масло-75-г-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -254799,7 +255282,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-de-cecco-фусили-34-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -254859,7 +255342,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-de-cecco-пенне-ригате-41-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -254919,7 +255402,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "fantastico-спагети-био-alce-nero-пълнозърнести-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -255379,7 +255862,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-мляко-прясно-био-harmonica-3-6-1-л-бутилка-рп-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -255556,7 +256039,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-каша-jotis-cremilac-пшенична-5-плода-с-мляко-200-гр-над-6-ме-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -256250,7 +256733,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -256352,7 +256835,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-олио-слънчогледово-папас-високоолеиново-1-л-пет-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -256470,7 +256953,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-2в1-розово-масло-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -256924,7 +257407,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "dar-кашкавал-от-краве-мляко-сакарела-с-протеин-200-г-дар-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -257091,7 +257574,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-лимони-клас-i-произход-турция",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -259676,7 +260159,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-gt-джинджифил-и-мента-люта-20-бр-30-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -259834,7 +260317,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-брашно-био-alce-nero-пшенично-фино-тип-0-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -259894,7 +260377,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-брашно-био-alce-nero-пшенично-тип-0-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -260203,7 +260686,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-soapfactory-бриз-110-г-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -260247,7 +260730,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-de-cecco-пенне-ригате-пълнозърнести-41-500-гр-к-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -260401,7 +260884,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-домлян-слаис-200-гр-рп-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -261056,7 +261539,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-био-h-h-лека-нощ-20-бр-20-гр-кутия-20g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -261154,7 +261637,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-чаи-био-h-h-лимон-и-джинджифил-20-бр-30-гр-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -261424,7 +261907,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "dar-масло-краве-сакарела-200-гр-дар-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -261877,7 +262360,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-олио-слънчогледово-шарлан-1-л-рет-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -261938,7 +262421,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-florinda-кокос-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -262554,7 +263037,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-равдин-200-гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -263406,7 +263889,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-био-h-h-добро-утро-20-бр-40-гр-кутия-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -263499,7 +263982,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-био-h-h-лакриц-и-ориент-подправки-20-бр-40-гр-кутия-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -263592,7 +264075,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-био-h-h-шипка-20-бр-40-гр-кутия-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -263740,7 +264223,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "dar-кашкавал-от-краве-мляко-киселово-250-гр-вакуум-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -264579,7 +265062,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-barilla-protein-пене-ригате-400-г-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -264637,7 +265120,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-barilla-protein-фусили-400-г-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -264695,7 +265178,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "fantastico-спагети-barilla-protein-400-г-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -264933,7 +265416,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-president-3-5-uht-1-л-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -264951,11 +265434,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.89,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.92,
+          "price_eur": 1.49,
+          "old_price": 3.69,
+          "discount_pct": 21
         }
       ],
-      "lowest_price": 3.69,
-      "lowest_price_date": "2026-08-27",
-      "avg_price": 3.71
+      "lowest_price": 2.92,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 3.45
     },
     {
       "name": "МАСЛО КРАВЕ DEUTSCHE MARKENBUTTER 250 ГР КРАВАРКА",
@@ -264983,7 +265474,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-deutsche-markenbutter-250-гр-краварка-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -265105,11 +265596,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.89,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.55,
+          "price_eur": 1.3,
+          "old_price": 3.69,
+          "discount_pct": 31
         }
       ],
       "lowest_price": 2.19,
       "lowest_price_date": "2026-09-24",
-      "avg_price": 3.04
+      "avg_price": 3.01
     },
     {
       "name": "Лимони мрежа 500 г",
@@ -266097,7 +266596,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-wash-go-мед-360-мл-360g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -266213,7 +266712,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-заара-250-гр-вакуум-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -266279,7 +266778,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-ралер-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -266369,7 +266868,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-ел-би-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -267144,7 +267643,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-president-125-гр-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -267234,11 +267733,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.09,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.23,
+          "price_eur": 1.65,
+          "old_price": 4.09,
+          "discount_pct": 21
         }
       ],
       "lowest_price": 2.55,
       "lowest_price_date": "2026-05-21",
-      "avg_price": 3.51
+      "avg_price": 3.48
     },
     {
       "name": "КАФЕ BIANCHI NERO CREMA AROMA 250 Г МЛЯНО",
@@ -267266,7 +267773,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-bianchi-nero-crema-aroma-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -267364,11 +267871,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.88,
           "old_price": 4.09,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.09,
+          "price_eur": 2.09,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.99,
       "lowest_price_date": "2026-04-25",
-      "avg_price": 3.7
+      "avg_price": 3.73
     },
     {
       "name": "ЧАЙ БИО YOGI СПОКОЙСТВИЕ 17 БР 30.6 ГР",
@@ -267470,7 +267985,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-melitta-grand-aroma-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -268524,7 +269039,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-френско-monarch-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -268845,7 +269360,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-de-cecco-high-protein-фусили-400-г-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -268919,7 +269434,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "fantastico-спагети-de-cecco-high-protein-400-г-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -268993,7 +269508,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-заара-с-подправки-250-гр-вакуум-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -269078,7 +269593,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-кокосова-вода-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -269888,7 +270403,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-lurpak-200-гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -270099,7 +270614,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-с-похранващи-масла-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -270199,7 +270714,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "dar-кашкавал-от-краве-мляко-киселово-400-гр-вакуум-дар-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -270329,7 +270844,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-услу-черни-турски-кг-дек-груп",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -270438,7 +270953,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-каша-био-holle-просо-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -270488,7 +271003,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-мюсли-био-holle-детско-пълноз-с-плодове-250-гр-от-10-мес-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -270530,7 +271045,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pasta.svg",
       "product_id": "fantastico-спагети-seitz-500-гр-без-глутен-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -270647,7 +271162,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-yves-rocher-къпина-и-лавандула-80-г-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -270689,7 +271204,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-yves-rocher-манго-и-кориандър-80-г-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -270726,7 +271241,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-yves-rocher-кокос-80-г-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -270768,7 +271283,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-yves-rocher-маслина-и-петигрен-80-г-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -271138,7 +271653,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-milki-dream-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -271252,7 +271767,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-жоси-300-гр-вакуум-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -271477,7 +271992,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-bianchi-famiglia-doro-intense-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -271567,11 +272082,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.86,
           "old_price": 4.29,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.29,
+          "price_eur": 2.19,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.05,
       "lowest_price_date": "2026-07-23",
-      "avg_price": 4.13
+      "avg_price": 4.15
     },
     {
       "name": "КАФЕ SEGAFREDO INTERMEZZO 250 Г МЛЯНО",
@@ -271599,7 +272122,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-segafredo-intermezzo-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -271716,7 +272239,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-подхранващи-масла-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -271946,7 +272469,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-bianchi-famiglia-doro-classic-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -272036,11 +272559,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.04,
           "old_price": 4.55,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.55,
+          "price_eur": 2.33,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.25,
       "lowest_price_date": "2026-07-23",
-      "avg_price": 4.29
+      "avg_price": 4.31
     },
     {
       "name": "Пенлива напитка FESTIVE MOMENTS 750 мл.",
@@ -272102,7 +272633,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-спиртна-напитка-ямболска-гроздова-700-мл-винпром-ямбол-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -272192,11 +272723,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.11,
           "old_price": 7.19,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 7.19,
+          "price_eur": 3.68,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.85,
       "lowest_price_date": "2026-04-20",
-      "avg_price": 6.08
+      "avg_price": 6.17
     },
     {
       "name": "МАСЛО КРАВЕ ФЕРМА ГЕОРГИЕВ С ТРЮФЕЛ 125 Г FARM",
@@ -272224,7 +272763,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-ферма-георгиев-с-трюфел-125-г-farm-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -272544,7 +273083,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-верея-82-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -272625,7 +273164,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-ситово-350-гр-вакуум-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -272755,7 +273294,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-каша-holle-деметер-био-мюсли-от-6-месеца-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -272893,7 +273432,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-tchibo-sicilia-style-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -273039,7 +273578,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-tchibo-espresso-milano-style-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -273187,7 +273726,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-олио-слънчогледово-високоолеиново-1-л-hosso-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -273325,7 +273864,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-elle-vire-без-сол-82-200-гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -273407,7 +273946,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-булгарче-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -273537,7 +274076,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-домлян-настърган-300-гр-кутия-рп-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -274193,7 +274732,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-боровица-250-гр-farm-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -274368,7 +274907,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-здравец-370-гр-вакуум-370g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -274490,7 +275029,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-здравje-350-гр-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -274591,7 +275130,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-здраве-актив-биотин-и-протеин-390-мл-390g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -274846,7 +275385,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-beliisa-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -274986,7 +275525,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/mince.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-каимакани-320-гр-вакуум-farm-320g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -275685,7 +276224,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-segafredo-espresso-casa-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -276029,7 +276568,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olives.svg",
       "product_id": "dar-маслини-стафидакис-натурални-кг-дек-груп-гърция",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -276323,7 +276862,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-божана-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -276449,7 +276988,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-дестан-ретро-310-гр-вакуум-310g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -276676,7 +277215,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-от-маслиново-кюспе-clemente-1-л-import-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -276937,7 +277476,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-беленско-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -278139,7 +278678,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-ел-би-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -278197,7 +278736,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-president-лаит-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -278207,11 +278746,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.06,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.73,
+          "price_eur": 2.42,
+          "old_price": 5.99,
+          "discount_pct": 21
         }
       ],
-      "lowest_price": 5.99,
-      "lowest_price_date": "2026-04-20",
-      "avg_price": 5.99
+      "lowest_price": 4.73,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 5.36
     },
     {
       "name": "КАШКАВАЛ ОТ КРАВЕ И ОВЧЕ МЛЯКО ЗДРАВJЕ 350 ГР",
@@ -278239,7 +278786,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-и-овче-мляко-здравjе-350-гр-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -278345,7 +278892,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-eduscho-family-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -278459,7 +279006,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-bianchi-nero-fine-aroma-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -278565,11 +279112,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.68,
           "old_price": 5.85,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.99,
       "lowest_price_date": "2026-04-25",
-      "avg_price": 5.42
+      "avg_price": 5.45
     },
     {
       "name": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО БОЖЕНЦИ 400 ГР",
@@ -278597,7 +279152,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-боженци-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -278687,11 +279242,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.13,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.75,
+          "price_eur": 3.45,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.59,
       "lowest_price_date": "2026-05-07",
-      "avg_price": 5.48
+      "avg_price": 5.59
     },
     {
       "name": "ВИНО ДОБРА ГОДИНА ТРАМИНЕР ПИНК 750 МЛ МЕДИ ВАЛЕЙ",
@@ -278706,9 +279269,7 @@ const ALL_PRODUCTS_DATA = {
       "is_bulk_worthy": false,
       "is_long_lasting": false,
       "health_score": 5,
-      "diet_tags": [
-        "budget"
-      ],
+      "diet_tags": [],
       "macros": {
         "kcal": 304,
         "p": 0.3,
@@ -278721,7 +279282,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-добра-година-траминер-пинк-750-мл-меди-валеи-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -278819,11 +279380,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.81,
           "old_price": 6.13,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.13,
+          "price_eur": 3.13,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.49,
       "lowest_price_date": "2026-08-13",
-      "avg_price": 5.65
+      "avg_price": 5.69
     },
     {
       "name": "ВИНО ДОБРА ГОДИНА СОВИНЬОН БЛАН 750 МЛ МЕДИ ВАЛЕЙ",
@@ -278838,9 +279407,7 @@ const ALL_PRODUCTS_DATA = {
       "is_bulk_worthy": false,
       "is_long_lasting": false,
       "health_score": 5,
-      "diet_tags": [
-        "budget"
-      ],
+      "diet_tags": [],
       "macros": {
         "kcal": 304,
         "p": 0.3,
@@ -278853,7 +279420,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-добра-година-совиньон-блан-750-мл-меди-валеи-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -278967,11 +279534,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.81,
           "old_price": 6.13,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.13,
+          "price_eur": 3.13,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.49,
       "lowest_price_date": "2026-08-13",
-      "avg_price": 5.67
+      "avg_price": 5.7
     },
     {
       "name": "КАФЕ EDUSCHO STRONG CLASSIC COFFEE 250 Г МЛЯНО",
@@ -278999,7 +279574,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-eduscho-strong-classic-coffee-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -279100,9 +279675,7 @@ const ALL_PRODUCTS_DATA = {
       "is_bulk_worthy": false,
       "is_long_lasting": false,
       "health_score": 5,
-      "diet_tags": [
-        "budget"
-      ],
+      "diet_tags": [],
       "macros": {
         "kcal": 304,
         "p": 0.3,
@@ -279115,7 +279688,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-добра-година-червено-кюве-750-мл-меди-валеи-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -279213,11 +279786,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.81,
           "old_price": 6.13,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.13,
+          "price_eur": 3.13,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.49,
       "lowest_price_date": "2026-08-13",
-      "avg_price": 5.65
+      "avg_price": 5.69
     },
     {
       "name": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО МУРГАШ 400 ГР ВАКУУМ",
@@ -279245,7 +279826,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-мургаш-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -279609,7 +280190,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-горица-800-гр-рп-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -279739,7 +280320,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-саяна-био-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -280277,7 +280858,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-млечна-планета-410-гр-вакуум-рп-farm-410g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -280375,7 +280956,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-лесидрен-350-гр-вакуум-рп-farm-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -280468,7 +281049,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-sante-подхранващ-бамбук-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -280634,7 +281215,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-хаджииски-420-гр-вак-рп-420g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -280842,7 +281423,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-eduscho-espresso-intenso-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -281086,7 +281667,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-равдин-500-гр-вакуум-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -281368,7 +281949,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-домлян-български-бдс-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -281405,7 +281986,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-hair-food-папая-350-мл-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -281511,7 +282092,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-hair-food-ананас-350-мл-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -282031,7 +282612,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-верея-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -282089,7 +282670,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-саяна-бдс-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -282839,7 +283420,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-спиртна-напитка-балканска-каисиевка-700-мл-троян-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -282937,7 +283518,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-домлян-420-гр-вакуум-рп-420g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -283134,7 +283715,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-маджаров-бдс-380-гр-вакуум-рп-380g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -283280,7 +283861,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-био-300-гр-harmonica-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -283340,7 +283921,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-от-маслин-кюспе-1-л-коста-доро-import-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -283430,7 +284011,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-био-краве-harmonica-200-гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -283574,7 +284155,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-каламон-без-костилка-1-кг-регина-гърция-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -283674,7 +284255,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-натурални-екстра-1кг-регина-гърция-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -283838,7 +284419,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-lavazza-crema-e-gusto-250-г-мляно-вакуум-156-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -284214,7 +284795,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-дестан-450-гр-вакуум-450g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -284376,7 +284957,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-пастир-350-гр-вакуум-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -284518,7 +285099,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-бонония-маджаров-пушен-380-гр-рп-380g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -284600,7 +285181,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-protein-plus-380-гр-вакуум-рп-380g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -284738,7 +285319,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-english-soap-магнолия-и-круша-240-г-240g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -284812,7 +285393,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-здравец-ръчен-520-гр-вакуум-520g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -285046,7 +285627,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-френско-president-250-гр-пакет-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -285240,7 +285821,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-френско-president-със-сол-80-250-гр-пакет-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -285434,7 +286015,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-tchibo-gold-selection-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -285556,7 +286137,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-пастир-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -285656,7 +286237,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-от-маслин-кюспе-1л-минерва-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -285746,7 +286327,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-златна-селекция-380-гр-маджаров-рп-380g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -285868,7 +286449,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-lacrima-бдс-400-гр-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -285958,7 +286539,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-alpecin-хибрид-кофеинов-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -286064,7 +286645,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "dar-кашкавал-от-краве-мляко-траяна-насипен-б-я-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -286266,7 +286847,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-наборъ-800-гр-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -286428,7 +287009,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-домлян-ниском-500-гр-вакуум-рп-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -287340,7 +287921,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-черни-без-костилка-мамут-1кг-регина-гърция-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -287446,7 +288027,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-ведраре-400-гр-вакуум-рп-farm-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -287584,7 +288165,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-melitta-cafe-bar-crema-intense-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -287706,7 +288287,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-melitta-cafe-bar-espresso-intense-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -287852,7 +288433,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-био-краве-president-82-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -287862,11 +288443,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.18,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.54,
+          "price_eur": 3.34,
+          "old_price": 8.18,
+          "discount_pct": 20
         }
       ],
-      "lowest_price": 8.18,
-      "lowest_price_date": "2026-04-20",
-      "avg_price": 8.18
+      "lowest_price": 6.54,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 7.36
     },
     {
       "name": "КАФЕ MELITTA CAFE BAR ESPRESSO CLASSIC 250 Г МЛЯНО",
@@ -287894,7 +288483,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-melitta-cafe-bar-espresso-classic-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -288135,7 +288724,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-вино-бяло-соли-750-мл-едоардо-миролио-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -288209,11 +288798,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.57,
           "old_price": 8.25,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 8.25,
+          "price_eur": 4.22,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 5.49,
       "lowest_price_date": "2026-05-21",
-      "avg_price": 7.58
+      "avg_price": 7.64
     },
     {
       "name": "ВИНО СОВИНЬОН БЛАН СОЛИ 750 МЛ ЕДОАРДО МИРОЛИО",
@@ -288236,7 +288833,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-вино-совиньон-блан-соли-750-мл-едоардо-миролио-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -288310,11 +288907,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.57,
           "old_price": 8.25,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 8.25,
+          "price_eur": 4.22,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 5.49,
       "lowest_price_date": "2026-05-21",
-      "avg_price": 7.58
+      "avg_price": 7.64
     },
     {
       "name": "ВИНО ПИНО НОАР СОЛИ 750 МЛ ЕДОАРДО МИРОЛИО",
@@ -288337,7 +288942,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-вино-пино-ноар-соли-750-мл-едоардо-миролио-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -288411,11 +289016,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.57,
           "old_price": 8.25,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 8.25,
+          "price_eur": 4.22,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 5.49,
       "lowest_price_date": "2026-05-21",
-      "avg_price": 7.58
+      "avg_price": 7.64
     },
     {
       "name": "Какаов и лешников крем NUTELLA 400 г",
@@ -288807,7 +289420,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-lavazza-qualita-rossa-250-г-мляно-вакуум-155-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -288931,7 +289544,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-каламон-пелопонес-1-кг-регина-гърция-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -289095,7 +289708,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-president-250-гр-кутия-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -289105,11 +289718,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.42,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.83,
+          "price_eur": 3.49,
+          "old_price": 8.64,
+          "discount_pct": 21
         }
       ],
-      "lowest_price": 8.64,
-      "lowest_price_date": "2026-04-20",
-      "avg_price": 8.64
+      "lowest_price": 6.83,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 7.74
     },
     {
       "name": "Мляно кафе BIANCHI Famiglia d'Oro Intense 250 г",
@@ -289179,7 +289800,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-горица-насипен-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -289317,7 +289938,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "dar-гюбек-дестан-от-краве-мляко-500-гр-дар-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -289583,7 +290204,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-наборъ-насипен-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -290608,7 +291229,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-ракия-пещерска-гроздова-отлежала-700-мл-бутилка-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -290816,7 +291437,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-фризо-3-на-прах-от-1-3-години-400-гр-мет-кутия-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -291005,7 +291626,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-вино-био-мавруд-и-рубин-750-мл-едоардо-миролио-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -291106,7 +291727,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-вино-био-вионие-и-траминер-750-мл-едоардо-миролио-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -291212,7 +291833,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-саяна-600-гр-вакуум-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -291411,7 +292032,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-classico-1-л-dante-import-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -291681,7 +292302,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-lavazza-crema-e-gusto-250-г-метална-кутия-0452-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -292003,7 +292624,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-булгарче-насипен-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -292133,7 +292754,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-lavazza-qualita-rossa-250-г-мляно-метална-кутия-162-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -292242,7 +292863,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-био-alce-nero-арабика-за-мока-250-гр-пакет-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -293405,7 +294026,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-ogx-кeратин-и-арганово-масло-385-мл-385g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -293495,7 +294116,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-ogx-мароканско-арганово-масло-385-мл-385g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -293635,7 +294256,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-lavazza-декофеиново-250-г-мляно-вакуум-202-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -293709,7 +294330,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-за-ценители-600-гр-рп-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -293831,7 +294452,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-frisolac-1-за-кърмачета-0-6-мес-400-гр-мет-кутия-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -293881,7 +294502,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-frisolac-2-за-кърмачета-от-6-12-мес-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -293939,7 +294560,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-био-saldac-арабика-мляно-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -294008,7 +294629,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-био-alce-nero-арабика-и-робуста-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -294061,7 +294682,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-био-urtekram-кокосов-нектар-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -294103,7 +294724,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-logona-за-обем-бира-и-мед-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -294474,7 +295095,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-3-400-гр-за-деца-над-12-месеца-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -294612,7 +295233,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-milki-dream-германия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -294750,7 +295371,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-advance-4-400-гр-за-деца-над-24-мес-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -295078,7 +295699,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върдж-нефилтриран-1л-karpea-import-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -295326,7 +295947,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върджин-mediterraneo-1-л-dante-import-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -295448,7 +296069,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върдж-1-л-0-3-karpea-import-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -295960,7 +296581,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върдж-classic-1-л-farchioni-import-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -296196,7 +296817,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "dar-кашкавал-от-краве-мляко-кибела-насипен-б-я-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -296350,11 +296971,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.75,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Dar",
+          "price": 9.49,
+          "price_eur": 4.85,
+          "old_price": 11.24,
+          "discount_pct": 16
         }
       ],
       "lowest_price": 8.49,
       "lowest_price_date": "2026-06-04",
-      "avg_price": 10.13
+      "avg_price": 10.1
     },
     {
       "name": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО САКАРЕЛА НАСИПЕН ДАР",
@@ -296382,7 +297011,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "dar-кашкавал-от-краве-мляко-сакарела-насипен-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -296512,11 +297141,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.57,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Dar",
+          "price": 8.99,
+          "price_eur": 4.6,
+          "old_price": 10.89,
+          "discount_pct": 17
         }
       ],
       "lowest_price": 6.99,
       "lowest_price_date": "2026-07-09",
-      "avg_price": 9.89
+      "avg_price": 9.84
     },
     {
       "name": "Краве кашкавал САЯНА 400 г",
@@ -296628,7 +297265,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-родопея-вакуум-кг",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -297237,7 +297874,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-млечна-напитка-нан-3-оптипро-hm-o-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -297383,7 +298020,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-1-400-гр-за-деца-от-0-до-6-месеца-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -297433,7 +298070,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-2-400-гр-за-деца-от-6-до-12-месеца-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -297567,7 +298204,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върдж-нефилтрир-1л-коста-доро-import-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -297665,7 +298302,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върдж-classico-1-л-coppini-tin-import-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -298488,7 +299125,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върдж-1л-garcia-import-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -298602,7 +299239,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-велика-българия-750-мл-меди-валеи-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -298700,11 +299337,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.36,
           "old_price": 12.27,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 12.27,
+          "price_eur": 6.27,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 9.99,
       "lowest_price_date": "2026-05-21",
-      "avg_price": 11.34
+      "avg_price": 11.41
     },
     {
       "name": "МЛЯКО APTAMIL БЕЗ ЛАКТОЗА 400 ГР",
@@ -298732,7 +299377,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-без-лактоза-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -298858,7 +299503,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-боровица-вакуум-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -299012,7 +299657,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-лесидрен-насипен-рп-farm-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -299415,7 +300060,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-хаджииски-насипен-рп-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -299711,7 +300356,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-ситово-насипен-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -299859,7 +300504,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-огоста-бдс-около-1-кг-рп-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -299957,7 +300602,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-био-bettr-бленд-специално-мляно-200-гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -300097,7 +300742,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върджин-1л-дел-алма-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -300317,7 +300962,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-пършевица-вакуум-рп",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -300881,7 +301526,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-за-кърмачета-bebelan-alimenta-1-400-гр-0-6-мес-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -300931,7 +301576,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-за-кърмачета-bebelan-alimenta-2-400-гр-6-12-мес-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -301251,7 +301896,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-lacrima-бдс-750-гр-рп-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -301486,7 +302131,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върдж-1л-elia-ароматикон-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -301616,7 +302261,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-frisolac-вом-с-хабитуално-0-12-мес-за-кърмачета-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -302186,7 +302831,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върдж-1-л-filippo-berio-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -302508,7 +303153,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-comfort-1-400-гр-от-0-до-6-м-кутия-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -302550,7 +303195,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-comfort-2-400-гр-след-4-м-кутия-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -303011,7 +303656,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върдж-нефилтр-1-л-il-casolare-import-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -303125,7 +303770,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-домлян-900-гр-рп-900g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -303183,7 +303828,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-маслин-масло-екстра-върджин-1-л-san-lazaro-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -303265,7 +303910,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-сърница-вакуум",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -303323,7 +303968,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-ar-new-400-гр-кутия-милупа-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -303373,7 +304018,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-ar-2-400-гр-кутия-милупа-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -303418,7 +304063,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-mens-grooming-порхранващ-трън-и-пипер-300-мл-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -303452,11 +304097,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.98,
           "old_price": 15.33,
           "discount_pct": 24
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 15.33,
+          "price_eur": 7.84,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 11.69,
       "lowest_price_date": "2026-10-01",
-      "avg_price": 13.51
+      "avg_price": 13.87
     },
     {
       "name": "Кафе SPETEMA Ragazi мляно 250 г",
@@ -303897,7 +304550,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olives.svg",
       "product_id": "dar-маслини-таджеска-без-костилка-в-маслин-масло-кг-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -304359,7 +305012,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-bianchi-famiglia-doro-intense-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -304563,7 +305216,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-смилян-вакуум-рп",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -304693,7 +305346,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-topfer-био-3-преходно-600-гр-10-м-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -304893,7 +305546,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-родопа-милк-вакуум-рп",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -305039,7 +305692,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-topfer-био-1-за-кърмачета-600-гр-0-м-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -305081,7 +305734,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-topfer-био-2-преходно-600-гр-6-м-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -305528,7 +306181,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-за-кърмачета-bebelan-alimenta-ar-400-гр-0-мес-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -305573,7 +306226,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-bianchi-famiglia-doro-classic-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -305808,7 +306461,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-topfer-лактана-био-козе-с-4-вида-бифидобакт-400гр-6-м-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -305850,7 +306503,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-био-holle-козе-формула-1-за-кърмачета-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -305900,7 +306553,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-био-holle-козе-формула-2-преходно-за-кърмачетта-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -305950,7 +306603,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-био-holle-козе-формула-3-за-подрастващи-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -305995,7 +306648,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-lavazza-crema-e-gusto-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -306448,7 +307101,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-pronutra-4-800-гр-над-24-месеца-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -306602,7 +307255,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-topfer-лактана-био-козе-с-4-вида-бифидобакт-400гр-0-м-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -306684,7 +307337,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-bianchi-nero-crema-aroma-espresso-1-kг-зърна",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -306951,7 +307604,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-pronutra-1-800-гр-от-0-до-6-месеца-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -306993,7 +307646,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-pronutra-2-800-гр-от-6-до-12-месеца-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -307072,7 +307725,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-млечна-напитка-нан-3-оптипро-hm-o-800-гр-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -307197,7 +307850,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-jacobs-monarch-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -307338,7 +307991,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-jacobs-espresso-strong-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -307954,7 +308607,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-bianchi-nero-fine-aroma-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -308181,7 +308834,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-lavazza-qualita-rossa-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -308404,7 +309057,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-инканто-блек-750-мл-меди-валеи-кутия-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -308502,11 +309155,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 10.22,
           "old_price": 22.49,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 22.49,
+          "price_eur": 11.5,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 19.99,
       "lowest_price_date": "2026-05-21",
-      "avg_price": 21.24
+      "avg_price": 21.34
     },
     {
       "name": "Кашкавал ПЕНЧЕВ, вакуум, кг.",
@@ -308781,7 +309442,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-lavazza-crema-dolce-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -308890,7 +309551,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-lavazza-crema-gustoso-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -309210,7 +309871,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-вино-каберне-фран-еленово-750-мл-едоардо-миролио-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -309247,7 +309908,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/olive-oil.svg",
       "product_id": "fantastico-вино-рубин-еленово-750-мл-едуардо-миролио-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -309494,7 +310155,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-cezar-biotic-1-800-гр-от-0-до-6-мес-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -309536,7 +310197,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-cezar-biotic-2-800-гр-от-6-до-12-мес-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -309573,7 +310234,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-segafredo-espresso-casa-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -309919,7 +310580,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-lavazza-куалита-оро-1-кг-зърна-пакет-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -310099,7 +310760,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-segafredo-supremo-100-арабика-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -310696,7 +311357,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-tchibo-variazione-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -310813,7 +311474,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-kimbo-intenso-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -310898,7 +311559,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-tchibo-espresso-sicilia-style-1-кг-зърна-пакет-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -311031,7 +311692,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-tchibo-espresso-milano-style-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -311164,7 +311825,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-bialetti-classico-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -311564,7 +312225,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-jacobs-бариста-италиано-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -311737,7 +312398,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-jacobs-brazil-colombia-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -311910,7 +312571,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-jacobs-uganda-kenya-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -312297,7 +312958,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-kimbo-classico-espresso-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -312429,7 +313090,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-vergnano-espresso-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -313476,7 +314137,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-наденица-македонска-крум-мушев-420-гр-вакуум-дар-420g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -313761,7 +314422,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-кренвирши-екстра-крум-мушев-350-гр-вакуум-дар-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -314432,7 +315093,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-македонска-350-гр-вакуум-бони-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -314911,7 +315572,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-салам-шпек-сандвич-330-гр-вакуум-бони-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -315184,7 +315845,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-наденица-сръбска-с-топено-сирене-250-гр-вакуум-кен-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -315290,7 +315951,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-удивителна-луканкова-330-гр-вакуум-бони-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -315465,7 +316126,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-лионска-леки-варено-пушена-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -315606,7 +316267,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-лионска-390-гр-вакуум-кен-390g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -315739,7 +316400,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-леки-македонска-390-гр-вакуум-390g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -315880,7 +316541,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-македонска-390-гр-вакуум-кен-390g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -316407,7 +317068,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-салам-шпек-болярски-310-гр-плик-стефанов-310g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -316730,7 +317391,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/pork.svg",
       "product_id": "dar-кренвирши-от-свинско-месо-крум-мушев-витрина-пр-д-б-я-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -317564,7 +318225,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-салам-бургас-260-гр-вакуум-маджаров-260g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -318938,7 +319599,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-саяна-бяло-саламурено-сирене-от-краве-мляко-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -319180,7 +319841,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "dar-сакарела-бяло-саламурено-сирене-от-краве-мляко-б-я-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -319321,7 +319982,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "dar-млечен-път-бяло-саламурено-сирене-от-краве-мляко-б-я-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -319616,7 +320277,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-македонска-кен-витрина-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -319789,7 +320450,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-шункова-от-птиче-месо-витрина-градус-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -320566,7 +321227,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кренвирши-витрина-тандем-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -321154,7 +321815,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "dar-далия-бяло-саламурено-сирене-от-краве-мляко-б-я-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -321335,7 +321996,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кренвирши-витрина-бони-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -321735,7 +322396,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кренвирши-витрина-деликатес-житница-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -321860,7 +322521,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кренвирши-витрина-кен-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -322102,7 +322763,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-хаидушка-мц-класик-насипна-витрина-лалов-пр-д-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -322251,7 +322912,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кренвирши-леки-витрина-белла-произход-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -322493,7 +323154,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-киселово-бяло-саламурено-сирене-от-краве-мляко-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -322879,7 +323540,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-лесидрен-бяло-саламурено-сирене-от-краве-мляко-б-я-фолирано",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -322980,7 +323641,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-лесидрен-бяло-саламурено-сирене-от-краве-мляко-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -323380,7 +324041,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-каимакани-бяло-саламурено-сирене-от-краве-мляко-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -323753,7 +324414,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-македонска-леки-витрина-белла-пр-д-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -323966,7 +324627,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "dar-сакарела-домашно-саламурено-сирене-от-краве-мляко-б-я-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -324096,11 +324757,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.65,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Dar",
+          "price": 7.99,
+          "price_eur": 4.09,
+          "old_price": 9.09,
+          "discount_pct": 12
         }
       ],
       "lowest_price": 6.89,
       "lowest_price_date": "2026-07-09",
-      "avg_price": 8.58
+      "avg_price": 8.54
     },
     {
       "name": "Салам ОРЕХИТЕ Амбарица 180 г",
@@ -324271,7 +324940,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-дестан-бяло-саламурено-сирене-от-краве-мляко-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -324380,7 +325049,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-родопино-бяло-саламурено-сирене-от-краве-мляко",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -324909,7 +325578,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-салам-камчия-кен-ест-черво-витрина-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -325023,7 +325692,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-верея-бяло-саламурено-сирене-от-краве-мляко-б-я-омк",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -325487,7 +326156,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кренвирши-свински-витрина-маджаров-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -325572,7 +326241,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-салам-шпек-московски-премиер-витрина-пр-д-българия-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -325857,7 +326526,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-сръбска-бони-витрина-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -326085,7 +326754,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-салам-шпек-сандвич-витрина-бони-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -326535,7 +327204,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-салам-шпек-бургас-витрина-елко-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -328371,7 +329040,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-салам-деликатесен-ф70-витрина-кен-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -328480,7 +329149,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/walnuts.svg",
       "product_id": "fantastico-салам-шпек-класик-орехите-ф60-витрина-белла-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -339495,7 +340164,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-vip-млечен-с-конопен-протеин-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -339561,11 +340230,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.78,
           "old_price": 3.88,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.88,
+          "price_eur": 1.98,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.99,
       "lowest_price_date": "2026-05-07",
-      "avg_price": 3.54
+      "avg_price": 3.57
     },
     {
       "name": "Бонбони ROSHEN пияна вишна с черен шоколад и ликьор 155 г",
@@ -340011,7 +340688,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/almonds.svg",
       "product_id": "fantastico-шоколад-био-from-heaven-с-карам-бадеми-и-морска-сол-100г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -340400,7 +341077,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peanuts.svg",
       "product_id": "fantastico-шоколад-био-mulate-тъмен-млечен-фъстък-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -341854,7 +342531,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-ogx-биотин-и-колаген-за-обем-385-мл-385g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -342584,7 +343261,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-trendy-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -342666,6 +343343,14 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.14,
           "old_price": 0.32,
           "discount_pct": 16
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.32,
+          "price_eur": 0.16,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.25,
@@ -342878,7 +343563,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-сол-1-кг-морска-кристална-промар-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -343590,7 +344275,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-сол-1-кг-перла-иодирана-трапезна-екстра-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -343873,7 +344558,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-belino-крем-какао-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -344022,7 +344707,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-belino-милфеи-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -344171,7 +344856,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-belino-шоколад-с-лешници-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -344320,7 +345005,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-belino-дабъл-крем-какао-и-милфреи-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -344654,7 +345339,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-арома-фреш-люляк-75-г-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -344731,7 +345416,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-арома-фреш-алое-75-г-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -344901,7 +345586,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-арома-фреш-водна-лилия-75-г-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -345385,7 +346070,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-тео-romantic-70-г-70g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -345438,7 +346123,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-тео-exotic-70-г-70g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -345790,7 +346475,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-антибактериални-бочко-18-бр-пакет",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -345843,7 +346528,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-7-days-какао-60-гр-60g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -345952,7 +346637,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-7-days-спуманте-60-гр-60g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -346492,7 +347177,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-фиде-ф-вкус-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -346625,7 +347310,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кус-кус-ф-вкус-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -346758,7 +347443,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-lz-млечен-36-гр-каси-36g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -346899,7 +347584,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-сол-вакуумно-изпарена-иодирана-1-кг-промар-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -346976,7 +347661,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-сол-трапезна-иодирана-1-кг-фамилекс-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -347074,7 +347759,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-elmas-крем-какао-80-гр-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -348600,7 +349285,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-antibacterial-оранжеви-15-бр-пакет",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -348693,7 +349378,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-antibacterial-розови-15-бр-пакет",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -348879,7 +349564,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-антибакт-agiva-1-1-х-15бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -348969,7 +349654,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-чисто-актив-антибакт-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -349022,7 +349707,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-сол-1-кг-фина-иодирана-крина-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -349334,7 +350019,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-житен-дар-120-гр-120g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -349451,7 +350136,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-житен-дар-petit-beurre-120-гр-120g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -349605,7 +350290,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-антибакт-чисто-фреш-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -350306,7 +350991,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-арома-натурал-елементс-аква-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -350444,7 +351129,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-чипикао-60-гр-чипита-1190731-60g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -350614,7 +351299,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасани-чипикао-мини-с-шоколад-60-гр-60g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -350784,7 +351469,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-krispa-шеа-и-арган-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -351451,7 +352136,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-krispa-за-тяло-150-г-150g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -351560,7 +352245,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-colgate-премиер-клиин-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -351801,7 +352486,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-astera-актив-3-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -351854,7 +352539,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-актив-уаитанинг-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -351947,7 +352632,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-актив-парадонт-протекшън-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -352040,7 +352725,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-astera-актив-3-карбон-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -352093,7 +352778,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-актив-3-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -352186,7 +352871,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-анти-кариес-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -352279,7 +352964,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-миранда-детски-125-гр-пападополус-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -352864,7 +353549,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-захар-кристал-1-кг-митекс-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -353037,7 +353722,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-krispa-млечен-150-г-150g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -353146,7 +353831,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-krispa-докторски-с-уреа-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -353255,7 +353940,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-krispa-creme-seife-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -354181,7 +354866,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-захар-1-кг-сладея-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -354234,7 +354919,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-фиде-sole-mio-натрошено-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -354335,7 +355020,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "dar-баница-триъгълна-240-гр-тракииска-баница-дар-240g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -355412,7 +356097,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-7-days-супер-макс-какао-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -355537,7 +356222,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-7-days-супер-макс-какао-и-ванилия-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -355731,7 +356416,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-тео-milk-delicate-care-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -355872,7 +356557,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-тео-milk-honey-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -356013,7 +356698,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-тео-milk-sensual-care-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -356154,7 +356839,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-тео-milk-coconut-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -356295,7 +356980,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-чисто-актив-антибактериален-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -356412,7 +357097,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-чисто-фреш-антибактериален-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -356529,7 +357214,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-фемили-витамин-комплекс-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -356582,7 +357267,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-фемили-прополис-и-хербал-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -356635,7 +357320,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-фемили-тотал-кеър-и-избелваща-100-м",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -356688,7 +357373,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-фемили-cavity-protection-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -356741,7 +357426,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-чисто-спорт-антибактериален-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -356858,7 +357543,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-тео-макси-amaryllis-140-г-140g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -356895,7 +357580,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-тео-макси-passiflora140-г-140g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -357001,7 +357686,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-антибакт-hankies-xl-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -357150,7 +357835,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-тео-gentle-care-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -357291,7 +357976,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-чисто-въглен-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -357408,7 +358093,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-тео-milk-ultra-hygiene-90-г-антибакт-съставка-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -358009,7 +358694,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-krispa-докторски-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -358200,7 +358885,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-актив-тотал-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -358277,7 +358962,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-актив-витамин-3-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -358354,7 +359039,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-актив-въглен-активен-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -358431,7 +359116,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-active-total-sensitive-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -358508,7 +359193,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-active-vitamin-3-white-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -358585,7 +359270,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-active-whitening-charcoal-110-гр-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -358662,7 +359347,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-троино-деиствие-75мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -358803,7 +359488,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-избелваща-75мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -358944,7 +359629,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-защита-от-кариес-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -359085,7 +359770,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-прополис-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -359226,7 +359911,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-троино-деиствие-xtra-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -359925,7 +360610,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-milka-ванилия-50-гр-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -360058,7 +360743,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кроасан-milka-шоколад-50-гр-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -360265,7 +360950,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-astera-таим-индикатор-medium-поставка-ар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -361345,7 +362030,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-dove-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -361478,7 +362163,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-dove-ексфолиращ-90-г-кутия-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -361611,7 +362296,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-dove-fresh-touch-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -361744,7 +362429,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-dove-pure-sensitive-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -361861,7 +362546,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-dove-shea-butter-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -361994,7 +362679,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-dove-cream-coconut-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -362127,7 +362812,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-dove-pink-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -362260,7 +362945,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-dove-dragon-fruit-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -362795,7 +363480,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-palmolive-термал-спа-масажиращ-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -363571,7 +364256,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-точени-белла-фини-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -363728,7 +364413,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-житен-дар-обикновени-220-гр-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -363877,7 +364562,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-точени-белла-пълнозърнести-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -364034,7 +364719,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-бира-загорка-специално-2-л-pet-2000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -364159,7 +364844,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-krispa-с-глицерин-150-г-150g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -364868,7 +365553,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-бира-britos-2-л-pet-2000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -365231,7 +365916,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-к-т-кърпи-agiva-антибактериални-2-2-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -365268,7 +365953,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-баница-вита-180-гр-ив-ан-180g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -365305,7 +365990,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-krispa-глицеринов-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -366236,7 +366921,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-житен-дар-petit-beurre-220-гр-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -366385,7 +367070,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-поморин-анти-парадонтит-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -366438,7 +367123,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-поморин-класик-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -366491,7 +367176,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-поморин-избелваща-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -366544,7 +367229,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-житен-дар-petit-beurre-ванилия-220-гр-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -366693,7 +367378,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-житен-дар-обикновени-с-какао-210-гр-210g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -366842,7 +367527,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-обикновени-закуска-255-гр-победа-006-255g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -367292,7 +367977,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кус-кус-sole-mio-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -367329,7 +368014,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-dream-expert-clean-white-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -367366,7 +368051,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-dream-total-complete-protection-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -367403,7 +368088,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-spuma-di-sciampagna-марсилия-125-г-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -367456,7 +368141,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-spuma-di-sciampagna-пачули-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -367509,7 +368194,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "dar-баница-права-240-гр-тракииска-баница-дар-240g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -368163,7 +368848,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-spuma-di-sciampagna-ванилия-90-г-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -368253,7 +368938,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-препарат-за-съдове-ехо-балсам-лаика-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -368370,7 +369055,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-препарат-за-съдове-ехо-балсам-люляк-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -369487,7 +370172,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кус-кус-стела-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -369705,7 +370390,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-фиде-стела-натрошено-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -369838,7 +370523,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-четки-за-зъби-trisa-focus-дуо-medium-2-бр-блистер",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -369891,7 +370576,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-astera-таим-индекс-medium-2в1-7364",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -369960,7 +370645,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-dream-black-white-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -370013,7 +370698,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-dream-super-fresh-feeling-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -370066,7 +370751,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-trisa-flexible-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -370103,7 +370788,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-astera-twister-medium-1бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -370188,7 +370873,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-фетучини-reggia-500-гр-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -372336,7 +373021,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-бира-пиринско-светло-2-л-pet-2000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -372437,7 +373122,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-оцет-винен-дел-алма-6-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -373566,7 +374251,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-бира-шуменско-2-л-pet-2000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -373683,7 +374368,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-colgate-екстра-клиин-1-1-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -374133,7 +374818,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-тип-камчия-300-гр-вакуум-браво-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -374218,7 +374903,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-colgate-зиг-заг-флексибъл-medium-1бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -374287,7 +374972,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-тип-хамбургски-300-гр-вакуум-браво-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -374372,7 +375057,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-баница-вита-180-г-дани-и-никол-180g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -374729,7 +375414,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кори-за-баница-и-баклава-zrno-ръчно-точени-дом-450-гр-охл-450g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -374846,7 +375531,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-фарер-със-зеолит-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -376110,7 +376795,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-бира-бургаско-светло-2-л-pet-2000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -377258,7 +377943,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-микрогранули-неон-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -377359,7 +378044,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-актив-3-150-мл-150g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -377444,7 +378129,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-избелваща-150-мл-150g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -377529,7 +378214,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-екстриим-микрогранули-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -377699,7 +378384,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-microgranules-carbon-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -377800,7 +378485,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-microgranules-cbd-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -378583,7 +379268,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-одрински-500-гр-газова-среда-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -378684,7 +379369,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-aroma-natural-билки-нормална-коса-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -378753,7 +379438,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-aroma-natural-невен-суха-коса-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -378822,7 +379507,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-aroma-natural-хинин-и-кофеин-косопад-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -378891,7 +379576,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-aroma-natural-чаено-дърво-пърхот-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -378960,7 +379645,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-aroma-natural-алое-всеки-тип-коса-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -379995,7 +380680,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-milka-млечен-90-гр-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -380253,7 +380938,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-талиатели-sole-mio-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -380354,7 +381039,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-fresh-minty-50-мл-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -380447,7 +381132,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-одрински-фини-500-гр-газова-среда-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -382243,7 +382928,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-талиатели-la-molisana-500-гр-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -382611,7 +383296,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-поморин-активен-въглен-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -382648,7 +383333,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-trisa-we-care-medium-1-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -382685,7 +383370,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-поморин-парадонтит-актив-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -382722,7 +383407,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-сензитив-флуорид-формула-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -382759,7 +383444,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-сензитив-класик-формула-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -382796,7 +383481,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-точени-софия-мел-фини-470-гр-470g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -382913,7 +383598,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-баница-точена-200-гр-ив-ан-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -382950,7 +383635,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-3dw-pro-arctic-fresh-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -383059,7 +383744,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-3dw-pro-vitalizing-fresh-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -383168,7 +383853,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-pro-expert-clean-mint-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -383277,7 +383962,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-pro-expert-sensitive-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -383386,7 +384071,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "fantastico-препарат-за-съдове-teo-bebe-future-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -383423,7 +384108,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-barwa-регенериращ-веган-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -383476,7 +384161,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-barwa-хидратиращ-веган-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -384444,7 +385129,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-млечен-schogetten-100-гр-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -385403,7 +386088,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-teo-nature-lavender-corals-2в1-350-мл-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -385440,7 +386125,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-teo-nature-aloe-мinerals-2в1-350-мл-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -385477,7 +386162,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-teo-nature-nettle-2в1-350-мл-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -385514,7 +386199,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-teo-nature-color-protect-350-мл-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -386704,7 +387389,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-точени-златната-царица-фини-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -388635,7 +389320,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-сензитив-избелваща-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -388672,7 +389357,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-ръчно-точени-сръбски-иована-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -389130,7 +389815,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-fresh-minty-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -389239,7 +389924,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-талиатели-миско-78-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -389702,7 +390387,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-чисто-фреш-антибакт-64-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -389787,7 +390472,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-чисто-актив-антибакт-64-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -389872,7 +390557,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-чисто-за-деца-антибакт-64-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -389994,7 +390679,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-за-лазаня-sole-mio-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -390658,7 +391343,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-colgate-triple-action-2-бр-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -390743,7 +391428,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-aquafresh-everyday-clean-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -390844,7 +391529,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-aquafresh-flex-in-between-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -390913,7 +391598,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-анти-парадонтит-sensitiv-7herbs-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -390950,7 +391635,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-анти-парадонтит-white-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -390987,7 +391672,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-dental-анти-парадонтит-active-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -391061,7 +391746,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-троино-деиствие-125-мл-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -392388,7 +393073,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-софия-750-мл-карнобат-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -392470,7 +393155,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-софия-750-мл-карнобат-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -392893,7 +393578,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-к-т-вода-изворна-5-1-бр-1-5-л-балдаран-мултипак-pet-1500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -393665,7 +394350,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-талиатели-стела-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -393798,7 +394483,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-trisa-feel-good-smart-clean-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -393957,7 +394642,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-natural-charcoal-mint-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -394058,7 +394743,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-natural-tea-tree-mint-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -394159,7 +394844,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-bilka-dent-мед-и-прополис-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -394196,7 +394881,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-ion-млечен-100-гр-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -395191,7 +395876,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-loacker-млечен-87-гр-87g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -395292,7 +395977,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-bilka-dent-пародонт-протект-хербал-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -395377,7 +396062,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-bilka-джинджифил-и-лаим-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -395414,7 +396099,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-bilka-хиос-мастика-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -395451,7 +396136,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-bilka-dent-expert-parodont-protect-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -395536,7 +396221,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-bilka-dent-parodont-protect-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -396340,7 +397025,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-tesori-d-oriente-бял-мускус-125-г-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -396393,7 +397078,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-tesori-d-oriente-китаиска-орхидея-125-г-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -396446,7 +397131,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-complete-protect-clean-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -396531,7 +397216,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-complete-ultimate-fresh-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -396616,7 +397301,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-каша-слънчо-зърнин-м-200-гр-кутия-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -396741,7 +397426,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-total-active-fresh-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -396874,7 +397559,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-total-whitening-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -397007,7 +397692,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-каша-слънчо-млечна-бисквитена-с-бифидус-над-6-мес-200-гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -397132,7 +397817,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-total-charcoal-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -397302,7 +397987,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-total-original-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -397435,7 +398120,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-каша-слънчо-пшенично-млечна-200-гр-над-4-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -397560,7 +398245,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-каша-слънчо-асорти-безглутенова-200-гр-4-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -397685,7 +398370,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-total-anti-tartar-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -397818,7 +398503,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-total-gym-sensitivity-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -398691,7 +399376,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-тип-хамбургски-350-гр-вакуум-кен-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -398776,7 +399461,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-тип-камчия-350-гр-вакуум-кен-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -398951,7 +399636,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-класик-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -399065,11 +399750,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.94,
           "old_price": 4.24,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.24,
+          "price_eur": 2.17,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.86,
       "lowest_price_date": "2026-04-20",
-      "avg_price": 3.59
+      "avg_price": 3.64
     },
     {
       "name": "ПАСТА ЗА ЗЪБИ PARODONTAX ИЗБЕЛВАЩА 75 МЛ",
@@ -399092,7 +399785,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-избелваща-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -399206,11 +399899,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.94,
           "old_price": 4.24,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.24,
+          "price_eur": 2.17,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.86,
       "lowest_price_date": "2026-04-20",
-      "avg_price": 3.59
+      "avg_price": 3.64
     },
     {
       "name": "ПАСТА ЗА ЗЪБИ PARODONTAX ULTRA CLEAN 75 МЛ",
@@ -399233,7 +399934,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-ultra-clean-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -399347,11 +400048,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.94,
           "old_price": 4.24,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.24,
+          "price_eur": 2.17,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.86,
       "lowest_price_date": "2026-04-20",
-      "avg_price": 3.59
+      "avg_price": 3.64
     },
     {
       "name": "ПАСТА ЗА ЗЪБИ PARODONTAX HERBAL 75 МЛ",
@@ -399374,7 +400083,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-herbal-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -399488,11 +400197,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.94,
           "old_price": 4.24,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.24,
+          "price_eur": 2.17,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.86,
       "lowest_price_date": "2026-04-20",
-      "avg_price": 3.59
+      "avg_price": 3.64
     },
     {
       "name": "КОРИ ЗА ЛАЗАНЯ СТЕЛА 500 ГР КУТИЯ",
@@ -399515,7 +400232,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-за-лазаня-стела-500-гр-кутия-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -399648,7 +400365,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-екстра-фреш-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -399762,11 +400479,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.94,
           "old_price": 4.24,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.24,
+          "price_eur": 2.17,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.86,
       "lowest_price_date": "2026-04-20",
-      "avg_price": 3.59
+      "avg_price": 3.64
     },
     {
       "name": "ПАСТА ЗА ЗЪБИ PARODONTAX ФЛУОР 75 МЛ",
@@ -399789,7 +400514,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-флуор-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -399903,11 +400628,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.94,
           "old_price": 4.24,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.24,
+          "price_eur": 2.17,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.86,
       "lowest_price_date": "2026-04-20",
-      "avg_price": 3.59
+      "avg_price": 3.64
     },
     {
       "name": "Капучино GROPPER 250 мл",
@@ -400398,7 +401131,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-coslys-освежаваща-мента-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -400850,7 +401583,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-възстановяване-400-мл-schwarzkopf-henkel-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -400967,7 +401700,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-мъжки-400-мл-schwarzkopf-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -401084,7 +401817,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-интензивен-против-пърхот-мъжки-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -401201,7 +401934,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-тодорка-575-гр-буркан-575g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -401286,7 +402019,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-trisa-flexhead-duo-medium-2-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -401339,7 +402072,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-q10-за-тънка-коса-400-мл-henkel-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -401456,7 +402189,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-trisa-pro-interdental-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -401663,7 +402396,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-men-3в1-активен-въглен-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -401780,7 +402513,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-билки-и-обем-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -401897,7 +402630,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-за-обем-400-мл-schwarzkopf-henkel-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -402014,7 +402747,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-спорт-мъжки-с-кератин-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -402131,7 +402864,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-арган-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -402248,7 +402981,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-освежи-се-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -402365,7 +403098,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-strength-vitality-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -402482,7 +403215,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-лаика-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -402599,7 +403332,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-sensitive-против-пърхот-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -402716,7 +403449,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-men-hair-booster-против-косопад-400-мл-мъжки-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -402833,7 +403566,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-schauma-за-дълга-коса-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -403603,7 +404336,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-софра-македонска-пикантна-550-гр-550g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -403720,7 +404453,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-софра-македонска-сладка-550-гр-550g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -405582,7 +406315,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-intense-clean-whitening-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -405707,7 +406440,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-astera-пародонт-контрол-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -405792,7 +406525,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-astera-пародонт-активен-въглен-1-бр-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -405893,7 +406626,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-intense-clean-deep-action-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -406018,7 +406751,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-all-in-one-crystal-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -406143,7 +406876,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-all-in-one-bacterial-defence-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -406268,7 +407001,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-all-in-one-pure-breath-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -406393,7 +407126,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-white-shine-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -406510,7 +407243,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-deep-clean-white-renew-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -406635,7 +407368,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-aquafresh-long-lasting-white-renew-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -407806,7 +408539,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-advanced-white-charcoal-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -407923,7 +408656,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-пародонт-75-мл-арома-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -408024,7 +408757,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-за-лазаня-melissa-500-гр-primo-gusto-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -408141,7 +408874,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-първомаи-525-гр-буркан-булконс-525g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -408242,7 +408975,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-advanced-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -408359,7 +409092,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-fresh-cooling-crystals-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -408476,7 +409209,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-white-cristalli-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -408593,7 +409326,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-пародонт-halitosis-control-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -408678,7 +409411,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-пародонт-sensitive-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -408779,7 +409512,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-пародонт-уаит-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -408880,7 +409613,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-пародонт-активен-въглен-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -408981,7 +409714,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-пародонт-луга-поморииска-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -409050,7 +409783,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-пародонт-стоп-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -409225,7 +409958,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-fresh-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -409342,7 +410075,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-пародонт-пребиотик-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -409443,7 +410176,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-kappus-лилав-люляк-125-г-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -409512,7 +410245,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-kappus-магнолия-125-г-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -409581,7 +410314,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-trisa-we-care-duo-medium-2-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -409634,7 +410367,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-advanced-baking-soda-volcano-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -409921,7 +410654,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-advanced-white-purple-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -410038,7 +410771,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-white-sparkling-diamonds-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -410266,7 +410999,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-цигари-кинг-червен-100-мм-кутия-ks",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -411247,7 +411980,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-soapfactory-бебчо-110-г-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -411284,7 +412017,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-soapfactory-билков-110-г-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -411321,7 +412054,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-soapfactory-слънчев-110-г-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -411358,7 +412091,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-soapfactory-детокс-активен-въглен-110-г-110g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -411744,7 +412477,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-pearl-drops-whitening-instant-boost-50-мл-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -411810,11 +412543,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.27,
           "old_price": 3.27,
           "discount_pct": 24
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.27,
+          "price_eur": 1.67,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.29,
       "lowest_price_date": "2026-10-15",
-      "avg_price": 2.89
+      "avg_price": 2.93
     },
     {
       "name": "САПУН SAVON DU MIDI ГРЕЙПФРУТ 100 Г",
@@ -412805,7 +413546,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-олинеза-традиционна-520-гр-буркан-520g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -412866,7 +413607,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-олинезко-520-гр-буркан-520g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -413482,7 +414223,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-цигари-мерилин-s-97-мм-flat-pack-pink",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -413535,7 +414276,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-цигари-мерилин-s-97-мм-flat-pack-blue",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -413625,7 +414366,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-arm-and-hammer-advanced-whitening-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -413659,11 +414400,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.32,
           "old_price": 3.37,
           "discount_pct": 23
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.37,
+          "price_eur": 1.72,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.59,
       "lowest_price_date": "2026-11-26",
-      "avg_price": 3.0
+      "avg_price": 3.08
     },
     {
       "name": "ШАМПОАН КАРО КЛАСИК БИРЕН 400 МЛ",
@@ -413686,7 +414435,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-каро-класик-бирен-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -413739,7 +414488,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-каро-класик-кофеинов-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -413792,7 +414541,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-каро-универсален-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -414297,7 +415046,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-elmex-caries-protection-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -414406,7 +415155,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-elmex-caries-protection-gentle-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -414515,7 +415264,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-elmex-sensitive-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -414624,7 +415373,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-elmex-sensitive-gentle-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -414810,7 +415559,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-valor-млечен-лешници-със-стевия-100-гр-без-доб-захар-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -414895,7 +415644,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-valor-млечен-със-стевия-100-гр-без-добавена-захар-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -414980,7 +415729,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-florinda-драконов-плод-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -415049,7 +415798,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-florinda-орхидея-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -415118,7 +415867,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-florinda-спокоиствие-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -415515,7 +416264,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-къпани-3-бр-400-гр-магимекс-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -416084,7 +416833,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-zebra-perfume-8-бр-4-пласта",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -416206,11 +416955,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.12,
           "old_price": 4.92,
           "discount_pct": 16
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.92,
+          "price_eur": 2.52,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.49,
       "lowest_price_date": "2026-04-20",
-      "avg_price": 4.47
+      "avg_price": 4.49
     },
     {
       "name": "ТХ ZEBRA WHITE 8 БР 4 ПЛАСТА",
@@ -416233,7 +416990,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-zebra-white-8-бр-4-пласта",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -416355,11 +417112,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.12,
           "old_price": 4.92,
           "discount_pct": 16
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.92,
+          "price_eur": 2.52,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.49,
       "lowest_price_date": "2026-04-20",
-      "avg_price": 4.47
+      "avg_price": 4.49
     },
     {
       "name": "ТХ SELPAK СПА ПУДРА 8 БР ТРИПЛАСТОВА ПАКЕТ АРОМАТИЗИРАНА",
@@ -416586,7 +417351,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-trisa-gum-protect-medium-1-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -417083,7 +417848,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-талиатели-de-cecco-203-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -417136,7 +417901,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-kerazuda-логодаж-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -417448,7 +418213,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-къпани-пълнозърнести-400-гр-охладени-магимекс-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -417787,7 +418552,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-maliva-romance-аромат-8-бр-3-пласта",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -417885,11 +418650,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.6,
           "old_price": 3.68,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.68,
+          "price_eur": 1.88,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.84,
       "lowest_price_date": "2026-04-25",
-      "avg_price": 3.28
+      "avg_price": 3.31
     },
     {
       "name": "ТХ MALIVA ATLANTIC 8 БР ТРИПЛАСТОВА АРОМАТИЗИРАНА",
@@ -418087,7 +418860,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-colgate-360-medium-2бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -419039,7 +419812,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-colgate-360-optic-white-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -420044,7 +420817,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-homeopatica-natural-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -420145,7 +420918,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-homeopatica-whitening-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -420246,7 +421019,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-homeopatica-sensitive-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -420347,7 +421120,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-3dw-luxe-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421027,7 +421800,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-талиатели-barilla-emiliane-500-гр-бронз-кутия-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421289,7 +422062,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-ментол-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421363,7 +422136,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-wash-go-билки-360-мл-360g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421400,7 +422173,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-wash-go-коприва-360-мл-360g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421437,7 +422210,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-wash-go-лаика-360-мл-360g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421474,7 +422247,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-wash-go-ментол-360-мл-360g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421511,7 +422284,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-wash-go-против-пърхот-360-мл-360g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421548,7 +422321,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-wash-go-алое-360-мл-360g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421585,7 +422358,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-wash-go-жасмин-360-мл-360g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421622,7 +422395,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-wash-go-лавандула-360-мл-360g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421659,7 +422432,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-цитрус-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421696,7 +422469,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-класик-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421733,7 +422506,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-дълбока-хидратация-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -421881,7 +422654,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-elseve-dream-long-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -422011,11 +422784,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.85,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 5.57,
+          "discount_pct": 30
         }
       ],
       "lowest_price": 3.09,
       "lowest_price_date": "2026-11-05",
-      "avg_price": 4.62
+      "avg_price": 4.58
     },
     {
       "name": "ШАМПОАН ELSEVE FULL RESIST 250 МЛ",
@@ -422038,7 +422819,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-elseve-full-resist-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -422168,11 +422949,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.85,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 5.57,
+          "discount_pct": 30
         }
       ],
       "lowest_price": 3.09,
       "lowest_price_date": "2026-11-05",
-      "avg_price": 4.62
+      "avg_price": 4.58
     },
     {
       "name": "ШАМПОАН ELSEVE HYALURON 250 МЛ",
@@ -422195,7 +422984,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-elseve-hyaluron-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -422325,11 +423114,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.85,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 5.57,
+          "discount_pct": 30
         }
       ],
       "lowest_price": 3.09,
       "lowest_price_date": "2026-11-05",
-      "avg_price": 4.62
+      "avg_price": 4.58
     },
     {
       "name": "ШАМПОАН ELSEVE TOTAL REPAIR 5 250 МЛ LOREAL",
@@ -422352,7 +423149,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-elseve-total-repair-5-250-мл-loreal-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -422482,11 +423279,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.85,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 5.57,
+          "discount_pct": 30
         }
       ],
       "lowest_price": 3.09,
       "lowest_price_date": "2026-11-05",
-      "avg_price": 4.62
+      "avg_price": 4.58
     },
     {
       "name": "ШАМПОАН ELSEVE EXTRAORDINARY OIL 250 МЛ",
@@ -422509,7 +423314,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-elseve-extraordinary-oil-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -422639,11 +423444,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.85,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 5.57,
+          "discount_pct": 30
         }
       ],
       "lowest_price": 3.09,
       "lowest_price_date": "2026-11-05",
-      "avg_price": 4.62
+      "avg_price": 4.58
     },
     {
       "name": "ШАМПОАН ЗА КОСА ELSEVE HYALURON PURE 250 МЛ",
@@ -422666,7 +423479,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-за-коса-elseve-hyaluron-pure-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -422796,11 +423609,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.85,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 5.57,
+          "discount_pct": 30
         }
       ],
       "lowest_price": 3.09,
       "lowest_price_date": "2026-11-05",
-      "avg_price": 4.62
+      "avg_price": 4.58
     },
     {
       "name": "Прошуто Крудо слайс 150 г",
@@ -425102,7 +425923,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-олинеза-домашна-ес-515-гр-буркан-515g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -425195,7 +426016,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-олинеза-бабина-515-гр-буркан-515g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -425389,7 +426210,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-activ-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -425522,7 +426343,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-whitening-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -425671,7 +426492,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-избелваща-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -425804,7 +426625,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-advanced-clean-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -426054,7 +426875,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мавруд-болгаре-750-мл-домеин-боиар-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -426152,11 +426973,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.09,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.23,
+          "price_eur": 2.16,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.99,
       "lowest_price_date": "2026-04-30",
-      "avg_price": 3.77
+      "avg_price": 3.8
     },
     {
       "name": "ВИНО ШАРДОНЕ БОЛГАРЕ 750 МЛ ДОМЕЙН БОЙАР",
@@ -426179,7 +427008,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-болгаре-750-мл-домеин-боиар-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -426277,11 +427106,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.09,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.23,
+          "price_eur": 2.16,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.99,
       "lowest_price_date": "2026-04-30",
-      "avg_price": 3.77
+      "avg_price": 3.8
     },
     {
       "name": "ПАСТА ЗА ЗЪБИ LACALUT ACTIV ХЕРБАЛ 75 МЛ",
@@ -426304,7 +427141,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-activ-хербал-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -426437,7 +427274,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-fluorid-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -426586,7 +427423,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-мулти-ефект-5в1-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -426820,7 +427657,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-white-crystals-125-мл-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -426937,7 +427774,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-anti-caries-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -427277,7 +428114,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-сензитив-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -427410,7 +428247,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-natural-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -427559,7 +428396,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-advanced-white-charcoal-125-мл-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -427809,7 +428646,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-logodent-complete-protection-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -427883,7 +428720,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-logodent-junior-cool-mint-50-мл-детска-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -427920,7 +428757,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-logodent-kids-happy-berry-50-мл-детска-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -427957,7 +428794,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-advanced-white-125-мл-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -428074,7 +428911,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-cavity-sensitivity-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -428223,7 +429060,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-болгаре-мускат-750-мл-домеин-боиар-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -428321,11 +429158,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.09,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.23,
+          "price_eur": 2.16,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.99,
       "lowest_price_date": "2026-04-30",
-      "avg_price": 3.77
+      "avg_price": 3.8
     },
     {
       "name": "Колбас КОЛБАСО тип Камчия 800 г",
@@ -429403,7 +430248,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-biomed-charcoal-100гр-75мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -429472,7 +430317,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-biomed-super-white-100гр-75мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -429541,7 +430386,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-trisa-complete-care-xylitol-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -429610,7 +430455,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-trisa-perfect-white-xylitol-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -429679,7 +430524,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-trisa-revital-sensitive-xylitol-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -429748,7 +430593,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-biomed-citrus-fresh-100-гр-75-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -429817,7 +430662,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-biomed-gum-health-100-гр-75-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -429886,7 +430731,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-biomed-calcimax-100-гр-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -429955,7 +430800,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-biomed-sensitive-100-гр-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -430706,7 +431551,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-pd-hollywood-smile-полираща-50-мл-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -430772,11 +431617,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.68,
           "old_price": 4.29,
           "discount_pct": 23
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.29,
+          "price_eur": 2.19,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.99,
       "lowest_price_date": "2026-10-15",
-      "avg_price": 3.79
+      "avg_price": 3.85
     },
     {
       "name": "САПУН ZOYA ЧЕРЕН АФРИКАНСКИ 120 Г",
@@ -430836,7 +431689,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-бар-soapfactory-детокс-активен-въглен-85-гр-85g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -430873,7 +431726,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-colgate-360-black-medium-2бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -430934,7 +431787,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-мелник-750-мл-логодаж-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -431043,7 +431896,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-широка-мелнишка-лоза-логодаж-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -431152,7 +432005,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-astera-parodont-active-charcoal-2-бр-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -431221,7 +432074,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-био-млечен-100-гр-vivani-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -431290,7 +432143,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-био-cachet-млечен-с-карамел-и-сол-40-какао-90-гр-90g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -431375,7 +432228,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-malandra-за-мазни-корени-и-сухи-краища-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -431476,7 +432329,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-malandra-за-суха-коса-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -431577,7 +432430,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-malandra-хидратиращ-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -431678,7 +432531,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-malandra-против-косопад-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -432488,7 +433341,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-sos-repair-250-мл-loreal-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -432653,7 +433506,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-aquafresh-extreme-clean-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -432754,7 +433607,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-aquafresh-in-between-clean-3-бр-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -432855,7 +433708,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-aquafresh-extra-interdental-1-1-бр-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -432940,7 +433793,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-grow-strong-250-мл-loreal-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -433105,7 +433958,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-aloe-hydra-bomb-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -433270,7 +434123,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-oil-repair-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -433924,7 +434777,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-arm-and-hammer-избелваща-с-акт-въглен-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -433958,11 +434811,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.78,
           "old_price": 4.49,
           "discount_pct": 22
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.49,
+          "price_eur": 2.3,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.49,
       "lowest_price_date": "2026-11-26",
-      "avg_price": 4.04
+      "avg_price": 4.13
     },
     {
       "name": "ПАСТА ЗА ЗЪБИ ARM AND HAMMER ЗАЩИТА ЗА ВЕНЦИ 100% НАТ. 75 МЛ",
@@ -433985,7 +434846,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-arm-and-hammer-защита-за-венци-100-нат-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -434019,11 +434880,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.78,
           "old_price": 4.49,
           "discount_pct": 22
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.49,
+          "price_eur": 2.3,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.49,
       "lowest_price_date": "2026-11-26",
-      "avg_price": 4.04
+      "avg_price": 4.13
     },
     {
       "name": "Сух колбас EL POZO FUETEC 170 гр",
@@ -435085,7 +435954,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-pantene-rose-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -435226,7 +436095,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-pantene-infinite-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -435351,7 +436220,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-pantene-aqua-light-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -435476,7 +436345,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-pantene-miracles-hydra-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -435617,7 +436486,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-pantene-bond-repair-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -435758,7 +436627,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-pantene-repair-protect-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -435883,7 +436752,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-pantene-smooth-sleek-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -436238,7 +437107,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-за-суха-и-изтощена-коса-250-мл-schwarzk-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -436283,7 +437152,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-ultimate-repair-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -436328,7 +437197,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-supreme-lenght-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -436373,7 +437242,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-split-hair-miracle-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -436418,7 +437287,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-full-hair-wonder-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -436463,7 +437332,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-repair-classic-mint-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -436654,7 +437523,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-кето-със-стевиола-100-гр-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -436699,7 +437568,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-олинеза-семеина-530-гр-буркан-530g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -436821,7 +437690,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-оrganic-shop-kokoс-и-карите-280-мл-280g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -436858,7 +437727,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-lacalut-избелваща-1-бр-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -436895,7 +437764,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-каша-био-holle-3-зърна-250-гр-от-6-мес-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -436940,7 +437809,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-био-млечен-с-лешници-100-гр-vivani-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -437969,7 +438838,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чесън-произход-испания-опс",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -438202,7 +439071,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-цялостно-възтановяване-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -438335,7 +439204,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-течна-коприна-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -438468,7 +439337,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-ultimate-repair-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -438601,7 +439470,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-split-hair-miracle-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -438734,7 +439603,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-аква-възстановяване-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -438867,7 +439736,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-дълга-коса-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -439000,7 +439869,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-gliss-full-hair-wonder-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -439971,7 +440840,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-complete-protection-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -440104,7 +440973,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-strengthen-protect-fm-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -440237,7 +441106,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-complete-protection-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -440370,7 +441239,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-herbal-complete-protection-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -440503,7 +441372,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-active-repair-fresh-mint-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -440636,7 +441505,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-active-repair-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -440769,7 +441638,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-parodontax-strengthen-protect-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -440939,7 +441808,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-splat-professional-active-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -441008,7 +441877,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-splat-professional-sensitive-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -441077,7 +441946,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-splat-professional-white-plus-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -441146,7 +442015,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-splat-professional-лечебни-билки-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -441215,7 +442084,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-splat-professional-биокалции-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -441284,7 +442153,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-splat-professional-lavandesept-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -441353,7 +442222,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-splat-professional-ultracomplex-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -441948,7 +442817,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-coslys-чувств-зъби-и-венци-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -442141,7 +443010,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-био-urtekram-детска-без-флуор-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -442178,7 +443047,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-олинеза-премиум-едросмляна-515-гр-буркан-515g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -442231,7 +443100,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-urtekram-алое-вера-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -442268,7 +443137,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-urtekram-тути-фрути-детска-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -442305,7 +443174,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-био-urtekram-зелен-чаи-и-мента-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -443320,7 +444189,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-750-мл-раковина-поморие-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -443405,7 +444274,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мускат-750-мл-раковина-поморие-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -443490,7 +444359,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-совиньон-750-мл-раковина-поморие-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -443575,7 +444444,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-750-мл-раковина-поморие-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -443660,7 +444529,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-и-мелник-ayano-750-мл-aya-estate-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -443785,7 +444654,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сов-блан-и-шардоне-ayano-750-мл-aya-estate-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -443910,7 +444779,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-био-argital-aromatic-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -446649,7 +447518,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-nivea-strong-power-250-мл-мъжки-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -446723,7 +447592,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-nivea-men-sensitive-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -446760,7 +447629,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-oral-b-pro-expert-clinical-2-бр-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -447289,7 +448158,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-царица-домашна-едросмляна-520-гр-520g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -447406,7 +448275,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-menthol-fresh-330-мл-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -447547,7 +448416,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-здраве-детоксикиращ-390-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -447632,7 +448501,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-етно-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -447682,11 +448551,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.04,
           "old_price": 5.11,
           "discount_pct": 22
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 5.11,
+          "price_eur": 2.61,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.99,
       "lowest_price_date": "2026-12-04",
-      "avg_price": 4.65
+      "avg_price": 4.72
     },
     {
       "name": "ВИНО МЛАДО МЕРЛО RUPEL 750 МЛ",
@@ -447762,7 +448639,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-здраве-актив-стимулиращ-390-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -447847,7 +448724,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-здраве-актив-дълбоко-почистващ-390-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -447932,7 +448809,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-здраве-актив-енергизиращ-390-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -448017,7 +448894,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-здраве-актив-втк-390-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -448102,7 +448979,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-здраве-актив-кофеин-и-акт-въглен-390-мл-390g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -448187,7 +449064,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-здраве-актив-пантенол-и-хинин-390-мл-390g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -448272,7 +449149,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-classic-clean-2в1-330-мл-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -448413,7 +449290,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-menthol-fresh-2в1-330-мл-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -448554,7 +449431,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-citrus-fresh-330-мл-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -448695,7 +449572,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-classic-330-мл-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -448836,7 +449713,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-ocean-330-мл-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -448977,7 +449854,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-2в1-цялостна-грижа-330-мл-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -449118,7 +449995,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-дълбока-хидратация-330-мл-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -449376,7 +450253,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-кофеин-за-мъже-330-мл-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -449634,7 +450511,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-organic-shop-дъб-и-мента-2в1-за-мъже-280-мл-280g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -449687,7 +450564,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-clarify-330-мл-330g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -449828,7 +450705,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-шевал-де-катаржина-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -449969,7 +450846,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-сов-шевал-де-катаржина-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -450536,7 +451413,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-сов-750-мл-домеин-боиар-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -450637,7 +451514,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-750-мл-домеин-боиар-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -451005,7 +451882,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-dove-за-сгъстяване-на-косата-250-мл-мъжки-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -451042,7 +451919,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-dove-освежаващ-250-мл-мъжки-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -451079,7 +451956,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-elmex-caries-plus-complete-care-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -451228,7 +452105,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-elmex-anti-caries-professional-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -451377,7 +452254,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-elmex-sensitive-plus-complete-ptotection-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -451526,7 +452403,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-elmex-sensitive-professional-zink-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -452016,7 +452893,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-coslys-избелваща-100-мл-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -452209,7 +453086,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-сов-резерва-750-мл-домеин-боиар-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -452310,7 +453187,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-резерва-750-мл-домеин-боиар-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -452411,7 +453288,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-траминер-домеин-боиар-селекшън-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -452512,7 +453389,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-домеин-боиар-селекшън-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -453912,7 +454789,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-ma-sense-750-мл-загреи-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -454029,7 +454906,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-ma-sense-750-мл-загреи-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -454146,7 +455023,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-за-коса-mens-grooming-ветивер-и-санд-дърво-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -454318,7 +455195,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-white-expert-original-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -454427,7 +455304,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-ultra-expert-active-foam-50-мл-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -454536,7 +455413,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-ultra-expert-freshness-pearls-50мл-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -454645,7 +455522,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-white-exp-ultra-multipurpose-50-мл-50g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -454754,7 +455631,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-expert-purifying-power-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -454900,7 +455777,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-sos-repair-400-мл-loreal-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -455049,7 +455926,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-pearl-drops-активен-въглен-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -455115,11 +455992,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.24,
           "old_price": 5.62,
           "discount_pct": 22
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 5.62,
+          "price_eur": 2.87,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.99,
       "lowest_price_date": "2026-10-15",
-      "avg_price": 5.02
+      "avg_price": 5.08
     },
     {
       "name": "ПАСТА ЗА ЗЪБИ PEARL DROPS LUMINOUS BRIGHT 75 МЛ",
@@ -455142,7 +456027,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-pearl-drops-luminous-bright-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -455208,11 +456093,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.24,
           "old_price": 5.62,
           "discount_pct": 22
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 5.62,
+          "price_eur": 2.87,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.99,
       "lowest_price_date": "2026-10-15",
-      "avg_price": 5.02
+      "avg_price": 5.08
     },
     {
       "name": "ПАСТА ЗА ЗЪБИ PEARL DROPS STRONG POLISH 75 МЛ",
@@ -455235,7 +456128,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-pearl-drops-strong-polish-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -455301,11 +456194,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.24,
           "old_price": 5.62,
           "discount_pct": 22
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 5.62,
+          "price_eur": 2.87,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.99,
       "lowest_price_date": "2026-10-15",
-      "avg_price": 5.02
+      "avg_price": 5.08
     },
     {
       "name": "ПАСТА ЗА ЗЪБИ WOODEN SPOON ДЕТСКА ПОРТОКАЛ И ПРОБЕОТИК 75 МЛ",
@@ -455328,7 +456229,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-wooden-spoon-детска-портокал-и-пробеотик-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -455365,7 +456266,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-grow-strong-400мл-loreal-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -455514,7 +456415,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-aloe-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -455663,7 +456564,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-coconut-water-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -455812,7 +456713,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-grow-strong-vitamin-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -457190,7 +458091,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-black-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -457299,7 +458200,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-activ-white-с-ензими-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -457408,7 +458309,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-white-repair-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -457517,7 +458418,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-sensitive-white-с-ензим-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -457626,7 +458527,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-active-sensitive-ензими-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -457735,7 +458636,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-activ-здрав-емаил-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -457844,7 +458745,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-lacalut-activ-plus-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -460779,7 +461680,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-захир-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -460912,7 +461813,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-велика-домашна-едросмляна-515-гр-515g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -460989,7 +461890,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-захир-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -461122,7 +462023,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-гурменица-македонска-пикантна-490-гр-буркан-490g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -461159,7 +462060,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-совиньон-захир-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -461292,7 +462193,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-захир-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -462335,7 +463236,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "dar-лютеница-green-deli-домашна-550-г-буркан-дар-550g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -462412,7 +463313,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "dar-лютеница-green-deli-домашна-люта-550-г-буркан-дар-550g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -462645,7 +463546,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-cycle-каб-сов-каб-фран-и-мерло-750-мл-бр-минкови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -462714,7 +463615,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-cycle-совиньон-блан-семильон-вионие-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -462783,7 +463684,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-cycle-совиньон-блан-750-мл-братя-минкови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -462852,7 +463753,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-cycle-сира-и-вионие-750-мл-братя-минкови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -462921,7 +463822,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-cycle-траминер-750-мл-братя-минкови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -462990,7 +463891,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-mamas-домашна-550-гр-550g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -463498,7 +464399,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-mezzek-750-мл-катаржина-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -463591,7 +464492,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-mezzek-750-мл-катаржина-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -463684,7 +464585,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мавруд-mezzek-750-мл-катаржина-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -463777,7 +464678,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-verano-azur-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -463870,7 +464771,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-verano-azur-сира-и-марселан-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -464526,7 +465427,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-alpecin-c1-кофеинов-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -464664,7 +465565,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-english-soap-еднорог-190-г-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -464749,7 +465650,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-english-soap-коте-190-г-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -464887,7 +465788,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-english-soap-океански-водорасли-200-г-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -464921,11 +465822,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.55,
           "old_price": 6.64,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.64,
+          "price_eur": 3.39,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.99,
       "lowest_price_date": "2026-11-26",
-      "avg_price": 5.84
+      "avg_price": 6.0
     },
     {
       "name": "САПУН ENGLISH SOAP MEN САНД. ДЪРВО И АМБЪР 190 Г",
@@ -464948,7 +465857,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-english-soap-men-санд-дърво-и-амбър-190-г-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -465014,11 +465923,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.55,
           "old_price": 6.64,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.64,
+          "price_eur": 3.39,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.99,
       "lowest_price_date": "2026-10-01",
-      "avg_price": 5.84
+      "avg_price": 5.93
     },
     {
       "name": "Сусам белен \"Fiorre\" 250гр",
@@ -465115,7 +466032,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-пентаграм-750-мл-поморие-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -465216,7 +466133,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-пентаграм-750-мл-поморие-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -465317,7 +466234,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-траминер-пентаграм-750-мл-поморие-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -465418,7 +466335,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-пентаграм-750-мл-поморие-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -465593,7 +466510,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-hair-food-алое-350-мл-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -465694,7 +466611,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-fructis-hair-food-cocoa-butter-350-мл-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -466160,7 +467077,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-contour-каберне-сов-и-пино-ноар-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -466325,7 +467242,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-contour-сов-блан-и-пино-гри-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -467920,7 +468837,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-гъмза-и-каберне-фран-гомотарци-750-мл-бонония-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -468045,7 +468962,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-димят-и-верментино-гомотарци-750-мл-бонония-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -468170,7 +469087,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-и-каберне-фран-гомотарци-750-мл-бонония-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -468295,7 +469212,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-гомотарци-750-мл-бонония-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -468878,7 +469795,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-пино-гриджо-селекшън-750-мл-логодаж-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -468995,7 +469912,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шираз-и-каберне-селекшън-750-мл-логодаж-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -469080,7 +469997,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сов-блан-селекшън-750-мл-логодаж-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -469197,7 +470114,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-сов-мерло-каб-фран-селекшън-750-мл-логодаж-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -469335,7 +470252,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-dr-konopkas-възстановяващ-500-мл-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -470284,7 +471201,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-форт-шато-бургозоне-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -470398,11 +471315,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.06,
           "old_price": 7.09,
           "discount_pct": 16
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 7.09,
+          "price_eur": 3.63,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 5.49,
       "lowest_price_date": "2026-11-12",
-      "avg_price": 6.66
+      "avg_price": 6.69
     },
     {
       "name": "ВИНО ПИНО НОАР ФОРТ ШАТО БУРГОЗОНЕ 750 МЛ",
@@ -470425,7 +471350,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-пино-ноар-форт-шато-бургозоне-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -470539,11 +471464,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.06,
           "old_price": 7.09,
           "discount_pct": 16
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 7.09,
+          "price_eur": 3.63,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 5.49,
       "lowest_price_date": "2026-11-12",
-      "avg_price": 6.66
+      "avg_price": 6.69
     },
     {
       "name": "ВИНО ШАРДОНЕ И ТАМЯНКА ФОРТ ШАТО БУРГОЗОНЕ 750 МЛ",
@@ -470566,7 +471499,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-и-тамянка-форт-шато-бургозоне-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -470680,11 +471613,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.06,
           "old_price": 7.09,
           "discount_pct": 16
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 7.09,
+          "price_eur": 3.63,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 5.49,
       "lowest_price_date": "2026-11-12",
-      "avg_price": 6.66
+      "avg_price": 6.69
     },
     {
       "name": "ПАСТА ЗА ЗЪБИ SANTE МЕНТА И ВИТ. B12 75 МЛ",
@@ -470781,7 +471722,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-42-25-шардоне-вионие-и-сов-блан-750-мл-мидалидаре-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -470850,7 +471791,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-карнобат-гроздова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -471308,7 +472249,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-wooden-spoon-здрави-венци-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -471345,7 +472286,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-wooden-spoon-хомеопатична-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -471678,7 +472619,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-хамбургски-витрина-деликатес-2-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -471795,7 +472736,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-кюве-four-friends-750-мл-зитара-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -471928,7 +472869,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-four-friends-750-мл-зитара-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -472061,7 +473002,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сов-блан-four-friends-750-мл-зитара-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -472194,7 +473135,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-кюве-four-friends-750-мл-зитара-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -472327,7 +473268,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-тамянка-rusalii-rupel-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -472492,7 +473433,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-мелник-rusalii-rupel-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -472673,7 +473614,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-english-soap-зюмбюл-и-жасмин-240-г-240g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -472742,7 +473683,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-alpecin-c1-black-edition-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -472843,7 +473784,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-четка-за-зъби-biomed-black-2-1-бр-medium",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -473702,7 +474643,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-карпе-дием-червено-750-мл-мидалидаре-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -473763,7 +474704,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-карпе-дием-бяло-750-мл-мидалидаре-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -474773,7 +475714,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-splat-special-extreme-white-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -474842,7 +475783,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-splat-special-черно-дърво-75-мл-75g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -474948,7 +475889,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мавруд-и-мерло-scala-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -475041,7 +475982,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-и-шардоне-scala-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -475134,7 +476075,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-angel-750-мл-еинджълс-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -475243,7 +476184,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-angel-750-мл-еинджълс-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -475352,7 +476293,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-angel-750-мл-еинджълс-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -475461,7 +476402,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-ничия-земя-бяло-750-мл-lava-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -475530,7 +476471,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-сов-angel-750-мл-еинджълс-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -475639,7 +476580,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-траминер-rabisha-магура-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -475740,7 +476681,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-совиньон-rabisha-магура-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -475841,7 +476782,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-пино-ноар-24-42-estate-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -475974,7 +476915,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-24-42-estate-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -476107,7 +477048,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-alpecin-dandruff-killer-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -476208,7 +477149,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-младо-мерло-от-шишманово-750-мл-братанов-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -476269,7 +477210,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-пещерска-гроздова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -477156,7 +478097,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-каилъшка-сливова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -477619,7 +478560,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-dr-konopkas-за-обем-500-мл-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -477656,7 +478597,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-био-urtekram-tune-in-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -477915,7 +478856,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-поморииска-гроздова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -478037,7 +478978,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-дядова-усуканица-гроздова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -478154,7 +479095,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-хан-крум-гроздова-отлежала-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -478223,7 +479164,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-вионие-кауза-заара-естеит-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -478260,7 +479201,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-карменер-мерло-и-каб-сов-кауза-заара-естеит-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -478519,7 +479460,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-карнобат-мускатова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -478588,7 +479529,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сандански-мискет-орбелия-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -478705,7 +479646,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мелник-55-орбелия-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -479216,7 +480157,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мавруд-и-рубин-korten-natura-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -479325,7 +480266,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-korten-natura-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -481245,7 +482186,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-дебърцини-витрина-кен-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -481362,7 +482303,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-виа-винера-шардоне-и-совиньон-блан-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -481511,7 +482452,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-виа-винера-каберне-совиньон-и-сира-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -482009,7 +482950,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-поморииска-специална-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -482078,7 +483019,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-пикселс-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -482131,7 +483072,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-пикселс-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -482266,7 +483207,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-силвър-еинджъл-750-мл-изба-мидалидаре-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -482343,7 +483284,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-еинджълс-шеар-750-мл-мидалидаре-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -482420,7 +483361,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-еинджълс-шеар-750-мл-мидалидаре-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -482608,7 +483549,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-mens-grooming-трън-и-пипер-220-г-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -482642,11 +483583,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.83,
           "old_price": 9.56,
           "discount_pct": 22
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 9.56,
+          "price_eur": 4.89,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 7.39,
       "lowest_price_date": "2026-06-25",
-      "avg_price": 8.5
+      "avg_price": 8.71
     },
     {
       "name": "Бонбони ALPI дъвчащи асорти плод, на грамаж",
@@ -482780,7 +483729,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-mens-grooming-ветивер-и-санд-дърво-220-г-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -483066,7 +484015,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-750-мл-старосел-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -483159,7 +484108,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-750-мл-старосел-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -483252,7 +484201,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-кехлибар-гроздова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -483313,7 +484262,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-хан-крум-мускатова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -483755,7 +484704,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мелник-55-резерва-750-мл-логодаж-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -483882,7 +484831,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-троянска-сливова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -485479,7 +486428,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-750-мл-енира-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -485580,7 +486529,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-и-малбек-750-мл-контемплеишън-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -485662,11 +486611,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.6,
           "old_price": 10.22,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 10.22,
+          "price_eur": 5.23,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 6.99,
       "lowest_price_date": "2026-04-25",
-      "avg_price": 9.0
+      "avg_price": 9.12
     },
     {
       "name": "ВИНО ШАРДОНЕ КОНТЕМПЛЕЙШЪНС 750 МЛ",
@@ -485689,7 +486646,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-контемплеишънс-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -485771,11 +486728,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.6,
           "old_price": 10.22,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 10.22,
+          "price_eur": 5.23,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 6.99,
       "lowest_price_date": "2026-04-25",
-      "avg_price": 9.0
+      "avg_price": 9.12
     },
     {
       "name": "ВИНО КАБЕРНЕ СОВИНЬОН 750 МЛ ЕНИРА",
@@ -485798,7 +486763,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-совиньон-750-мл-енира-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -485899,7 +486864,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-верментино-stallion-селекшън-750-мл-еинджълс-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -485992,7 +486957,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-фран-stallion-селекшън-750-мл-еинджълс-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -486085,7 +487050,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-stallion-селекшън-750-мл-еинджълс-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -486178,7 +487143,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-амбър-барик-24-42-estate-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -486287,7 +487252,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-gewurztraminer-росиди-николаево-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -486348,7 +487313,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-egg-росиди-николаево-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -486409,7 +487374,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-logona-ежедневна-употреба-коприва-250-мл-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -486446,7 +487411,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-енира-наиперг-селекшън-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -486645,7 +487610,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-sans-barrique-wild-fermented-750-мл-братанови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -486682,7 +487647,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-ркацители-hand-made-750мл-загреи-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -486807,7 +487772,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-каилъшка-мускатова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -487415,7 +488380,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-midalidare-каберне-сов-и-пти-вердо-750-мл-мидалидаре-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -487476,7 +488441,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-midalidare-мерло-и-каберне-фран-750-мл-мидалидаре-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -487611,7 +488576,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-карнобатска-отлежала-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -487762,7 +488727,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-поморииска-мускатова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -488574,7 +489539,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-малбек-boutique-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -489182,7 +490147,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-750-мл-старосел-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -489283,7 +490248,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мускат-750-мл-старосел-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -489421,7 +490386,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-тероар-750-мл-старосел-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -490103,7 +491068,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-троянска-сливова-отлежала-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -490770,7 +491735,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-деликатесен-шпек-витрина-мк-братя-радеви-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -490839,7 +491804,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-кюве-750-мл-братя-минкови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -490900,7 +491865,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-750-мл-братя-минкови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -490961,7 +491926,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-братя-минкови-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -491022,7 +491987,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-б-вино-бяло-кюве-братя-минкови-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -491075,7 +492040,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-каб-фран-карменер-догма-заара-естеит-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -491112,7 +492077,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-тамянка-догма-заара-естеит-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -491149,7 +492114,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-небиоло-gramatik-rupel-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -492448,7 +493413,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-le-photographe-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -492525,7 +493490,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-каберне-фран-le-photographe-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -492602,7 +493567,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-750-мл-шато-бургозоне-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -492719,7 +493684,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-пино-ноар-le-photographe-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -492796,7 +493761,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-enira-white-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -492881,7 +493846,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сов-блан-чифлик-ливади-органик-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -492942,7 +493907,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-росиди-николаево-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -492987,7 +493952,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-чифлик-ливади-червено-органик-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -493968,7 +494933,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-врачански-мискет-и-ризлинг-оракулът-магура-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -494085,7 +495050,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-и-мелбек-и-каб-фран-ловецът-магура-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -495841,7 +496806,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-levent-траминер-и-врачански-мискет-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -495894,7 +496859,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-ле-блан-750-мл-катаржина-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -495979,7 +496944,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-ле-руж-750-мл-катаржина-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -496064,7 +497029,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-гроздова-табиет-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -496133,7 +497098,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-levent-k2-каберне-сов-и-каберне-фран-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -496186,7 +497151,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мавруд-резерва-zm-hand-made-750-мл-загреи-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -496279,7 +497244,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-русан-и-марсан-fates-750-мл-александра-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -496869,7 +497834,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-милезим-750-мл-старосел-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -497192,7 +498157,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-енира-червено-750-мл-беса-валеи-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -497293,7 +498258,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-б-вино-шардоне-без-дъб-levent-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -498073,7 +499038,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-капатово-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -498107,11 +499072,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.44,
           "old_price": 14.31,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 14.31,
+          "price_eur": 7.32,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 12.49,
       "lowest_price_date": "2026-08-06",
-      "avg_price": 13.43
+      "avg_price": 13.6
     },
     {
       "name": "ВИНО ЧЕРВЕНО КАПАТОВО 750 МЛ",
@@ -498134,7 +499107,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-капатово-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -498168,11 +499141,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.44,
           "old_price": 14.31,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 14.31,
+          "price_eur": 7.32,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 12.49,
       "lowest_price_date": "2026-08-06",
-      "avg_price": 13.43
+      "avg_price": 13.6
     },
     {
       "name": "Червено Вино Мерло Мезек / Mezzek",
@@ -498898,7 +499879,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-бургаска-мускатова-7-год-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -499160,7 +500141,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-рубин-росиди-николаево-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -499205,7 +500186,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-барик-колекшън-шато-бургозоне-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -500758,7 +501739,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-кортен-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -500819,7 +501800,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-табиет-сливова-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -500888,7 +501869,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-рабиш-траминер-750-мл-my-choice-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -500925,7 +501906,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-рабиша-врачански-мискет-и-траминер-750-мл-my-choic-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -500962,7 +501943,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-рабиша-совиньон-блан-и-шардоне-750-мл-my-choice-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -501541,7 +502522,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-levent-совиньон-блан-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -501594,7 +502575,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-levent-барел-ферментед-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -502845,7 +503826,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-3-бленд-750-мл-братанови-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -503102,7 +504083,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-гъмза-single-vineyards-750-мл-бонония-естеит-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -503951,7 +504932,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-енотека-совиньон-блан-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -504316,7 +505297,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-orange-gewurztraminer-росиди-николаево-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -504834,7 +505815,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-енира-резерва-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -505644,7 +506625,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-рубаят-отлежала-15-год-700-мл-преслав-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -505806,7 +506787,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-750-мл-санта-сара-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -507778,7 +508759,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мавруд-виница-750-мл-загреи-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -507823,7 +508804,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-орбелия-мелник-55-естеит-резерва-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -509298,7 +510279,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-куестчън-марк-750-мл-катаржина-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -509359,7 +510340,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-encore-750-мл-катаржина-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -509412,7 +510393,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-лез-амандие-бяло-750-мл-катаржина-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -509465,7 +510446,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мавруд-750-мл-катаржина-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -509518,7 +510499,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-рубин-750-мл-катаржина-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -509904,7 +510885,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-бин-41-750-мл-санта-сара-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -510792,7 +511773,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-oak-tree-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -511818,7 +512799,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-шардоне-льо-манифик-750-мл-катаржина-бяло-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -512373,7 +513354,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мерло-солитер-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -513124,7 +514105,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-отлежала-специална-аламбик-700-мл-поморие-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -513309,7 +514290,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-katarzyna-ballade-750-мл-платинум-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -513777,7 +514758,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-приват-750-мл-санта-сара-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -514913,6 +515894,7 @@ const ALL_PRODUCTS_DATA = {
     },
     {
       "name": "Dimple Уиски 15YO 0,7 л",
+      "store": "Billa",
       "emoji": "🍺",
       "category": "drinks",
       "weight_raw": "0,7 л",
@@ -514931,7 +515913,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/b679d479-021d-442c-8ed5-0a52accce430.png",
       "product_id": "billa-dimple-уиски-15yo-0-7-л-700g",
-      "last_seen": "2026-04-20",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -514941,12 +515923,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 30.67,
           "old_price": 80.99,
           "discount_pct": 26
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 0.25,
+          "price_eur": 0.13,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 59.99,
-      "lowest_price_date": "2026-04-20",
-      "avg_price": 59.99,
-      "store": "Billa"
+      "lowest_price": 0.25,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 30.12
     },
     {
       "name": "Коняк HENNESSY V.S. 40% алк. 700 мл",
@@ -515051,7 +516040,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-културна-специална-резерва-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -515569,7 +516558,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-троянска-сливова-спец-резерва-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -515749,7 +516738,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-катаржина-резерва-каберне-и-мерло-2010-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -515876,7 +516865,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-троянска-сливова-10-год-порцелан-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -549996,7 +550985,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/egg.svg",
       "product_id": "fantastico-яица-размер-l-10-бр-ангелов-бели-2-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -550384,7 +551373,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-бутче-пиле-roso-охл-тарелка-пилко",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -552481,7 +553470,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-равногор-с-билки-пикантно-250-г-вакуум-farm-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -553151,7 +554140,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-yorukoglu-500-г-кутия-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -553324,7 +554313,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-равногор-с-подправки-700-г-вакуум-farm-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -555472,7 +556461,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-равногор-пикантен-220-г-farm-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -555618,7 +556607,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-равногор-с-подправки-220-г-farm-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -556497,7 +557486,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-равногор-460-г-farm-460g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -556643,7 +557632,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-yorukoglu-400-г-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -556959,7 +557948,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-стафидата-натурални-1кг-гърция-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -561746,7 +562735,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-хорцето-фино-смляна-560-г-560g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -562069,7 +563058,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-хорцето-едросмляна-домашна-560-г-560g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -562754,7 +563743,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-my-family-едросмляна-без-доб-захар-500-г-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -562831,7 +563820,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-my-family-едросмляна-домашна-500-г-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -564037,7 +565026,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "billa-castello-англииски-чедър-200-г-200g",
-      "last_seen": "2026-07-03",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -564047,11 +565036,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.99,
           "old_price": 8.0,
           "discount_pct": 27
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 0.31,
+          "price_eur": 0.16,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 5.85,
-      "lowest_price_date": "2026-04-25",
-      "avg_price": 5.85
+      "lowest_price": 0.31,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 3.08
     },
     {
       "name": "Kinder Шоколадово зайче",
@@ -589254,7 +590251,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/almonds.svg",
       "product_id": "fantastico-маслини-зелени-с-бадем-гърция",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -589868,7 +590865,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-зелени-натурални-с-чушка-гърция",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -590061,7 +591058,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-meda-пикантно-с-люти-чушки-вакуум-кг-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -590338,7 +591335,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-philicon-белени-на-кубчета-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -590414,7 +591411,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-зелен-philicon-425-гр-консерва-425g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -590694,7 +591691,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-домати-philicon-белени-на-кубчета-540-гр-буркан-540g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -592029,7 +593026,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-meda-вакуум-кг-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -592260,7 +593257,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-meda-пикантно-с-мащерка-вакуум-кг-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -598523,7 +599520,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "billa-закуска-двоен-шоколад-от-billa-пекарна-115-г-billa-ready-115g",
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -599438,7 +600435,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-philicon-шкумбата-600-гр-то-буркан-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -600666,7 +601663,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-philicon-балкански-вкус-525-гр-буркан-525g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -600751,7 +601748,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-philicon-нашенска-525-гр-буркан-525g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -609989,7 +610986,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-плешка-свинска-без-кост-произход-българия-мк-братя-радеви",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -613044,7 +614041,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-nova-brasilia-без-кофеин-200-г-мляно-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -642383,7 +643380,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-селски-типов-с-квас-нарязан-600-г-елиаз-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -642492,7 +643489,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-chef-is-бял-540-г-буркан-540g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -642637,7 +643634,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-chef-is-бял-със-зеленчуци-540-г-буркан-540g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -646193,7 +647190,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-булконс-първомаи-домашна-ес-510-гр-то-буркан-510g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -646270,7 +647267,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-булконс-първомаи-720-гр-то-буркан-720g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -649033,6 +650030,7 @@ const ALL_PRODUCTS_DATA = {
     },
     {
       "name": "Billa Premium Патешки гърди су вид 530 г Продукт, маркиран със синя звезда",
+      "store": "Billa",
       "emoji": "🍗",
       "category": "protein",
       "weight_raw": "530 г",
@@ -649051,7 +650049,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "billa-billa-premium-патешки-гърди-су-вид-530-г-продукт-маркиран-със-синя-звезда-",
-      "last_seen": "2026-05-11",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -649061,12 +650059,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.11,
           "old_price": 12.99,
           "discount_pct": 23
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 9.99,
-      "lowest_price_date": "2026-05-07",
-      "avg_price": 9.99,
-      "store": "Billa"
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 7.49
     },
     {
       "name": "Black Angus Чък премиум телешки стек",
@@ -661012,7 +662017,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-био-yogi-спокоиствие-17-бр-30-6-гр-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -661113,7 +662118,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-био-yogi-силен-имунитет-17-бр-30-6-гр-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -661214,7 +662219,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-био-yogi-детокс-17-бр-30-6-гр-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -661320,7 +662325,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-чаи-био-yogi-джинджифил-и-лимон-17-бр-30-6-гр-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -661468,7 +662473,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-dabov-unity-house-blend-200-8-г-мляно-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -661566,7 +662571,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-dabov-impressions-200-8-г-мляно-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -661640,11 +662645,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.95,
           "old_price": 10.79,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 10.79,
+          "price_eur": 5.52,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 7.59,
       "lowest_price_date": "2026-06-04",
-      "avg_price": 9.54
+      "avg_price": 9.67
     },
     {
       "name": "КАФЕ DABOV LATE NIGHT DECAF 200.8 Г МЛЯНО",
@@ -661672,7 +662685,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-dabov-late-night-decaf-200-8-г-мляно-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -661762,7 +662775,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-dabov-ethiopia-by-dabov-200-8-г-мляно-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -672825,7 +673838,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-брашно-екстра-100гр-подарък-1-1-кг-софия-мел-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -726931,7 +727944,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-зелени-на-грил-с-пикантен-дресинг-кг-гърция",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-14",
       "price_history": [
         {
@@ -727093,7 +728106,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-зелени-на-грил-с-билков-дресинг-кг-гърция",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-14",
       "price_history": [
         {
@@ -729517,7 +730530,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-lavazza-qualita-oro-premium-mountain-grown-250-г-мляно-250g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-14",
       "price_history": [
         {
@@ -730240,7 +731253,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-l-or-espresso-forza-1-кг-зърна-1000g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-14",
       "price_history": [
         {
@@ -732192,7 +733205,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-astera-natural-kids-apple-6-50-мл-50g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-14",
       "price_history": [
         {
@@ -735928,7 +736941,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-mutti-цели-белени-400-г-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -736290,7 +737303,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-домашно-бор-чвор-550-г-кутия-550g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -737327,7 +738340,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-ведра-columbia-100-арабика-200-г-мляно-200g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -817932,7 +818945,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "fantastico-извара-маджаров-без-лактоза-350-г-рп-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-21",
       "price_history": [
         {
@@ -818931,7 +819944,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-ръжен-с-цели-ръжени-зърна-470-г-тракииски-хляб-470g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-21",
       "price_history": [
         {
@@ -819689,7 +820702,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-palmolive-hygiene-plus-евкалипт-90-г-90g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-21",
       "price_history": [
         {
@@ -819921,7 +820934,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-родопея-125-гр-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-21",
       "price_history": [
         {
@@ -820585,7 +821598,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-bialetti-perfetto-moka-delicato-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-21",
       "price_history": [
         {
@@ -823379,7 +824392,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-шпек-сух-бургас-вакуум-250-гр-деликатес-житница-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-21",
       "price_history": [
         {
@@ -825272,7 +826285,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-сух-бургас-ф70-маджаров-витрина-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-21",
       "price_history": [
         {
@@ -825405,7 +826418,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-сух-шпек-ф70-витрина-маджаров-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-21",
       "price_history": [
         {
@@ -826716,7 +827729,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "fantastico-масло-краве-beliisa-83-200-гр-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-22",
       "price_history": [
         {
@@ -854967,7 +855980,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-пюре-plasmon-пилешко-зелен-фасул-и-тиквички-2бр-х-120гр-6-м-240g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -855283,7 +856296,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beef.svg",
       "product_id": "fantastico-пюре-био-holle-морков-картофи-и-говеждо-190-гр-от-5-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -855344,7 +856357,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/beef.svg",
       "product_id": "fantastico-пюре-plasmon-зеленчуци-паста-и-говеждо-200-гр-7-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -855534,7 +856547,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beef.svg",
       "product_id": "fantastico-пюре-plasmon-говеждо-и-моркови-2бр-х-120гр-6-мес-240g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -855627,7 +856640,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/turkey.svg",
       "product_id": "fantastico-пюре-plasmon-пуешко-и-сладки-картофи-2бр-х-120гр-6-мес-240g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -856188,7 +857201,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-чаи-ahmad-зелен-с-мента-20-бр-x-2-г-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -856414,7 +857427,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-родопско-чудо-600-гр-вакуум-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -856755,7 +857768,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-ориз-panino-бисерен-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -857493,7 +858506,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-алпинист-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -857578,7 +858591,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-добро-утро-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -857702,7 +858715,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-биобронхо-20бр-х-1-5г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -857831,7 +858844,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-старопланински-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -857900,7 +858913,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-родопски-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -857969,7 +858982,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-лаика-20-бр-х-1-г-кутия-20g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -858054,7 +859067,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-мента-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -858131,7 +859144,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-при-студ-и-зима-20бр-х-1-5г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -858464,7 +859477,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-мента-и-маточина-20бр-х-1-5г-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -858631,7 +859644,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-шипка-и-каркаде-20бр-х-2-2г-44g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -858724,7 +859737,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-градински-и-джинджифил-20бр-х-1-5г-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -858998,7 +860011,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-липа-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-21",
       "price_history": [
         {
@@ -859161,7 +860174,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-чаи-loyd-hot-n-cold-мента-лимон-и-лаим-15-бр-х-2-г-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -859286,7 +860299,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-loyd-лаика-20-бр-х-1-5-г-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -859379,7 +860392,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-loyd-мента-20-бр-х-2-г-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -859849,7 +860862,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-био-биопрограма-лаика-20-бр-х-1-5-гр-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -859926,7 +860939,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-био-биопрограма-мента-20-бр-х-1-7-гр-34g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -859987,7 +861000,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-niktea-мента-25-бр-х-1-75-г-43g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860045,11 +861058,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.38,
           "old_price": 2.99,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.69,
       "lowest_price_date": "2026-05-07",
-      "avg_price": 2.82
+      "avg_price": 2.84
     },
     {
       "name": "ЧАЙ NIKTEA БИЛКИ 25 БР Х 1.75 Г",
@@ -860072,7 +861093,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-niktea-билки-25-бр-х-1-75-г-43g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860130,11 +861151,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.38,
           "old_price": 2.99,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.69,
       "lowest_price_date": "2026-05-07",
-      "avg_price": 2.82
+      "avg_price": 2.84
     },
     {
       "name": "ЧАЙ AHMAD ПЛОДОВО БИЛКОВ ГОРСКИ ПЛОД 20 БР Х 2 Г КУТИЯ",
@@ -860157,7 +861186,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-ahmad-плодово-билков-горски-плод-20-бр-х-2-г-кутия-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860210,7 +861239,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-ahmad-sleep-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860271,7 +861300,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-ahmad-детокс-20-бр-x-2-г-кутия-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860324,7 +861353,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-ahmad-плодово-билков-роибос-и-канела-20-бр-х-2-г-кутия-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860377,7 +861406,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-ahmad-immune-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860430,7 +861459,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-ahmad-slim-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860491,7 +861520,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-gt-лаика-пирамидки-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860560,7 +861589,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-gt-мента-пирамидки-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860637,7 +861666,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-цяръ-при-кашлица-30-бр-х-1-5-г-филтър-кутия-45g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860706,7 +861735,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-цяръ-при-киселини-в-стомаха-30-бр-х-1-5-г-филтър-утия-45g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860775,7 +861804,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-цяръ-при-високо-кръвно-налягане-30-бр-х-1-5-г-фир-ку-45g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860844,7 +861873,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-цяръ-при-срещу-лошия-холестерол-30-бр-х-1-5-г-филтър-45g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -860913,7 +861942,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-цяръ-слабителен-30-бр-х-1-5-г-филтър-кутия-45g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -861105,7 +862134,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/butter.svg",
       "product_id": "dar-масло-краве-родопско-чудо-250-гр-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -861266,7 +862295,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-twinings-мента-20-бр-х-2-г-кутия-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -861479,7 +862508,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-twinings-infuso-лаика-мед-ванилия-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -861561,7 +862590,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-родопско-чудо-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -861622,7 +862651,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-twinings-superblends-antioxidant-18-бр-х-2-г-кутия-36g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -861691,7 +862720,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-twinings-superblends-energise-18-бр-х-2-г-кутия-36g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -861978,7 +863007,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-сухо-нидо-400-гр-nestle-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -862228,7 +863257,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-nan-1-оптипро-hm-0-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -862270,7 +863299,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-nan-2-преходно-оптипро-hm-o-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -862554,7 +863583,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-nan-1-оптипро-hm-0-800-гр-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -862596,7 +863625,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-nan-2-преходно-оптипро-hm-o-800-гр-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -862707,7 +863736,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-банички-filosophy-бутер-с-кренвирш-16-бр-х-28-5-гр-456g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -866244,7 +867273,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-к-т-сапун-aroma-natural-червени-плодове-4бр-x-100г-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -866403,7 +867432,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-баница-болярска-вита-2бр-х-195г-кутия-390g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -866440,7 +867469,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-баница-болярска-права-2бр-х-195г-кутия-390g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -866477,7 +867506,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-к-т-сапун-safeguard-класик-4бр-х-90г-360g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -866710,7 +867739,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вода-минерална-мултипак-6-бр-х-1-5-л-банкя-pet-9000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -867726,7 +868755,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "billa-dove-advanced-дезодорант-спреи-150-мл-или-рол-он-50-мл-различни-видове-1-б",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -868017,7 +869046,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-elmex-caries-protection-2бр-х-75мл-150g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -868110,7 +869139,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-elmex-sensitive-2бр-х-75мл-150g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -869322,7 +870351,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/turkey.svg",
       "product_id": "fantastico-пюре-gerber-ризото-с-пуешко-и-зеленчуци-250-г-12-мес-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-29",
       "price_history": [
         {
@@ -869476,7 +870505,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-каша-gerber-млечна-иогурт-банан-круша-240-г-8-мес-240g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-29",
       "price_history": [
         {
@@ -869576,7 +870605,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-каша-gerber-млечна-банан-манго-240-г-6-мес-240g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-29",
       "price_history": [
         {
@@ -869676,7 +870705,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-каша-gerber-оризова-млечна-с-банан-200-г-6-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-29",
       "price_history": [
         {
@@ -869776,7 +870805,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-каша-gerber-оризова-безмлечна-200-г-6-мес-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-29",
       "price_history": [
         {
@@ -869926,7 +870955,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-nan-comfortis-3-преходно-800-г-мет-кутия-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-29",
       "price_history": [
         {
@@ -870040,7 +871069,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-nan-supreme-pro-3-800-г-мет-кутия-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-05-29",
       "price_history": [
         {
@@ -891664,7 +892693,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-bialetti-nocciola-1-кг-зърна-1000g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-04",
       "price_history": [
         {
@@ -891797,7 +892826,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-lavazza-crema-e-aroma-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-04",
       "price_history": [
         {
@@ -892664,7 +893693,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-daily-protection-65-мл-65g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-04",
       "price_history": [
         {
@@ -892709,7 +893738,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-pro-repair-fresh-white-75-мл-75g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-04",
       "price_history": [
         {
@@ -892754,7 +893783,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-calm-original-75-мл-75g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-04",
       "price_history": [
         {
@@ -892799,7 +893828,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-oral-b-pro-repair-original-75-мл-75g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-04",
       "price_history": [
         {
@@ -900496,7 +901525,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-зеле-произход-българия-опс",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-05",
       "price_history": [
         {
@@ -924307,7 +925336,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-кърнаре-800-г-вакуум-farm-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-11",
       "price_history": [
         {
@@ -925105,7 +926134,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-beliisa-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-11",
       "price_history": [
         {
@@ -925235,7 +926264,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-ситово-700-г-вакуум-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-11",
       "price_history": [
         {
@@ -928871,7 +929900,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-детство-мое-petit-beurre-класик-220-гр-пакет-ксг-220g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-11",
       "price_history": [
         {
@@ -931771,7 +932800,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-родопска-360-г-вакуум-деликатес-2-360g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-12",
       "price_history": [
         {
@@ -2119709,7 +2120738,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вода-изворна-роса-6бр-х-1-5л-мултипак-pet-9000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-18",
       "price_history": [
         {
@@ -2144651,7 +2145680,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-слънчо-био-кисел-ябълка-и-слива-190-гр-4-мес-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2145374,7 +2146403,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-киселово-700-гр-вакуум-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2145451,7 +2146480,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-домлян-800-г-кутия-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2147177,7 +2148206,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/olives.svg",
       "product_id": "fantastico-маслини-натурални-турски-1-кг-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2147293,7 +2148322,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-домлян-300-г-вакуум-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2147678,7 +2148707,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-ливадица-насипен",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2150093,7 +2151122,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-selpak-спа-пудра-8-бр-3-пласта-пакет-ароматизирана",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2150210,7 +2151239,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-selpak-бяла-8-бр-3-пласта-пакет",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2150433,7 +2151462,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-maliva-alpine-8-бр-3-пласта-ароматизирана",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2150499,11 +2151528,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.6,
           "old_price": 3.68,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.68,
+          "price_eur": 1.88,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.09,
       "lowest_price_date": "2026-07-02",
-      "avg_price": 3.39
+      "avg_price": 3.42
     },
     {
       "name": "Perfex Тоалетна хартия 3 пласта 8 + 2 бр. в опаковка",
@@ -2150563,7 +2151600,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-familia-magic-flowers-8-бр-3-пласта-аромат-пакет",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2150605,11 +2151642,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.09,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.15,
+          "price_eur": 1.61,
+          "old_price": 4.08,
+          "discount_pct": 23
         }
       ],
       "lowest_price": 3.09,
       "lowest_price_date": "2026-08-06",
-      "avg_price": 3.7
+      "avg_price": 3.6
     },
     {
       "name": "ТХ FAMILIA БЯЛА 8 БР 3 ПЛАСТА ПАКЕТ",
@@ -2150632,7 +2151677,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-familia-бяла-8-бр-3-пласта-пакет",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2150674,11 +2151719,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.09,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.15,
+          "price_eur": 1.61,
+          "old_price": 4.08,
+          "discount_pct": 23
         }
       ],
       "lowest_price": 3.09,
       "lowest_price_date": "2026-08-06",
-      "avg_price": 3.7
+      "avg_price": 3.6
     },
     {
       "name": "ТХ ЕМЕКА MOUNTAIN FRESH 3 ПЛАСТА АРОМАТИЗИРАНА 8 БР",
@@ -2150754,7 +2151807,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-емека-paradise-3-пласта-ароматизирана-8-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2150895,7 +2151948,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-емека-white-8-бр-3-пласта",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2151036,7 +2152089,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-емека-ocean-breeze-3-пласта-ароматизирана-8-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2170913,7 +2171966,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-зелен-oberon-680-гр-буркан-680g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2171486,7 +2172539,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-беиби-oberon-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2171512,11 +2172565,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.54,
           "old_price": 1.19,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.19,
+          "price_eur": 0.61,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.06,
       "lowest_price_date": "2026-12-04",
-      "avg_price": 1.17
+      "avg_price": 1.18
     },
     {
       "name": "Супер цена - Диня с малко семки За 1 кг",
@@ -2171728,7 +2172789,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-oberon-беиби-690-гр-буркан-690g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2171841,7 +2172902,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/rice.svg",
       "product_id": "fantastico-ориз-oberon-бисерен-1-кг-пакет-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2172524,7 +2173585,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-bioset-лаика-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2172593,7 +2173654,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-bioset-мента-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2172662,7 +2173723,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-bioset-шипка-20-бр-х-2-г-кутия-40g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2172731,7 +2173792,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-bioset-вълшебно-ухание-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2172792,7 +2173853,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-bioset-градински-букет-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2172861,7 +2173922,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-bioset-планинска-песен-20-бр-х-1-5-г-кутия-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2173791,7 +2174852,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-melitta-espresso-250-г-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2179948,7 +2181009,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "dar-сирене-краве-мое-твое-наше-400-г-вакуум-дар-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-03",
       "price_history": [
         {
@@ -2180048,7 +2181109,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "dar-мляко-кисело-иоанна-3-6-400-г-дар-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-03",
       "price_history": [
         {
@@ -2180305,7 +2181366,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-закуска-с-какао-290-гр-победа-290g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-03",
       "price_history": [
         {
@@ -2180414,7 +2181475,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-бисквити-закуска-315-гр-победа-315g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-03",
       "price_history": [
         {
@@ -2199973,7 +2201034,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-bialetti-perfetto-moka-vaniglia-250-г-мляно-250g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-09",
       "price_history": [
         {
@@ -2200241,7 +2201302,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-софра-македонска-без-захар-550-г-буркан-550g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-09",
       "price_history": [
         {
@@ -2215246,7 +2216307,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-моркови-произход-българия-опс",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-16",
       "price_history": [
         {
@@ -2216975,7 +2218036,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-кори-за-баница-канап-ръчно-точени-с-брашно-лимец-400-г-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-16",
       "price_history": [
         {
@@ -2217667,7 +2218728,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-dallmayr-selection-1-кг-зърна-1000g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-16",
       "price_history": [
         {
@@ -2234039,7 +2235100,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-троянско-3-6-400-г-farm-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-23",
       "price_history": [
         {
@@ -2234115,7 +2235176,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-троянско-домашно-3-6-500-г-farm-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-23",
       "price_history": [
         {
@@ -2234250,7 +2235311,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-пино-гри-изба-варна-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-23",
       "price_history": [
         {
@@ -2234327,7 +2235388,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-ризлинг-изба-варна-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-07-23",
       "price_history": [
         {
@@ -2262022,7 +2263083,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-оцет-veda-ябълков-700-мл-pet-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-06",
       "price_history": [
         {
@@ -2262083,7 +2263144,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-домашно-троянско-вакуум-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-06",
       "price_history": [
         {
@@ -2262128,7 +2263189,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-троянско-вакуум-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-06",
       "price_history": [
         {
@@ -2262255,7 +2263316,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-сапун-florinda-манго-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-06",
       "price_history": [
         {
@@ -2262487,7 +2263548,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-mamas-bangabanga-бял-с-ягода-и-синя-боровинка-70-г-70g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-06",
       "price_history": [
         {
@@ -2262572,7 +2263633,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/almonds.svg",
       "product_id": "fantastico-шоколад-mamas-bangabanga-млечен-с-бадем-и-стафиди-80-г-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-06",
       "price_history": [
         {
@@ -2262657,7 +2263718,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-mamas-bangabanga-млечен-с-малина-70-г-70g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-06",
       "price_history": [
         {
@@ -2262742,7 +2263803,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-оцет-veda-винен-700-мл-pet-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-06",
       "price_history": [
         {
@@ -2262864,7 +2263925,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-colgate-max-fresh-cooling-crystals-125-мл-125g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-06",
       "price_history": [
         {
@@ -2262949,7 +2264010,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-врачански-мискет-изба-варна-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-06",
       "price_history": [
         {
@@ -2263026,7 +2264087,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-совиньон-блан-by-gri-изба-bapha-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-06",
       "price_history": [
         {
@@ -2301600,7 +2302661,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-la-caterina-нарязани-400-гр-консерва-дар-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2301666,7 +2302727,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-лук-жълт-произход-българия-опс",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2301742,7 +2302803,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-зелен-la-caterina-400-гр-консерва-дар-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2302006,7 +2303067,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-лавандула-20-бр-30-г-кутия-пр-30g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2302067,7 +2303128,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-горски-букет-20-бр-х-1-7-г-пр-34g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2302128,7 +2303189,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-добър-ден-20-бр-х-1-7-г-пр-34g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2302189,7 +2303250,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-зимна-приказка-20-бр-х-1-7-г-пр-34g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2302250,7 +2303311,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-изгрев-20-бр-х-1-7-г-пр-34g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2302311,7 +2303372,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-чаи-биопрограма-кехлибар-20-бр-х-1-7-г-пр-34g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2302467,7 +2303528,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-julius-meinl-prasident-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2302560,7 +2303621,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-julius-meinl-espresso-classico-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2302653,7 +2303714,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-julius-meinl-premium-crema-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2302730,7 +2303791,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-julius-meinl-premium-espresso-arabica-1-кг-зърна-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-27",
       "price_history": [
         {
@@ -2302970,7 +2304031,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-бял-ф-вкус-нарязан-650-гр-650g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-28",
       "price_history": [
         {
@@ -2303128,7 +2304189,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-kimbo-amalfi-1-кг-зърна-in-out-1000g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-28",
       "price_history": [
         {
@@ -2303194,11 +2304255,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 9.71,
           "old_price": 24.95,
           "discount_pct": 24
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 24.95,
+          "price_eur": 12.76,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 16.99,
       "lowest_price_date": "2026-11-12",
-      "avg_price": 25.08
+      "avg_price": 25.07
     },
     {
       "name": "** ТХ ЕМЕКА MOUNTAIN FRESH 3 ПЛАСТА АРОМАТИЗИРАНА 8 БР",
@@ -2303221,7 +2304290,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-емека-mountain-fresh-3-пласта-ароматизирана-8-бр-3",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-08-28",
       "price_history": [
         {
@@ -2311946,7 +2313015,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/buckwheat.svg",
       "product_id": "fantastico-пюре-bebelan-мл-каша-ябълки-сливи-елда-190-гр-5м-ксг-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2311990,7 +2313059,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/buckwheat.svg",
       "product_id": "fantastico-пюре-bebelan-мл-каша-ябълки-праскови-елда-190-гр-над-5м-ксг-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2312032,7 +2313101,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/buckwheat.svg",
       "product_id": "fantastico-каша-topfer-био-козе-мляко-елда-200-гр-6-мес-200g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2312076,7 +2313145,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-каша-topfer-био-млечна-пълноз-овес-яб-ван-6-м-200-гр-200g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2312256,7 +2313325,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-fiorre-на-кубчета-400-гр-консерва-400g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2312340,7 +2313409,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/banana.svg",
       "product_id": "fantastico-каша-topfer-био-млечна-ябълки-банан-и-портокал-200-гр-6-м-200g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2312398,7 +2313467,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-каша-topfer-био-млечна-3-зърна-ябълка-и-круша-200-гр-6-м-200g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2312443,7 +2313512,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-бут-свински-без-кост-ф-месар-дар-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2312488,7 +2313557,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-хапки-свински-ф-месар-дар-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2312533,7 +2313602,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-плешка-свинска-без-кост-ф-месар-дар-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2312578,7 +2313647,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-врат-свински-с-кост-ф-месар-дар-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2312623,7 +2313692,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-шол-свински-ф-месар-дар-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2312668,7 +2313737,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-врат-свински-без-кост-ф-месар-дар-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2312772,7 +2313841,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-bebelan-манго-над-4-мес-190-гр-буркан-ксг-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2339168,7 +2340237,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-бут-свински-без-кост-произход-българия-биляна-мес",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-10",
       "price_history": [
         {
@@ -2382019,7 +2383088,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-прясно-саяна-3-1-л-1000g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-11",
       "price_history": [
         {
@@ -2382053,11 +2383122,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.66,
           "old_price": 1.7,
           "discount_pct": 24
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.7,
+          "price_eur": 0.87,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.29,
       "lowest_price_date": "2026-09-24",
-      "avg_price": 1.5
+      "avg_price": 1.54
     },
     {
       "name": "БАНИЦА С ТИКВА 460 ГР БЕЛЛА",
@@ -2382087,7 +2383164,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-баница-с-тиква-460-гр-белла-460g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-11",
       "price_history": [
         {
@@ -2382164,7 +2383241,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-гъмза-и-сензо-магура-1967-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-11",
       "price_history": [
         {
@@ -2382233,7 +2383310,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-тамянка-и-шардоне-магура-1967-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-11",
       "price_history": [
         {
@@ -2394035,7 +2395112,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-бял-ф-вкус-650-г-650g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-17",
       "price_history": [
         {
@@ -2394095,7 +2395172,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-хляб-добруджа-ф-вкус-650-г-650g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-17",
       "price_history": [
         {
@@ -2407813,7 +2408890,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-277-без-глутен-със-стевия-и-черв-боровинки-80-г-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-24",
       "price_history": [
         {
@@ -2408083,7 +2409160,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-290-без-глутен-със-стевия-нискокалоричен-80-г-80g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-24",
       "price_history": [
         {
@@ -2408324,7 +2409401,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-био-urtekram-rise-shine-250-мл-250g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-09-24",
       "price_history": [
         {
@@ -2423935,7 +2425012,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-тортелини-reggia-fresca-buona-рикота-и-спанак-500-г-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-01",
       "price_history": [
         {
@@ -2424153,7 +2425230,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-маджаров-знп-400-г-вакуум-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-01",
       "price_history": [
         {
@@ -2424349,7 +2425426,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-ситово-3-6-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-01",
       "price_history": [
         {
@@ -2424436,7 +2425513,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-тортелини-reggia-fresca-buona-с-месо-500-г-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-01",
       "price_history": [
         {
@@ -2424606,7 +2425683,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-aptamil-pronutra-3-800-гр-над-12-месеца-800g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-01",
       "price_history": [
         {
@@ -2424675,7 +2425752,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-тортелини-reggia-fresca-buona-с-шунка-500-г-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-01",
       "price_history": [
         {
@@ -2425101,7 +2426178,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-талиатели-reggia-fresca-buona-500-г-import-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-01",
       "price_history": [
         {
@@ -2425326,7 +2426403,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-талиатели-melissa-500-гр-500g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-01",
       "price_history": [
         {
@@ -2425778,7 +2426855,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-за-суха-кожа-330-мл-330g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-01",
       "price_history": [
         {
@@ -2425839,7 +2426916,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-head-shoulders-придаващ-обем-330-мл-330g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-01",
       "price_history": [
         {
@@ -2426122,7 +2427199,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "billa-perwoll-гел-за-пране-40-пранета-продукт-маркиран-със-синя-звезда-1-изпир-3",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-01",
       "price_history": [
         {
@@ -2426159,7 +2427236,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-стелиан-уаит-бленд-750-мл-еинджълс-естеит-750g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-01",
       "price_history": [
         {
@@ -2426233,7 +2427310,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "dar-наденица-шункова-крум-мушев-витрина-пр-д-българия-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-02",
       "price_history": [
         {
@@ -2426411,7 +2427488,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "dar-колбас-хамбургски-изк-обвивка-кг-крум-мушев-пр-д-б-я-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-02",
       "price_history": [
         {
@@ -2439675,7 +2440752,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-oberon-на-кубчета-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-08",
       "price_history": [
         {
@@ -2439693,11 +2440770,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.43,
           "old_price": 0.96,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.96,
+          "price_eur": 0.49,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.85,
       "lowest_price_date": "2026-12-04",
-      "avg_price": 0.91
+      "avg_price": 0.92
     },
     {
       "name": "ЯБЪЛКИ ЗЕЛЕНИ ПР-Д  БЪЛГАРИЯ  КЛАС I",
@@ -2439725,7 +2440810,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-ябълки-зелени-пр-д-българия-клас-i",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-08",
       "price_history": [
         {
@@ -2439927,7 +2441012,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-банички-белла-със-сирене-8-х-60-гр-от-точени-кори-480g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-08",
       "price_history": [
         {
@@ -2439989,7 +2441074,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-ролца-мини-filosophy-бутер-със-сирене-фета-500-гр-500g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-08",
       "price_history": [
         {
@@ -2440313,7 +2441398,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-банички-мини-белла-бутер-с-крем-кит-кат-замр-400-гр-400g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-08",
       "price_history": [
         {
@@ -2440551,7 +2441636,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-банички-мини-белла-бутер-с-кренвирши-480-гр-480g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-08",
       "price_history": [
         {
@@ -2442417,7 +2443502,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-каракачанка-насипен-пр-д-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-09",
       "price_history": [
         {
@@ -2457048,7 +2458133,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-lavazza-qualita-oro-dark-roast-250-г-вакуум-мляно-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-15",
       "price_history": [
         {
@@ -2457310,7 +2458395,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-шампоан-teo-anti-dandruff-mentol-350-мл-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-15",
       "price_history": [
         {
@@ -2471850,7 +2472935,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-млекарката-400-г-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-22",
       "price_history": [
         {
@@ -2471900,11 +2472985,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.02,
           "old_price": 4.45,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.45,
+          "price_eur": 2.28,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.55,
       "lowest_price_date": "2026-11-26",
-      "avg_price": 4.16
+      "avg_price": 4.2
     },
     {
       "name": "Кешбек оферта - Вита Хляб Фитнес 400 г Произход - България Кешбек в Само с Billa Card - 0,20 €",
@@ -2472081,7 +2473174,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-каракачанка-3-6-400-г-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-22",
       "price_history": [
         {
@@ -2472401,7 +2473494,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-млекарката-350-г-вакуум-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-22",
       "price_history": [
         {
@@ -2472451,11 +2473544,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.11,
           "old_price": 4.59,
           "discount_pct": 10
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.59,
+          "price_eur": 2.35,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.65,
       "lowest_price_date": "2026-11-26",
-      "avg_price": 4.27
+      "avg_price": 4.32
     },
     {
       "name": "Трио салами",
@@ -2473111,7 +2474212,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-паста-за-зъби-sensodyne-anti-caries-75-мл-75g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-22",
       "price_history": [
         {
@@ -2473185,7 +2474286,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-бургас-тандем-230-г-вакуум-230g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-22",
       "price_history": [
         {
@@ -2473246,7 +2474347,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-сух-шпек-тандем-230-г-вакуум-230g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-22",
       "price_history": [
         {
@@ -2491582,7 +2492683,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-шпек-бургас-вкус-от-балкана-200-г-вакуум-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -2491717,7 +2492818,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-колбас-камчия-вкус-от-балкана-400-г-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -2492037,7 +2493138,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-вила-юстина-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -2492082,7 +2493183,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-гевюрцтраминер-вила-юстина-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -2492201,7 +2493302,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-бяло-4-сезона-лято-вила-юстина-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -2492246,7 +2493347,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-4-сезона-есен-вила-юстина-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -2492365,7 +2493466,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-димят-горката-вила-юстина-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -2492521,7 +2493622,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-горката-вила-юстина-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -2492603,7 +2493704,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-червено-специална-резерва-вила-юстина-750-мл-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -2492999,7 +2494100,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-бочко-памук-и-лавандула-18-бр-пакет-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-10-30",
       "price_history": [
         {
@@ -2493025,11 +2494126,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.18,
           "old_price": 0.49,
           "discount_pct": 29
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.49,
+          "price_eur": 0.25,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.35,
       "lowest_price_date": "2026-11-26",
-      "avg_price": 0.43
+      "avg_price": 0.44
     },
     {
       "name": "Моркови",
@@ -2505140,7 +2506249,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-работливи-ръце-антибакт-ябълка-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2505234,7 +2506343,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-работливи-ръце-антибакт-ябълка-4x15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2505252,11 +2506361,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.72,
           "old_price": 1.59,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.59,
+          "price_eur": 0.81,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.4,
       "lowest_price_date": "2026-11-26",
-      "avg_price": 1.5
+      "avg_price": 1.53
     },
     {
       "name": "Castello Крема сирене ринг 125 г Продукт, маркиран със синя звезда",
@@ -2505373,7 +2506490,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-ф-вкус-400-гр-консерва-400g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2505461,7 +2506578,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-каракачанка-2-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2505741,7 +2506858,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-краве-hochland-300-г-300g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2506058,7 +2507175,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-silkline-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2506084,11 +2507201,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.12,
           "old_price": 0.29,
           "discount_pct": 21
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.29,
+          "price_eur": 0.15,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.23,
       "lowest_price_date": "2026-11-26",
-      "avg_price": 0.26
+      "avg_price": 0.27
     },
     {
       "name": "КЪРПИ ВЛАЖНИ РАБОТЛИВИ РЪЦЕ АНТИБАКТ. КЛАСИК 15 БР",
@@ -2506111,7 +2507236,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-работливи-ръце-антибакт-класик-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2506156,7 +2507281,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-maliva-алое-вера-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2506201,7 +2507326,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-maliva-лаика-15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2506320,7 +2507445,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-работливи-ръце-антибакт-класик-4x15-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2506338,11 +2507463,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.72,
           "old_price": 1.59,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.59,
+          "price_eur": 0.81,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.4,
       "lowest_price_date": "2026-11-26",
-      "avg_price": 1.5
+      "avg_price": 1.53
     },
     {
       "name": "ПРЕПАРАТ ЗА СЪДОВЕ FUTURE АЛОЕ 400 МЛ",
@@ -2506365,7 +2507498,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "fantastico-препарат-за-съдове-future-алое-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2506402,7 +2507535,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "fantastico-препарат-за-съдове-future-греипфрут-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2506513,7 +2507646,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-maliva-arctic-аромат-8-бр-3-пласта",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2506531,11 +2507664,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.6,
           "old_price": 3.68,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.68,
+          "price_eur": 1.88,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 3.12,
       "lowest_price_date": "2026-11-26",
-      "avg_price": 3.4
+      "avg_price": 3.49
     },
     {
       "name": "** ТХ FAMILIA МОМИНА СЪЛЗА 8 БР 3 ПЛАСТА ПАКЕТ АРОМАТИЗИРАНА",
@@ -2506558,7 +2507699,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-familia-момина-сълза-8-бр-3-пласта-пакет-ароматизирана-3",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2506584,11 +2507725,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.09,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.15,
+          "price_eur": 1.61,
+          "old_price": 4.08,
+          "discount_pct": 23
         }
       ],
       "lowest_price": 3.15,
       "lowest_price_date": "2026-11-19",
-      "avg_price": 3.77
+      "avg_price": 3.62
     },
     {
       "name": "Coccolino Омекотител 70/74 пранета 1 изпиране = 0,06 € / 70 пранета, 0,06 € / 74 пранета",
@@ -2506833,7 +2507982,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-тх-zewa-ultra-smart-8-бр-4-пласта",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-05",
       "price_history": [
         {
@@ -2507339,7 +2508488,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/izvara.svg",
       "product_id": "dar-баница-с-извара-140-гр-вен-и-мар-дар-140g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-06",
       "price_history": [
         {
@@ -2507432,7 +2508581,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-ферма-георгиев-с-трюфел-200-гр-farm-200g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-06",
       "price_history": [
         {
@@ -2507485,7 +2508634,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-septona-99-вода-бял-чаи-80-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-06",
       "price_history": [
         {
@@ -2507567,7 +2508716,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-voi-15-бр-пакет",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-06",
       "price_history": [
         {
@@ -2507593,11 +2508742,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.2,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 0.35,
+          "price_eur": 0.18,
+          "old_price": 0.39,
+          "discount_pct": 10
         }
       ],
       "lowest_price": 0.35,
       "lowest_price_date": "2026-11-19",
-      "avg_price": 0.38
+      "avg_price": 0.37
     },
     {
       "name": "КЪРПИ ВЛАЖНИ SEPTONA 99% ВОДА БЕЗ АРОМАТ 80 БР",
@@ -2507620,7 +2508777,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-septona-99-вода-без-аромат-80-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-06",
       "price_history": [
         {
@@ -2507657,7 +2508814,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-septona-99-вода-роза-80-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-06",
       "price_history": [
         {
@@ -2507694,7 +2508851,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-hygiene.svg",
       "product_id": "fantastico-кърпи-влажни-septona-99-вода-с-витамини-80-бр",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-06",
       "price_history": [
         {
@@ -2507731,7 +2508888,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-шоколад-valor-млечен-без-лактоза-100-г-100g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-06",
       "price_history": [
         {
@@ -2507784,7 +2508941,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-сунгуларска-специална-700-мл-1-чаша-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-06",
       "price_history": [
         {
@@ -2528741,7 +2529898,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/egg.svg",
       "product_id": "fantastico-яица-рамер-l-10-бр-фермите-от-свободни-кокошки-1-farm",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-12",
       "price_history": [
         {
@@ -2528875,7 +2530032,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-с-моркови-bonduelle-425-мл-425g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-12",
       "price_history": [
         {
@@ -2528925,7 +2530082,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "dar-ябълки-фуджи-клас-i-пр-д-италия-кг-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-12",
       "price_history": [
         {
@@ -2529002,7 +2530159,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-от-краве-мляко-тонус-400-г-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-12",
       "price_history": [
         {
@@ -2529216,7 +2530373,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-фасул-bonduelle-vapeur-едър-зрял-425-мл-425g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-12",
       "price_history": [
         {
@@ -2529312,7 +2530469,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-тонус-2-9-400-г-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-12",
       "price_history": [
         {
@@ -2529372,7 +2530529,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-тонус-3-6-400-г-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-12",
       "price_history": [
         {
@@ -2529466,7 +2530623,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-тонус-бдс-400-г-рп-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-12",
       "price_history": [
         {
@@ -2529574,7 +2530731,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-beliisa-насипен-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-12",
       "price_history": [
         {
@@ -2530034,7 +2531191,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-боб-neom-бял-в-доматен-сос-400-гр-консерва-400g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-13",
       "price_history": [
         {
@@ -2530084,7 +2531241,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "dar-ябълки-червени-клас-i-пр-д-италия-кг-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-13",
       "price_history": [
         {
@@ -2530150,7 +2531307,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/bread.svg",
       "product_id": "fantastico-спиртна-напитка-грозденска-700-мл-700g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-13",
       "price_history": [
         {
@@ -2542406,7 +2543563,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "dar-ябълки-златни-клас-i-пр-д-италия-кг-дар",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-19",
       "price_history": [
         {
@@ -2543088,7 +2544245,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "fantastico-препарат-bebo-ecolabel-за-съдове-и-аксесоари-400-мл-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-19",
       "price_history": [
         {
@@ -2543106,11 +2544263,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.38,
           "old_price": 3.19,
           "discount_pct": 15
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.19,
+          "price_eur": 1.63,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.7,
       "lowest_price_date": "2026-11-26",
-      "avg_price": 2.95
+      "avg_price": 3.03
     },
     {
       "name": "Coccolino Омекотител 74 пранета 1 изпиране = 0,06 € / 74 пранета",
@@ -2543547,7 +2544712,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/beans.svg",
       "product_id": "fantastico-домати-deroni-на-кубчета-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2543565,11 +2544730,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.58,
           "old_price": 1.27,
           "discount_pct": 11
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.27,
+          "price_eur": 0.65,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.13,
       "lowest_price_date": "2026-12-04",
-      "avg_price": 1.2
+      "avg_price": 1.22
     },
     {
       "name": "ГРАХ DERONI СЛАДЪК МЛЕЧЕН 400 ГР КОНСЕРВА",
@@ -2543599,7 +2544772,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/peas.svg",
       "product_id": "fantastico-грах-deroni-сладък-млечен-400-гр-консерва-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2543643,7 +2544816,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-deroni-пене-ригате-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2543687,7 +2544860,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-deroni-фусили-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2543731,7 +2544904,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "fantastico-макарони-deroni-пене-ригате-пълноз-400-гр-пакет-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2543768,7 +2544941,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-фиде-deroni-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2543805,7 +2544978,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кус-кус-deroni-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2543842,7 +2545015,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-deroni-традиционна-520-гр-финосмляна-520g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2543879,7 +2545052,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-deroni-домашна-525-гр-финосмляна-525g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2543916,7 +2545089,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-deroni-пикантна-520-гр-финосмляна-520g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2543953,7 +2545126,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-deroni-финосмляна-без-захар-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2544027,7 +2545200,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-deroni-горнотракииска-520-гр-буркан-520g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2544072,7 +2545245,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-deroni-домашна-520-гр-едросмляна-буркан-520g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2544125,7 +2545298,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-deroni-едросмляна-без-захар-500-гр-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2544178,7 +2545351,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-deroni-едросмляна-с-кимион-510-гр-510g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2544231,7 +2545404,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-deroni-финес-едросмляна-510-гр-без-захар-510g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2544268,7 +2545441,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-deroni-староселска-едросмл-520-гр-буркан-520g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2560463,7 +2561636,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-мускат-750-мл-домеин-боиар-750g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-26",
       "price_history": [
         {
@@ -2560611,7 +2561784,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сира-stallion-селекшън-750-мл-чаша-пк-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-26",
       "price_history": [
         {
@@ -2560656,7 +2561829,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-сов-блан-stallion-селекшън-750-мл-тирбушон-пк-750g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-26",
       "price_history": [
         {
@@ -2562992,7 +2564165,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "dar-кашкавал-от-краве-мляко-мургаш-насипен-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-11-26",
       "price_history": [
         {
@@ -2587919,7 +2589092,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-пюре-bebelan-ябълки-и-праскови-190-г-над-4-месеца-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-02",
       "price_history": [
         {
@@ -2587937,11 +2589110,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.54,
           "old_price": 1.2,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.2,
+          "price_eur": 0.61,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.05,
       "lowest_price_date": "2026-12-04",
-      "avg_price": 1.12
+      "avg_price": 1.15
     },
     {
       "name": "ПЛЕШКА СВИНСКА БЕЗ КОСТ МК ЛОВЕЧ АД ПР-Д БЪЛГАРИЯ",
@@ -2587972,7 +2589153,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-плешка-свинска-без-кост-мк-ловеч-ад-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-02",
       "price_history": [
         {
@@ -2588032,7 +2589213,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-пюре-bebelan-асорти-горски-плодове-над-5-м-190-г-190g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-02",
       "price_history": [
         {
@@ -2588050,11 +2589231,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.61,
           "old_price": 1.35,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.19,
       "lowest_price_date": "2026-12-04",
-      "avg_price": 1.27
+      "avg_price": 1.3
     },
     {
       "name": "Британски чедър",
@@ -2588164,7 +2589353,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-кафе-dallmayr-prodomo-250-г-мляно-вакуум-21001-250g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-02",
       "price_history": [
         {
@@ -2588190,11 +2589379,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.96,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 4.59,
+          "price_eur": 2.35,
+          "old_price": 5.78,
+          "discount_pct": 21
         }
       ],
       "lowest_price": 4.29,
       "lowest_price_date": "2026-12-10",
-      "avg_price": 5.28
+      "avg_price": 5.11
     },
     {
       "name": "КАФЕ KIMBO POMPEI 1 КГ ЗЪРНА *",
@@ -2588217,7 +2589414,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-kimbo-pompei-1-кг-зърна-1000g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-02",
       "price_history": [
         {
@@ -2588270,7 +2589467,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-lavazza-suerte-1-кг-зърна-in-out-1000g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-02",
       "price_history": [
         {
@@ -2588336,7 +2589533,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-кашкавал-от-краве-мляко-сакарела-400-гр-вакуум-дар-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-02",
       "price_history": [
         {
@@ -2588877,7 +2590074,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-вино-малиново-g-filipoff-750-мл-загреи-750g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-04",
       "price_history": [
         {
@@ -2588914,7 +2590111,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-eduscho-family-1-кг-зърна-1000g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-04",
       "price_history": [
         {
@@ -2588959,7 +2590156,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-мургаш-бяло-саламурено-сирене-от-краве-мляко-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-04",
       "price_history": [
         {
@@ -2589049,7 +2590246,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-вино-eager-шардоне-750-мл-750g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-04",
       "price_history": [
         {
@@ -2589094,7 +2590291,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-ракия-специална-рубаят-700-мл-преслав-700g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-04",
       "price_history": [
         {
@@ -2606516,7 +2607713,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-свирела-бяло-саламурено-сирене-от-краве-мляко-б-я",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-09",
       "price_history": [
         {
@@ -2606695,7 +2607892,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "dar-баница-с-лук-140-г-вен-и-мар-дар-140g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-10",
       "price_history": [
         {
@@ -2606737,7 +2607934,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "dar-баница-с-лук-350-г-вен-и-мар-дар-350g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-10",
       "price_history": [
         {
@@ -2606782,7 +2607979,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-сакарела-800-г-кутия-дар-800g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-10",
       "price_history": [
         {
@@ -2607078,7 +2608275,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-наденица-удивителна-луканкова-витрина-бони-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-10",
       "price_history": [
         {
@@ -2607152,7 +2608349,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-наденица-сръбска-с-топено-сирене-витрина-кен-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-10",
       "price_history": [
         {
@@ -2607189,7 +2608386,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/walnuts.svg",
       "product_id": "fantastico-салам-бургас-ф-60-орехите-витрина-слаис-белла-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-10",
       "price_history": [
         {
@@ -2607199,11 +2608396,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 9.56,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 12.89,
+          "price_eur": 6.59,
+          "old_price": 18.69,
+          "discount_pct": 31
         }
       ],
-      "lowest_price": 18.69,
-      "lowest_price_date": "2026-12-10",
-      "avg_price": 18.69
+      "lowest_price": 12.89,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 15.79
     },
     {
       "name": "Кешбек оферта - Детство мое Обикновени бисквити 200 г Произход - България Кешбек в Billa Card - 0,10 €",
@@ -2607892,7 +2609097,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-лютеница-първомаи-400-гр-булконс-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-11",
       "price_history": [
         {
@@ -2609793,7 +2610998,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кори-био-за-баница-harmonica-400-г-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-12",
       "price_history": [
         {
@@ -2622459,7 +2623664,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/chicken.svg",
       "product_id": "fantastico-бутче-пиле-охладено-прясно-насипно-пилко-пр-д-българия",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-16",
       "price_history": [
         {
@@ -2622509,7 +2623714,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/apple.svg",
       "product_id": "fantastico-краставици-произход-гърция-опс",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-16",
       "price_history": [
         {
@@ -2622519,11 +2623724,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.46,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.97,
+          "price_eur": 1.52,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.85,
       "lowest_price_date": "2026-12-16",
-      "avg_price": 2.85
+      "avg_price": 2.91
     },
     {
       "name": "Кешбек оферта - Just Plants Напитка Овесено-бадемова или Barista 1 л Кешбек в Само с Billa Card - 0,15 €",
@@ -2623090,7 +2624303,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "billa-brio-алуминиева-тенджера-ø24-х-10-5-см-4л-с-незалепващо-покритие-и-капак-п",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-17",
       "price_history": [
         {
@@ -2623312,7 +2624525,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "billa-coccolino-омекотител-74-пранета-1-изпиране-0-06-74-пранета-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-17",
       "price_history": [
         {
@@ -2623386,7 +2624599,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "billa-persil-гел-за-пране-22-пранета-1-изпиране-0-25-22-пранета-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-17",
       "price_history": [
         {
@@ -2623608,7 +2624821,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "billa-vivess-цитруспреса-30w-600-мл-продукт-маркиран-със-синя-звезда-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-17",
       "price_history": [
         {
@@ -2623645,7 +2624858,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "billa-vivess-блендер-за-смути-320w-600-мл-продукт-маркиран-със-синя-звезда-600g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-17",
       "price_history": [
         {
@@ -2623719,7 +2624932,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "billa-vivess-еър-фраиър-1700w-6-2л-11-програми-функция-за-поддържане-на-топлинат",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-17",
       "price_history": [
         {
@@ -2624144,7 +2625357,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-краве-гарантирано-от-нам-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-18",
       "price_history": [
         {
@@ -2624189,7 +2625402,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/cheese.svg",
       "product_id": "fantastico-сирене-овче-гарантирано-от-нам-400-гр-вакуум-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-18",
       "price_history": [
         {
@@ -2624233,7 +2625446,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-гарантирано-от-нам-2-9-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-18",
       "price_history": [
         {
@@ -2624277,7 +2625490,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "images/foods/yogurt.svg",
       "product_id": "fantastico-мляко-кисело-гарантирано-от-нам-3-6-400-гр-400g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-18",
       "price_history": [
         {
@@ -2624314,7 +2625527,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кафе-kimbo-audace-1-кг-зърна-in-out-1000g-2",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-18",
       "price_history": [
         {
@@ -2624388,7 +2625601,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "fantastico-кашк-от-краве-мл-гарантирано-от-нам-500-гр-вакуум-500g",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
       "first_seen": "2026-12-18",
       "price_history": [
         {
@@ -2640345,6 +2641558,1424 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 24.99,
       "lowest_price_date": "2026-12-24",
       "avg_price": 24.99
+    },
+    {
+      "name": "*БОБ ПЕЧЕН HEINZ В ДОМАТЕН СОС 415 ГР КОНСЕРВА",
+      "store": "Fantastico",
+      "emoji": "🥫",
+      "category": "canned",
+      "weight_raw": "415 гр",
+      "weight_grams": 415,
+      "shelf_life": "2-3г",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": 9,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 100,
+        "p": 15,
+        "f": 3,
+        "c": 2
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "image": "images/foods/beans.svg",
+      "product_id": "fantastico-боб-печен-heinz-в-доматен-сос-415-гр-консерва-415g-2",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.31,
+          "price_eur": 1.18,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.31,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 2.31
+    },
+    {
+      "name": "ШАМПОАН DEBA NATURAL BEAUTY ОРЕХ И АЛОЕ ВЕРА 500 МЛ",
+      "store": "Fantastico",
+      "emoji": "🧴",
+      "category": "hygiene",
+      "weight_raw": "500 мл",
+      "weight_grams": 500,
+      "shelf_life": "1-2г",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "health_score": 9,
+      "diet_tags": [
+        "keto",
+        "mediterranean",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 654,
+        "p": 15,
+        "f": 65,
+        "c": 14
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "image": "images/fallback-hygiene.svg",
+      "product_id": "fantastico-шампоан-deba-natural-beauty-орех-и-алое-вера-500-мл-500g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.4,
+          "price_eur": 1.23,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.4,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 2.4
+    },
+    {
+      "name": "ШАМПОАН DEBA NATURAL BEAUTY ЯЙЦЕ И МЕД 500 МЛ",
+      "store": "Fantastico",
+      "emoji": "🧴",
+      "category": "hygiene",
+      "weight_raw": "500 мл",
+      "weight_grams": 500,
+      "shelf_life": "1-2г",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "health_score": 9,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 155,
+        "p": 13,
+        "f": 11,
+        "c": 1.1
+      },
+      "is_junk": false,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/fallback-hygiene.svg",
+      "product_id": "fantastico-шампоан-deba-natural-beauty-яице-и-мед-500-мл-500g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.4,
+          "price_eur": 1.23,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.4,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 2.4
+    },
+    {
+      "name": "МЕСО ГОВЕЖДО ЗА ГОТВЕНЕ ПР-Д БЪЛГАРИЯ ОЛИВИЯ",
+      "store": "Fantastico",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 8,
+      "diet_tags": [
+        "high_protein",
+        "keto"
+      ],
+      "macros": {
+        "kcal": 250,
+        "p": 26,
+        "f": 15,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/beef.svg",
+      "product_id": "fantastico-месо-говеждо-за-готвене-пр-д-българия-оливия",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 12.79,
+          "price_eur": 6.54,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 12.79,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 12.79
+    },
+    {
+      "name": "ШОЛ ГОВЕЖДИ ПР-Д БЪЛГАРИЯ ОЛИВИЯ",
+      "store": "Fantastico",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 8,
+      "diet_tags": [
+        "high_protein",
+        "keto"
+      ],
+      "macros": {
+        "kcal": 250,
+        "p": 26,
+        "f": 15,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "fantastico-шол-говежди-пр-д-българия-оливия",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 16.29,
+          "price_eur": 8.33,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 16.29,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 16.29
+    },
+    {
+      "name": "Банани За 1 кг 5 кг на клиент на ден*",
+      "store": "Billa",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": "1 кг",
+      "weight_grams": 1000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 7,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 89,
+        "p": 1.1,
+        "f": 0.3,
+        "c": 23
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/banana.svg",
+      "product_id": "billa-банани-за-1-кг-5-кг-на-клиент-на-ден-1000g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 1.29,
+          "price_eur": 0.66,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.29,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 1.29
+    },
+    {
+      "name": "*ДОМАТИ HEINZ НА КУБЧЕТА 400 ГР МК",
+      "store": "Fantastico",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": "400 гр",
+      "weight_grams": 400,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 7,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 18,
+        "p": 0.9,
+        "f": 0.2,
+        "c": 3.9
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/apple.svg",
+      "product_id": "fantastico-домати-heinz-на-кубчета-400-гр-мк-400g-2",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 1.94,
+          "price_eur": 0.99,
+          "old_price": 2.16,
+          "discount_pct": 10
+        }
+      ],
+      "lowest_price": 1.94,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 1.94
+    },
+    {
+      "name": "ШАМПОАН DEBA NATURAL BEAUTY ЯБЪЛКА И АЛОЕ ВЕРА 500 МЛ",
+      "store": "Fantastico",
+      "emoji": "🧴",
+      "category": "hygiene",
+      "weight_raw": "500 мл",
+      "weight_grams": 500,
+      "shelf_life": "1-2г",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "health_score": 7,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 52,
+        "p": 0.3,
+        "f": 0.2,
+        "c": 14
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/fallback-hygiene.svg",
+      "product_id": "fantastico-шампоан-deba-natural-beauty-ябълка-и-алое-вера-500-мл-500g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.4,
+          "price_eur": 1.23,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.4,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 2.4
+    },
+    {
+      "name": "Свинско контрафиле За 1 кг До 5 кг на клиент на ден*",
+      "store": "Billa",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "1 кг",
+      "weight_grams": 1000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 6,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 242,
+        "p": 27,
+        "f": 14,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/pork.svg",
+      "product_id": "billa-свинско-контрафиле-за-1-кг-до-5-кг-на-клиент-на-ден-1000g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 3.49,
+          "price_eur": 1.78,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 3.49,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 3.49
+    },
+    {
+      "name": "ГРАХ БИО PREMEAL 680 ГР БУРКАН *",
+      "store": "Fantastico",
+      "emoji": "🫘",
+      "category": "legume",
+      "weight_raw": "680 гр",
+      "weight_grams": 680,
+      "shelf_life": "1-2г",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": 6,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 81,
+        "p": 5.4,
+        "f": 0.4,
+        "c": 14
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "image": "images/foods/peas.svg",
+      "product_id": "fantastico-грах-био-premeal-680-гр-буркан-680g-2",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.13,
+          "price_eur": 3.13,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 6.13,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 6.13
+    },
+    {
+      "name": "МЕСО СВИНСКО ЗА ГОТВЕНЕ ПР-Д ЕС БОНИ",
+      "store": "Fantastico",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 6,
+      "diet_tags": [
+        "high_protein",
+        "keto"
+      ],
+      "macros": {
+        "kcal": 242,
+        "p": 27,
+        "f": 14,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/pork.svg",
+      "product_id": "fantastico-месо-свинско-за-готвене-пр-д-ес-бони",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 6.39,
+          "price_eur": 3.27,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 6.39,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 6.39
+    },
+    {
+      "name": "Tchibo Мляно кафе Espresso Milano 250 г",
+      "store": "Billa",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "250 г",
+      "weight_grams": 250,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 250,
+        "p": 18,
+        "f": 20,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "billa-tchibo-мляно-кафе-espresso-milano-250-г-250g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 0.41,
+          "price_eur": 0.21,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 0.41,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 0.41
+    },
+    {
+      "name": "Nescafe Разтворима напитка 3 в 1 плик 10 х 15,5 г",
+      "store": "Billa",
+      "emoji": "🍞",
+      "category": "bread",
+      "weight_raw": "10 х 15,5 г",
+      "weight_grams": 155,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/bread.svg",
+      "product_id": "billa-nescafe-разтворима-напитка-3-в-1-плик-10-х-15-5-г-155g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 0.46,
+          "price_eur": 0.24,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 0.46,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 0.46
+    },
+    {
+      "name": "МАСЛО КРАВЕ 82% ГАРАНТИРАНО ОТ НАМ 125 ГР",
+      "store": "Fantastico",
+      "emoji": "🥛",
+      "category": "dairy",
+      "weight_raw": "125 гр",
+      "weight_grams": 125,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 717,
+        "p": 0.9,
+        "f": 81,
+        "c": 0.1
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "image": "images/foods/butter.svg",
+      "product_id": "fantastico-масло-краве-82-гарантирано-от-нам-125-гр-125g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.12,
+          "price_eur": 1.08,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.12,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 2.12
+    },
+    {
+      "name": "ШАМПОАН DEBA NATURAL BEAUTY ЛАЙКА И МЕД 500 МЛ",
+      "store": "Fantastico",
+      "emoji": "🧴",
+      "category": "hygiene",
+      "weight_raw": "500 мл",
+      "weight_grams": 500,
+      "shelf_life": "1-2г",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "health_score": 5,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 304,
+        "p": 0.3,
+        "f": 0,
+        "c": 82
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/fallback-hygiene.svg",
+      "product_id": "fantastico-шампоан-deba-natural-beauty-лаика-и-мед-500-мл-500g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.4,
+          "price_eur": 1.23,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.4,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 2.4
+    },
+    {
+      "name": "КАШК. ОТ КРАВЕ МЛЯКО ГАРАНТИРАНО ОТ НАМ 230 ГР ВАКУУМ",
+      "store": "Fantastico",
+      "emoji": "🥛",
+      "category": "dairy",
+      "weight_raw": "230 гр",
+      "weight_grams": 230,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 60,
+        "p": 3.2,
+        "f": 3.2,
+        "c": 4.8
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/yogurt.svg",
+      "product_id": "fantastico-кашк-от-краве-мляко-гарантирано-от-нам-230-гр-вакуум-230g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 3.6,
+          "price_eur": 1.84,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 3.6,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 3.6
+    },
+    {
+      "name": "Обичам Мед манов 900 г Произход - България",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "900 г",
+      "weight_grams": 900,
+      "shelf_life": null,
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 304,
+        "p": 0.3,
+        "f": 0,
+        "c": 82
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-обичам-мед-манов-900-г-произход-българия-900g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 7.99,
+          "price_eur": 4.09,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 7.99,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 7.99
+    },
+    {
+      "name": "Mlekpol Моцарела От деликатесната витрина За 1 кг Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🥛",
+      "category": "dairy",
+      "weight_raw": "1 кг",
+      "weight_grams": 1000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 280,
+        "p": 28,
+        "f": 17,
+        "c": 3.1
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/cheese.svg",
+      "product_id": "billa-mlekpol-моцарела-от-деликатесната-витрина-за-1-кг-продукт-маркиран-със-син",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 8.18,
+          "price_eur": 4.18,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 8.18,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 8.18
+    },
+    {
+      "name": "Кешбек оферта - Домашна луканкова наденица 1 бр. От топлата витрина За 1 кг Billa Ready Кешбек в Само с Billa Card - 0,10 €",
+      "store": "Billa",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "1 кг",
+      "weight_grams": 1000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "billa-кешбек-оферта-домашна-луканкова-наденица-1-бр-от-топлата-витрина-за-1-кг-b",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 1.39,
+          "price_eur": 0.71,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.39,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 1.39
+    },
+    {
+      "name": "Кешбек оферта - Billa Луканка слайс 100 г Кешбек в Само с Billa Card - 0,10 €",
+      "store": "Billa",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "100 г",
+      "weight_grams": 100,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "billa-кешбек-оферта-billa-луканка-слаис-100-г-кешбек-в-само-с-billa-card-0-10-10",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 1.75,
+          "price_eur": 0.89,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.75,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 1.75
+    },
+    {
+      "name": "Exo Hydrobalsam Препарат за съдове 400 мл Произход - България",
+      "store": "Billa",
+      "emoji": "🧹",
+      "category": "household",
+      "weight_raw": "400 мл",
+      "weight_grams": 400,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/fallback-household.svg",
+      "product_id": "billa-exo-hydrobalsam-препарат-за-съдове-400-мл-произход-българия-400g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 0.25,
+          "price_eur": 0.13,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 0.25,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 0.25
+    },
+    {
+      "name": "Oreo или Philadelphia Чийзкейк 2х80 г или Toblerone или Milka Суфле 2х90 г Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "2х80 г",
+      "weight_grams": 160,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-oreo-или-philadelphia-чиизкеик-2х80-г-или-toblerone-или-milka-суфле-2х90-г",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 0.33,
+          "price_eur": 0.17,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 0.33,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 0.33
+    },
+    {
+      "name": "Кешбек оферта - Billa Тортила чипс със сол 150 г Кешбек в Само с Billa Card - 0,10 €",
+      "store": "Billa",
+      "emoji": "🌾",
+      "category": "grain",
+      "weight_raw": "150 г",
+      "weight_grams": 150,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/oats.svg",
+      "product_id": "billa-кешбек-оферта-billa-тортила-чипс-със-сол-150-г-кешбек-в-само-с-billa-card-",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 1.09,
+          "price_eur": 0.56,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.09,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 1.09
+    },
+    {
+      "name": "Oberon Кисели краставички 6 -  9 см 680 г",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "680 г",
+      "weight_grams": 680,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-oberon-кисели-краставички-6-9-см-680-г-680g-3",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 1.15,
+          "price_eur": 0.59,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.15,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 1.15
+    },
+    {
+      "name": "Кешбек оферта - Dina Лаваш 275 г Произход - България Кешбек в Само с Billa Card - 0,10 €",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "275 г",
+      "weight_grams": 275,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-кешбек-оферта-dina-лаваш-275-г-произход-българия-кешбек-в-само-с-billa-car",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 1.3,
+          "price_eur": 0.66,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.3,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 1.3
+    },
+    {
+      "name": "ШАМПОАН DEBA NATURAL BEAUTY КОПРИВА И МЕНТА 500 МЛ",
+      "store": "Fantastico",
+      "emoji": "🧴",
+      "category": "hygiene",
+      "weight_raw": "500 мл",
+      "weight_grams": 500,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/fallback-hygiene.svg",
+      "product_id": "fantastico-шампоан-deba-natural-beauty-коприва-и-мента-500-мл-500g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 2.4,
+          "price_eur": 1.23,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.4,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 2.4
+    },
+    {
+      "name": "Zatecky Hus Бира мултипак 4 бр. x 0,5 л Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": "4 бр. x 0,5 л",
+      "weight_grams": 2000,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-zatecky-hus-бира-мултипак-4-бр-x-0-5-л-продукт-маркиран-със-синя-звезда-20",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.99,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 2.99
+    },
+    {
+      "name": "Semana Aura Омекотител 60 пранета Произход - България 1 изпиране = 0,06 € / 60 пранета",
+      "store": "Billa",
+      "emoji": "🧹",
+      "category": "household",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/fallback-household.svg",
+      "product_id": "billa-semana-aura-омекотител-60-пранета-произход-българия-1-изпиране-0-06-60-пра",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 3.39,
+          "price_eur": 1.73,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 3.39,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 3.39
+    },
+    {
+      "name": "Tre Marie Кроасани 6х65 г",
+      "store": "Billa",
+      "emoji": "🌾",
+      "category": "grain",
+      "weight_raw": "6х65 г",
+      "weight_grams": 390,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/oats.svg",
+      "product_id": "billa-tre-marie-кроасани-6х65-г-390g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 4.09,
+          "price_eur": 2.09,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 4.09,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 4.09
+    },
+    {
+      "name": "Lenor Промопакет омекотител 2х71 пранета или 2х59 пранета 1опаковка Продукт, маркиран със синя звезда 1 изпиране = 0,05 € / 142 пранета, 0,06 € / 118 пранета",
+      "store": "Billa",
+      "emoji": "🧹",
+      "category": "household",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/fallback-household.svg",
+      "product_id": "billa-lenor-промопакет-омекотител-2х71-пранета-или-2х59-пранета-1опаковка-продук",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 7.39,
+          "price_eur": 3.78,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 7.39,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 7.39
+    },
+    {
+      "name": "ВИНО AYANO ВИОНИЕ МАРСАН РУСАН 750 МЛ AYA ESTATE",
+      "store": "Fantastico",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": "750 мл",
+      "weight_grams": 750,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "fantastico-вино-ayano-вионие-марсан-русан-750-мл-aya-estate-750g",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 7.59,
+          "price_eur": 3.88,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 7.59,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 7.59
+    },
+    {
+      "name": "Супер цена - Papia Тоалетна хартия 3 пласта 24 + 6 бр. в опаковка Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🧴",
+      "category": "hygiene",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/fallback-household.svg",
+      "product_id": "billa-супер-цена-papia-тоалетна-хартия-3-пласта-24-6-бр-в-опаковка-продукт-марки",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 7.65,
+          "price_eur": 3.91,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 7.65,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 7.65
+    },
+    {
+      "name": "Coccolino Wonder Wash гел за пране 37 пранета Продукт, маркиран със синя звезда 1 изпиране = 0,23 € / 37 пранета",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-coccolino-wonder-wash-гел-за-пране-37-пранета-продукт-маркиран-със-синя-зв",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Billa",
+          "price": 8.49,
+          "price_eur": 4.34,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 8.49,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 8.49
+    },
+    {
+      "name": "** ВИНО БЯЛО СОЛТИ ХИЛС 750 МЛ ПОМОРИЕ",
+      "store": "Fantastico",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": "750 мл",
+      "weight_grams": 750,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "fantastico-вино-бяло-солти-хилс-750-мл-поморие-750g-2",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 12.99,
+          "price_eur": 6.64,
+          "old_price": 14.59,
+          "discount_pct": 11
+        }
+      ],
+      "lowest_price": 12.99,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 12.99
+    },
+    {
+      "name": "** ВИНО КАБЕРНЕ СОВИНЬОН БРЕНДИ КАСК 750 МЛ ПОМОРИЕ",
+      "store": "Fantastico",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": "750 мл",
+      "weight_grams": 750,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "fantastico-вино-каберне-совиньон-бренди-каск-750-мл-поморие-750g-2",
+      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "store": "Fantastico",
+          "price": 14.59,
+          "price_eur": 7.46,
+          "old_price": 16.79,
+          "discount_pct": 13
+        }
+      ],
+      "lowest_price": 14.59,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 14.59
     }
   ]
 };
