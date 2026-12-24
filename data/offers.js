@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-24T12:52:21.983126Z",
+  "generated_at": "2026-12-24T15:27:37.589644Z",
   "store_last_scraped": {
     "Billa": "2026-12-24",
     "Dar": "2026-12-24",
@@ -9,10 +9,10 @@ const OFFERS_DATA = {
     "T-Market": "2026-12-22"
   },
   "unavailable_stores": [],
-  "content_hash": "7daf66d00330167036b67d5c5946ed46",
-  "total_offers": 4192,
+  "content_hash": "e74adb974f0ed22c3257cc03ea5e2a5b",
+  "total_offers": 4191,
   "promo_offers": 1517,
-  "assortment_offers": 2675,
+  "assortment_offers": 2674,
   "stores": [
     "Billa",
     "Dar",
@@ -263960,87 +263960,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 9,
       "price_signal": "wait"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 6.85,
-      "new_price_eur": 3.5,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 6.85,
-          "price_eur": 3.5,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 6.85,
-      "comparison_count": 1,
-      "product_id": "kaufland-букет-микс-40-см",
-      "name": "Букет микс 40 см",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00103841__20IMG_0091_20_281_29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 8.54,
-      "lowest_price": 5.99,
-      "lowest_price_date": "2026-09-29",
-      "price_history": [
-        [
-          "2026-05-19",
-          11.68,
-          null,
-          null
-        ],
-        [
-          "2026-06-30",
-          11.72,
-          null,
-          null
-        ],
-        [
-          "2026-09-29",
-          5.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          6.45,
-          null,
-          null
-        ],
-        [
-          "2026-12-22",
-          6.85,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "good"
     },
     {
       "store": "Kaufland",
