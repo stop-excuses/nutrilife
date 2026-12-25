@@ -1,20 +1,18 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-24T21:54:19.625003Z",
+  "generated_at": "2026-12-25T11:26:14.492806Z",
   "store_last_scraped": {
-    "Billa": "2026-12-24",
-    "Dar": "2026-12-24",
-    "Fantastico": "2026-12-24",
-    "Kaufland": "2026-12-24",
+    "Billa": "2026-12-25",
+    "Dar": "2026-12-25",
+    "Fantastico": "2026-12-25",
+    "Kaufland": "2026-12-25",
     "Lidl": "2026-12-20",
     "T-Market": "2026-12-22"
   },
-  "unavailable_stores": [
-    "Billa"
-  ],
-  "content_hash": "e74adb974f0ed22c3257cc03ea5e2a5b",
-  "total_offers": 4191,
-  "promo_offers": 1517,
-  "assortment_offers": 2674,
+  "unavailable_stores": [],
+  "content_hash": "f5f62037346fbedfffc29b96875c412a",
+  "total_offers": 4176,
+  "promo_offers": 1507,
+  "assortment_offers": 2669,
   "stores": [
     "Billa",
     "Dar",
@@ -10953,6 +10951,83 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 2.19,
+      "new_price_eur": 1.12,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 5.47,
+      "price_per_kg_eur": 2.8,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 2.19,
+          "price_eur": 1.12,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 2.19,
+      "comparison_count": 1,
+      "product_id": "billa-creta-farms-пилешки-хапки-замразени-400-г-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Creta Farms Пилешки хапки замразени 400 г",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/4df7e1b3-8024-45f1-a79a-cd88aac153d6.png",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 165,
+        "p": 31,
+        "f": 3.6,
+        "c": 0
+      },
+      "avg_price": 3.17,
+      "lowest_price": 2.19,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-04-20",
+          4.15,
+          5.98,
+          31
+        ],
+        [
+          "2026-12-24",
+          2.19,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 2.24,
@@ -16576,126 +16651,6 @@ const OFFERS_DATA = {
     {
       "store": "Fantastico",
       "address": null,
-      "new_price": 5.99,
-      "new_price_eur": 3.06,
-      "old_price": 7.29,
-      "old_price_eur": 3.73,
-      "discount_pct": 18,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 5.99,
-          "price_eur": 3.06,
-          "old_price": 7.29,
-          "old_price_eur": 3.73,
-          "discount_pct": 18,
-          "source_type": "promo"
-        },
-        {
-          "store": "Fantastico",
-          "price": 5.99,
-          "price_eur": 3.06,
-          "old_price": 7.29,
-          "old_price_eur": 3.73,
-          "discount_pct": 18,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 5.99,
-      "comparison_count": 2,
-      "product_id": "fantastico-филе-пиле-охладено-насипно-градус-произход-българия",
-      "name": "ФИЛЕ ПИЛЕ ОХЛАДЕНО НАСИПНО ГРАДУС ,ПРОИЗХОД БЪЛГАРИЯ",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/256_2020925289_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto"
-      ],
-      "macros": {
-        "kcal": 165,
-        "p": 31,
-        "f": 3.6,
-        "c": 0
-      },
-      "avg_price": 6.41,
-      "lowest_price": 5.59,
-      "lowest_price_date": "2026-04-14",
-      "price_history": [
-        [
-          "2026-09-24",
-          5.69,
-          7.15,
-          20
-        ],
-        [
-          "2026-10-01",
-          7.15,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          5.69,
-          7.15,
-          20
-        ],
-        [
-          "2026-10-29",
-          7.15,
-          null,
-          null
-        ],
-        [
-          "2026-11-19",
-          5.69,
-          7.15,
-          20
-        ],
-        [
-          "2026-11-26",
-          7.15,
-          null,
-          null
-        ],
-        [
-          "2026-12-02",
-          7.29,
-          null,
-          null
-        ],
-        [
-          "2026-12-17",
-          5.99,
-          7.29,
-          18
-        ]
-      ],
-      "price_seen_count": 26,
-      "price_signal": "normal"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
       "new_price": 6.25,
       "new_price_eur": 3.2,
       "old_price": null,
@@ -17202,6 +17157,126 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 13,
       "price_signal": "normal"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 7.29,
+      "new_price_eur": 3.73,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 7.29,
+          "price_eur": 3.73,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
+        {
+          "store": "Fantastico",
+          "price": 7.29,
+          "price_eur": 3.73,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 7.29,
+      "comparison_count": 2,
+      "product_id": "fantastico-филе-пиле-охладено-насипно-градус-произход-българия",
+      "name": "ФИЛЕ ПИЛЕ ОХЛАДЕНО НАСИПНО ГРАДУС ,ПРОИЗХОД БЪЛГАРИЯ",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/256_2020925289_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto"
+      ],
+      "macros": {
+        "kcal": 165,
+        "p": 31,
+        "f": 3.6,
+        "c": 0
+      },
+      "avg_price": 6.44,
+      "lowest_price": 5.59,
+      "lowest_price_date": "2026-04-14",
+      "price_history": [
+        [
+          "2026-10-01",
+          7.15,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          5.69,
+          7.15,
+          20
+        ],
+        [
+          "2026-10-29",
+          7.15,
+          null,
+          null
+        ],
+        [
+          "2026-11-19",
+          5.69,
+          7.15,
+          20
+        ],
+        [
+          "2026-11-26",
+          7.15,
+          null,
+          null
+        ],
+        [
+          "2026-12-02",
+          7.29,
+          null,
+          null
+        ],
+        [
+          "2026-12-17",
+          5.99,
+          7.29,
+          18
+        ],
+        [
+          "2026-12-25",
+          7.29,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 27,
+      "price_signal": "wait"
     },
     {
       "store": "Fantastico",
@@ -19880,81 +19955,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 9,
       "price_signal": "normal"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 1.12,
-      "new_price_eur": 0.57,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 0.56,
-      "price_per_kg_eur": 0.29,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 1.12,
-          "price_eur": 0.57,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 1.12,
-      "comparison_count": 1,
-      "product_id": "kaufland-prisun-плодова-напитка-каисия-2000g",
-      "weight_grams": 2000,
-      "weight_raw": "2 л",
-      "name": "Prisun Плодова напитка кайсия",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800747601587_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "bread",
-      "emoji": "🍞",
-      "health_score": 8,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 48,
-        "p": 1.4,
-        "f": 0.4,
-        "c": 11
-      },
-      "avg_price": 1.66,
-      "lowest_price": 1.12,
-      "lowest_price_date": "2026-11-23",
-      "price_history": [
-        [
-          "2026-05-25",
-          2.19,
-          null,
-          null
-        ],
-        [
-          "2026-11-23",
-          1.12,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
     },
     {
       "store": "Dar",
@@ -25459,6 +25459,72 @@ const OFFERS_DATA = {
           4.99,
           6.13,
           19
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 4.99,
+      "new_price_eur": 2.55,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 9.42,
+      "price_per_kg_eur": 4.82,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 4.99,
+      "comparison_count": 1,
+      "product_id": "billa-billa-premium-патешки-гърди-су-вид-530-г-продукт-маркиран-със-синя-звезда-",
+      "weight_grams": 530,
+      "weight_raw": "530 г",
+      "name": "Billa Premium Патешки гърди су вид 530 г Продукт, маркиран със синя звезда",
+      "image": "https://glovo.dhmedia.io/image/pim-glovo/6979d23006d8fe2b135791ab.png",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 7.49,
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-07",
+          9.99,
+          12.99,
+          23
+        ],
+        [
+          "2026-12-24",
+          4.99,
+          null,
+          null
         ]
       ],
       "price_seen_count": 2,
@@ -33590,6 +33656,76 @@ const OFFERS_DATA = {
           1.29,
           2.3,
           44
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 1.29,
+      "new_price_eur": 0.66,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 1.29,
+      "price_per_kg_eur": 0.66,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 1.29,
+          "price_eur": 0.66,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 1.29,
+      "comparison_count": 1,
+      "product_id": "billa-банани-за-1-кг-5-кг-на-клиент-на-ден-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Банани За 1 кг 5 кг на клиент на ден*",
+      "image": "images/foods/banana.svg",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 89,
+        "p": 1.1,
+        "f": 0.3,
+        "c": 23
+      },
+      "avg_price": 1.29,
+      "lowest_price": 1.29,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          1.29,
+          null,
+          null
         ]
       ],
       "price_seen_count": 1,
@@ -61951,6 +62087,77 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 3.49,
+      "new_price_eur": 1.78,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 3.49,
+      "price_per_kg_eur": 1.78,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 3.49,
+          "price_eur": 1.78,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 3.49,
+      "comparison_count": 1,
+      "product_id": "billa-свинско-контрафиле-за-1-кг-до-5-кг-на-клиент-на-ден-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Свинско контрафиле За 1 кг До 5 кг на клиент на ден*",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/256_2020925267_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 6,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 242,
+        "p": 27,
+        "f": 14,
+        "c": 0
+      },
+      "avg_price": 3.49,
+      "lowest_price": 3.49,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          3.49,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 3.54,
@@ -63397,6 +63604,116 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 12,
       "price_signal": "good"
+    },
+    {
+      "store": "Dar",
+      "address": null,
+      "new_price": 4.99,
+      "new_price_eur": 2.55,
+      "old_price": 6.13,
+      "old_price_eur": 3.13,
+      "discount_pct": 19,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Dar"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": 6.13,
+          "old_price_eur": 3.13,
+          "discount_pct": 19,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 4.99,
+      "comparison_count": 1,
+      "product_id": "dar-хапки-свински-произход-българия-дар",
+      "name": "ХАПКИ СВИНСКИ ПРОИЗХОД БЪЛГАРИЯ ДАР",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20843602_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 6,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto"
+      ],
+      "macros": {
+        "kcal": 242,
+        "p": 27,
+        "f": 14,
+        "c": 0
+      },
+      "avg_price": 5.54,
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-04-20",
+      "price_history": [
+        [
+          "2026-11-05",
+          6.13,
+          null,
+          null
+        ],
+        [
+          "2026-11-12",
+          4.99,
+          6.13,
+          19
+        ],
+        [
+          "2026-11-19",
+          6.13,
+          null,
+          null
+        ],
+        [
+          "2026-11-26",
+          4.99,
+          6.13,
+          19
+        ],
+        [
+          "2026-12-04",
+          6.13,
+          null,
+          null
+        ],
+        [
+          "2026-12-10",
+          4.99,
+          6.13,
+          19
+        ],
+        [
+          "2026-12-17",
+          6.13,
+          null,
+          null
+        ],
+        [
+          "2026-12-25",
+          4.99,
+          6.13,
+          19
+        ]
+      ],
+      "price_seen_count": 29,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -65131,116 +65448,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "Dar",
-      "address": null,
-      "new_price": 6.13,
-      "new_price_eur": 3.13,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 6.13,
-          "price_eur": 3.13,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 6.13,
-      "comparison_count": 1,
-      "product_id": "dar-хапки-свински-произход-българия-дар",
-      "name": "ХАПКИ СВИНСКИ ПРОИЗХОД БЪЛГАРИЯ ДАР",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20843602_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 6,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto"
-      ],
-      "macros": {
-        "kcal": 242,
-        "p": 27,
-        "f": 14,
-        "c": 0
-      },
-      "avg_price": 5.56,
-      "lowest_price": 4.99,
-      "lowest_price_date": "2026-04-20",
-      "price_history": [
-        [
-          "2026-10-29",
-          4.99,
-          6.13,
-          19
-        ],
-        [
-          "2026-11-05",
-          6.13,
-          null,
-          null
-        ],
-        [
-          "2026-11-12",
-          4.99,
-          6.13,
-          19
-        ],
-        [
-          "2026-11-19",
-          6.13,
-          null,
-          null
-        ],
-        [
-          "2026-11-26",
-          4.99,
-          6.13,
-          19
-        ],
-        [
-          "2026-12-04",
-          6.13,
-          null,
-          null
-        ],
-        [
-          "2026-12-10",
-          4.99,
-          6.13,
-          19
-        ],
-        [
-          "2026-12-17",
-          6.13,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 28,
-      "price_signal": "wait"
     },
     {
       "store": "Dar",
@@ -69154,6 +69361,75 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 0.41,
+      "new_price_eur": 0.21,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 1.64,
+      "price_per_kg_eur": 0.84,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 0.41,
+          "price_eur": 0.21,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 0.41,
+      "comparison_count": 1,
+      "product_id": "billa-tchibo-мляно-кафе-espresso-milano-250-г-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "Tchibo Мляно кафе Espresso Milano 250 г",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4046234567137_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 250,
+        "p": 18,
+        "f": 20,
+        "c": 0
+      },
+      "avg_price": 0.41,
+      "lowest_price": 0.41,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          0.41,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 0.45,
@@ -69262,6 +69538,69 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 15,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 0.46,
+      "new_price_eur": 0.24,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 2.97,
+      "price_per_kg_eur": 1.52,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 0.46,
+          "price_eur": 0.24,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 0.46,
+      "comparison_count": 1,
+      "product_id": "billa-nescafe-разтворима-напитка-3-в-1-плик-10-х-15-5-г-155g",
+      "weight_grams": 155,
+      "weight_raw": "10 х 15,5 г",
+      "name": "Nescafe Разтворима напитка 3 в 1 плик 10 х 15,5 г",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/93fb51d3-c8ac-408f-b281-588702918504.jpg",
+      "category": "bread",
+      "emoji": "🍞",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "avg_price": 0.46,
+      "lowest_price": 0.46,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          0.46,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -70369,6 +70708,87 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 8,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 0.65,
+      "new_price_eur": 0.33,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 7.22,
+      "price_per_kg_eur": 3.69,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 0.65,
+          "price_eur": 0.33,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 0.65,
+      "comparison_count": 1,
+      "product_id": "billa-palmolive-тоалетен-сапун-90-г-90g",
+      "weight_grams": 90,
+      "weight_raw": "90 г",
+      "name": "Palmolive Тоалетен сапун 90 г",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/537567fa-0ec9-43b2-a7fe-45195da5bc4b.png",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "avg_price": 0.9,
+      "lowest_price": 0.65,
+      "lowest_price_date": "2026-10-08",
+      "price_history": [
+        [
+          "2026-04-14",
+          1.29,
+          2.29,
+          44
+        ],
+        [
+          "2026-10-08",
+          0.65,
+          null,
+          null
+        ],
+        [
+          "2026-12-10",
+          1.02,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          0.65,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 4,
       "price_signal": "buy"
     },
     {
@@ -80612,219 +81032,6 @@ const OFFERS_DATA = {
       "price_seen_count": 7,
       "price_signal": "normal",
       "image": "https://tmarketonline.bg/cdn/img/products/39464/caj-bioprograma-lajka-20x1-g-image_5ea2ccfa58806.png?width=600&height=600&v=1777589882"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 1.12,
-      "new_price_eur": 0.57,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 0.56,
-      "price_per_kg_eur": 0.29,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 1.12,
-          "price_eur": 0.57,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 1.12,
-      "comparison_count": 1,
-      "product_id": "kaufland-prisun-плодова-напитка-различни-видове-2000g",
-      "weight_grams": 2000,
-      "weight_raw": "2 л",
-      "name": "Prisun Плодова напитка различни видове",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800746001364_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "bread",
-      "emoji": "🍞",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "avg_price": 1.66,
-      "lowest_price": 1.12,
-      "lowest_price_date": "2026-08-31",
-      "price_history": [
-        [
-          "2026-05-25",
-          2.19,
-          null,
-          null
-        ],
-        [
-          "2026-08-31",
-          1.12,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 1.12,
-      "new_price_eur": 0.57,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 0.56,
-      "price_per_kg_eur": 0.29,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 1.12,
-          "price_eur": 0.57,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 1.12,
-      "comparison_count": 1,
-      "product_id": "kaufland-prisun-плодова-напитка-различни-вкусове-2000g",
-      "weight_grams": 2000,
-      "weight_raw": "2 л",
-      "name": "Prisun Плодова напитка различни вкусове",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800747601518_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "bread",
-      "emoji": "🍞",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "avg_price": 1.39,
-      "lowest_price": 0.86,
-      "lowest_price_date": "2026-10-11",
-      "price_history": [
-        [
-          "2026-05-25",
-          2.19,
-          null,
-          null
-        ],
-        [
-          "2026-10-11",
-          0.86,
-          1.72,
-          50
-        ],
-        [
-          "2026-11-23",
-          1.12,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "good"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 1.12,
-      "new_price_eur": 0.57,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 0.56,
-      "price_per_kg_eur": 0.29,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 1.12,
-          "price_eur": 0.57,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 1.12,
-      "comparison_count": 1,
-      "product_id": "kaufland-prisun-плодова-напитка-2000g",
-      "weight_grams": 2000,
-      "weight_raw": "2 л",
-      "name": "Prisun Плодова напитка",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800746001319_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "bread",
-      "emoji": "🍞",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "avg_price": 1.66,
-      "lowest_price": 1.12,
-      "lowest_price_date": "2026-11-23",
-      "price_history": [
-        [
-          "2026-05-25",
-          2.19,
-          null,
-          null
-        ],
-        [
-          "2026-11-23",
-          1.12,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
     },
     {
       "store": "Fantastico",
@@ -95754,144 +95961,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 7,
       "price_signal": "normal"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 1.95,
-      "new_price_eur": 1.0,
-      "old_price": 2.76,
-      "old_price_eur": 1.41,
-      "discount_pct": 29,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 1.95,
-      "price_per_kg_eur": 1.0,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 1.95,
-          "price_eur": 1.0,
-          "old_price": 2.76,
-          "old_price_eur": 1.41,
-          "discount_pct": 29,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 1.95,
-      "comparison_count": 1,
-      "product_id": "kaufland-greno-сок-100-различни-видове-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 л",
-      "name": "Greno Сок 100% различни видове",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20781590?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "avg_price": 2.93,
-      "lowest_price": 1.95,
-      "lowest_price_date": "2026-11-23",
-      "price_history": [
-        [
-          "2026-05-18",
-          3.91,
-          5.4,
-          28
-        ],
-        [
-          "2026-11-23",
-          1.95,
-          2.76,
-          29
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 1.95,
-      "new_price_eur": 1.0,
-      "old_price": 2.76,
-      "old_price_eur": 1.41,
-      "discount_pct": 29,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 1.95,
-      "price_per_kg_eur": 1.0,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 1.95,
-          "price_eur": 1.0,
-          "old_price": 2.76,
-          "old_price_eur": 1.41,
-          "discount_pct": 29,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 1.95,
-      "comparison_count": 1,
-      "product_id": "kaufland-greno-сок-различни-видове-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 л",
-      "name": "Greno Сок различни видове",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00066420?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "avg_price": 2.93,
-      "lowest_price": 1.95,
-      "lowest_price_date": "2026-11-23",
-      "price_history": [
-        [
-          "2026-05-18",
-          3.91,
-          5.4,
-          28
-        ],
-        [
-          "2026-11-23",
-          1.95,
-          2.76,
-          29
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
     },
     {
       "store": "Fantastico",
@@ -125518,6 +125587,72 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 7.99,
+      "new_price_eur": 4.09,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 8.88,
+      "price_per_kg_eur": 4.54,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 7.99,
+          "price_eur": 4.09,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 7.99,
+      "comparison_count": 1,
+      "product_id": "billa-обичам-мед-манов-900-г-произход-българия-900g",
+      "weight_grams": 900,
+      "weight_raw": "900 г",
+      "name": "Обичам Мед манов 900 г Произход - България",
+      "category": "other",
+      "emoji": "🛒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 304,
+        "p": 0.3,
+        "f": 0,
+        "c": 82
+      },
+      "avg_price": 7.99,
+      "lowest_price": 7.99,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          7.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy",
+      "image": "https://cdn.metro-group.com/bg/bg_pim_325837001001_04.png?format=jpg&quality=80&dpi=72"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 7.99,
@@ -126171,6 +126306,72 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 5,
       "price_signal": "normal"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 8.18,
+      "new_price_eur": 4.18,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 8.18,
+      "price_per_kg_eur": 4.18,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 8.18,
+          "price_eur": 4.18,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 8.18,
+      "comparison_count": 1,
+      "product_id": "billa-mlekpol-моцарела-от-деликатесната-витрина-за-1-кг-продукт-маркиран-със-син",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Mlekpol Моцарела От деликатесната витрина За 1 кг Продукт, маркиран със синя звезда",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/3ebb7c50-c5d2-49f6-bf15-7ded89588eed.png",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 280,
+        "p": 28,
+        "f": 17,
+        "c": 3.1
+      },
+      "avg_price": 8.18,
+      "lowest_price": 8.18,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          8.18,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Fantastico",
@@ -145331,6 +145532,66 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 1.39,
+      "new_price_eur": 0.71,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 1.39,
+      "price_per_kg_eur": 0.71,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 1.39,
+          "price_eur": 0.71,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 1.39,
+      "comparison_count": 1,
+      "product_id": "billa-кешбек-оферта-домашна-луканкова-наденица-1-бр-от-топлата-витрина-за-1-кг-b",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Кешбек оферта - Домашна луканкова наденица 1 бр. От топлата витрина За 1 кг Billa Ready Кешбек в Само с Billa Card - 0,10 €",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/2820600000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.39,
+      "lowest_price": 1.39,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          1.39,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Dar",
       "address": null,
       "new_price": 1.59,
@@ -145430,6 +145691,66 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 32,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 1.75,
+      "new_price_eur": 0.89,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 17.5,
+      "price_per_kg_eur": 8.95,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 1.75,
+          "price_eur": 0.89,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 1.75,
+      "comparison_count": 1,
+      "product_id": "billa-кешбек-оферта-billa-луканка-слаис-100-г-кешбек-в-само-с-billa-card-0-10-10",
+      "weight_grams": 100,
+      "weight_raw": "100 г",
+      "name": "Кешбек оферта - Billa Луканка слайс 100 г Кешбек в Само с Billa Card - 0,10 €",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20914024_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.75,
+      "lowest_price": 1.75,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          1.75,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -155577,144 +155898,6 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 0.99,
       "new_price_eur": 0.51,
-      "old_price": 1.3,
-      "old_price_eur": 0.66,
-      "discount_pct": 24,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 1.79,
-      "price_per_kg_eur": 0.92,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.3,
-          "old_price_eur": 0.66,
-          "discount_pct": 24,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 0.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-monster-енергиина-напитка-различни-видове-553g",
-      "weight_grams": 553,
-      "weight_raw": "0,553 л",
-      "name": "Monster Енергийна напитка различни видове",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/5060166693534_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "bread",
-      "emoji": "🍞",
-      "health_score": 2,
-      "is_food": true,
-      "is_junk": true,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 1.63,
-      "lowest_price": 0.99,
-      "lowest_price_date": "2026-09-14",
-      "price_history": [
-        [
-          "2026-05-18",
-          1.96,
-          2.48,
-          21
-        ],
-        [
-          "2026-06-29",
-          1.94,
-          2.48,
-          22
-        ],
-        [
-          "2026-09-14",
-          0.99,
-          1.3,
-          24
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 0.99,
-      "new_price_eur": 0.51,
-      "old_price": 1.3,
-      "old_price_eur": 0.66,
-      "discount_pct": 24,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 1.98,
-      "price_per_kg_eur": 1.01,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.3,
-          "old_price_eur": 0.66,
-          "discount_pct": 24,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 0.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-monster-енергиина-напитка-lando-norris-500g",
-      "weight_grams": 500,
-      "weight_raw": "0,5 л",
-      "name": "Monster Енергийна напитка Lando Norris",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20898118?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "bread",
-      "emoji": "🍞",
-      "health_score": 2,
-      "is_food": true,
-      "is_junk": true,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 1.48,
-      "lowest_price": 0.99,
-      "lowest_price_date": "2026-11-16",
-      "price_history": [
-        [
-          "2026-05-18",
-          1.96,
-          2.48,
-          21
-        ],
-        [
-          "2026-11-16",
-          0.99,
-          1.3,
-          24
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 0.99,
-      "new_price_eur": 0.51,
       "old_price": 1.32,
       "old_price_eur": 0.67,
       "discount_pct": 25,
@@ -157656,6 +157839,130 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 0.25,
+      "new_price_eur": 0.13,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 0.36,
+      "price_per_kg_eur": 0.18,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 0.25,
+          "price_eur": 0.13,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 0.25,
+      "comparison_count": 1,
+      "product_id": "billa-dimple-уиски-15yo-0-7-л-700g",
+      "weight_grams": 700,
+      "weight_raw": "0,7 л",
+      "name": "Dimple Уиски 15YO 0,7 л",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/b679d479-021d-442c-8ed5-0a52accce430.png",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 30.12,
+      "lowest_price": 0.25,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-04-20",
+          59.99,
+          80.99,
+          26
+        ],
+        [
+          "2026-12-24",
+          0.25,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 0.25,
+      "new_price_eur": 0.13,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 0.62,
+      "price_per_kg_eur": 0.32,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 0.25,
+          "price_eur": 0.13,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 0.25,
+      "comparison_count": 1,
+      "product_id": "billa-exo-hydrobalsam-препарат-за-съдове-400-мл-произход-българия-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 мл",
+      "name": "Exo Hydrobalsam Препарат за съдове 400 мл Произход - България",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4337185196898_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "household",
+      "emoji": "🧹",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "avg_price": 0.25,
+      "lowest_price": 0.25,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          0.25,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 0.29,
@@ -157948,6 +158255,71 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "normal"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 0.31,
+      "new_price_eur": 0.16,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 1.55,
+      "price_per_kg_eur": 0.79,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 0.31,
+          "price_eur": 0.16,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 0.31,
+      "comparison_count": 1,
+      "product_id": "billa-castello-англииски-чедър-200-г-200g",
+      "weight_grams": 200,
+      "weight_raw": "200 г",
+      "name": "Castello Английски чедър 200 г",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 3.08,
+      "lowest_price": 0.31,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-04-25",
+          5.85,
+          8.0,
+          27
+        ],
+        [
+          "2026-12-24",
+          0.31,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/309_00105752_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
       "store": "Fantastico",
@@ -158417,6 +158789,65 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 4,
       "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 0.33,
+      "new_price_eur": 0.17,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 2.06,
+      "price_per_kg_eur": 1.05,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 0.33,
+          "price_eur": 0.17,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 0.33,
+      "comparison_count": 1,
+      "product_id": "billa-oreo-или-philadelphia-чиизкеик-2х80-г-или-toblerone-или-milka-суфле-2х90-г",
+      "weight_grams": 160,
+      "weight_raw": "2х80 г",
+      "name": "Oreo или Philadelphia Чийзкейк 2х80 г или Toblerone или Milka Суфле 2х90 г Продукт, маркиран със синя звезда",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 0.33,
+      "lowest_price": 0.33,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          0.33,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00107666_P.jpg"
     },
     {
       "store": "Kaufland",
@@ -159491,6 +159922,65 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 15,
       "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 0.48,
+      "new_price_eur": 0.25,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 0.12,
+      "price_per_kg_eur": 0.06,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 0.48,
+          "price_eur": 0.25,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 0.48,
+      "comparison_count": 1,
+      "product_id": "billa-brio-алуминиева-тенджера-ø24-х-10-5-см-4л-с-незалепващо-покритие-и-капак-п",
+      "weight_grams": 4000,
+      "weight_raw": "4л",
+      "name": "Brio Алуминиева тенджера Ø24 х 10,5 см, 4л, с незалепващо покритие и капак, подходящa за индукционни котлони Продукт, маркиран със синя звезда",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 0.48,
+      "lowest_price": 0.48,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
+          0.48,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/f6983cb7-44ff-40ef-b101-b6b57d3d4858.png"
     },
     {
       "store": "Kaufland",
@@ -163755,6 +164245,71 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 0.69,
+      "new_price_eur": 0.35,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 6.0,
+      "price_per_kg_eur": 3.07,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 0.69,
+          "price_eur": 0.35,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 0.69,
+      "comparison_count": 1,
+      "product_id": "billa-закуска-двоен-шоколад-от-billa-пекарна-115-г-billa-ready-115g",
+      "weight_grams": 115,
+      "weight_raw": "115 г",
+      "name": "Закуска двоен шоколад От Billa пекарна 115 г Billa Ready",
+      "image": "https://tmarketonline.bg/cdn/img/products/55633/sokolad-kit-kat-dvoen-sokolad-99-g-6809512d1445e.jpeg?width=600&height=600&v=1777590015",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.02,
+      "lowest_price": 0.69,
+      "lowest_price_date": "2026-10-29",
+      "price_history": [
+        [
+          "2026-04-30",
+          1.35,
+          1.58,
+          15
+        ],
+        [
+          "2026-10-29",
+          0.69,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 0.69,
@@ -167842,6 +168397,77 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 8,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 0.89,
+      "new_price_eur": 0.46,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 17.8,
+      "price_per_kg_eur": 9.1,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 0.89,
+      "comparison_count": 1,
+      "product_id": "billa-супер-цена-milka-кроасан-50-г-50g",
+      "weight_grams": 50,
+      "weight_raw": "50 г",
+      "name": "Супер цена - Milka Кроасан 50 г",
+      "image": "https://tmarketonline.bg/cdn/img/products/55711/vafla-milka-nusini-lesnik-31-5-g-68587ef9b82e6.jpeg?width=600&height=600&v=1777590020",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.31,
+      "lowest_price": 0.89,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-04-14",
+          1.49,
+          1.94,
+          23
+        ],
+        [
+          "2026-07-02",
+          1.55,
+          1.94,
+          20
+        ],
+        [
+          "2026-12-24",
+          0.89,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
       "price_signal": "buy"
     },
     {
@@ -172901,6 +173527,65 @@ const OFFERS_DATA = {
       "price_signal": "good"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 1.09,
+      "new_price_eur": 0.56,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 7.27,
+      "price_per_kg_eur": 3.72,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 1.09,
+          "price_eur": 0.56,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 1.09,
+      "comparison_count": 1,
+      "product_id": "billa-кешбек-оферта-billa-тортила-чипс-със-сол-150-г-кешбек-в-само-с-billa-card-",
+      "weight_grams": 150,
+      "weight_raw": "150 г",
+      "name": "Кешбек оферта - Billa Тортила чипс със сол 150 г Кешбек в Само с Billa Card - 0,10 €",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20940466_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.09,
+      "lowest_price": 1.09,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          1.09,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 1.09,
@@ -173723,6 +174408,65 @@ const OFFERS_DATA = {
       "price_seen_count": 15,
       "price_signal": "wait",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5941223000451_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 1.15,
+      "new_price_eur": 0.59,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 1.69,
+      "price_per_kg_eur": 0.86,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 1.15,
+          "price_eur": 0.59,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 1.15,
+      "comparison_count": 1,
+      "product_id": "billa-oberon-кисели-краставички-6-9-см-680-г-680g-3",
+      "weight_grams": 680,
+      "weight_raw": "680 г",
+      "name": "Oberon Кисели краставички 6 -  9 см 680 г",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.15,
+      "lowest_price": 1.15,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          1.15,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20904260_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
       "store": "Fantastico",
@@ -177142,6 +177886,65 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 1.3,
+      "new_price_eur": 0.66,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 4.73,
+      "price_per_kg_eur": 2.42,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 1.3,
+          "price_eur": 0.66,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 1.3,
+      "comparison_count": 1,
+      "product_id": "billa-кешбек-оферта-dina-лаваш-275-г-произход-българия-кешбек-в-само-с-billa-car",
+      "weight_grams": 275,
+      "weight_raw": "275 г",
+      "name": "Кешбек оферта - Dina Лаваш 275 г Произход - България Кешбек в Само с Billa Card - 0,10 €",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.3,
+      "lowest_price": 1.3,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          1.3,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy",
+      "image": "https://tmarketonline.bg/cdn/img/products/49216/lavas-palnozarnest-dina-5-br--250-gr-68e57cfbed2df.png?width=600&height=600&v=1777590030"
     },
     {
       "store": "Kaufland",
@@ -199950,71 +200753,6 @@ const OFFERS_DATA = {
       "image": "https://tmarketonline.bg/cdn/img/products/49628/voda-devin-izvorna-multipak-6x1-8l-63763f74889ed.jpeg?width=600&height=600&v=1777589964"
     },
     {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 2.55,
-      "new_price_eur": 1.3,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 1.93,
-      "price_per_kg_eur": 0.99,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 2.55,
-          "price_eur": 1.3,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 2.55,
-      "comparison_count": 1,
-      "product_id": "kaufland-coca-cola-fanta-1320g",
-      "weight_grams": 1320,
-      "weight_raw": "4 x 0,33 л",
-      "name": "COCA-COLA/ FANTA",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20919005?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": true,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 3.77,
-      "lowest_price": 2.55,
-      "lowest_price_date": "2026-11-30",
-      "price_history": [
-        [
-          "2026-04-14",
-          4.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          2.55,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
       "store": "Fantastico",
       "address": null,
       "new_price": 2.55,
@@ -210200,6 +210938,65 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 2.99,
+      "new_price_eur": 1.53,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 1.5,
+      "price_per_kg_eur": 0.77,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 2.99,
+      "comparison_count": 1,
+      "product_id": "billa-zatecky-hus-бира-мултипак-4-бр-x-0-5-л-продукт-маркиран-със-синя-звезда-20",
+      "weight_grams": 2000,
+      "weight_raw": "4 бр. x 0,5 л",
+      "name": "Zatecky Hus Бира мултипак 4 бр. x 0,5 л Продукт, маркиран със синя звезда",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 2.99,
+      "lowest_price": 2.99,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          2.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20813285_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 2.99,
@@ -216714,6 +217511,63 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 3.39,
+      "new_price_eur": 1.73,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 3.39,
+          "price_eur": 1.73,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 3.39,
+      "comparison_count": 1,
+      "product_id": "billa-semana-aura-омекотител-60-пранета-произход-българия-1-изпиране-0-06-60-пра",
+      "name": "Semana Aura Омекотител 60 пранета Произход - България 1 изпиране = 0,06 € / 60 пранета",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20777936_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "household",
+      "emoji": "🧹",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "avg_price": 3.39,
+      "lowest_price": 3.39,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          3.39,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 3.39,
@@ -221081,6 +221935,71 @@ const OFFERS_DATA = {
         ],
         [
           "2026-12-21",
+          3.65,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 3.65,
+      "new_price_eur": 1.87,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 24.33,
+      "price_per_kg_eur": 12.44,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 3.65,
+          "price_eur": 1.87,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 3.65,
+      "comparison_count": 1,
+      "product_id": "billa-dove-advanced-дезодорант-спреи-150-мл-или-рол-он-50-мл-различни-видове-1-б",
+      "weight_grams": 150,
+      "weight_raw": "150 мл",
+      "name": "Dove Advanced Дезодорант спрей 150 мл или рол он 50 мл различни видове 1 бр.",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/9005800400181_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 4.82,
+      "lowest_price": 3.65,
+      "lowest_price_date": "2026-11-05",
+      "price_history": [
+        [
+          "2026-05-28",
+          5.98,
+          11.29,
+          47
+        ],
+        [
+          "2026-11-05",
           3.65,
           null,
           null
@@ -230936,6 +231855,65 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 4.09,
+      "new_price_eur": 2.09,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 10.49,
+      "price_per_kg_eur": 5.36,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 4.09,
+          "price_eur": 2.09,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 4.09,
+      "comparison_count": 1,
+      "product_id": "billa-tre-marie-кроасани-6х65-г-390g",
+      "weight_grams": 390,
+      "weight_raw": "6х65 г",
+      "name": "Tre Marie Кроасани 6х65 г",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/274_2020921698_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 4.09,
+      "lowest_price": 4.09,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          4.09,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 4.09,
@@ -239848,6 +240826,63 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 17,
       "price_signal": "wait"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 4.45,
+      "new_price_eur": 2.28,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 4.45,
+          "price_eur": 2.28,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 4.45,
+      "comparison_count": 1,
+      "product_id": "billa-coccolino-омекотител-74-пранета-1-изпиране-0-06-74-пранета-2",
+      "name": "Coccolino Омекотител 74 пранета 1 изпиране = 0,06 € /74 пранета",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20932450_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "household",
+      "emoji": "🧹",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "avg_price": 4.45,
+      "lowest_price": 4.45,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
+          4.45,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -253153,6 +254188,63 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 5.62,
+      "new_price_eur": 2.87,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 5.62,
+          "price_eur": 2.87,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 5.62,
+      "comparison_count": 1,
+      "product_id": "billa-persil-гел-за-пране-22-пранета-1-изпиране-0-25-22-пранета-2",
+      "name": "Persil Гел за пране 22 пранета 1 изпиране = 0,25 € /22 пранета",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.62,
+      "lowest_price": 5.62,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
+          5.62,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20817707_596?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
       "store": "Fantastico",
@@ -267642,6 +268734,63 @@ const OFFERS_DATA = {
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218585729_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 7.39,
+      "new_price_eur": 3.78,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 7.39,
+          "price_eur": 3.78,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 7.39,
+      "comparison_count": 1,
+      "product_id": "billa-lenor-промопакет-омекотител-2х71-пранета-или-2х59-пранета-1опаковка-продук",
+      "name": "Lenor Промопакет омекотител 2х71 пранета или 2х59 пранета 1опаковка Продукт, маркиран със синя звезда 1 изпиране = 0,05 € / 142 пранета, 0,06 € / 118 пранета",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20777936_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "household",
+      "emoji": "🧹",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "avg_price": 7.39,
+      "lowest_price": 7.39,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          7.39,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 7.41,
@@ -269335,6 +270484,63 @@ const OFFERS_DATA = {
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218585729_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 7.65,
+      "new_price_eur": 3.91,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 7.65,
+          "price_eur": 3.91,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 7.65,
+      "comparison_count": 1,
+      "product_id": "billa-супер-цена-papia-тоалетна-хартия-3-пласта-24-6-бр-в-опаковка-продукт-марки",
+      "name": "Супер цена - Papia Тоалетна хартия 3 пласта 24 + 6 бр. в опаковка Продукт, маркиран със синя звезда",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20957813_606?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.65,
+      "lowest_price": 7.65,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          7.65,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 7.66,
@@ -270789,65 +271995,6 @@ const OFFERS_DATA = {
       "price_seen_count": 7,
       "price_signal": "wait",
       "image": "https://tmarketonline.bg/cdn/img/products/56219/vino-emine-kaberne-sov-merlo12-750ml-6981dc7056b07.webp?width=600&height=600&v=1777590031"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 7.99,
-      "new_price_eur": 4.09,
-      "old_price": 11.75,
-      "old_price_eur": 6.01,
-      "discount_pct": 32,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 7.99,
-      "price_per_kg_eur": 4.09,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 7.99,
-          "price_eur": 4.09,
-          "old_price": 11.75,
-          "old_price_eur": 6.01,
-          "discount_pct": 32,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 7.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-savoy-silver-водка-37-5-vol-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 л",
-      "name": "Savoy Silver Водка 37,5% vol",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20891414_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 7.99,
-      "lowest_price": 7.99,
-      "lowest_price_date": "2026-12-14",
-      "price_history": [
-        [
-          "2026-12-14",
-          7.99,
-          11.75,
-          32
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -275320,6 +276467,63 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 8.49,
+      "new_price_eur": 4.34,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 8.49,
+          "price_eur": 4.34,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 8.49,
+      "comparison_count": 1,
+      "product_id": "billa-coccolino-wonder-wash-гел-за-пране-37-пранета-продукт-маркиран-със-синя-зв",
+      "name": "Coccolino Wonder Wash гел за пране 37 пранета Продукт, маркиран със синя звезда 1 изпиране = 0,23 € / 37 пранета",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 8.49,
+      "lowest_price": 8.49,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          8.49,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20817707_596?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
       "store": "Fantastico",
@@ -280874,6 +282078,63 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 9.49,
+      "new_price_eur": 4.85,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 9.49,
+          "price_eur": 4.85,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 9.49,
+      "comparison_count": 1,
+      "product_id": "billa-perwoll-гел-за-пране-40-пранета-продукт-маркиран-със-синя-звезда-1-изпир-3",
+      "name": "Perwoll Гел за пране 40 пранета Продукт, маркиран със синя звезда 1 изпиране = 0,24 € / 40 пранета",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 9.49,
+      "lowest_price": 9.49,
+      "lowest_price_date": "2026-10-01",
+      "price_history": [
+        [
+          "2026-10-01",
+          9.49,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20817707_596?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 9.49,
@@ -285674,71 +286935,6 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 10.49,
       "new_price_eur": 5.36,
-      "old_price": 14.25,
-      "old_price_eur": 7.29,
-      "discount_pct": 26,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 14.99,
-      "price_per_kg_eur": 7.66,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 10.49,
-          "price_eur": 5.36,
-          "old_price": 14.25,
-          "old_price_eur": 7.29,
-          "discount_pct": 26,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 10.49,
-      "comparison_count": 1,
-      "product_id": "kaufland-nemiroff-водка-de-luxe-40-vol-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Nemiroff Водка De luxe 40% vol",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/Nemiroff_Deluxe_700ml_front?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 20.36,
-      "lowest_price": 10.49,
-      "lowest_price_date": "2026-12-14",
-      "price_history": [
-        [
-          "2026-05-18",
-          30.24,
-          null,
-          null
-        ],
-        [
-          "2026-12-14",
-          10.49,
-          14.25,
-          26
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 10.49,
-      "new_price_eur": 5.36,
       "old_price": 14.99,
       "old_price_eur": 7.66,
       "discount_pct": 30,
@@ -287960,71 +289156,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 6,
       "price_signal": "wait"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 11.29,
-      "new_price_eur": 5.77,
-      "old_price": 15.53,
-      "old_price_eur": 7.94,
-      "discount_pct": 27,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 16.13,
-      "price_per_kg_eur": 8.25,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 11.29,
-          "price_eur": 5.77,
-          "old_price": 15.53,
-          "old_price_eur": 7.94,
-          "discount_pct": 27,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 11.29,
-      "comparison_count": 1,
-      "product_id": "kaufland-ballantine-s-шотландско-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "BALLANTINE'S Шотландско уиски",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/02100350_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 12.14,
-      "lowest_price": 11.29,
-      "lowest_price_date": "2026-12-14",
-      "price_history": [
-        [
-          "2026-11-23",
-          12.99,
-          18.15,
-          28
-        ],
-        [
-          "2026-12-14",
-          11.29,
-          15.53,
-          27
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -293226,107 +294357,6 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 14.29,
       "new_price_eur": 7.31,
-      "old_price": 20.85,
-      "old_price_eur": 10.66,
-      "discount_pct": 31,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 20.41,
-      "price_per_kg_eur": 10.44,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 14.29,
-          "price_eur": 7.31,
-          "old_price": 20.85,
-          "old_price_eur": 10.66,
-          "discount_pct": 31,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 14.29,
-      "comparison_count": 1,
-      "product_id": "kaufland-jameson-ирландско-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Jameson Ирландско уиски",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/02100351_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 22.45,
-      "lowest_price": 12.79,
-      "lowest_price_date": "2026-10-05",
-      "price_history": [
-        [
-          "2026-07-20",
-          33.93,
-          49.21,
-          31
-        ],
-        [
-          "2026-08-03",
-          25.02,
-          37.18,
-          33
-        ],
-        [
-          "2026-08-17",
-          17.35,
-          25.16,
-          31
-        ],
-        [
-          "2026-09-07",
-          12.99,
-          19.01,
-          32
-        ],
-        [
-          "2026-09-20",
-          17.49,
-          25.16,
-          30
-        ],
-        [
-          "2026-10-05",
-          12.79,
-          19.01,
-          33
-        ],
-        [
-          "2026-11-30",
-          17.35,
-          25.16,
-          31
-        ],
-        [
-          "2026-12-14",
-          14.29,
-          20.85,
-          31
-        ]
-      ],
-      "price_seen_count": 12,
-      "price_signal": "good"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 14.29,
-      "new_price_eur": 7.31,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
@@ -296291,6 +297321,107 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 17.39,
+      "new_price_eur": 8.89,
+      "old_price": 25.16,
+      "old_price_eur": 12.86,
+      "discount_pct": 31,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 17.39,
+      "price_per_kg_eur": 8.89,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 17.39,
+          "price_eur": 8.89,
+          "old_price": 25.16,
+          "old_price_eur": 12.86,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 17.39,
+      "comparison_count": 1,
+      "product_id": "kaufland-jameson-ирландско-уиски-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 л",
+      "name": "Jameson Ирландско уиски",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02100570B_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 22.07,
+      "lowest_price": 12.79,
+      "lowest_price_date": "2026-10-05",
+      "price_history": [
+        [
+          "2026-08-03",
+          25.02,
+          37.18,
+          33
+        ],
+        [
+          "2026-08-17",
+          17.35,
+          25.16,
+          31
+        ],
+        [
+          "2026-09-07",
+          12.99,
+          19.01,
+          32
+        ],
+        [
+          "2026-09-20",
+          17.49,
+          25.16,
+          30
+        ],
+        [
+          "2026-10-05",
+          12.79,
+          19.01,
+          33
+        ],
+        [
+          "2026-11-30",
+          17.35,
+          25.16,
+          31
+        ],
+        [
+          "2026-12-14",
+          14.29,
+          20.85,
+          31
+        ],
+        [
+          "2026-12-25",
+          17.39,
+          25.16,
+          31
+        ]
+      ],
+      "price_seen_count": 13,
+      "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 17.49,
       "new_price_eur": 8.94,
       "old_price": 35.99,
@@ -297218,6 +298349,65 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Billa",
+      "address": null,
+      "new_price": 18.99,
+      "new_price_eur": 9.71,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 31.65,
+      "price_per_kg_eur": 16.18,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 18.99,
+          "price_eur": 9.71,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 18.99,
+      "comparison_count": 1,
+      "product_id": "billa-vivess-цитруспреса-30w-600-мл-продукт-маркиран-със-синя-звезда-600g",
+      "weight_grams": 600,
+      "weight_raw": "600 мл",
+      "name": "Vivess Цитруспреса, 30W, 600 мл Продукт, маркиран със синя звезда",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 18.99,
+      "lowest_price": 18.99,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
+          18.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/f6983cb7-44ff-40ef-b101-b6b57d3d4858.png"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 19.94,
@@ -297285,9 +298475,9 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 19.99,
       "new_price_eur": 10.22,
-      "old_price": 32.99,
-      "old_price_eur": 16.87,
-      "discount_pct": 39,
+      "old_price": 26.99,
+      "old_price_eur": 13.8,
+      "discount_pct": 26,
       "valid_from": "2026-11-30",
       "valid_until": "2026-12-27",
       "price_per_kg": 28.56,
@@ -297301,22 +298491,22 @@ const OFFERS_DATA = {
           "store": "Kaufland",
           "price": 19.99,
           "price_eur": 10.22,
-          "old_price": 32.99,
-          "old_price_eur": 16.87,
-          "discount_pct": 39,
+          "old_price": 26.99,
+          "old_price_eur": 13.8,
+          "discount_pct": 26,
           "source_type": "promo"
         }
       ],
       "best_price_store": "Kaufland",
       "best_price": 19.99,
       "comparison_count": 1,
-      "product_id": "kaufland-buffalo-trace-бърбън-40-vol-700g",
+      "product_id": "kaufland-jack-daniel-s-tennessee-уиски-700g",
       "weight_grams": 700,
       "weight_raw": "0,7 л",
-      "name": "BUFFALO TRACE Бърбън 40% vol",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20997582_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "other",
-      "emoji": "🛒",
+      "name": "Jack Daniel's Tennessee уиски",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_02100380_P.jpg",
+      "category": "drinks",
+      "emoji": "🍺",
       "is_food": false,
       "is_junk": false,
       "is_healthy": false,
@@ -297325,18 +298515,42 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 19.99,
+      "avg_price": 32.23,
       "lowest_price": 19.99,
-      "lowest_price_date": "2026-12-14",
+      "lowest_price_date": "2026-12-25",
       "price_history": [
         [
+          "2026-04-20",
+          47.98,
+          63.0,
+          24
+        ],
+        [
+          "2026-06-29",
+          48.09,
+          63.0,
+          24
+        ],
+        [
+          "2026-08-31",
+          24.59,
+          32.21,
+          24
+        ],
+        [
           "2026-12-14",
+          20.49,
+          25.99,
+          21
+        ],
+        [
+          "2026-12-25",
           19.99,
-          32.99,
-          39
+          26.99,
+          26
         ]
       ],
-      "price_seen_count": 1,
+      "price_seen_count": 5,
       "price_signal": "buy"
     },
     {
@@ -298009,83 +299223,6 @@ const OFFERS_DATA = {
       "price_seen_count": 2,
       "price_signal": "normal",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00104521_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 20.49,
-      "new_price_eur": 10.48,
-      "old_price": 25.99,
-      "old_price_eur": 13.29,
-      "discount_pct": 21,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 29.27,
-      "price_per_kg_eur": 14.97,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 20.49,
-          "price_eur": 10.48,
-          "old_price": 25.99,
-          "old_price_eur": 13.29,
-          "discount_pct": 21,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 20.49,
-      "comparison_count": 1,
-      "product_id": "kaufland-jack-daniel-s-tennessee-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Jack Daniel's Tennessee уиски",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/Jack_Daniels_TW_front_300dpi_RGB?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 35.29,
-      "lowest_price": 20.49,
-      "lowest_price_date": "2026-12-14",
-      "price_history": [
-        [
-          "2026-04-20",
-          47.98,
-          63.0,
-          24
-        ],
-        [
-          "2026-06-29",
-          48.09,
-          63.0,
-          24
-        ],
-        [
-          "2026-08-31",
-          24.59,
-          32.21,
-          24
-        ],
-        [
-          "2026-12-14",
-          20.49,
-          25.99,
-          21
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -299284,6 +300421,65 @@ const OFFERS_DATA = {
       "price_history": [
         [
           "2026-11-30",
+          22.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 22.99,
+      "new_price_eur": 11.75,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 38.32,
+      "price_per_kg_eur": 19.59,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 22.99,
+          "price_eur": 11.75,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 22.99,
+      "comparison_count": 1,
+      "product_id": "billa-vivess-блендер-за-смути-320w-600-мл-продукт-маркиран-със-синя-звезда-600g",
+      "weight_grams": 600,
+      "weight_raw": "600 мл",
+      "name": "Vivess Блендер за смути, 320W, 600 мл Продукт, маркиран със синя звезда",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00047598_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 22.99,
+      "lowest_price": 22.99,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
           22.99,
           null,
           null
@@ -300855,95 +302051,6 @@ const OFFERS_DATA = {
       "price_seen_count": 3,
       "price_signal": "normal",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218585729_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 27.99,
-      "new_price_eur": 14.31,
-      "old_price": 41.67,
-      "old_price_eur": 21.31,
-      "discount_pct": 33,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 39.99,
-      "price_per_kg_eur": 20.45,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 27.99,
-          "price_eur": 14.31,
-          "old_price": 41.67,
-          "old_price_eur": 21.31,
-          "discount_pct": 33,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 27.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-glenmorangie-шотландско-уиски-12-годишно-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Glenmorangie Шотландско уиски 12-годишно",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/5010494990300_DE_P_-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 33.2,
-      "lowest_price": 27.99,
-      "lowest_price_date": "2026-10-19",
-      "price_history": [
-        [
-          "2026-05-18",
-          54.98,
-          81.5,
-          33
-        ],
-        [
-          "2026-10-19",
-          27.99,
-          41.67,
-          33
-        ],
-        [
-          "2026-11-23",
-          28.99,
-          43.69,
-          34
-        ],
-        [
-          "2026-12-14",
-          27.99,
-          41.67,
-          33
-        ],
-        [
-          "2026-12-21",
-          31.25,
-          41.67,
-          25
-        ],
-        [
-          "2026-12-22",
-          27.99,
-          41.67,
-          33
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -302746,95 +303853,6 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 59.99,
       "new_price_eur": 30.67,
-      "old_price": 72.99,
-      "old_price_eur": 37.32,
-      "discount_pct": 18,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 85.7,
-      "price_per_kg_eur": 43.82,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 59.99,
-          "price_eur": 30.67,
-          "old_price": 72.99,
-          "old_price_eur": 37.32,
-          "discount_pct": 18,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 59.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-chivas-regal-шотландско-уиски-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Chivas Regal Шотландско уиски",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00073470_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 37.68,
-      "lowest_price": 21.17,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-05-18",
-          41.99,
-          55.21,
-          24
-        ],
-        [
-          "2026-08-17",
-          21.45,
-          28.23,
-          24
-        ],
-        [
-          "2026-10-05",
-          21.49,
-          28.23,
-          24
-        ],
-        [
-          "2026-12-14",
-          59.99,
-          72.99,
-          18
-        ],
-        [
-          "2026-12-21",
-          21.17,
-          28.23,
-          25
-        ],
-        [
-          "2026-12-22",
-          59.99,
-          72.99,
-          18
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "wait"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 59.99,
-      "new_price_eur": 30.67,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
@@ -302886,6 +303904,65 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "Billa",
+      "address": null,
+      "new_price": 59.99,
+      "new_price_eur": 30.67,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-11-30",
+      "price_per_kg": 9.68,
+      "price_per_kg_eur": 4.95,
+      "source_type": "promo",
+      "available_stores": [
+        "Billa"
+      ],
+      "store_prices": [
+        {
+          "store": "Billa",
+          "price": 59.99,
+          "price_eur": 30.67,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Billa",
+      "best_price": 59.99,
+      "comparison_count": 1,
+      "product_id": "billa-vivess-еър-фраиър-1700w-6-2л-11-програми-функция-за-поддържане-на-топлинат",
+      "weight_grams": 6200,
+      "weight_raw": "6,2л",
+      "name": "Vivess Еър Фрайър, 1700W, 6,2л, 11 програми, функция за поддържане на топлината Продукт, маркиран със синя звезда",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 59.99,
+      "lowest_price": 59.99,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
+          59.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/f6983cb7-44ff-40ef-b101-b6b57d3d4858.png"
     },
     {
       "store": "Fantastico",
@@ -303729,2134 +304806,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 2.19,
-      "new_price_eur": 1.12,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 5.47,
-      "price_per_kg_eur": 2.8,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 2.19,
-          "price_eur": 1.12,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 2.19,
-      "comparison_count": 1,
-      "product_id": "billa-creta-farms-пилешки-хапки-замразени-400-г-400g",
-      "weight_grams": 400,
-      "weight_raw": "400 г",
-      "name": "Creta Farms Пилешки хапки замразени 400 г",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/4df7e1b3-8024-45f1-a79a-cd88aac153d6.png",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 165,
-        "p": 31,
-        "f": 3.6,
-        "c": 0
-      },
-      "avg_price": 3.17,
-      "lowest_price": 2.19,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-04-20",
-          4.15,
-          5.98,
-          31
-        ],
-        [
-          "2026-12-24",
-          2.19,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 4.99,
-      "new_price_eur": 2.55,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 9.42,
-      "price_per_kg_eur": 4.82,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 4.99,
-          "price_eur": 2.55,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 4.99,
-      "comparison_count": 1,
-      "product_id": "billa-billa-premium-патешки-гърди-су-вид-530-г-продукт-маркиран-със-синя-звезда-",
-      "weight_grams": 530,
-      "weight_raw": "530 г",
-      "name": "Billa Premium Патешки гърди су вид 530 г Продукт, маркиран със синя звезда",
-      "image": "https://glovo.dhmedia.io/image/pim-glovo/6979d23006d8fe2b135791ab.png",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 8,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 7.49,
-      "lowest_price": 4.99,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-05-07",
-          9.99,
-          12.99,
-          23
-        ],
-        [
-          "2026-12-24",
-          4.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 1.29,
-      "new_price_eur": 0.66,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 1.29,
-      "price_per_kg_eur": 0.66,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 1.29,
-          "price_eur": 0.66,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 1.29,
-      "comparison_count": 1,
-      "product_id": "billa-банани-за-1-кг-5-кг-на-клиент-на-ден-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 кг",
-      "name": "Банани За 1 кг 5 кг на клиент на ден*",
-      "image": "images/foods/banana.svg",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 89,
-        "p": 1.1,
-        "f": 0.3,
-        "c": 23
-      },
-      "avg_price": 1.29,
-      "lowest_price": 1.29,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          1.29,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 3.49,
-      "new_price_eur": 1.78,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 3.49,
-      "price_per_kg_eur": 1.78,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 3.49,
-          "price_eur": 1.78,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 3.49,
-      "comparison_count": 1,
-      "product_id": "billa-свинско-контрафиле-за-1-кг-до-5-кг-на-клиент-на-ден-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 кг",
-      "name": "Свинско контрафиле За 1 кг До 5 кг на клиент на ден*",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/256_2020925267_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 6,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 242,
-        "p": 27,
-        "f": 14,
-        "c": 0
-      },
-      "avg_price": 3.49,
-      "lowest_price": 3.49,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          3.49,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 0.41,
-      "new_price_eur": 0.21,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 1.64,
-      "price_per_kg_eur": 0.84,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 0.41,
-          "price_eur": 0.21,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 0.41,
-      "comparison_count": 1,
-      "product_id": "billa-tchibo-мляно-кафе-espresso-milano-250-г-250g",
-      "weight_grams": 250,
-      "weight_raw": "250 г",
-      "name": "Tchibo Мляно кафе Espresso Milano 250 г",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4046234567137_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 250,
-        "p": 18,
-        "f": 20,
-        "c": 0
-      },
-      "avg_price": 0.41,
-      "lowest_price": 0.41,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          0.41,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 0.46,
-      "new_price_eur": 0.24,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 2.97,
-      "price_per_kg_eur": 1.52,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 0.46,
-          "price_eur": 0.24,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 0.46,
-      "comparison_count": 1,
-      "product_id": "billa-nescafe-разтворима-напитка-3-в-1-плик-10-х-15-5-г-155g",
-      "weight_grams": 155,
-      "weight_raw": "10 х 15,5 г",
-      "name": "Nescafe Разтворима напитка 3 в 1 плик 10 х 15,5 г",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/93fb51d3-c8ac-408f-b281-588702918504.jpg",
-      "category": "bread",
-      "emoji": "🍞",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "avg_price": 0.46,
-      "lowest_price": 0.46,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          0.46,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 0.65,
-      "new_price_eur": 0.33,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 7.22,
-      "price_per_kg_eur": 3.69,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 0.65,
-          "price_eur": 0.33,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 0.65,
-      "comparison_count": 1,
-      "product_id": "billa-palmolive-тоалетен-сапун-90-г-90g",
-      "weight_grams": 90,
-      "weight_raw": "90 г",
-      "name": "Palmolive Тоалетен сапун 90 г",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/537567fa-0ec9-43b2-a7fe-45195da5bc4b.png",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "avg_price": 0.9,
-      "lowest_price": 0.65,
-      "lowest_price_date": "2026-10-08",
-      "price_history": [
-        [
-          "2026-04-14",
-          1.29,
-          2.29,
-          44
-        ],
-        [
-          "2026-10-08",
-          0.65,
-          null,
-          null
-        ],
-        [
-          "2026-12-10",
-          1.02,
-          null,
-          null
-        ],
-        [
-          "2026-12-24",
-          0.65,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 7.99,
-      "new_price_eur": 4.09,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 8.88,
-      "price_per_kg_eur": 4.54,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 7.99,
-          "price_eur": 4.09,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 7.99,
-      "comparison_count": 1,
-      "product_id": "billa-обичам-мед-манов-900-г-произход-българия-900g",
-      "weight_grams": 900,
-      "weight_raw": "900 г",
-      "name": "Обичам Мед манов 900 г Произход - България",
-      "category": "other",
-      "emoji": "🛒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 304,
-        "p": 0.3,
-        "f": 0,
-        "c": 82
-      },
-      "avg_price": 7.99,
-      "lowest_price": 7.99,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          7.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy",
-      "image": "https://cdn.metro-group.com/bg/bg_pim_325837001001_04.png?format=jpg&quality=80&dpi=72"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 8.18,
-      "new_price_eur": 4.18,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 8.18,
-      "price_per_kg_eur": 4.18,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 8.18,
-          "price_eur": 4.18,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 8.18,
-      "comparison_count": 1,
-      "product_id": "billa-mlekpol-моцарела-от-деликатесната-витрина-за-1-кг-продукт-маркиран-със-син",
-      "weight_grams": 1000,
-      "weight_raw": "1 кг",
-      "name": "Mlekpol Моцарела От деликатесната витрина За 1 кг Продукт, маркиран със синя звезда",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/3ebb7c50-c5d2-49f6-bf15-7ded89588eed.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 280,
-        "p": 28,
-        "f": 17,
-        "c": 3.1
-      },
-      "avg_price": 8.18,
-      "lowest_price": 8.18,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          8.18,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 1.39,
-      "new_price_eur": 0.71,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 1.39,
-      "price_per_kg_eur": 0.71,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 1.39,
-          "price_eur": 0.71,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 1.39,
-      "comparison_count": 1,
-      "product_id": "billa-кешбек-оферта-домашна-луканкова-наденица-1-бр-от-топлата-витрина-за-1-кг-b",
-      "weight_grams": 1000,
-      "weight_raw": "1 кг",
-      "name": "Кешбек оферта - Домашна луканкова наденица 1 бр. От топлата витрина За 1 кг Billa Ready Кешбек в Само с Billa Card - 0,10 €",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/2820600000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 1.39,
-      "lowest_price": 1.39,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          1.39,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 1.75,
-      "new_price_eur": 0.89,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 17.5,
-      "price_per_kg_eur": 8.95,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 1.75,
-          "price_eur": 0.89,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 1.75,
-      "comparison_count": 1,
-      "product_id": "billa-кешбек-оферта-billa-луканка-слаис-100-г-кешбек-в-само-с-billa-card-0-10-10",
-      "weight_grams": 100,
-      "weight_raw": "100 г",
-      "name": "Кешбек оферта - Billa Луканка слайс 100 г Кешбек в Само с Billa Card - 0,10 €",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20914024_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 1.75,
-      "lowest_price": 1.75,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          1.75,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 0.25,
-      "new_price_eur": 0.13,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 0.36,
-      "price_per_kg_eur": 0.18,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 0.25,
-          "price_eur": 0.13,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 0.25,
-      "comparison_count": 1,
-      "product_id": "billa-dimple-уиски-15yo-0-7-л-700g",
-      "weight_grams": 700,
-      "weight_raw": "0,7 л",
-      "name": "Dimple Уиски 15YO 0,7 л",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/b679d479-021d-442c-8ed5-0a52accce430.png",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 30.12,
-      "lowest_price": 0.25,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-04-20",
-          59.99,
-          80.99,
-          26
-        ],
-        [
-          "2026-12-24",
-          0.25,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 0.25,
-      "new_price_eur": 0.13,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 0.62,
-      "price_per_kg_eur": 0.32,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 0.25,
-          "price_eur": 0.13,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 0.25,
-      "comparison_count": 1,
-      "product_id": "billa-exo-hydrobalsam-препарат-за-съдове-400-мл-произход-българия-400g",
-      "weight_grams": 400,
-      "weight_raw": "400 мл",
-      "name": "Exo Hydrobalsam Препарат за съдове 400 мл Произход - България",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4337185196898_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 0.25,
-      "lowest_price": 0.25,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          0.25,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 0.31,
-      "new_price_eur": 0.16,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 1.55,
-      "price_per_kg_eur": 0.79,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 0.31,
-          "price_eur": 0.16,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 0.31,
-      "comparison_count": 1,
-      "product_id": "billa-castello-англииски-чедър-200-г-200g",
-      "weight_grams": 200,
-      "weight_raw": "200 г",
-      "name": "Castello Английски чедър 200 г",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 3.08,
-      "lowest_price": 0.31,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-04-25",
-          5.85,
-          8.0,
-          27
-        ],
-        [
-          "2026-12-24",
-          0.31,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/309_00105752_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 0.33,
-      "new_price_eur": 0.17,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 2.06,
-      "price_per_kg_eur": 1.05,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 0.33,
-          "price_eur": 0.17,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 0.33,
-      "comparison_count": 1,
-      "product_id": "billa-oreo-или-philadelphia-чиизкеик-2х80-г-или-toblerone-или-milka-суфле-2х90-г",
-      "weight_grams": 160,
-      "weight_raw": "2х80 г",
-      "name": "Oreo или Philadelphia Чийзкейк 2х80 г или Toblerone или Milka Суфле 2х90 г Продукт, маркиран със синя звезда",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 0.33,
-      "lowest_price": 0.33,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          0.33,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00107666_P.jpg"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 0.48,
-      "new_price_eur": 0.25,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 0.12,
-      "price_per_kg_eur": 0.06,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 0.48,
-          "price_eur": 0.25,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 0.48,
-      "comparison_count": 1,
-      "product_id": "billa-brio-алуминиева-тенджера-ø24-х-10-5-см-4л-с-незалепващо-покритие-и-капак-п",
-      "weight_grams": 4000,
-      "weight_raw": "4л",
-      "name": "Brio Алуминиева тенджера Ø24 х 10,5 см, 4л, с незалепващо покритие и капак, подходящa за индукционни котлони Продукт, маркиран със синя звезда",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 0.48,
-      "lowest_price": 0.48,
-      "lowest_price_date": "2026-12-17",
-      "price_history": [
-        [
-          "2026-12-17",
-          0.48,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/f6983cb7-44ff-40ef-b101-b6b57d3d4858.png"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 0.69,
-      "new_price_eur": 0.35,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 6.0,
-      "price_per_kg_eur": 3.07,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 0.69,
-          "price_eur": 0.35,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 0.69,
-      "comparison_count": 1,
-      "product_id": "billa-закуска-двоен-шоколад-от-billa-пекарна-115-г-billa-ready-115g",
-      "weight_grams": 115,
-      "weight_raw": "115 г",
-      "name": "Закуска двоен шоколад От Billa пекарна 115 г Billa Ready",
-      "image": "https://tmarketonline.bg/cdn/img/products/55633/sokolad-kit-kat-dvoen-sokolad-99-g-6809512d1445e.jpeg?width=600&height=600&v=1777590015",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": true,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.02,
-      "lowest_price": 0.69,
-      "lowest_price_date": "2026-10-29",
-      "price_history": [
-        [
-          "2026-04-30",
-          1.35,
-          1.58,
-          15
-        ],
-        [
-          "2026-10-29",
-          0.69,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 0.89,
-      "new_price_eur": 0.46,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 17.8,
-      "price_per_kg_eur": 9.1,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 0.89,
-          "price_eur": 0.46,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 0.89,
-      "comparison_count": 1,
-      "product_id": "billa-супер-цена-milka-кроасан-50-г-50g",
-      "weight_grams": 50,
-      "weight_raw": "50 г",
-      "name": "Супер цена - Milka Кроасан 50 г",
-      "image": "https://tmarketonline.bg/cdn/img/products/55711/vafla-milka-nusini-lesnik-31-5-g-68587ef9b82e6.jpeg?width=600&height=600&v=1777590020",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.31,
-      "lowest_price": 0.89,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-04-14",
-          1.49,
-          1.94,
-          23
-        ],
-        [
-          "2026-07-02",
-          1.55,
-          1.94,
-          20
-        ],
-        [
-          "2026-12-24",
-          0.89,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 1.09,
-      "new_price_eur": 0.56,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 7.27,
-      "price_per_kg_eur": 3.72,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 1.09,
-          "price_eur": 0.56,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 1.09,
-      "comparison_count": 1,
-      "product_id": "billa-кешбек-оферта-billa-тортила-чипс-със-сол-150-г-кешбек-в-само-с-billa-card-",
-      "weight_grams": 150,
-      "weight_raw": "150 г",
-      "name": "Кешбек оферта - Billa Тортила чипс със сол 150 г Кешбек в Само с Billa Card - 0,10 €",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20940466_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": true,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.09,
-      "lowest_price": 1.09,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          1.09,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 1.15,
-      "new_price_eur": 0.59,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 1.69,
-      "price_per_kg_eur": 0.86,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 1.15,
-          "price_eur": 0.59,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 1.15,
-      "comparison_count": 1,
-      "product_id": "billa-oberon-кисели-краставички-6-9-см-680-г-680g-3",
-      "weight_grams": 680,
-      "weight_raw": "680 г",
-      "name": "Oberon Кисели краставички 6 -  9 см 680 г",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 1.15,
-      "lowest_price": 1.15,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          1.15,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20904260_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 1.3,
-      "new_price_eur": 0.66,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 4.73,
-      "price_per_kg_eur": 2.42,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 1.3,
-          "price_eur": 0.66,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 1.3,
-      "comparison_count": 1,
-      "product_id": "billa-кешбек-оферта-dina-лаваш-275-г-произход-българия-кешбек-в-само-с-billa-car",
-      "weight_grams": 275,
-      "weight_raw": "275 г",
-      "name": "Кешбек оферта - Dina Лаваш 275 г Произход - България Кешбек в Само с Billa Card - 0,10 €",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 1.3,
-      "lowest_price": 1.3,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          1.3,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy",
-      "image": "https://tmarketonline.bg/cdn/img/products/49216/lavas-palnozarnest-dina-5-br--250-gr-68e57cfbed2df.png?width=600&height=600&v=1777590030"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 2.99,
-      "new_price_eur": 1.53,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 1.5,
-      "price_per_kg_eur": 0.77,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 2.99,
-      "comparison_count": 1,
-      "product_id": "billa-zatecky-hus-бира-мултипак-4-бр-x-0-5-л-продукт-маркиран-със-синя-звезда-20",
-      "weight_grams": 2000,
-      "weight_raw": "4 бр. x 0,5 л",
-      "name": "Zatecky Hus Бира мултипак 4 бр. x 0,5 л Продукт, маркиран със синя звезда",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 2.99,
-      "lowest_price": 2.99,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          2.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20813285_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 3.39,
-      "new_price_eur": 1.73,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 3.39,
-          "price_eur": 1.73,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 3.39,
-      "comparison_count": 1,
-      "product_id": "billa-semana-aura-омекотител-60-пранета-произход-българия-1-изпиране-0-06-60-пра",
-      "name": "Semana Aura Омекотител 60 пранета Произход - България 1 изпиране = 0,06 € / 60 пранета",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20777936_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 3.39,
-      "lowest_price": 3.39,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          3.39,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 3.65,
-      "new_price_eur": 1.87,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 24.33,
-      "price_per_kg_eur": 12.44,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 3.65,
-          "price_eur": 1.87,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 3.65,
-      "comparison_count": 1,
-      "product_id": "billa-dove-advanced-дезодорант-спреи-150-мл-или-рол-он-50-мл-различни-видове-1-б",
-      "weight_grams": 150,
-      "weight_raw": "150 мл",
-      "name": "Dove Advanced Дезодорант спрей 150 мл или рол он 50 мл различни видове 1 бр.",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/9005800400181_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 4.82,
-      "lowest_price": 3.65,
-      "lowest_price_date": "2026-11-05",
-      "price_history": [
-        [
-          "2026-05-28",
-          5.98,
-          11.29,
-          47
-        ],
-        [
-          "2026-11-05",
-          3.65,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 4.09,
-      "new_price_eur": 2.09,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 10.49,
-      "price_per_kg_eur": 5.36,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 4.09,
-          "price_eur": 2.09,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 4.09,
-      "comparison_count": 1,
-      "product_id": "billa-tre-marie-кроасани-6х65-г-390g",
-      "weight_grams": 390,
-      "weight_raw": "6х65 г",
-      "name": "Tre Marie Кроасани 6х65 г",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/274_2020921698_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 4.09,
-      "lowest_price": 4.09,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          4.09,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 4.45,
-      "new_price_eur": 2.28,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 4.45,
-          "price_eur": 2.28,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 4.45,
-      "comparison_count": 1,
-      "product_id": "billa-coccolino-омекотител-74-пранета-1-изпиране-0-06-74-пранета-2",
-      "name": "Coccolino Омекотител 74 пранета 1 изпиране = 0,06 € /74 пранета",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20932450_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 4.45,
-      "lowest_price": 4.45,
-      "lowest_price_date": "2026-12-17",
-      "price_history": [
-        [
-          "2026-12-17",
-          4.45,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 5.62,
-      "new_price_eur": 2.87,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 5.62,
-          "price_eur": 2.87,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 5.62,
-      "comparison_count": 1,
-      "product_id": "billa-persil-гел-за-пране-22-пранета-1-изпиране-0-25-22-пранета-2",
-      "name": "Persil Гел за пране 22 пранета 1 изпиране = 0,25 € /22 пранета",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.62,
-      "lowest_price": 5.62,
-      "lowest_price_date": "2026-12-17",
-      "price_history": [
-        [
-          "2026-12-17",
-          5.62,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20817707_596?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 7.39,
-      "new_price_eur": 3.78,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 7.39,
-          "price_eur": 3.78,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 7.39,
-      "comparison_count": 1,
-      "product_id": "billa-lenor-промопакет-омекотител-2х71-пранета-или-2х59-пранета-1опаковка-продук",
-      "name": "Lenor Промопакет омекотител 2х71 пранета или 2х59 пранета 1опаковка Продукт, маркиран със синя звезда 1 изпиране = 0,05 € / 142 пранета, 0,06 € / 118 пранета",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20777936_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 7.39,
-      "lowest_price": 7.39,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          7.39,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 7.65,
-      "new_price_eur": 3.91,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 7.65,
-          "price_eur": 3.91,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 7.65,
-      "comparison_count": 1,
-      "product_id": "billa-супер-цена-papia-тоалетна-хартия-3-пласта-24-6-бр-в-опаковка-продукт-марки",
-      "name": "Супер цена - Papia Тоалетна хартия 3 пласта 24 + 6 бр. в опаковка Продукт, маркиран със синя звезда",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20957813_606?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 7.65,
-      "lowest_price": 7.65,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          7.65,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 8.49,
-      "new_price_eur": 4.34,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 8.49,
-          "price_eur": 4.34,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 8.49,
-      "comparison_count": 1,
-      "product_id": "billa-coccolino-wonder-wash-гел-за-пране-37-пранета-продукт-маркиран-със-синя-зв",
-      "name": "Coccolino Wonder Wash гел за пране 37 пранета Продукт, маркиран със синя звезда 1 изпиране = 0,23 € / 37 пранета",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 8.49,
-      "lowest_price": 8.49,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-12-24",
-          8.49,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20817707_596?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 9.49,
-      "new_price_eur": 4.85,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 9.49,
-          "price_eur": 4.85,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 9.49,
-      "comparison_count": 1,
-      "product_id": "billa-perwoll-гел-за-пране-40-пранета-продукт-маркиран-със-синя-звезда-1-изпир-3",
-      "name": "Perwoll Гел за пране 40 пранета Продукт, маркиран със синя звезда 1 изпиране = 0,24 € / 40 пранета",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 9.49,
-      "lowest_price": 9.49,
-      "lowest_price_date": "2026-10-01",
-      "price_history": [
-        [
-          "2026-10-01",
-          9.49,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20817707_596?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 18.99,
-      "new_price_eur": 9.71,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 31.65,
-      "price_per_kg_eur": 16.18,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 18.99,
-          "price_eur": 9.71,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 18.99,
-      "comparison_count": 1,
-      "product_id": "billa-vivess-цитруспреса-30w-600-мл-продукт-маркиран-със-синя-звезда-600g",
-      "weight_grams": 600,
-      "weight_raw": "600 мл",
-      "name": "Vivess Цитруспреса, 30W, 600 мл Продукт, маркиран със синя звезда",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 18.99,
-      "lowest_price": 18.99,
-      "lowest_price_date": "2026-12-17",
-      "price_history": [
-        [
-          "2026-12-17",
-          18.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/f6983cb7-44ff-40ef-b101-b6b57d3d4858.png"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 22.99,
-      "new_price_eur": 11.75,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 38.32,
-      "price_per_kg_eur": 19.59,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 22.99,
-          "price_eur": 11.75,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 22.99,
-      "comparison_count": 1,
-      "product_id": "billa-vivess-блендер-за-смути-320w-600-мл-продукт-маркиран-със-синя-звезда-600g",
-      "weight_grams": 600,
-      "weight_raw": "600 мл",
-      "name": "Vivess Блендер за смути, 320W, 600 мл Продукт, маркиран със синя звезда",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00047598_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 22.99,
-      "lowest_price": 22.99,
-      "lowest_price_date": "2026-12-17",
-      "price_history": [
-        [
-          "2026-12-17",
-          22.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Billa",
-      "address": null,
-      "new_price": 59.99,
-      "new_price_eur": 30.67,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30",
-      "price_per_kg": 9.68,
-      "price_per_kg_eur": 4.95,
-      "source_type": "promo",
-      "available_stores": [
-        "Billa"
-      ],
-      "store_prices": [
-        {
-          "store": "Billa",
-          "price": 59.99,
-          "price_eur": 30.67,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Billa",
-      "best_price": 59.99,
-      "comparison_count": 1,
-      "product_id": "billa-vivess-еър-фраиър-1700w-6-2л-11-програми-функция-за-поддържане-на-топлинат",
-      "weight_grams": 6200,
-      "weight_raw": "6,2л",
-      "name": "Vivess Еър Фрайър, 1700W, 6,2л, 11 програми, функция за поддържане на топлината Продукт, маркиран със синя звезда",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 59.99,
-      "lowest_price": 59.99,
-      "lowest_price_date": "2026-12-17",
-      "price_history": [
-        [
-          "2026-12-17",
-          59.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/f6983cb7-44ff-40ef-b101-b6b57d3d4858.png"
     },
     {
       "store": "T-Market",
