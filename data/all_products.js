@@ -1,6 +1,6 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-12-25T18:34:45.017160Z",
-  "total_products": 63624,
+  "generated_at": "2026-12-27T15:53:01.255066Z",
+  "total_products": 63640,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -8571,7 +8571,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/09702481_P-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-моркови",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "ingredients_raw": "Вода, 43% пюре и сок от концентрат: 34% морков, 5% ябълка, 3,5% праскова; захар и/или глюкозо-фруктозен сироп, регулатор на киселинността: лимонена киселина; витамин С, ароматизант.",
       "ingredients_flags": [
         {
@@ -8851,7 +8851,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/09700003B_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-портокали",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -89866,7 +89866,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010702_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -160949,7 +160949,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00024987_P.jpg",
       "product_id": "kaufland-картофи-мити",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -517446,7 +517446,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/148_2020825957_1_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ципура-чистена-прясна",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -519327,7 +519327,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/01000436_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-пилешка-пържола-от-бут-без-кост-с-кожа",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -521460,7 +521460,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2853250000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-елена-сирене-от-овче-мляко",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -523793,7 +523793,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8054247380144_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ананас-клас-i",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -524776,7 +524776,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2840660000000_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-червени-маслини-услу-280-360",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -526543,7 +526543,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2800810000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-наденица-по-домашна-рецепта-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -527828,7 +527828,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800090304081_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-zebra-салфетки",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -534651,7 +534651,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3137610000728_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pyrex-кутия-cook-freeze",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -538395,7 +538395,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00063087_P.jpg",
       "product_id": "kaufland-pampers-пелени-или-гащички",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -540160,7 +540160,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20914882_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-мургаш-извара-от-свежата-витрина-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -542659,7 +542659,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/01000182_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-леки-кренвирши-от-свинско-месо-от-свежата-витрина-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -542712,7 +542712,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2820600000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-бони-луканкова-наденица-от-свежата-витрина-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -545540,7 +545540,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20848751_597?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-alvina-омекотител-различни-видове-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -546827,7 +546827,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20732156?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-brita-филтър-за-вода-maxtra-pro-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -546909,7 +546909,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20814159_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-familia-кухненска-ролка-различни-видове-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -547580,7 +547580,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20876266_596?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bingo-гел-за-пране-промопакет-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -547670,7 +547670,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00071259_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-emeka-тоалетна-хартия-paradise-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -549521,7 +549521,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20692968_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-perwoll-гел-различни-видове-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -558080,7 +558080,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2841300000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-маслини-каламата-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -568884,7 +568884,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800501185650_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-аквилон-яица",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -571011,7 +571011,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2805000000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-каима-от-свинско-месо-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -572930,7 +572930,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2848540000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-маслини-каламата-екстра-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -573816,7 +573816,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/234_20278460_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-мегдана-кренвирши",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -574349,7 +574349,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2869600000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-шунка-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -584257,7 +584257,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00065039_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-familia-тоалетна-хартия-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -585812,7 +585812,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00113378_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-скариди-ванамеи-бланширани",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -585918,7 +585918,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00115598-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-philips-филтър-за-кана-micro-x-clean-3-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -586201,7 +586201,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20847335_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-philips-филтрираща-кана-с-таимер",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -586987,7 +586987,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20692967_596?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-perwoll-гел-избрани-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -589988,7 +589988,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp71462ff233e2420885f6feca21eb528d.png",
       "product_id": "lidl-пресни-яица",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -595387,7 +595387,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpb91f8707ede942e1939bbe1e7ad43603.png",
       "product_id": "lidl-салата-аисберг",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -608116,7 +608116,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2801240000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-говеждо-месо-от-врат-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -610877,7 +610877,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00100057d_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-свинска-плешка-без-кост-до-5-кг-на-покупка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -614584,7 +614584,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/143-00015678_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-черни-маслини-супер-супер-мамут",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -629692,7 +629692,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8008970057057_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-wash-go-шампоан",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -630020,7 +630020,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800134859423_RO_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-brio-сет-дъска-за-рязане-с-ножове-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -633362,7 +633362,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20903595B_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-meggle-крем-за-мазане-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -633714,7 +633714,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5052197016529_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-durex-презервативи-mutual-pleasure",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -635286,7 +635286,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/646_00028203_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-durex-презервативи-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -636975,7 +636975,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20769318_P.jpg",
       "product_id": "kaufland-lego-детски-конструктор-орнамент-сърце",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -639189,7 +639189,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20884866_23P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lego-конструктор-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -642619,7 +642619,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20284856_P_A?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-стълба",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-04",
       "price_history": [
         {
@@ -648251,7 +648251,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00018777D_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-орхидея-фаленопсис-ø12-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -666975,7 +666975,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/403_20271950_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-krina-боб-нахут-или-леща-540g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -670010,7 +670010,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20779265_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тутманик-със-сирене-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -670494,7 +670494,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20900697_P.jpg",
       "product_id": "kaufland-classic-max-кюфтета-с-доматен-сос-330g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -670615,7 +670615,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5941238010636_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-hochland-топено-сирене-различни-видове-140g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -671452,7 +671452,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp5be4edebcf484eedbb8217bd5e99c607.png",
       "product_id": "lidl-сирене-дунавия-400g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -672461,7 +672461,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2777_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-хляб-със-семена-от-нашата-пекарна-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -672667,7 +672667,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800106400011_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-krina-ориз-перлен-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -672746,7 +672746,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20921041_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-лесно-кремсупа-червена-леща-320g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -673126,7 +673126,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpa8782895eca04e3f89e827b24a0444f3.png",
       "product_id": "lidl-прясно-свинско-бонфиле-xxl-1200g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -673449,7 +673449,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/493_20829842?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-jacobs-разтворимо-кафе-2-в-1-или-3-в-1-15g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -673740,7 +673740,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/263_00099600_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-разбит-хаивер-различни-видове-120g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -674260,7 +674260,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02301065_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-nestea-студен-чаи-различни-вкусове-1500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -675622,7 +675622,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4000650011162_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-deutsche-markenbutter-краве-масло-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -676352,7 +676352,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20814021_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-greno-плодов-сок-100-различни-видове-1500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -677109,7 +677109,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00016070_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-alpro-напитка-на-растителна-основа-избрани-видове-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -678195,7 +678195,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20175355_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-marlenka-медени-топчета-различни-видове-235g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -678319,7 +678319,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/646_00057559?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-durex-play-лубрикант-различни-видове-50g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -680081,9 +680081,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://imgproxy-retcat.assets.schwarz/uMQqBBFsiNS2SKXFcLbqo1PJB54ZX3kyOixJmqa-yY0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS8zMTBBQTM0Qjc1MkQ1QkU5QkZGODVCRkU/0MUI1Q0E5M0Y1RTc3MzdCNzc2QTE2REI4NUJERTAyNDkyRDQ5RUZBLnBuZw.png",
+      "image": "https://www.lidl.bg/assets/gcp026035975fe8482cae45740394fe8037.png",
       "product_id": "lidl-сурова-наденица-петрохан-640g",
-      "last_seen": "2026-10-18",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -680804,7 +680804,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800103481037_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-derby-газирана-напитка-различни-видове-3000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -680857,7 +680857,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02300238_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-pepsi-mirinda-или-7-up-газирана-напитка-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -682627,7 +682627,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800000602726_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-devin-air-минерална-вода-1500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -684647,7 +684647,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00036657_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-пиринско-бира-1200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -684814,7 +684814,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8585002481801_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-maggi-бульон-различни-видове-120g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -684984,7 +684984,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20821762_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pepsi-lemon-zero-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -685074,7 +685074,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp1a897cf1ed8a44cfb600dca9ceed7010.png",
       "product_id": "lidl-нектар-касис-1000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -686698,7 +686698,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5941445677684_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-chio-chio-intense-чипс-различни-вкусове-170g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -688102,7 +688102,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00033603_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-milka-кексчета-175g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -689069,7 +689069,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20872420_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-medix-универсален-почистващ-препарат-1400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -689327,9 +689327,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp0540b02c0772499bb7c2de9af34602c5.png",
+      "image": "https://www.lidl.bg/assets/gcp57f421fa63de4bf087e657215c3ba865.png",
       "product_id": "lidl-чиизбургери-320g",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -689363,11 +689363,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.27,
           "old_price": 2.96,
           "discount_pct": 16
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": 2.96,
+          "discount_pct": 23
         }
       ],
-      "lowest_price": 2.49,
-      "lowest_price_date": "2026-11-08",
-      "avg_price": 3.48
+      "lowest_price": 2.29,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 3.24
     },
     {
       "name": "K-Classic Корнфлейкс",
@@ -690363,7 +690371,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/7610400097093_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lindt-шоколад-избрани-видове-100g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -690501,7 +690509,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02300312_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-загорка-бира-различни-видове-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -691529,7 +691537,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/326_2020905851_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-жанета-сладки-600g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -691794,7 +691802,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8008970004051_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-denim-афтършеив-различни-видове-100g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -691855,7 +691863,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8008970004327_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-denim-лосион-за-след-бръснене-black-100-100g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -691900,7 +691908,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8008970037189_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-denim-лосион-за-след-бръснене-gold-100g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -692655,7 +692663,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp4471c98c535d430ca037356877c1b3ec.png",
       "product_id": "lidl-кюфтета-или-кебапчета-xxl-1100g",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -693089,7 +693097,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/9000101591965_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bref-wc-блокче-промопакет-300g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -694287,7 +694295,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/326-00081756C_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ида-торта-червено-кадифе-900g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -694640,7 +694648,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800097107050_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-logodaj-бяло-вино-керацуда-5000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -694685,7 +694693,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800097107067_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-логодаж-керацуда-широка-мелнишка-лоза-червено-или-бяло-вино-5000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -694812,7 +694820,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/646_04600920_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-durex-play-масажен-гел-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -695053,7 +695061,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02201210_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-smirnoff-no-21-водка-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -699438,7 +699446,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20911928_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-schardinger-сирене-котидж-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -700167,7 +700175,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00067598_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-елена-сирене-от-овче-мляко-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -700218,9 +700226,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00014765_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00014765_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bergader-синьо-сирене-gran-bavarese-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -700845,7 +700853,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00021453_P.jpg",
       "product_id": "kaufland-бял-земел-от-нашата-пекарна-60g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -702411,7 +702419,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8002063010165_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-brimi-минимоцарела-125g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -702471,7 +702479,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800791009360_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-сами-м-пръчици-с-кашкавал-замразени-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -704644,7 +704652,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2855700000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-саяна-кашкавал-от-краве-мляко-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -705672,7 +705680,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837413694_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-тандем-шунка-финес-300g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -705839,7 +705847,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/146_00091225_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-бреи-карначе-от-свинско-месо-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -707037,7 +707045,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/655_00051104?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-хипер-тунквана-вафла-50g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -707191,7 +707199,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/655-02800443_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-морени-тунквана-вафла-различни-видове-36g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -707358,7 +707366,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/1936_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-брецел-различни-видове-100g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -709129,7 +709137,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/254_2001200340_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-точени-кори-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -709259,7 +709267,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00107516_FPM7205_Purple_Silver_single_bot_500_visual_BIG?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-heineken-бира-4-vol-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -709344,7 +709352,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5201004541444_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-papadopoulos-бисквити-petit-beurre-избрани-видове-225g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -709429,7 +709437,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00110879_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dove-крем-сапун-различни-видове-90g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -709694,7 +709702,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/325_02903247_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тимс-кифлички-различни-видове-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -711312,7 +711320,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800024049255_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-teo-течен-сапун-rich-milk-различни-видове-900g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -711463,7 +711471,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00108162_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-medix-wc-гел-total-power-guard-различни-видове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -712854,7 +712862,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00093300_P.jpg",
       "product_id": "kaufland-вита-баница-различни-видове-460g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -713374,7 +713382,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20865925_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-сезони-шоколадови-бонбони-различни-видове-140g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -714757,7 +714765,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/638_04800504?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rexona-дезодорант-различни-видове-150g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -714810,7 +714818,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8717644585429_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rexona-дезодорант-спреи-различни-видове-150g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -717253,7 +717261,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5999518571308_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lactacyd-гел-за-интимна-хигиена-различни-видове-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -717322,7 +717330,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/638_20272849_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lactacyd-интимен-гел-различни-видове-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -718820,7 +718828,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4005900648181_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nivea-душ-гел-creme-aloe-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -718873,7 +718881,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00049774_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nivea-душ-гел-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -719871,7 +719879,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5941223000451_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-захира-захар-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -720423,7 +720431,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00076981_607?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-zebra-кухненска-ролка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -721856,7 +721864,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20863736_619?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bingo-таблетки-за-съдомиялна-pro-max",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -721970,7 +721978,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20863732_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bingo-таблетки-за-съдомиялна-pro",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -722269,7 +722277,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02200211_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-finlandia-водка-различни-видове-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -722841,7 +722849,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2821240000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-бони-бирени-пръчици-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -723114,7 +723122,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00064386_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-calgon-омекотител-за-вода-различни-видове-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -726271,7 +726279,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/174_09902284_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-миникампанула",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-12",
       "price_history": [
         {
@@ -732898,7 +732906,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800234140018_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-реколта-кисели-краставички-680g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-14",
       "price_history": [
         {
@@ -737452,7 +737460,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/235__00098525_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-мити-свинска-флеика",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -737915,7 +737923,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp6494a952c85a495c89efa811480fac20.png",
       "product_id": "lidl-манго",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -737949,11 +737957,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.56,
           "old_price": 1.95,
           "discount_pct": 44
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.39,
+          "price_eur": 0.71,
+          "old_price": 1.95,
+          "discount_pct": 29
         }
       ],
       "lowest_price": 1.09,
       "lowest_price_date": "2026-12-12",
-      "avg_price": 1.93
+      "avg_price": 1.82
     },
     {
       "name": "FIT SPO Протеинов бар Crunchy Browni или Бисквита с крем",
@@ -738256,7 +738272,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpddc3755ca80c4412b436695117940123.png",
       "product_id": "lidl-сок-1000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -783679,7 +783695,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20935853_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bellaves-пилешки-дробчета-замразени-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -784356,7 +784372,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20284400_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-kronos-печени-ядки-микс-делукс-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -784776,7 +784792,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/01004080_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-маистор-цветко-пилешко-филе-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -786590,7 +786606,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02300476_20_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-queens-плодова-напитка-портокал-и-червен-портокал-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -788420,7 +788436,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20924678_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-deliq-сирене-зелено-червено-песто-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -789461,7 +789477,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20898501_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-закуска-с-гауда-от-нашата-пекарна-85g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -790119,7 +790135,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800018606112_BG_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
       "product_id": "kaufland-queens-плодова-напитка-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -790166,7 +790182,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02300488_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
       "product_id": "kaufland-queens-сок-нектар-плодова-напитка-различни-видове-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -790612,7 +790628,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20129247?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nescafe-разтворимо-кафе-2в1-или-3в1-170g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -792675,7 +792691,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4008167004455_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dallmayr-мляно-кафе-classic-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -792770,7 +792786,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20921580-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-mlekpol-моцарела-настъргана-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -793780,9 +793796,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": true,
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_01003866_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01003866_A?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-лотос-филе-елена-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -794393,7 +794409,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800155400628_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-сити-салам-различни-видове-850g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -794462,7 +794478,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837412512_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-шунка-слаис-160g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -794788,7 +794804,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00034851B_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-бони-луканка-различни-видове-210g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -795109,7 +795125,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/01003579_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-орехите-шпек-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -795538,7 +795554,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/665_20284785_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-prisun-негазирана-напитка-избрани-видове-1500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -795628,7 +795644,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/665_20284747_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-prisun-негазирана-напитка-различни-видове-1500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -796158,7 +796174,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20689556_P.jpg",
       "product_id": "kaufland-донът-с-млечен-шоколад-55g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -796416,7 +796432,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/9486_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-селска-вита-баничка-от-нашата-пекарна-120g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -796591,7 +796607,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4618_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-хотдог-от-нашата-пекарна-100g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -797394,7 +797410,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800156007697_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-biofresh-крем-за-ръце-различни-видове-50g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -797691,7 +797707,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20835460_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-eti-шоколадов-десерт-browni-intense-35g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -799389,7 +799405,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/7622300320768_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-своге-десерт-република-различни-видове-40g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -800779,7 +800795,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00040885_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bahlsen-hit-бисквити-сандвич-различни-видове-220g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -800832,7 +800848,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5901414203962_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bahlsen-hit-бисквити-сандвич",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -801240,7 +801256,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20854352_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-мираж-тунквани-бисквити-макси-245g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -801741,7 +801757,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800213621002_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-дома-домашни-сладки-различни-видове-280g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -802894,7 +802910,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8076809513692_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-barilla-сос-различни-видове-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -803254,7 +803270,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/521_20878980?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-picks-плод-в-млечна-какаова-глазура-90g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -803413,7 +803429,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/254_59363?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-фамилия-точени-кори-maxi-800g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -803466,7 +803482,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20920819_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-balkan-бургер-различни-видове-220g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -803556,7 +803572,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/509_20517298?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
       "product_id": "kaufland-pringles-чипс-различни-видове-185g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -806062,7 +806078,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_02700981_P.jpg",
       "product_id": "kaufland-mieszko-бонбони-chocoladorro-различни-видове-178g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -806904,7 +806920,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628126337_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-kids-детска-пижама-134-164",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -807407,7 +807423,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800008162888_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-quantum-червено-вино-различни-сортове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -807997,7 +808013,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4337185366710_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-talentus-платно-за-рисуване-20-x-20-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -808320,7 +808336,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5900353623459_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-mieszko-шоколадови-бонбони-magnifique-194g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -808471,7 +808487,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/636_20938080?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-listerine-вода-за-уста-total-care-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -808569,7 +808585,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/326-00085149B_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-кринос-торта-шоколадова-1200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -808855,7 +808871,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628169143_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-рокля-98-128",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -809457,7 +809473,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_02201393_P.jpg",
       "product_id": "kaufland-ямболска-гроздова-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -809900,7 +809916,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20283410_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-поморииска-гроздова-ракия-40-vol-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -810541,7 +810557,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00017999_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-кринос-торта-гараш-1200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -810610,7 +810626,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800124222862_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-economic-суха-храна-за-кучета-10000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -811232,7 +811248,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8690536024285_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-papia-тоалетна-хартия-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -811341,7 +811357,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20864198_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-teno-тоалетна-хартия-fresh-breeze",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -811934,7 +811950,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/518_02700983_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-merci-шоколадови-бонбони-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -817059,7 +817075,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/148_00107917B_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-херинга-филе-размразено",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -824530,7 +824546,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/Velingrad_6x1_5L_Promo_Pack_3D_new?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-велинград-минерална-вода-промопакет-1500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -826211,7 +826227,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00062094_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-selpak-тоалетна-хартия-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-21",
       "price_history": [
         {
@@ -826256,7 +826272,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00062095_606?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-selpak-тоалетна-хартия-трипластова",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-21",
       "price_history": [
         {
@@ -827864,7 +827880,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800052213116_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-astika-бира-fine-quality-lager-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-22",
       "price_history": [
         {
@@ -829265,9 +829281,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://imgproxy-retcat.assets.schwarz/28oNQTSiopRMSyAFQcbNb5dJ9va8NC9UjHHragltVYw/sm:1/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS84N0E1Mzg4OTFFNkFCNjAwQ0IxQjVFMjQ/wQ0FGNkEwOTg5NDNCQjlERkE3NUJDMUUwODVFQ0QyOEY2NTU2QkFGLnBuZw.png",
+      "image": "https://www.lidl.bg/assets/gcp70a35a56a71a434c8aabd37bfa23c2af.png",
       "product_id": "lidl-фини-точени-кори-за-баница-400g",
-      "last_seen": "2026-05-31",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-24",
       "price_history": [
         {
@@ -829277,11 +829293,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.85,
           "old_price": 2.39,
           "discount_pct": 31
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 0.85,
+          "price_eur": 0.43,
+          "old_price": 1.22,
+          "discount_pct": 30
         }
       ],
-      "lowest_price": 1.66,
-      "lowest_price_date": "2026-05-24",
-      "avg_price": 1.66
+      "lowest_price": 0.85,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 1.25
     },
     {
       "name": "Корнфлейкс",
@@ -830917,7 +830941,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800047702168_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-народен-каима-различни-видове-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -831009,7 +831033,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00069129_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-народен-каима-за-принцеси-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -833271,7 +833295,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/275_00100605_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-булкарто-бланширани-картофи-замразени-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -834715,7 +834739,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/146_2020857720_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ловджииски-наденички-от-свинско-месо-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -834971,7 +834995,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2800780000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-шеф-месар-мляно-свинско-месо-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -835193,7 +835217,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00068247B_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-рогче-с-маслини-от-нашата-пекарна-70g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -835324,7 +835348,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20878465_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-златен-клас-макаронени-изделия-различни-видове-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -836009,7 +836033,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20811546_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-каима-с-подправки-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -836208,7 +836232,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00037650_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-queen-s-diamond-фурми-без-костилка-350g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -836464,7 +836488,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8076800195057_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-barilla-макаронени-изделия-избрани-видове-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -836564,7 +836588,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00110362_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rama-маргарин-с-вкус-на-масло-225g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -836916,7 +836940,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00096612_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-barilla-пене-ригате-пълнозърнести-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -836984,7 +837008,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00096611_P-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-barilla-спагети-пълнозърнести-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -837296,7 +837320,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_01301340_P.jpg",
       "product_id": "kaufland-barilla-сос-с-маслини-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -838096,7 +838120,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/646_00113225_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-durex-лубрикант-real-feel-silicone-50g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -838905,7 +838929,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02402160_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lavazza-кафе-на-зърна-crema-e-aroma-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -839491,7 +839515,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00038452_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-орехите-суджук-различни-видове-180g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -840620,7 +840644,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/527_00034619_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-пловдивски-локум-различни-видове-140g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -840914,7 +840938,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/323-02900010_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-maretti-брускети-различни-вкусове-70g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -841786,7 +841810,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800061605452_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-насладки-бисквити-с-пълнеж-различни-видове-134g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -842112,7 +842136,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00050057_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-престиж-бисквити-роден-краи-макси-различни-видове-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -842626,7 +842650,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20663534_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-целувки-различни-видове-110g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -843169,7 +843193,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/314_20715170_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rama-продукт-за-мазане-класик-59-масленост-225g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -843575,7 +843599,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800500235585_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-гюзел-фини-точени-кори-за-баклава-и-сладкиши-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -843681,7 +843705,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8718951610613_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-colgate-kids-паста-или-четка-за-зъби-различни-видове-50g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -844740,7 +844764,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/314_00097885_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rama-продукт-за-мазане-различни-видове-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -845275,7 +845299,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8076809523509_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-barilla-лингуини-13-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -845336,7 +845360,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8076809527415_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-barilla-фарфале-265-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -845397,7 +845421,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8076809513746_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-barilla-сос-песто-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -846250,7 +846274,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/04100572_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-barilla-талиателе-или-лазаня-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -846539,7 +846563,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/04803790_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parodontax-паста-или-четка-за-зъби-различни-видове-75g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -846785,7 +846809,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20813286_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-carlsberg-бира-5-vol-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -848431,7 +848455,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_521431_D-Schneidebrett-Marmor-Holz-vs-v01_-XX1H_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-дъска-за-рязане-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -848558,7 +848582,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628126238_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-пижама-98-128",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -848860,7 +848884,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00095004_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-фамилия-минибанички-замразени-1200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -849234,7 +849258,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_540988_S-B-Martiniglaeser-Ginglaeser-4er-Set-SET-fs-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-чаши-4-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -849726,7 +849750,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_523942_S-A-Duschtuch-Fashion-Jacquard-550gsm-70x140cm-CO-VA-vs-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-хавлиена-кърпа",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -849771,7 +849795,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627991615_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-завеса-за-баня-180-x-200-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -850240,7 +850264,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00010437_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-l-oreal-elseve-шампоан-или-крем-за-коса-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -850330,7 +850354,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/9000101592368_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bref-wc-ароматизатор-5х50гр-или-6х50гр-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -850489,7 +850513,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800011400298_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-tcherga-червено-бяло-вино-или-розе-различни-сортове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -851980,7 +852004,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/04600823A-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-durex-презервативи-extra-safe",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -852033,7 +852057,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/Untitled-2-4?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lego-duplo-конструктор-мотоциклет",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -852078,7 +852102,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3600524127886_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-l-oreal-elseve-шампоан-или-балсам-различни-видове-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -852316,7 +852340,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628162687_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-седалка-за-тоалетна-чиния",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -852406,7 +852430,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3600524198367_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-l-oreal-elseve-серум-за-коса-booster-102g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -852451,7 +852475,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5997321772103_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-durex-презервативи-intense",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -855324,7 +855348,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8714098128998_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-калатея-микс-ø12-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-26",
       "price_history": [
         {
@@ -855480,7 +855504,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5708869224821_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-миниорхидея-в-керамика",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-26",
       "price_history": [
         {
@@ -856501,7 +856525,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837414035_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-тандем-колбас-телешки-хамбургски-камчия-300g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -857572,7 +857596,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00105391_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-хляб-сомун-от-нашата-пекарна-300g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -862393,7 +862417,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837424638_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-филе-елена",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -863853,7 +863877,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20347656_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-миникренвирши-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -863898,7 +863922,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837413304_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-кренвирши-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -864025,7 +864049,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/235_203800837314847_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-свинско-филе-или-бекон-слаис-160g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -864107,7 +864131,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/41250_______________200______?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-шунка-класик-слаис-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -864152,7 +864176,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20349385_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-бекон-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -864367,7 +864391,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837402438_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-кренвирши-стара-планина-320g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -864412,7 +864436,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837314472_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-шунка-или-пилешко-филе-via-natura-160g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -864457,7 +864481,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837435825_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-луканка-или-роле-120g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -864576,7 +864600,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00087635_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-тандем-луканка-или-суджук-170g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -866620,7 +866644,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00081731_P.jpg",
       "product_id": "kaufland-тандем-пастет-апетит-180g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -868816,7 +868840,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00081475_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-шпек-бургас-210g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -869285,7 +869309,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/03_02_26_260241_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-mowi-суши-сет-riten-230-г-230g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -869867,7 +869891,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837314861_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-деликатесен-или-планински-колбас-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-28",
       "price_history": [
         {
@@ -874009,7 +874033,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/272_00057680_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-сами-м-панирани-пилешки-хапки-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -874605,7 +874629,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20715414_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-meat-revolution-шницел-от-младо-телешко-300g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-01",
       "price_history": [
         {
@@ -877781,7 +877805,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20047302_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dallmayr-prodomo-мляно-кафе-100-арабика-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-01",
       "price_history": [
         {
@@ -878337,7 +878361,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4046234767650_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-tchibo-разтворимо-кафе-gold-selection-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -878464,7 +878488,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20897807_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luminarc-сервиз-за-хранене-18-части",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-01",
       "price_history": [
         {
@@ -878914,7 +878938,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20270350_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-народен-шунка-промопакет-900g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -878975,7 +878999,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/238_00110354_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-морените-луканка-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -879028,7 +879052,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00202950_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-орехите-шпек-бургас-шпек-класик-460g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -880963,7 +880987,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800052319177_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-staropramen-dark-тъмна-бира-4-4-vol",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-01",
       "price_history": [
         {
@@ -881307,7 +881331,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00110607_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-своге-шоколад-различни-видове-90g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -884153,7 +884177,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800200011229_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-brite-цветоулавящи-кърпички-за-пране",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-01",
       "price_history": [
         {
@@ -885532,7 +885556,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/518_02700176_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-after-eight-шоколадови-блокчета-различни-видове-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -887396,7 +887420,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8594005390225_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-savo-препарат-против-плесен-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-01",
       "price_history": [
         {
@@ -891009,7 +891033,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627494215_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-акумулаторен-ъглошлаиф",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-01",
       "price_history": [
         {
@@ -891054,7 +891078,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627707605_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-прободен-трион",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-01",
       "price_history": [
         {
@@ -891644,7 +891668,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066632001026_SK_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-настолен-циркуляр-pks1500",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-01",
       "price_history": [
         {
@@ -902325,9 +902349,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": true,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp83cd2176e82a4de5815f940ab2f6d334.png",
+      "image": "https://www.lidl.bg/assets/gcpc63f694eaf16492c8de2f80f550bfd21.png",
       "product_id": "lidl-кисело-мляко-xxl-500g",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -902588,7 +902612,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp91ce8708494e4e9ebaff5185e0f8a2c7.png",
       "product_id": "lidl-свински-врат-с-кост-xxl-1200g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-07",
       "price_history": [
         {
@@ -903070,9 +903094,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://imgproxy-retcat.assets.schwarz/PamJeKM5bgehBzJAFtc43Q9Uch4JON6tV7wgJZY0HTI/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS83MUIzOTJBREQ4NjhGM0QzRUIwRDExRDZ/GOTgwRDJEQjNGQzBBMkQ5NThGNjBERjY4NDJBOEU0NjE5MDdBOUEzLnBuZw.png",
+      "image": "https://www.lidl.bg/assets/gcpbb68b9b45bec4f14bc630f4d6204e8f9.png",
       "product_id": "lidl-мини-пици-360g",
-      "last_seen": "2026-10-18",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-07",
       "price_history": [
         {
@@ -903090,11 +903114,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.7,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.89,
+          "price_eur": 1.48,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 3.32,
-      "lowest_price_date": "2026-10-11",
-      "avg_price": 4.2
+      "lowest_price": 2.89,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 3.76
     },
     {
       "name": "Италиански премиум сладолед",
@@ -905060,7 +905092,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00078341_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-верея-сирене-от-краве-мляко-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -905190,7 +905222,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/01002240_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-paturages-comtois-сирене-бри-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -906329,7 +906361,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20788974_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-eisberg-салата-радост-180g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -906452,7 +906484,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800018640499_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-queens-плодова-напитка-различни-вкусове-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -906499,7 +906531,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/QUECLA1-BG-TS1L-BLACKC-V03-2-3?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
       "product_id": "kaufland-queens-плодова-напитка-26-касис-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -906551,7 +906583,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02300479_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-queens-плодова-напитка-ананас-40-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -908125,7 +908157,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/491_20933461?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lavazza-мляно-кафе-crema-e-gusto-1750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -908517,7 +908549,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800079206269_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-aspasia-негазирана-напитка-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -908586,7 +908618,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20764236_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-aspasia-негазирана-напитка-различни-видове-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -908769,7 +908801,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/90446016_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-red-bull-енергиина-напитка-различни-видове-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -909582,7 +909614,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/325_20268916B_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-поничка-с-яичен-ликьор-от-нашата-пекарна-80g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -910425,7 +910457,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3D_BM__285_2B1_29x50cl_Cans_Pack_Front_2025_20copy?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-moretti-бира-4-6-vol-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -911804,7 +911836,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20672641_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-бочко-бебешки-влажни-кърпички-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -911857,7 +911889,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20672649_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-бочко-бебешки-влажни-кърпи-84бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -912016,7 +912048,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065781206_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-varna-минивафли-различни-видове-260g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -914340,7 +914372,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4005900333872_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nivea-почистващи-продукти-за-лице-различни-видове-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -914761,7 +914793,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20347481_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-nivea-дезодорант-спреи-различни-видове-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -915966,7 +915998,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/238-00073054_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-стария-ловец-бански-старец-600g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -916019,7 +916051,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/631_20950910?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-l-oreal-elseve-шампоан-или-крем-за-коса-различни-видове-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -916072,7 +916104,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00010436_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-l-oreal-elseve-шампоан-крем-за-коса-различни-видове-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -916162,7 +916194,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/131_2020825515_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-вълчев-катък-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -918205,7 +918237,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367677847_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-adidas-спортни-чорапи-37-45",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -918639,7 +918671,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20684183?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-brio-касерола-metallica-2-3-л-2300g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -919253,7 +919285,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20684242-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-brio-тенджера-metallica-3-1-л-3100g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -919581,7 +919613,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20684180_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-brio-тенджера-metallica-4-2-л-4200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -919790,7 +919822,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800148456274_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-стелаж",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -919851,7 +919883,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20684244_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-brio-тенджера-metallica-5-4-л-5400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -921415,7 +921447,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367677885_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-adidas-боксер-m-xxl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -922333,7 +922365,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/7401005008580_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-zacapa-ром-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -923169,7 +923201,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20948186_23P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-rowenta-безкабелна-прахосмукачка-x-pert-rh5a21eo",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -924025,7 +924057,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/25021356_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-чушки-долма",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-09",
       "price_history": [
         {
@@ -924215,7 +924247,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_09700030_P.jpg",
       "product_id": "kaufland-домати",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-09",
       "price_history": [
         {
@@ -933241,9 +933273,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://imgproxy-retcat.assets.schwarz/85daKAcg25ruUnOQfoLQhS_agq08uzAo1HRg7k-AiaU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS9CMjFBNjI3RDlGQjU2N0VBRUJDRURGNDk/zNDE5MUU1Q0Q4Nzk0MjAxN0RBMTY5OEM3RDZFRTE2MDMyOTZGNzNBLnBuZw.png",
+      "image": "https://www.lidl.bg/assets/gcp86229764ea4b414da6f0d0d54f6ae62f.png",
       "product_id": "lidl-хумус-400g",
-      "last_seen": "2026-09-13",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -933277,11 +933309,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.96,
           "old_price": 2.35,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": 2.35,
+          "discount_pct": 24
         }
       ],
-      "lowest_price": 1.88,
-      "lowest_price_date": "2026-08-23",
-      "avg_price": 2.71
+      "lowest_price": 1.79,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 2.53
     },
     {
       "name": "Айриш Ангъс рибай стек",
@@ -937755,7 +937795,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20932020_P.jpg",
       "product_id": "kaufland-monarch-полутвърдо-сирене-австрия-100g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -939293,7 +939333,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800058547086_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-classic-max-пене-ал-арабиата-с-маслини-и-кашкавал-380g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-15",
       "price_history": [
         {
@@ -941013,7 +941053,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/139_2826760000000_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-бис-98-свински-бекон-от-свежата-витрина-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-15",
       "price_history": [
         {
@@ -944262,7 +944302,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800132250512_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-раrоdоntах-паста-за-зъби-или-четка-за-зъби-75g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -944315,7 +944355,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5054563011299_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-раrоdоntах-паста-за-зъби-различни-видове-75g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -944556,7 +944596,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE8015673029861_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-italpizza-пица-numero-uno-различни-видове-440g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -946834,7 +946874,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800226210880_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-angel-розе-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -946903,7 +946943,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800226210309_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-angel-червено-бяло-вино-или-розе-различни-сортове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -949432,7 +949472,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20895671_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-philips-машина-за-газиране-на-вода",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-15",
       "price_history": [
         {
@@ -2126379,7 +2126419,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20921026_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-лесно-пилешки-кебап-с-ориз-300g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-22",
       "price_history": [
         {
@@ -2128831,7 +2128871,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8594002782351_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parmalat-напитка-с-кафе-различни-видове-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-22",
       "price_history": [
         {
@@ -2130234,7 +2130274,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/283_00402290_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-olympus-цедено-мляко-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2130297,7 +2130337,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4841676004369_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-belle-flora-fragolino-пенлива-напитка-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-22",
       "price_history": [
         {
@@ -2131958,7 +2131998,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00044742_P.jpg",
       "product_id": "kaufland-кфм-луканка-макси-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-22",
       "price_history": [
         {
@@ -2135729,7 +2135769,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8002670007466_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-granarolo-бурата-125g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2136362,7 +2136402,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20214926_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-barilla-веган-песто-с-босилек-195g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-22",
       "price_history": [
         {
@@ -2140778,7 +2140818,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00114100_P-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-елеи-торта-различни-вкусове-900g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-22",
       "price_history": [
         {
@@ -2140974,7 +2141014,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8718819100201_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-solatio-prosecco-пенливо-вино-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2142907,7 +2142947,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627169885_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-органаизер-3-части",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-22",
       "price_history": [
         {
@@ -2143100,7 +2143140,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5391524712476_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pogues-ирландско-уиски-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-22",
       "price_history": [
         {
@@ -2143899,7 +2143939,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627646515_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-ъглошлаиф-pws-125-g6",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-22",
       "price_history": [
         {
@@ -2144711,7 +2144751,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/fallback-2afd874ba0.png",
       "product_id": "kaufland-минипилея-в-керамика-ø6-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-23",
       "price_history": [
         {
@@ -2155056,9 +2155096,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp2d8b5b9ae2164491b5c8efec49bd1755.png",
+      "image": "https://www.lidl.bg/assets/gcpcf28ec79b49e4eb4b3692599d992c501.png",
       "product_id": "lidl-захар-1000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2155124,11 +2155164,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.33,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 0.69,
+          "price_eur": 0.35,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.54,
       "lowest_price_date": "2026-09-20",
-      "avg_price": 2.05
+      "avg_price": 1.9
     },
     {
       "name": "Диталини",
@@ -2155691,7 +2155739,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpdecaf2b179f9449c9a281e60c01dc614.png",
       "product_id": "lidl-испански-фует-170g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-28",
       "price_history": [
         {
@@ -2156897,7 +2156945,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpa513546731ec4b1aa5b5be7cd94c324a.png",
       "product_id": "lidl-нектар-банан-1000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-28",
       "price_history": [
         {
@@ -2158476,9 +2158524,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://imgproxy-retcat.assets.schwarz/9g4H0NXcQi0mowKsjO9k_gwL1KyrxODyGTaHX-QCutI/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS8wRTE1Njk0OUE1QTc5NzMyNEExNkRGNTQ/5MjlBRDk0RTMxNzI2MDNBRjQ5NjY4NkE3MTBBMjQyQ0M2N0U1QkIxLnBuZw.png",
+      "image": "https://www.lidl.bg/assets/gcp9a758774caa149738cfc73b953538e42.png",
       "product_id": "lidl-промопакет-xxl-300g",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-28",
       "price_history": [
         {
@@ -2158990,7 +2159038,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/257_00076901_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-аладин-хумус-различни-видове-225g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-29",
       "price_history": [
         {
@@ -2159647,7 +2159695,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/186_00098752_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-amadori-пилешки-крила-различни-видове-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-29",
       "price_history": [
         {
@@ -2159845,7 +2159893,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20714252_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-градус-пилешко-филе-650g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2161513,7 +2161561,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_524889_S-B-FIX01-Tafelbesteck-16-tlg-schwarz-gold-KAT-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-прибори-за-хранене-16-части",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-29",
       "price_history": [
         {
@@ -2166148,7 +2166196,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800220283019_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-елит-мес-сушеница-360g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2166529,7 +2166577,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627997082_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-men-тениска-m-xxl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-29",
       "price_history": [
         {
@@ -2168106,7 +2168154,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627797910_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-кана",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-29",
       "price_history": [
         {
@@ -2168188,7 +2168236,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3600524266998_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-l-oreal-elseve-маска-за-коса-различни-видове-300g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -2174517,7 +2174565,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2845520000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-салата-снежанка-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2174810,7 +2174858,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2840690000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-руска-салата-класик-с-колбас-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2175209,7 +2175257,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2840040000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-денито-салата-витамина-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2182926,7 +2182974,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp7de2adb894db4825a20d7a3da4256ca8.png",
       "product_id": "lidl-фини-точени-кори-800g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-21",
       "price_history": [
         {
@@ -2184514,7 +2184562,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/403_00063609_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-novi-домати-на-кубчета-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-06",
       "price_history": [
         {
@@ -2184976,7 +2185024,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00011589_P-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-хляб-добруджа-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2185270,7 +2185318,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2828830000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-лотос-свински-врат-древяна-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-06",
       "price_history": [
         {
@@ -2185317,7 +2185365,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/01004045_P_%282%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-багета-пълнозърнеста-110g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-06",
       "price_history": [
         {
@@ -2186548,7 +2186596,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20338623_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dallmayr-мляно-кафе-monaco-100-арабика-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-06",
       "price_history": [
         {
@@ -2190592,7 +2190640,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20760325_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-amoretta-шоколадови-бонбони-classic-106g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-06",
       "price_history": [
         {
@@ -2194343,7 +2194391,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800740029029_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-deroni-лютеница-1050g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-06",
       "price_history": [
         {
@@ -2194872,7 +2194920,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00047389_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-durex-презервативи-nude-latex-free-real-feel",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-06",
       "price_history": [
         {
@@ -2198580,7 +2198628,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20825236_596?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ariel-гел-прах-или-капсули",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-06",
       "price_history": [
         {
@@ -2201828,7 +2201876,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp6089045ed7d3416faccbeed880f3820f.png",
       "product_id": "lidl-доматен-сок-1000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-12",
       "price_history": [
         {
@@ -2202445,7 +2202493,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpcf8e45daaec34041a187ceb25d83a15a.png",
       "product_id": "lidl-газирана-минерална-вода-1500g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-12",
       "price_history": [
         {
@@ -2203580,7 +2203628,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/281_0042329B_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-скумрия-замразена",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2204868,7 +2204916,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20728548_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-xixo-студен-чаи-различни-видове-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2205171,7 +2205219,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00075758_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ввв-плодова-напитка-различни-вкусове-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2205524,7 +2205572,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/494_20383974?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dallmayr-кафе-капсули-различни-видове-56g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2205750,7 +2205798,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4008167082002_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dallmayr-мляно-кафе-espresso-d-oro-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2206519,7 +2206567,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4008167043904_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dallmayr-кафе-на-зърна-barista-различни-видове-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2206580,7 +2206628,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4008167154679_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dallmayr-кафе-на-зърна-d-oro-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2206937,7 +2206985,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20627085_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-xixo-студен-чаи-или-газирана-напитка-различни-видове-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2207337,7 +2207385,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20897335_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-danone-активиа-закуска-различни-вкусове-165g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2209611,7 +2209659,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627473395_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-комплект-направи-си-сам-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2210156,7 +2210204,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20685392_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-remia-дресинг-различни-видове-450g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2210339,7 +2210387,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8710448595182_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-remia-сос-различни-видове-450g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2210511,7 +2210559,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/9005800367590_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nivea-urban-skin-мицеларна-вода-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2210556,7 +2210604,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/9005800356464_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nivea-продукти-за-лице-различни-видове-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2210617,7 +2210665,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/9005800273402_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nivea-мицеларна-вода-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2210662,7 +2210710,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/9005800304557_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nivea-мицеларен-измивен-гел-с-розова-вода-150g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2225842,7 +2225890,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/185_2020806509_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-делиа-пуешко-месо-от-бут-за-готвене-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2227363,7 +2227411,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE01132312-P-4008900122903?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-k-classic-деликатесна-салата-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-20",
       "price_history": [
         {
@@ -2227646,7 +2227694,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/299_2020858004_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-paysan-breton-бри-la-brique-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-20",
       "price_history": [
         {
@@ -2227830,7 +2227878,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20705863_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-mjcatering-макарони-микс-180g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-20",
       "price_history": [
         {
@@ -2228877,7 +2228925,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02300324_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-загорка-бира-0-5-vol-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-20",
       "price_history": [
         {
@@ -2229914,7 +2229962,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20826426_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-orbit-дъвки-refreshers-различни-вкусове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-20",
       "price_history": [
         {
@@ -2232542,7 +2232590,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800003410045_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-сливенска-перла-гроздова-ракия-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2233534,7 +2233582,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20688456_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-persil-капсули-избрани-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-20",
       "price_history": [
         {
@@ -2235569,9 +2235617,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": true,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcpdcda3183a91744f48e87cd4619729427.png",
+      "image": "https://www.lidl.bg/assets/gcp6446eba227a9471797ed4365664403db.png",
       "product_id": "lidl-пресни-яица-xxl",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-26",
       "price_history": [
         {
@@ -2235605,11 +2235653,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.38,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.35,
+          "price_eur": 1.2,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.19,
       "lowest_price_date": "2026-10-25",
-      "avg_price": 2.96
+      "avg_price": 2.84
     },
     {
       "name": "Прясна пилешка подбедрица XXL",
@@ -2236500,7 +2236556,7 @@ const ALL_PRODUCTS_DATA = {
       "store": "Lidl",
       "emoji": "🛒",
       "category": "other",
-      "weight_raw": "6 x 1.5 l",
+      "weight_raw": "6 х 1.5 l",
       "weight_grams": 9000,
       "shelf_life": null,
       "is_food": false,
@@ -2236516,7 +2236572,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpe3cd18c28e664f87a777b3169caa67b2.jpg",
       "product_id": "lidl-трапезна-вода-9000g",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -2236629,67 +2236685,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 2.19,
       "lowest_price_date": "2026-07-26",
       "avg_price": 2.19
-    },
-    {
-      "name": "Дзадзики",
-      "store": "Lidl",
-      "emoji": "🛒",
-      "category": "other",
-      "weight_raw": "250 g",
-      "weight_grams": 250,
-      "shelf_life": null,
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp86e83db65614488ca086d6af4d54345b.png",
-      "product_id": "lidl-дзадзики-250g",
-      "last_seen": "2026-10-25",
-      "first_seen": "2026-04-14",
-      "price_history": [
-        {
-          "date": "2026-04-14",
-          "store": "Lidl",
-          "price": 3.29,
-          "price_eur": 1.68,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-07-12",
-          "store": "Lidl",
-          "price": 3.89,
-          "price_eur": 1.99,
-          "old_price": 4.99,
-          "discount_pct": 22
-        },
-        {
-          "date": "2026-07-26",
-          "store": "Lidl",
-          "price": 3.29,
-          "price_eur": 1.68,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-22",
-          "store": "Lidl",
-          "price": 1.68,
-          "price_eur": 0.86,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 1.68,
-      "lowest_price_date": "2026-10-22",
-      "avg_price": 3.04
     },
     {
       "name": "Флан Карамел",
@@ -2238246,7 +2238241,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00039341_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-калиакра-слънчогледово-олио-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-27",
       "price_history": [
         {
@@ -2243422,7 +2243417,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628121943_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-спален-комплект-150-х-200-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-27",
       "price_history": [
         {
@@ -2244541,7 +2244536,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20768278_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-valdo-пенливо-вино-бяло-или-розе-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2249478,7 +2249473,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4049726011217_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-бреи-катък-с-печени-чушки-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-03",
       "price_history": [
         {
@@ -2249936,7 +2249931,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/9006900014025_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-pfanner-сок-100-ябълка-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-03",
       "price_history": [
         {
@@ -2250884,7 +2250879,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20782320_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-yoocy-плодова-напитка-различни-видове-1500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2259220,7 +2259215,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/perlino_prosecco?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-perlino-бяло-пенливо-вино-различни-сортове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2259940,9 +2259935,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00051886?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00051886_P.jpg",
       "product_id": "kaufland-lagioiosa-prosecco-пенливо-вино-valdobbiad-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2260024,7 +2260019,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20350475_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-la-marca-пенливо-вино-prosecco-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2260601,7 +2260596,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20001244_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-martini-пенливо-вино-различни-видове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2262656,7 +2262651,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2861060000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-сьомгова-пъстърва-филе-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-04",
       "price_history": [
         {
@@ -2262724,9 +2262719,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": true,
       "is_good_carb": false,
       "is_good_fat": true,
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00033320_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00033320_A?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-сьомга-котлет-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-04",
       "price_history": [
         {
@@ -2262946,7 +2262941,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00107589_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-сурови-скариди-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-04",
       "price_history": [
         {
@@ -2266213,7 +2266208,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2817971005242_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-пъстърва-филе-прясно",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-10",
       "price_history": [
         {
@@ -2266263,7 +2266258,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00033235_Promo_1469349?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-лаврак-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-10",
       "price_history": [
         {
@@ -2267071,7 +2267066,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00033315_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-скумрия-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-10",
       "price_history": [
         {
@@ -2273693,7 +2273688,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628193766_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-магнитна-игра",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-10",
       "price_history": [
         {
@@ -2275666,7 +2275661,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627389498_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-talentus-маркери-36-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-10",
       "price_history": [
         {
@@ -2279713,7 +2279708,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00020162_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-k-classic-зелен-грах-660g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-17",
       "price_history": [
         {
@@ -2281495,7 +2281490,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00069013_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-димитър-маджаров-пушен-кашкавал-бонония-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-17",
       "price_history": [
         {
@@ -2282708,7 +2282703,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20917669_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pepsi-mirinda-7-up-различни-видове-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2284119,9 +2284114,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": true,
       "is_good_fat": false,
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_04300049_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/04300049_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-слънчо-млечна-каша-избрани-видове-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-17",
       "price_history": [
         {
@@ -2288403,7 +2288398,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20769459_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ostoya-водка-40-vol-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-17",
       "price_history": [
         {
@@ -2288522,7 +2288517,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627375095_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-пробивен-винтоверт-2-скорости",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-17",
       "price_history": [
         {
@@ -2293788,7 +2293783,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20784516_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-орехи-с-черупка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-24",
       "price_history": [
         {
@@ -2294972,7 +2294967,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800106400264_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-krina-ориз-балдо-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-24",
       "price_history": [
         {
@@ -2298620,7 +2298615,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_09700171_P.jpg",
       "product_id": "kaufland-сух-чесън",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-24",
       "price_history": [
         {
@@ -2298940,7 +2298935,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00097594_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-maped-цветни-моливи-24-цвята",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-24",
       "price_history": [
         {
@@ -2299686,7 +2299681,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/798_00102549a_p?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-maped-флумастери-color-peps-36-цвята",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-24",
       "price_history": [
         {
@@ -2299916,7 +2299911,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800014051640_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-stella-artois-бира-5-vol-4000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2300057,7 +2300052,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628118233_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-чаршаф-с-ластик-140-160-x-200-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-24",
       "price_history": [
         {
@@ -2300327,7 +2300322,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628118271_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-чаршаф-с-ластик-180-200-x-200-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-24",
       "price_history": [
         {
@@ -2305974,7 +2305969,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp2b5bcd68045446be80328b3ef8ab35ae.png",
       "product_id": "lidl-пастърма-xxl-300g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-30",
       "price_history": [
         {
@@ -2308496,7 +2308491,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800052703853_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-faber-castell-блок-за-рисуване",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-31",
       "price_history": [
         {
@@ -2309046,7 +2309041,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/797_00012093_3?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-faber-castell-чаша-за-рисуване",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-31",
       "price_history": [
         {
@@ -2309350,7 +2309345,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8690826191154_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-faber-castell-акварелни-бои",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-31",
       "price_history": [
         {
@@ -2309440,7 +2309435,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/797_00032430_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-faber-castell-флумастери-24-цвята",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-31",
       "price_history": [
         {
@@ -2309966,7 +2309961,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20825568_597?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lenor-омекотител-или-парфюмни-перли",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2310379,7 +2310374,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20177279?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-faber-castell-моливи-с-острилка-24-цвята",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-31",
       "price_history": [
         {
@@ -2310609,7 +2310604,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628118202_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-чаршаф-с-ластик-90-100-x-200-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-31",
       "price_history": [
         {
@@ -2310837,7 +2310832,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/309_203800235751954_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-мургаш-гюбек-с-шарена-сол-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2311876,7 +2311871,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20977049_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-alvina-гел-color-deluxe-perfume",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-31",
       "price_history": [
         {
@@ -2314264,7 +2314259,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8006530226592_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ariel-капсули-80-бр-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-03",
       "price_history": [
         {
@@ -2316409,7 +2316404,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/516_20892906?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-печени-бадеми-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-07",
       "price_history": [
         {
@@ -2316946,7 +2316941,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00103979_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-оризов-бар-различни-видове-18g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-07",
       "price_history": [
         {
@@ -2316998,7 +2316993,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00103981_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-оризов-бар-различни-вкусове-18g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-07",
       "price_history": [
         {
@@ -2319876,7 +2319871,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20904496_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-жанета-сладки-праскови-220g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-07",
       "price_history": [
         {
@@ -2320530,7 +2320525,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800219013030_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-baci-dolci-тирамису-с-шоколад-60g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-07",
       "price_history": [
         {
@@ -2323895,7 +2323890,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/798_00103670_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-spree-комплект-маркери-art-soft",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-07",
       "price_history": [
         {
@@ -2324117,7 +2324112,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20663828-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-philips-машинка-за-мъх",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-07",
       "price_history": [
         {
@@ -2325801,7 +2325796,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20916902_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rowenta-уред-за-почистване-на-петна-compact-in3010",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-07",
       "price_history": [
         {
@@ -2325949,7 +2325944,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20977111_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-muhler-еспресо-машина-mcm-199az",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-07",
       "price_history": [
         {
@@ -2385046,7 +2385041,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20969439_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-my-sushi-сьомга-татаки-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-14",
       "price_history": [
         {
@@ -2385134,7 +2385129,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_09700133_P.jpg",
       "product_id": "kaufland-нар-клас-i",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-14",
       "price_history": [
         {
@@ -2385715,7 +2385710,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4049726009498_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-праз-лук",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-14",
       "price_history": [
         {
@@ -2386601,7 +2386596,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8007270150154_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-costa-d-oro-маслиново-масло-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-14",
       "price_history": [
         {
@@ -2386954,7 +2386949,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800202640823_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-молерите-суджук-чиста-храна-избрани-видове-170g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-14",
       "price_history": [
         {
@@ -2389471,7 +2389466,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20983047_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-tasty-еклери-шоколадова-заливка-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-14",
       "price_history": [
         {
@@ -2390021,7 +2390016,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627610844_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-talentus-платно-за-рисуване-25-х-30-см-3-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-14",
       "price_history": [
         {
@@ -2390280,7 +2390275,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628130440_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-покривка-за-маса-130-x-240-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-14",
       "price_history": [
         {
@@ -2390896,7 +2390891,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00034359_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nivea-душ-гел-различни-видове-887g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -2392123,7 +2392118,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE1106538_P-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-talentus-платно-за-рисуване",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-14",
       "price_history": [
         {
@@ -2392451,7 +2392446,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628132208_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-покривка-за-маса-140-x-240-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-14",
       "price_history": [
         {
@@ -2392911,7 +2392906,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00052264_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-grant-s-шотландско-уиски-700g-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -2394088,7 +2394083,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627532450_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-talentus-детско-куфарче-за-рисуване-174-части",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-14",
       "price_history": [
         {
@@ -2397309,7 +2397304,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/309_20273043_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-димитър-маджаров-кашкавал-от-краве-мляко-златна-селекция-380g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-20",
       "price_history": [
         {
@@ -2398280,7 +2398275,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/263_00095312_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-скумрия-топло-пушена-180g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-20",
       "price_history": [
         {
@@ -2398870,7 +2398865,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/40193151_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-exquisa-сирене-за-мазане-различни-видове-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2402097,7 +2402092,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20875307?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-каликонс-компот-от-белени-праскови-680g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-20",
       "price_history": [
         {
@@ -2402967,7 +2402962,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20093896_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ferrero-rocher-raffaello-шоколад-различни-видове-90g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-20",
       "price_history": [
         {
@@ -2403012,7 +2403007,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5900273132161_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-colgate-паста-за-зъби-различни-видове-125g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-21",
       "price_history": [
         {
@@ -2403652,7 +2403647,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20966846B_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-лесно-ригатоне-болонезе-300g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-20",
       "price_history": [
         {
@@ -2403763,7 +2403758,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_523926_Handbrause-LED-Good-A-Handbrause-Regenbogen-Farbwechsel-grau-v01_-XX1H_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-душ-слушалка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-20",
       "price_history": [
         {
@@ -2405461,7 +2405456,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20985467_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ида-чиизкеик-biscoff-850g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-20",
       "price_history": [
         {
@@ -2405966,7 +2405961,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628122254_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-спален-комплект-200-х-220-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-20",
       "price_history": [
         {
@@ -2407437,7 +2407432,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/257_00089021_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-бреи-салата-чушки-с-чесън-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-24",
       "price_history": [
         {
@@ -2410589,7 +2410584,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpc0a800d9a9984715840a7d960afea9a1.png",
       "product_id": "lidl-лимони",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-27",
       "price_history": [
         {
@@ -2410607,11 +2410602,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.49,
           "old_price": 1.59,
           "discount_pct": 40
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 0.84,
+          "price_eur": 0.43,
+          "old_price": 1.59,
+          "discount_pct": 47
         }
       ],
-      "lowest_price": 0.95,
-      "lowest_price_date": "2026-10-25",
-      "avg_price": 0.97
+      "lowest_price": 0.84,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 0.93
     },
     {
       "name": "Студен чай",
@@ -2410794,7 +2410797,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp1b9e14b70fd54535a3c7f04dd08fd546.png",
       "product_id": "lidl-черни-маслини-xxl-600g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2413171,7 +2413174,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/09700108_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-круши-лукас",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-28",
       "price_history": [
         {
@@ -2415063,7 +2415066,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8000070018808_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lavazza-кафе-мляно-espresso-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-28",
       "price_history": [
         {
@@ -2415107,7 +2415110,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2855420000000_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-deli-q-гауда-слаис-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-28",
       "price_history": [
         {
@@ -2415312,7 +2415315,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/494_20933463?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lavazza-кафе-капсули-a-modo-mio",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-28",
       "price_history": [
         {
@@ -2416797,7 +2416800,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8720182262417_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dove-крем-сапун-pampering-shea-90g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-28",
       "price_history": [
         {
@@ -2417469,7 +2417472,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20985067_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-albiero-проволоне-valpadana-слаис-100g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-28",
       "price_history": [
         {
@@ -2422270,7 +2422273,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20944827_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-caffarel-шоколадови-бонбони-signature-collection-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-28",
       "price_history": [
         {
@@ -2423700,7 +2423703,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627654398_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-работна-маса-менгеме",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-28",
       "price_history": [
         {
@@ -2423996,7 +2423999,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627637919_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-акумулаторен-led-прожектор",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-28",
       "price_history": [
         {
@@ -2428473,51 +2428476,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 2.55
     },
     {
-      "name": "Саламурено сирене",
-      "store": "Lidl",
-      "emoji": "🍗",
-      "category": "protein",
-      "weight_raw": "800 g",
-      "weight_grams": 800,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 3,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://imgproxy-retcat.assets.schwarz/v4fmYaXiRY9KO2h21Jv0rTyiorS0adU2F3e8PTfChs8/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS81NTNFNUU5QzU4NjNGRTRBMDgzNDE2QUM/4MEIzQkM4RjhEQTU3ODM4MEI2RjQyNTZDRjZFRTQ1MTIwRDVENkMzLnBuZw.png",
-      "product_id": "lidl-саламурено-сирене-800g",
-      "last_seen": "2026-10-11",
-      "first_seen": "2026-04-20",
-      "price_history": [
-        {
-          "date": "2026-04-20",
-          "store": "Lidl",
-          "price": 10.74,
-          "price_eur": 5.49,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-04",
-          "store": "Lidl",
-          "price": 5.29,
-          "price_eur": 2.7,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 5.29,
-      "lowest_price_date": "2026-10-04",
-      "avg_price": 8.02
-    },
-    {
       "name": "Панцероти",
       "store": "Lidl",
       "emoji": "🛒",
@@ -2430763,7 +2430721,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4049726079132?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-бреи-пълнозърнесто-брашно-пшенично-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-05",
       "price_history": [
         {
@@ -2431372,7 +2431330,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20920822_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-queens-сок-нектар-или-плодова-напитка-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-05",
       "price_history": [
         {
@@ -2432455,7 +2432413,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/665_20284780_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-prisun-негазирана-напитка-1500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2433891,7 +2433849,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20901127_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lotus-biscoff-бисквити-карамелизирани-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-05",
       "price_history": [
         {
@@ -2437524,7 +2437482,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00110123_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-finlandia-botanical-водка-различни-видове-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2437577,7 +2437535,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20074263_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-finlandia-водка-30-или-40-vol-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2443304,7 +2443262,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/326_00047358C_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-baci-dolci-торта-тирамису-830g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-08",
       "price_history": [
         {
@@ -2444804,7 +2444762,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpf62fe1c95e82409699aa63747dfc167b.png",
       "product_id": "lidl-масло-от-гроздови-семки-1000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-11",
       "price_history": [
         {
@@ -2449273,7 +2449231,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20674610_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bianchi-nero-кафе-капсули-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-01",
       "price_history": [
         {
@@ -2449971,7 +2449929,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800022402922_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-загорка-безалкохолна-бира-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-11",
       "price_history": [
         {
@@ -2450090,7 +2450048,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800022407019_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-heineken-бира-различни-видове-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -2451372,7 +2451330,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20760329_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-amoretta-шоколадови-бонбони-различни-видове-109g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-11",
       "price_history": [
         {
@@ -2451684,7 +2451642,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20937102_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-бирени-наденички-320g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-11",
       "price_history": [
         {
@@ -2451758,7 +2451716,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20977058_614?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-swift-почистващи-кърпи-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-11",
       "price_history": [
         {
@@ -2452295,7 +2452253,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628141897_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-блуза-98-128",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-11",
       "price_history": [
         {
@@ -2452930,7 +2452888,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20760326-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-amoretta-classic-бонбони-шоколадови-215g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-11",
       "price_history": [
         {
@@ -2453464,7 +2453422,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20707583_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nirvana-сладолед-различни-вкусове-322g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2453658,7 +2453616,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800014050643_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-staropramen-бира-5-vol-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2456958,7 +2456916,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8711000622223_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-jacobs-кафе-концентрат-различни-видове-485g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-12",
       "price_history": [
         {
@@ -2458366,7 +2458324,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/254_20770301_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-софия-мел-фини-кори-470g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-15",
       "price_history": [
         {
@@ -2458918,7 +2458876,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://www.lidl.bg/assets/gcp6e6257462fc343f99e74d882feadce80.png",
       "product_id": "lidl-сьомга-в-бутертесто-300g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-18",
       "price_history": [
         {
@@ -2459110,7 +2459068,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpff0bff7eee614230bcd2ba3af3b03432.png",
       "product_id": "lidl-леща-белуга-500g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-18",
       "price_history": [
         {
@@ -2459493,66 +2459451,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 2.29
     },
     {
-      "name": "Картофена салата",
-      "store": "Lidl",
-      "emoji": "🥦",
-      "category": "vegetable",
-      "weight_raw": "300 g",
-      "weight_grams": 300,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 7,
-      "diet_tags": [
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 77,
-        "p": 2,
-        "f": 0.1,
-        "c": 17
-      },
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://imgproxy-retcat.assets.schwarz/oDzs4jiKFjnG0psbC6KqYhHF6wjk7akk2EmffBMAEes/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS9DMzQwNDdEODAyQUE0Q0JCMUUzMDk3NTA/zMDgxNTAwRTc4QjZDQjlDRjlCRjVFQ0JCRTlBRkNEM0YyODExQkEwLnBuZw.png",
-      "product_id": "lidl-картофена-салата-300g",
-      "last_seen": "2026-10-25",
-      "first_seen": "2026-06-14",
-      "price_history": [
-        {
-          "date": "2026-06-14",
-          "store": "Lidl",
-          "price": 4.67,
-          "price_eur": 2.39,
-          "old_price": 6.49,
-          "discount_pct": 28
-        },
-        {
-          "date": "2026-07-12",
-          "store": "Lidl",
-          "price": 3.89,
-          "price_eur": 1.99,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-18",
-          "store": "Lidl",
-          "price": 2.49,
-          "price_eur": 1.27,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 2.49,
-      "lowest_price_date": "2026-10-18",
-      "avg_price": 3.68
-    },
-    {
       "name": "Френско сирене Ньофшател",
       "store": "Lidl",
       "emoji": "🥛",
@@ -2459581,7 +2459479,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp222923e70f704487922aec55118a7d1d.png",
       "product_id": "lidl-френско-сирене-ньофшател-200g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-18",
       "price_history": [
         {
@@ -2459663,7 +2459561,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcped64f3fbb01740b786b4a9c0ae5f5aca.png",
       "product_id": "lidl-паста-от-артишок-180g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-18",
       "price_history": [
         {
@@ -2460374,7 +2460272,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpf72529c86cf146ebaa86c5ec0faf4136.png",
       "product_id": "lidl-греипфрут",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-18",
       "price_history": [
         {
@@ -2460925,9 +2460823,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcpab7b3ad854bd4256b4afc38a8be8bfcf.png",
+      "image": "https://www.lidl.bg/assets/gcp00f48995cb6d4d7cb21e9876d353cf16.png",
       "product_id": "lidl-брезаола-80g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-28",
       "price_history": [
         {
@@ -2460945,11 +2460843,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.68,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 3.49,
+          "price_eur": 1.78,
+          "old_price": 4.69,
+          "discount_pct": 26
         }
       ],
       "lowest_price": 3.29,
       "lowest_price_date": "2026-10-18",
-      "avg_price": 4.96
+      "avg_price": 4.47
     },
     {
       "name": "Пица Премиум",
@@ -2461194,7 +2461100,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpd26dc277371547b98941cb5f39fb55a2.png",
       "product_id": "lidl-селекция-от-сосове-650g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-18",
       "price_history": [
         {
@@ -2462780,7 +2462686,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp4c2c7b976fc943fc89c541d09baa16e6.png",
       "product_id": "lidl-тирамису-70g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-07",
       "price_history": [
         {
@@ -2462902,7 +2462808,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp39f3dd04623a4751bf3e573c83eb81da.png",
       "product_id": "lidl-пастет-от-дивеч-110g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-18",
       "price_history": [
         {
@@ -2463013,7 +2462919,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp1f7cb6fc37804ba9902f8f469adb0b5f.png",
       "product_id": "lidl-суфле-200g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-18",
       "price_history": [
         {
@@ -2463312,7 +2463218,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp77b699e1c8ad47d4bea2d0f818e2e7dc.png",
       "product_id": "lidl-профитероли-500g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-18",
       "price_history": [
         {
@@ -2464916,7 +2464822,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8711000357576_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-l-оr-кафе-капсули-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-19",
       "price_history": [
         {
@@ -2465255,7 +2465161,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8428313440146_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-k-gold-edition-пипала-от-октопод-варени-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-19",
       "price_history": [
         {
@@ -2465334,7 +2465240,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20965145_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dutch-farmer-гауда-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-19",
       "price_history": [
         {
@@ -2465897,7 +2465803,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20845883_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bevola-козметични-кърпички",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-19",
       "price_history": [
         {
@@ -2467552,7 +2467458,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_550386_S-A-Teller-Design-klein-20-cm-tas-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-чиния",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-19",
       "price_history": [
         {
@@ -2470307,7 +2470213,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20957813_606?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-maliva-тоалетна-хартия-трипластова",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-19",
       "price_history": [
         {
@@ -2472356,7 +2472262,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp47d669887c1546bd9fcdcecb2ec45aff.jpg",
       "product_id": "lidl-броколи-500g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-22",
       "price_history": [
         {
@@ -2472658,7 +2472564,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpf940fc8f00994a45b1f26c29037fbba8.png",
       "product_id": "lidl-сок-от-ябълка-1000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-06",
       "price_history": [
         {
@@ -2472762,7 +2472668,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp4ba1e1c602c2412fa612d84ddfd90144.png",
       "product_id": "lidl-сок-от-портокал-1000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2479346,7 +2479252,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp93828ed16bce4f24bee31dc050480350.png",
       "product_id": "lidl-пуешко-месо-за-готвене-400g-2",
-      "last_seen": "2026-10-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-25",
       "price_history": [
         {
@@ -2479361,50 +2479267,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 2.55,
       "lowest_price_date": "2026-10-25",
       "avg_price": 2.55
-    },
-    {
-      "name": "Зелен грах",
-      "store": "Lidl",
-      "emoji": "🫘",
-      "category": "legume",
-      "weight_raw": "1 kg",
-      "weight_grams": 1000,
-      "shelf_life": "1-2г",
-      "is_food": true,
-      "is_healthy": true,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "health_score": 7,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 81,
-        "p": 5.4,
-        "f": 0.4,
-        "c": 14
-      },
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": true,
-      "image": "https://www.lidl.bg/assets/gcp1f7e4e158d0841b0ad41d9047670d614.png",
-      "product_id": "lidl-зелен-грах-1000g",
-      "last_seen": "2026-10-25",
-      "first_seen": "2026-10-25",
-      "price_history": [
-        {
-          "date": "2026-10-25",
-          "store": "Lidl",
-          "price": 1.49,
-          "price_eur": 0.76,
-          "old_price": 2.04,
-          "discount_pct": 27
-        }
-      ],
-      "lowest_price": 1.49,
-      "lowest_price_date": "2026-10-25",
-      "avg_price": 1.49
     },
     {
       "name": "Традиционно кипърско сирене Халуми",
@@ -2479652,51 +2479514,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 0.58,
       "lowest_price_date": "2026-10-11",
       "avg_price": 1.35
-    },
-    {
-      "name": "Пражка шунка",
-      "store": "Lidl",
-      "emoji": "🍗",
-      "category": "protein",
-      "weight_raw": "1.25 kg",
-      "weight_grams": 1250,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 3,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp3c98b66c8d734731a49bd892dd308422.png",
-      "product_id": "lidl-пражка-шунка-1250g",
-      "last_seen": "2026-12-12",
-      "first_seen": "2026-06-28",
-      "price_history": [
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 5.85,
-          "price_eur": 2.99,
-          "old_price": 7.98,
-          "discount_pct": 27
-        },
-        {
-          "date": "2026-10-25",
-          "store": "Lidl",
-          "price": 12.79,
-          "price_eur": 6.54,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 5.85,
-      "lowest_price_date": "2026-06-28",
-      "avg_price": 9.32
     },
     {
       "name": "Подправки",
@@ -2481745,7 +2481562,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628143327_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-кутия-за-хляб",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-26",
       "price_history": [
         {
@@ -2482402,7 +2482219,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00090840_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-barilla-безглутенови-спагети-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-26",
       "price_history": [
         {
@@ -2482528,7 +2482345,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00090888_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-barilla-безглутеново-пене-ригате-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-26",
       "price_history": [
         {
@@ -2486380,7 +2486197,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/638_20347480?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nivea-men-део-спреи-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-26",
       "price_history": [
         {
@@ -2487086,7 +2486903,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/264_2020921834_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nirvana-сладолед-различни-видове-322g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-26",
       "price_history": [
         {
@@ -2487768,7 +2487585,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02201398_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-пещера-мастика-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2488541,7 +2488358,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20997656_596?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-soft-прах-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-26",
       "price_history": [
         {
@@ -2489511,7 +2489328,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_524758_S-A-Vakuumierer-v01_-GQ00_FS_GL-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-машина-за-вакуумиране",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-26",
       "price_history": [
         {
@@ -2490920,7 +2490737,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00053092_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-амарилис-ø12-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-27",
       "price_history": [
         {
@@ -2494870,9 +2494687,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcpd1e1b99b18644c2983afa70dcaf7a726.png",
+      "image": "https://www.lidl.bg/assets/gcp25a4c0172ced410c8fdd23e0150fe3a3.png",
       "product_id": "lidl-копа-100g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-30",
       "price_history": [
         {
@@ -2494898,11 +2494715,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.51,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": 3.06,
+          "discount_pct": 25
         }
       ],
-      "lowest_price": 2.39,
-      "lowest_price_date": "2026-08-30",
-      "avg_price": 8.08
+      "lowest_price": 2.29,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 6.63
     },
     {
       "name": "Тесто за сладкиши",
@@ -2494985,59 +2494810,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 3.83,
       "lowest_price_date": "2026-11-01",
       "avg_price": 5.66
-    },
-    {
-      "name": "Лютеница XXL",
-      "store": "Lidl",
-      "emoji": "🛒",
-      "category": "other",
-      "weight_raw": "1.03 kg",
-      "weight_grams": 1030,
-      "shelf_life": null,
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp5b773f744d6c4625b020d86a051ce807.png",
-      "product_id": "lidl-лютеница-xxl-1030g",
-      "last_seen": "2026-12-06",
-      "first_seen": "2026-05-07",
-      "price_history": [
-        {
-          "date": "2026-05-07",
-          "store": "Lidl",
-          "price": 7.8,
-          "price_eur": 3.99,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-30",
-          "store": "Lidl",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-01",
-          "store": "Lidl",
-          "price": 4.99,
-          "price_eur": 2.55,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 3.99,
-      "lowest_price_date": "2026-08-30",
-      "avg_price": 5.59
     },
     {
       "name": "Кордон бльо XXL",
@@ -2496930,7 +2496702,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/288_20791544_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-балкан-заквасена-сметана-300g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-02",
       "price_history": [
         {
@@ -2498656,7 +2498428,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00107280_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-felix-храна-за-котки-различни-видове-320g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2500026,7 +2499798,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00086171_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-merlini-danimond-царска-туршия-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-02",
       "price_history": [
         {
@@ -2500500,7 +2500272,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/061026-4_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-чорбаджииска-кървавица-за-скара-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-02",
       "price_history": [
         {
@@ -2503128,7 +2502900,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628123367_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-esmara-men-пижама-s-xxl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-02",
       "price_history": [
         {
@@ -2503321,7 +2503093,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2806610000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-суджук-смес-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-02",
       "price_history": [
         {
@@ -2503366,7 +2503138,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20338150_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-purcari-1827-червено-бяло-вино-или-розе-различни-сортове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-02",
       "price_history": [
         {
@@ -2505730,7 +2505502,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627599576_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-станция-за-горещ-въздух-и-запояване",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-02",
       "price_history": [
         {
@@ -2509410,7 +2509182,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp47c7075f3e0f46fe814d5cb53bc74826.png",
       "product_id": "lidl-кисело-мляко-400g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2509572,9 +2509344,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcpf3830e51f2954b869f4862973caa22e8.jpg",
+      "image": "https://www.lidl.bg/assets/gcp49bb8d08193a43e7ac1f168ae1c6659b.jpg",
       "product_id": "lidl-френски-мити-картофи",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-08",
       "price_history": [
         {
@@ -2509914,7 +2509686,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpae3dd1741e2c4a11bd728d24db1c6446.jpg",
       "product_id": "lidl-чери-домати",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -2509940,11 +2509712,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.78,
           "old_price": 4.87,
           "discount_pct": 28
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.49,
+          "price_eur": 1.27,
+          "old_price": 3.95,
+          "discount_pct": 37
         }
       ],
       "lowest_price": 2.33,
       "lowest_price_date": "2026-07-05",
-      "avg_price": 3.15
+      "avg_price": 2.98
     },
     {
       "name": "Бланширани картофи XXL",
@@ -2510134,7 +2509914,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpdaa52f126f0540a4869fa77704da9268.png",
       "product_id": "lidl-пушени-свински-ребра-700g",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-08",
       "price_history": [
         {
@@ -2510144,11 +2509924,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.32,
           "old_price": 8.69,
           "discount_pct": 25
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 6.89,
+          "price_eur": 3.52,
+          "old_price": 9.19,
+          "discount_pct": 25
         }
       ],
       "lowest_price": 6.49,
       "lowest_price_date": "2026-11-08",
-      "avg_price": 6.49
+      "avg_price": 6.69
     },
     {
       "name": "Кутия за хляб",
@@ -2510394,83 +2510182,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 1.59,
       "lowest_price_date": "2026-11-08",
       "avg_price": 5.39
-    },
-    {
-      "name": "Кренвирши",
-      "store": "Lidl",
-      "emoji": "🍗",
-      "category": "protein",
-      "weight_raw": "2 x 90 g",
-      "weight_grams": 180,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 3,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcpdee7290d056d4a7eb1671c8aa412000c.png",
-      "product_id": "lidl-кренвирши-180g",
-      "last_seen": "2026-12-06",
-      "first_seen": "2026-06-28",
-      "price_history": [
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 2.91,
-          "price_eur": 1.49,
-          "old_price": 4.5,
-          "discount_pct": 35
-        },
-        {
-          "date": "2026-09-06",
-          "store": "Lidl",
-          "price": 1.59,
-          "price_eur": 0.81,
-          "old_price": 2.3,
-          "discount_pct": 31
-        },
-        {
-          "date": "2026-09-20",
-          "store": "Lidl",
-          "price": 5.09,
-          "price_eur": 2.6,
-          "old_price": 7.36,
-          "discount_pct": 31
-        },
-        {
-          "date": "2026-10-11",
-          "store": "Lidl",
-          "price": 1.15,
-          "price_eur": 0.59,
-          "old_price": 2.3,
-          "discount_pct": 50
-        },
-        {
-          "date": "2026-11-01",
-          "store": "Lidl",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": 5.11,
-          "discount_pct": 22
-        },
-        {
-          "date": "2026-11-08",
-          "store": "Lidl",
-          "price": 1.79,
-          "price_eur": 0.92,
-          "old_price": 2.3,
-          "discount_pct": 22
-        }
-      ],
-      "lowest_price": 1.15,
-      "lowest_price_date": "2026-10-11",
-      "avg_price": 2.75
     },
     {
       "name": "Тиролска шунка",
@@ -2510761,9 +2510472,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp41b8b09ccddd4c49be3ecca1c80041fb.png",
+      "image": "https://www.lidl.bg/assets/gcpb5041d0fe0124ab7b8cad9d9756fbc90.png",
       "product_id": "lidl-негазирана-безалкохолна-напитка-вишна-2000g",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-08",
       "price_history": [
         {
@@ -2510773,11 +2510484,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.35,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.12,
+          "price_eur": 0.57,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.69,
       "lowest_price_date": "2026-11-08",
-      "avg_price": 0.69
+      "avg_price": 0.91
     },
     {
       "name": "Негазирана безалкохолна напитка Aнанас",
@@ -2510815,51 +2510534,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 0.69,
       "lowest_price_date": "2026-11-08",
       "avg_price": 0.69
-    },
-    {
-      "name": "Газирана изворна вода",
-      "store": "Lidl",
-      "emoji": "🍺",
-      "category": "drinks",
-      "weight_raw": "500 ml",
-      "weight_grams": 500,
-      "shelf_life": "малотраен",
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp3258560aaa954ad8aa02d7f1333e5936.png",
-      "product_id": "lidl-газирана-изворна-вода-500g",
-      "last_seen": "2026-12-06",
-      "first_seen": "2026-07-26",
-      "price_history": [
-        {
-          "date": "2026-07-26",
-          "store": "Lidl",
-          "price": 2.46,
-          "price_eur": 1.26,
-          "old_price": 4.93,
-          "discount_pct": 50
-        },
-        {
-          "date": "2026-11-08",
-          "store": "Lidl",
-          "price": 0.25,
-          "price_eur": 0.13,
-          "old_price": 0.3,
-          "discount_pct": 17
-        }
-      ],
-      "lowest_price": 0.25,
-      "lowest_price_date": "2026-11-08",
-      "avg_price": 1.35
     },
     {
       "name": "Фикс за сос Болонезе",
@@ -2511380,9 +2511054,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp106912b2a0674ffaae5e0bd4ff2a2a4f.png",
+      "image": "https://www.lidl.bg/assets/gcpafdd80296c9749838e1b9ac74dce068e.png",
       "product_id": "lidl-гурме-бургери-300g",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-08",
       "price_history": [
         {
@@ -2511392,11 +2511066,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.63,
           "old_price": 3.83,
           "discount_pct": 17
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": 3.83,
+          "discount_pct": 22
         }
       ],
-      "lowest_price": 3.19,
-      "lowest_price_date": "2026-11-08",
-      "avg_price": 3.19
+      "lowest_price": 2.99,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 3.09
     },
     {
       "name": "Замразено ястие",
@@ -2511652,7 +2511334,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp3875b5b1a4294aada54a5d3d50d71ea8.png",
       "product_id": "lidl-пресен-суджук-xxl-2700g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-08",
       "price_history": [
         {
@@ -2513132,7 +2512814,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp3e7b004ae97648e9a9aa10e57676d6d4.png",
       "product_id": "lidl-ементал-150g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-07",
       "price_history": [
         {
@@ -2513275,7 +2512957,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpe96cca7fa55a4acc9854dff0872300cf.png",
       "product_id": "lidl-мини-еклери-500g",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-08",
       "price_history": [
         {
@@ -2513417,7 +2513099,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpb808ac3742504e4ebce585f54df53f0f.png",
       "product_id": "lidl-маслиново-масло-1000g",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2514272,7 +2513954,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2849490000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-постни-чушки-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2514322,7 +2514004,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00101436__P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-шеф-месар-телешко-мляно-месо-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -2515679,7 +2515361,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20741272?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-brio-кутия-за-хляб-metallica",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2517599,7 +2517281,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/061026-2_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-шеф-месар-кълцано-месо-за-сармички-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2517641,7 +2517323,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00032993_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-beliisa-кашкавал-от-краве-мляко-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2518211,7 +2517893,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/186_02102024-5_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-свински-пръжки-беконови-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2518666,7 +2518348,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065781596_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-чудо-вафлена-торта-с-лешници",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2518740,7 +2518422,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00048225_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-шуменско-бира-5-3-vol-330g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2518886,7 +2518568,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20999973?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-поничка-с-пълнеж-от-нуга-85g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2519272,7 +2518954,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065781244_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-чудо-вафлени-хапки-различни-видове-165g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-20",
       "price_history": [
         {
@@ -2519333,7 +2519015,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065781688_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-varna-вафлени-хапки-115g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2519563,7 +2519245,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/654_02801014_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-гербери-бисквити-различни-видове-170g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2519711,7 +2519393,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/654_00068141_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-go-tiny-бисквити-различни-видове-130g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2519994,7 +2519676,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065711944_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-sweet-plus-бисквити-различни-видове-150g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -2520383,7 +2520065,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/09700138_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-помело",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2522289,7 +2521971,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20703980_609?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-fino-хартия-за-печене-42-х-38-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2523045,7 +2522727,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065711982_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-un-grande-amore-бисквити-асорти-265g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2523746,7 +2523428,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/249_00030802_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-постни-сарми-лозов-лист-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2524473,7 +2524155,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/632_00068096?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-l-oreal-боя-за-коса-excellence-различни-цветове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2525356,7 +2525038,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20924692_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-emeka-тоалетна-хартия-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2525874,7 +2525556,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800126300414_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-palirria-лозови-сарми-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2527246,7 +2526928,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20919923?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lego-конструктор-glamping-cabin",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2527735,7 +2527417,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20868196_619?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-finish-таблетки-за-съдомиялна-all-in-one",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2528121,7 +2527803,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20735741_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lego-конструктор-коледно-дърво",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2528684,7 +2528366,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628180155_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-кухня-дървена",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2529062,7 +2528744,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20998943_file_print_MO20E1W15_objective_front_jpg?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-gorenje-микровълнова-фурна-mo20e1w15",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-09",
       "price_history": [
         {
@@ -2531804,7 +2531486,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp93dd07b2854948e4af95e4e163de4583.jpg",
       "product_id": "lidl-четкани-картофи-в-опаковка-5000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-15",
       "price_history": [
         {
@@ -2531890,7 +2531572,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp0c6dee8636b3479db2ceb48e8675e4f1.jpg",
       "product_id": "lidl-червени-ябълки-в-опаковка-3000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-15",
       "price_history": [
         {
@@ -2531935,7 +2531617,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp10f1aad7ea70433b850ea9d278bb2d50.jpg",
       "product_id": "lidl-моркови-в-опаковка-3000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-15",
       "price_history": [
         {
@@ -2532048,7 +2531730,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp30726c604a13421ba2632df91d299673.png",
       "product_id": "lidl-портокали-за-сок-4000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-15",
       "price_history": [
         {
@@ -2532317,59 +2531999,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 2.0
     },
     {
-      "name": "Пастет",
-      "store": "Lidl",
-      "emoji": "🛒",
-      "category": "other",
-      "weight_raw": "130 g",
-      "weight_grams": 130,
-      "shelf_life": null,
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp00cf9cc1f3e54adfa440732df4231667.png",
-      "product_id": "lidl-пастет-130g",
-      "last_seen": "2026-12-20",
-      "first_seen": "2026-10-18",
-      "price_history": [
-        {
-          "date": "2026-10-18",
-          "store": "Lidl",
-          "price": 1.79,
-          "price_eur": 0.92,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-08",
-          "store": "Lidl",
-          "price": 2.79,
-          "price_eur": 1.43,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-15",
-          "store": "Lidl",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 1.79,
-      "lowest_price_date": "2026-10-18",
-      "avg_price": 2.19
-    },
-    {
       "name": "Печена поркета",
       "store": "Lidl",
       "emoji": "🛒",
@@ -2532501,7 +2532130,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpa14065fd6d7845f7b4931a15b50b074d.png",
       "product_id": "lidl-мини-хапки-микс-426g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-15",
       "price_history": [
         {
@@ -2533288,7 +2532917,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20728585_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-xixo-студен-чаи-различни-вкусове-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-16",
       "price_history": [
         {
@@ -2534434,7 +2534063,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20738076_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-орехите-луканка-различни-видове-550g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2534551,7 +2534180,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20917935?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-xixo-студен-чаи-или-газирана-напитка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-13",
       "price_history": [
         {
@@ -2534596,7 +2534225,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5999571051298_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-xixo-студен-чаи-газирана-напитка-различни-видове-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-16",
       "price_history": [
         {
@@ -2534633,7 +2534262,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20175526_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-xixo-безалкохолна-газирана-напитка-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-16",
       "price_history": [
         {
@@ -2534789,7 +2534418,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3838471019057_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-argeta-риба-тон-пастет-различни-видове-95g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-16",
       "price_history": [
         {
@@ -2534842,7 +2534471,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800079200465_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-aspasia-негазирана-напитка-различни-вкусове-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-08",
       "price_history": [
         {
@@ -2535358,7 +2534987,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02300325_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ариана-бира-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2538097,7 +2537726,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800208230820_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-мемо-баклава-микс-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-16",
       "price_history": [
         {
@@ -2538208,7 +2537837,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8pack_front?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-каменица-бира-4-4-vol-4000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2538613,7 +2538242,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/327_02901093_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-mania-панетоне-различни-видове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-16",
       "price_history": [
         {
@@ -2539131,7 +2538760,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3600523998173_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-l-oreal-боя-за-коса-excellence-без-амоняк",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-16",
       "price_history": [
         {
@@ -2540231,7 +2539860,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627559808_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-комплект-инструменти-за-фина-механика",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-16",
       "price_history": [
         {
@@ -2541871,7 +2541500,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628103086_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-пуловер-s-l",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-16",
       "price_history": [
         {
@@ -2542635,7 +2542264,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066634097959_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-мултифункционален-инструмент-250-w",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-16",
       "price_history": [
         {
@@ -2545179,7 +2544808,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/9005800400181_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nivea-дезодорант-стик-спреи-или-рол-он-150g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -2545923,7 +2545552,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpad6b7435a00b4a88b3035f113125ce7b.png",
       "product_id": "lidl-мини-картофен-гратен-400g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-22",
       "price_history": [
         {
@@ -2546560,7 +2546189,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp3a3abbf6ef9c40f591016080e08814ac.png",
       "product_id": "lidl-българско-бяло-саламурено-сирене-800g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-20",
       "price_history": [
         {
@@ -2546942,7 +2546571,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpa4bd563f0eab4f82aae419fadf72118e.jpg",
       "product_id": "lidl-комплект-за-пача-xxl-3000g",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-22",
       "price_history": [
         {
@@ -2546979,7 +2546608,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpc58d50630e5740a69669dce67290a9b0.png",
       "product_id": "lidl-пица-360g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2547095,83 +2546724,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 4.29,
       "lowest_price_date": "2026-11-22",
       "avg_price": 5.39
-    },
-    {
-      "name": "Айвар",
-      "store": "Lidl",
-      "emoji": "🛒",
-      "category": "other",
-      "weight_raw": "4 x 295 g",
-      "weight_grams": 1180,
-      "shelf_life": null,
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcpca298adf0b5e4bc7be5b1adc765393c2.png",
-      "product_id": "lidl-аивар-1180g",
-      "last_seen": "2026-11-29",
-      "first_seen": "2026-05-07",
-      "price_history": [
-        {
-          "date": "2026-05-07",
-          "store": "Lidl",
-          "price": 3.89,
-          "price_eur": 1.99,
-          "old_price": 5.98,
-          "discount_pct": 35
-        },
-        {
-          "date": "2026-07-26",
-          "store": "Lidl",
-          "price": 11.7,
-          "price_eur": 5.98,
-          "old_price": 23.39,
-          "discount_pct": 50
-        },
-        {
-          "date": "2026-09-27",
-          "store": "Lidl",
-          "price": 2.79,
-          "price_eur": 1.43,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-04",
-          "store": "Lidl",
-          "price": 5.98,
-          "price_eur": 3.06,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-11",
-          "store": "Lidl",
-          "price": 2.49,
-          "price_eur": 1.27,
-          "old_price": 2.99,
-          "discount_pct": 17
-        },
-        {
-          "date": "2026-11-22",
-          "store": "Lidl",
-          "price": 8.97,
-          "price_eur": 4.59,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 2.49,
-      "lowest_price_date": "2026-10-11",
-      "avg_price": 5.97
     },
     {
       "name": "Прясна цяла патица",
@@ -2548252,7 +2547804,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02300480_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
       "product_id": "kaufland-queens-плодова-напитка-банан-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2548296,7 +2547848,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800018640291_BG_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
       "product_id": "kaufland-queens-нектар-портокал-50-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2549373,7 +2548925,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02300481?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
       "product_id": "kaufland-queens-плодова-напитка-вишна-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2549540,7 +2549092,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4337185054693_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-k-classic-меденки-различни-видове-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-20",
       "price_history": [
         {
@@ -2549676,7 +2549228,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4002720002216_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-emilia-мляно-кафе-classic-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2550146,7 +2549698,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20668624_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nescafe-разтворимо-кафе-classic-300g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -2550677,7 +2550229,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/238_20663539_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-орехите-луканка-старец-или-суджук-маисторлъшка-серия-220g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2550714,7 +2550266,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20893883_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-кен-деликатесен-салам-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2551026,7 +2550578,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00107520_Zagorka_Retro_50clCan_Packshot_2022_01?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-загорка-бира-4-5-vol-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2553607,7 +2553159,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800061607906_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-царевец-обикновени-вафли-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -2553724,7 +2553276,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/BG20991512-P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-дъска-за-рязане",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2554192,7 +2553744,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800011415636_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-tcherga-fragment-червено-бяло-вино-или-розе-различни-сортове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2554229,7 +2553781,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800011415490_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-tcherga-fragment-червено-бяло-вино-или-розе-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2556011,7 +2555563,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/Charis?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-charis-пенливо-вино-брут-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2556093,7 +2555645,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628124135_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-пижама-36-46",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2560176,7 +2559728,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/01000431_A?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-пилешко-бутче-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2560229,7 +2559781,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800029104294_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-galaxy-сладолед-във-фуниика-различни-видове-74g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2566278,7 +2565830,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp0203f5c0c48d4475933875154f61b91e.png",
       "product_id": "lidl-пукани-люти-чушки-xxl-300g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-29",
       "price_history": [
         {
@@ -2566871,7 +2566423,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpe11c9bd9c25348428173e186121e611d.jpg",
       "product_id": "lidl-пипала-от-октопод-250g-2",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-29",
       "price_history": [
         {
@@ -2566881,11 +2566433,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.09,
           "old_price": 9.99,
           "discount_pct": 20
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 7.49,
+          "price_eur": 3.83,
+          "old_price": 9.99,
+          "discount_pct": 25
         }
       ],
-      "lowest_price": 7.99,
-      "lowest_price_date": "2026-11-29",
-      "avg_price": 7.99
+      "lowest_price": 7.49,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 7.74
     },
     {
       "name": "Сурова шунка",
@@ -2567368,7 +2566928,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp5d4400f8f3814cb0be77667d7c21d38d.png",
       "product_id": "lidl-пинса-399g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-29",
       "price_history": [
         {
@@ -2567405,7 +2566965,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpf1a76271a4b9400896d013a830e3979d.png",
       "product_id": "lidl-сладолед-500g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -2567589,9 +2567149,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp98ebc6353ace4bde97afca088b814363.jpg",
+      "image": "https://www.lidl.bg/assets/gcp9300678b096e486bbd1ebbb93d1b211d.png",
       "product_id": "lidl-сланина-xxl-800g",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-29",
       "price_history": [
         {
@@ -2569096,7 +2568656,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/146_2020887932_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-обезкостен-свински-джолан-нарязан-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2569187,7 +2568747,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4894680029828_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-zuru-яице-изненада-rainbocorns-puppycorn",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2569233,7 +2568793,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20892013_1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-hatchimals-излюпващо-се-яице-изненада",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2569319,7 +2568879,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/09700101_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-киви-клас-i",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2569557,7 +2569117,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20274043_P.jpg",
       "product_id": "kaufland-каликонс-рязано-зеле-1680g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2570276,7 +2569836,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800019102330_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-софия-мел-брашно-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2571419,7 +2570979,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21003172-%284%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-berlingerhaus-бутилка-с-държач-minions-500-мл-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2571569,7 +2571129,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21003326-%281%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-berlingerhaus-прибори-за-хранене-minions",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2571796,7 +2571356,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627988615_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-щанд-за-улична-храна-дървен",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2572209,7 +2571769,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/665_20284783_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-prisun-негазирана-напитка-праскова-1500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2572691,7 +2572251,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/325_00098038_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-амфора-суха-паста-различни-видове-63g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2573300,7 +2572860,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627984655_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-пъзел-дървен",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2573374,7 +2572934,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D520987_S-B-Magische-Stifte-v01__23IW00_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-crelando-вълшебни-маркери-10-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2573411,7 +2572971,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21007227?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-deli-color-wow-триещи-се-флумастери-8-броя",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2573599,7 +2573159,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20779419_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-veggie-terra-печена-капия-680g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2573821,7 +2573381,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20994441?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-eurowrap-панделки-и-ленти",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2573858,7 +2573418,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20750775_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-deli-скицник-със-спирала-а4-40-листа",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2573895,7 +2573455,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20993588%281%29?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
       "product_id": "kaufland-опаковъчна-хартия-h51-70-300-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2573932,7 +2573492,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628132031_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-ароматни-свещи-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2574337,7 +2573897,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628164278_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-бебешко-коледно-боди-62-92",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2574591,7 +2574151,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4005401816003_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-faber-castell-комплект-четки-за-рисуване",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2574628,7 +2574188,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627996337_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-книжка-за-оцветяване-със-стикери-и-скуиши",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2574665,7 +2574225,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627883613_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-комплект-ножици-4-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2574998,7 +2574558,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21007382?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-deli-color-emotion-акрилни-маркери-12-цвята",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2575035,7 +2574595,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628131249_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-ароматна-свещ-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2575109,7 +2574669,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20122201_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-hot-wheels-количка-и-карта",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2575496,7 +2575056,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628130617_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-покривка-за-маса-110-x-160-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2575533,7 +2575093,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628146793_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-crelando-комплект-бои-за-прозорци-15-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2575570,7 +2575130,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628192417_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-ароматна-свещ-или-пръчици-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2575718,7 +2575278,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8008970057040_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-wash-go-шампоан-различни-видове-675g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2575967,7 +2575527,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628130280_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-покривка-за-маса-130-x-160-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2576004,7 +2575564,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627915789_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-crelando-комплект-мъниста-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2576041,7 +2575601,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627851452_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-crelando-флумастери-48-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2576078,7 +2575638,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8715275407967_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-diamond-пано-за-рисуване-коте-25-x-25-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2576189,7 +2575749,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20266543A_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ntoys-образователен-постер-малки-гении",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2576226,7 +2575786,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20845618_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-quantum-бяло-вино-пино-гриджио-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2576271,7 +2575831,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20845620_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-quantum-бяло-вино-совиньон-блан-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2576316,7 +2575876,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20785955_2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-deli-color-флумастери-12-цвята",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2576353,7 +2575913,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20750805?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-deli-finenolo-скицник-а4",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2576390,7 +2575950,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20750765_1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-deli-цветни-моливи-finenolo-24-цвята",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2576501,7 +2576061,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628102089_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-коледна-риза-110-128",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2576797,7 +2576357,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627984884_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-пъзел-или-игра-дървени",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2576834,7 +2576394,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628193759_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-магнитна-игра-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577019,7 +2576579,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179913_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-камиони-чудовища-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577056,7 +2576616,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4894680037373_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-coco-cones-плюшена-играчка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577093,7 +2576653,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179487_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-lupiblox-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577471,7 +2577031,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627930904_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-crelando-комплект-цветни-моливи-80-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577508,7 +2577068,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628131911_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-свещи-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577545,7 +2577105,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986734_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-колички-дървени",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577582,7 +2577142,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987083_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-комплект-за-игра-дървен",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577619,7 +2577179,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628182272_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-crelando-миникомплект-за-моделиране",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577656,7 +2577216,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986574_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-играчка-дървена",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577693,7 +2577253,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00054185_P.jpg",
       "product_id": "kaufland-игра-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577730,7 +2577290,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20266290?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-асоциации-игра",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577767,7 +2577327,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20872811_P.jpg",
       "product_id": "kaufland-trefl-пъзел-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577804,7 +2577364,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20872803a_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-trefl-пъзел-300-части",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2577939,7 +2577499,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20830028_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-brick-3d-пъзел-75-части",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2578411,7 +2577971,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4894680056213_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-zuru-топка-с-изненада-5-surprise",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2578448,7 +2578008,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4894680007031_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-zuru-кукла-sparkle-girlz-fairy",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2578485,7 +2578045,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8005125318063_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-clementoni-пъзел-1500-части",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2578867,7 +2578427,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21003307-%284%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-berlingerhaus-минитиган-minions-ø14-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2578978,7 +2578538,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628175939_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-гащеризон-плюшен",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579015,7 +2578575,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627984228_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-комплект-влакче-с-релси-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579052,7 +2578612,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987533_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-мебели-за-куклена-къща",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579089,7 +2578649,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20989964_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-коледен-подарък-n1-карти-книги",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579200,7 +2578760,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628124104_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-esmara-men-пижама-36-52",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579237,7 +2578797,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628120557_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-пижама-s-l",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579274,7 +2578834,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628160423_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-kids-детски-коледен-пуловер-134-164",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579311,7 +2578871,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627972270_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-плетен-клин-s-xl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579348,7 +2578908,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179852_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-игрален-комплект-писта-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579385,7 +2578945,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20994215_20-_202?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-imc-миникукла-stitch-със-сълзи",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579422,7 +2578982,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627985430_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-кутия-с-животни-дървена",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579459,7 +2579019,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20266436?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-black-sea-логическа-игра",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579496,7 +2579056,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627984518_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-конструктор-дървен",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579533,7 +2579093,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20989949_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-коледен-подарък-n2-карти-книги",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579570,7 +2579130,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/808_00099831_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-black-sea-пъзел-1000-части",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579903,7 +2579463,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21003314-%286%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-berlingerhaus-форма-за-мъфини-minions-6-бр-или-12-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2579940,7 +2579500,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21003171-%284%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-berlingerhaus-кутия-за-обяд-minions-1320-мл-1320g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580014,7 +2579574,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20786097?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lorelli-плюшена-играчка-със-светлина-и-звук",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580051,7 +2579611,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20987120A_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-buki-детски-комплект-наука",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580088,7 +2579648,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20989963_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-коледен-подарък-n3-карти-книги",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580125,7 +2579685,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800052400110_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-бургаско-бира-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2580628,7 +2580188,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628144621_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-kids-детски-комплект-спортен",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580665,7 +2580225,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_21005545_P.jpg",
       "product_id": "kaufland-maped-комплект-таен-дневник-secret-mosaics",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580702,7 +2580262,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21007743_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-логическа-игра-puzzler-pro",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580739,7 +2580299,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628142689_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-плюшена-играчка-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580776,7 +2580336,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628181312_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-играчка-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580813,7 +2580373,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628193421_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-писта-с-топчета",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580850,7 +2580410,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4894680036550_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-zuru-светещ-динозавър-smashers",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580887,7 +2580447,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628165947_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-динозавър-xl-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580924,7 +2580484,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628180186_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-плюшена-играчка-интерактивна",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580961,7 +2580521,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987793_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-играчка-за-моторика-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2580998,7 +2580558,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627979910_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-пъзел-със-звуков-ефект",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581072,7 +2580632,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20986624_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-пъзел-малки-магьосници",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581220,7 +2580780,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628100047_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-men-коледен-пуловер-m-xxl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581257,7 +2580817,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20741911?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-h8s-златна-минитопка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581294,7 +2580854,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986543_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-играчка-дървена-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581331,7 +2580891,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00086692_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-thinkle-stars-образователен-таблет",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581368,7 +2580928,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20988249_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-образователен-таблет-първи-думички",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581405,7 +2580965,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20988189?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-игра-за-наблюдателност-приказки",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581442,7 +2581002,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_21003308_P.jpg",
       "product_id": "kaufland-berlingerhaus-тиган-за-палачинки-minions",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581479,7 +2581039,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21005683?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-maped-комплект-за-бижута-secret-mosaics",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581701,7 +2581261,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986833_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детско-влакче-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581738,7 +2581298,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5205698850240_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-коледен-календар-с-пъзели-стич",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581775,7 +2581335,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20987793_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-смарт-писалка-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581923,7 +2581483,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800166122267_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-poffy-duo-бебешко-одеяло-и-възглавничка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581960,7 +2581520,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4059779057339_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bff-beadys-комплект-за-изработка-на-детски-гривни",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2581997,7 +2581557,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8005125184156_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-swiftie-гривни-на-приятелството",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2582108,7 +2581668,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21003309-%284%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-berlingerhaus-миникасерола-с-капак-minions",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2582145,7 +2581705,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179821_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-радиоуправляема-кола-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2582182,7 +2581742,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20988163_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-пъзел-животните-по-света-с-книжка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2582256,7 +2581816,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20849161-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-glamour-кукла-за-прически",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2582552,7 +2582112,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21003316-%285%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-berlingerhaus-минитиган-за-палачинки-ø26-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2582589,7 +2582149,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627856495_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-crelando-маркери-80-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2582626,7 +2582186,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21005625?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-maped-таблет",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2582663,7 +2582223,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179760_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-комплект-lupiblox-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2582700,7 +2582260,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20269753_P.jpg",
       "product_id": "kaufland-h8s-златна-футболна-топка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2582737,7 +2582297,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627979811_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-писта-с-топчета-дървена",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2582930,7 +2582490,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4016833014660_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-плюшена-играчка-100-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2582967,7 +2582527,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5702018063194_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lego-конструктор-спаидърмен-кола-и-венъм",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583004,7 +2582564,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987007_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-комплект-влакче-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583152,7 +2582712,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21004224-%287%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-berlingerhaus-тостер-minions",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583189,7 +2582749,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20987753_20-_201?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-жирафчето-джиджи",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583226,7 +2582786,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20266417_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-black-sea-настолна-игра-горда-българия",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583374,7 +2582934,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21004221-%284%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-berlingerhaus-машина-за-пуканки-minions",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583411,7 +2582971,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179456_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-магнитен-конструктор-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583448,7 +2583008,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20785946_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-spree-маркери-artist-80-цвята",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583596,7 +2583156,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987502_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-къща-за-кукли-дървена",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583633,7 +2583193,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20987154_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-hape-магнитна-карта-на-света",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583670,7 +2583230,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20986926_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-игра-червената-шапчица",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583744,7 +2583304,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20871096?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-светещ-глобус",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583855,7 +2583415,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5702018068182_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lego-конструктор-bugatti",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583892,7 +2583452,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5702018068205_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lego-конструктор-ferrari",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583929,7 +2583489,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21004992_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-games-family-игра-скрабъл-на-български-език",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2583966,7 +2583526,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20987115?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-canal-toys-комплект-фризьорски-салон",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2584003,7 +2583563,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20987118?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-canal-toys-плюшено-чудовище-за-оцветяване",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2584040,7 +2583600,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20871083_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-плюшена-играчка-за-оцветяване",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2584151,7 +2583711,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21004222-%286%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-berlingerhaus-сандвич-тостер-3в1-minions",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2584188,7 +2583748,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20878395_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-прахосмукачка-робот",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2584262,7 +2583822,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627984471_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-занимателна-дъска-дървена",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2584410,7 +2583970,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21005529?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-maped-комплект-за-рисуване-airbrush-maker",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2584447,7 +2584007,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628118400_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-комплект-игри-10-в-1-дървен",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2584484,7 +2584044,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20991412_20-_201?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dormeo-бухал-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2584521,7 +2584081,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627979958_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-кухня-54-5-x-78-x-28-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2584558,7 +2584118,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20876525?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-hasbro-игра-monopoly-класик",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2584743,7 +2584303,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00094528_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-jura-шотландско-уиски-single-malt-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2584973,7 +2584533,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987595_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-комлект-железница-дървен",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2585010,7 +2584570,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987625_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-маса-или-играчка-за-развитие-на-моториката",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2585084,7 +2584644,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628188687_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-комплект-за-игра-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2585158,7 +2584718,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20987756_20-_202?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-moose-интерактивно-мече-thready",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2585195,7 +2584755,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987014_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-конструктор-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2585240,7 +2584800,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986888_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-комплект-дървен",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2585507,7 +2585067,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628178480_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-комплект-паркинг-дървен",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2585626,7 +2585186,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986901_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-магазин-дървен",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2585774,7 +2585334,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987571_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-тоалетка-дървена",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2585848,7 +2585408,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20987156?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-hape-комплект-влакова-композиция",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2585959,7 +2585519,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179609_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-lupiblox-игрален-комплект",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2586070,7 +2585630,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987953_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-маса-за-игра-железница",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2586843,7 +2586403,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627984662_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-играчка-дървен",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587110,7 +2586670,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628102126_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-риза-110-128",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587147,7 +2586707,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20787836_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-heineken-бира-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -2587200,7 +2586760,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179920_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-камиони-чудовища",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587311,7 +2586871,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628175953_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-гащеризон-98-128",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587348,7 +2586908,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987557_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-комплект-за-игра",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587385,7 +2586945,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628177155_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-играчка-куфарче",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587459,7 +2587019,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628143884_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-пижама-48-58",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587496,7 +2587056,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628143914_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-пижама-48-62",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587533,7 +2587093,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628130457_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-покривка-130-x-240-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587570,7 +2587130,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628160485_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-детски-пуловер-134-164",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587607,7 +2587167,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628160454_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-kids-детски-пуловер-134-164",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587644,7 +2587204,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179876_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-игрален-комплект-писта",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587792,7 +2587352,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628144652_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-kids-детски-комплект-134-164",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587829,7 +2587389,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628144683_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-kids-спортен-комплект-134-164",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587866,7 +2587426,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628203687_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-играчка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587903,7 +2587463,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628142696_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-плюшена-играчка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2587940,7 +2587500,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987809_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-къщичка-дървена",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2588051,7 +2587611,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179838_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-радиоуправляема-кола",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2588088,7 +2587648,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179777_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-комплект-lupiblox",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2588170,7 +2587730,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20823985_596?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ariel-прах-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2588207,7 +2587767,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20991410_20-_202?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dormeo-бухал",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2588244,7 +2587804,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627979965_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-кухня-дървена",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2588279,9 +2587839,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3245991837915_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20388653?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-hennessy-коняк-very-special-джигър-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2588326,7 +2587886,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986895_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детски-комплект-влакче",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2588400,7 +2587960,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986468_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-детска-работилница-дървена-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-30",
       "price_history": [
         {
@@ -2588723,7 +2588283,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627985416_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lupilu-кутия-с-животни",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-01",
       "price_history": [
         {
@@ -2588879,7 +2588439,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628127013_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-пижама-m-xl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-01",
       "price_history": [
         {
@@ -2588916,7 +2588476,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628126948_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-пижама-m-xxl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-01",
       "price_history": [
         {
@@ -2588990,7 +2588550,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628100085_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esmara-men-пуловер-m-xl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-01",
       "price_history": [
         {
@@ -2589287,7 +2588847,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp975fa2d3df3e4c43a366feac063a74c1.png",
       "product_id": "lidl-британски-чедър-300g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-31",
       "price_history": [
         {
@@ -2589602,7 +2589162,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00081012_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-suchard-шоколадови-бонбони-различни-видове-276g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2590352,7 +2589912,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800052399216_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-staropramen-бира-различни-видове-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-04",
       "price_history": [
         {
@@ -2590580,7 +2590140,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp0c247ffc73f447fbb6f0855cd5ab3b5c.png",
       "product_id": "lidl-печурки-250g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2590845,7 +2590405,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp0fcc9ae342f94c8994d361627205a4fc.png",
       "product_id": "lidl-спагети-или-пене-ригате-1000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -2590915,58 +2590475,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 2.79
     },
     {
-      "name": "Черни маслини",
-      "store": "Lidl",
-      "emoji": "🫒",
-      "category": "fat",
-      "weight_raw": "900 g",
-      "weight_grams": 900,
-      "shelf_life": "1-2г",
-      "is_food": true,
-      "is_healthy": true,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "health_score": 5,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 115,
-        "p": 0.8,
-        "f": 11,
-        "c": 6
-      },
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp092c1eb6a3fb4cc2b406ad7d9f0035d2.png",
-      "product_id": "lidl-черни-маслини-900g",
-      "last_seen": "2026-12-12",
-      "first_seen": "2026-08-23",
-      "price_history": [
-        {
-          "date": "2026-08-23",
-          "store": "Lidl",
-          "price": 2.28,
-          "price_eur": 1.17,
-          "old_price": 2.86,
-          "discount_pct": 20
-        },
-        {
-          "date": "2026-12-06",
-          "store": "Lidl",
-          "price": 3.49,
-          "price_eur": 1.78,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 2.28,
-      "lowest_price_date": "2026-08-23",
-      "avg_price": 2.88
-    },
-    {
       "name": "Стек от жълтоперест тон",
       "store": "Lidl",
       "emoji": "🍗",
@@ -2590992,7 +2590500,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp147a3070c3ac41ad81d64fb09f4969cc.png",
       "product_id": "lidl-стек-от-жълтоперест-тон-225g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-18",
       "price_history": [
         {
@@ -2591007,88 +2590515,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 4.85,
       "lowest_price_date": "2026-10-18",
       "avg_price": 4.85
-    },
-    {
-      "name": "Български кашкавал БДС",
-      "store": "Lidl",
-      "emoji": "🥛",
-      "category": "dairy",
-      "weight_raw": "800 g",
-      "weight_grams": 800,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 5,
-      "diet_tags": [],
-      "macros": {
-        "kcal": 350,
-        "p": 25,
-        "f": 27,
-        "c": 1
-      },
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp9c487c5f48d34e5999506fb64277a8bf.png",
-      "product_id": "lidl-български-кашкавал-бдс-800g",
-      "last_seen": "2026-12-12",
-      "first_seen": "2026-06-28",
-      "price_history": [
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 10.29,
-          "price_eur": 5.26,
-          "old_price": 11.99,
-          "discount_pct": 14
-        },
-        {
-          "date": "2026-08-02",
-          "store": "Lidl",
-          "price": 11.99,
-          "price_eur": 6.13,
-          "old_price": 23.98,
-          "discount_pct": 50
-        },
-        {
-          "date": "2026-08-30",
-          "store": "Lidl",
-          "price": 12.26,
-          "price_eur": 6.27,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-25",
-          "store": "Lidl",
-          "price": 10.12,
-          "price_eur": 5.17,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-08",
-          "store": "Lidl",
-          "price": 12.26,
-          "price_eur": 6.27,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-06",
-          "store": "Lidl",
-          "price": 10.12,
-          "price_eur": 5.17,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 10.12,
-      "lowest_price_date": "2026-10-25",
-      "avg_price": 11.17
     },
     {
       "name": "Бяло саламурено сирене",
@@ -2591606,7 +2591032,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpd9b866f9919d4f80a5418d6694120b74.png",
       "product_id": "lidl-млечен-десерт-240g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-26",
       "price_history": [
         {
@@ -2591804,99 +2591230,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 5.49,
       "lowest_price_date": "2026-12-06",
       "avg_price": 7.79
-    },
-    {
-      "name": "Промопакет",
-      "store": "Lidl",
-      "emoji": "🧹",
-      "category": "household",
-      "weight_raw": "2 x 300 g",
-      "weight_grams": 600,
-      "shelf_life": "1-2г",
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp36cf8680d6e144cd8c384f5ca54ef776.png",
-      "product_id": "lidl-промопакет-600g",
-      "last_seen": "2026-12-12",
-      "first_seen": "2026-06-28",
-      "price_history": [
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 10.99,
-          "price_eur": 5.62,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-07-12",
-          "store": "Lidl",
-          "price": 11.44,
-          "price_eur": 5.85,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-23",
-          "store": "Lidl",
-          "price": 5.59,
-          "price_eur": 2.86,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-09-20",
-          "store": "Lidl",
-          "price": 5.85,
-          "price_eur": 2.99,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-09-27",
-          "store": "Lidl",
-          "price": 5.62,
-          "price_eur": 2.87,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-18",
-          "store": "Lidl",
-          "price": 4.99,
-          "price_eur": 2.55,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-25",
-          "store": "Lidl",
-          "price": 7.66,
-          "price_eur": 3.92,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-06",
-          "store": "Lidl",
-          "price": 5.85,
-          "price_eur": 2.99,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 4.99,
-      "lowest_price_date": "2026-10-18",
-      "avg_price": 7.25
     },
     {
       "name": "Коледна кутия със селекция от сирена",
@@ -2592517,43 +2591850,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 3.79
     },
     {
-      "name": "Кайсерован врат Тракия",
-      "store": "Lidl",
-      "emoji": "🍺",
-      "category": "drinks",
-      "weight_raw": "200 g",
-      "weight_grams": 200,
-      "shelf_life": "малотраен",
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp315004ec47b14fcdaed87f383de4be12.png",
-      "product_id": "lidl-каисерован-врат-тракия-200g",
-      "last_seen": "2026-12-12",
-      "first_seen": "2026-12-06",
-      "price_history": [
-        {
-          "date": "2026-12-06",
-          "store": "Lidl",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 3.99,
-      "lowest_price_date": "2026-12-06",
-      "avg_price": 3.99
-    },
-    {
       "name": "Фокача",
       "store": "Lidl",
       "emoji": "🍞",
@@ -2592574,7 +2591870,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp16bfe68691724c4c9e3a635bb0fa8df9.png",
       "product_id": "lidl-фокача-330g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-28",
       "price_history": [
         {
@@ -2592839,7 +2592135,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpe3eaac8353074af39e29e78e5a74f7be.jpg",
       "product_id": "lidl-кетчуп-1000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-21",
       "price_history": [
         {
@@ -2592995,91 +2592291,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 3.99,
       "lowest_price_date": "2026-12-06",
       "avg_price": 11.95
-    },
-    {
-      "name": "Майонеза",
-      "store": "Lidl",
-      "emoji": "🛒",
-      "category": "other",
-      "weight_raw": "855 ml",
-      "weight_grams": 855,
-      "shelf_life": null,
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp004697d589e34625b35964aaae2c342d.png",
-      "product_id": "lidl-маионеза-855g",
-      "last_seen": "2026-12-20",
-      "first_seen": "2026-06-28",
-      "price_history": [
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 3.89,
-          "price_eur": 1.99,
-          "old_price": 4.28,
-          "discount_pct": 9
-        },
-        {
-          "date": "2026-08-23",
-          "store": "Lidl",
-          "price": 3.69,
-          "price_eur": 1.89,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-30",
-          "store": "Lidl",
-          "price": 4.49,
-          "price_eur": 2.3,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-09-27",
-          "store": "Lidl",
-          "price": 3.79,
-          "price_eur": 1.94,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-11",
-          "store": "Lidl",
-          "price": 0.75,
-          "price_eur": 0.38,
-          "old_price": 0.89,
-          "discount_pct": 16
-        },
-        {
-          "date": "2026-11-08",
-          "store": "Lidl",
-          "price": 3.59,
-          "price_eur": 1.84,
-          "old_price": 5.62,
-          "discount_pct": 36
-        },
-        {
-          "date": "2026-12-06",
-          "store": "Lidl",
-          "price": 4.49,
-          "price_eur": 2.3,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 0.75,
-      "lowest_price_date": "2026-10-11",
-      "avg_price": 3.53
     },
     {
       "name": "Плато антипасти",
@@ -2595222,7 +2594433,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00069225_P.jpg",
       "product_id": "kaufland-домати-мини-рома-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -2597427,7 +2596638,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/238_3800837436801_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-габровска-луканка-пастърма-или-филе-елена-130g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-07",
       "price_history": [
         {
@@ -2600496,7 +2599707,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800045313717B_P-copy?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тиквеник-350g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-07",
       "price_history": [
         {
@@ -2600792,7 +2600003,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4005900653611_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nivea-дезодорант-различни-видове-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2603292,7 +2602503,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20769450_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-savoy-уиски-40-vol-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2607520,7 +2606731,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02303413_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-derby-газирирана-напитка-различни-вкусове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-08",
       "price_history": [
         {
@@ -2607557,7 +2606768,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/538_02303414?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-derby-газирана-напитка-различни-вкусове-3000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2609359,128 +2608570,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 18.4
     },
     {
-      "name": "Боровинки",
-      "store": "Lidl",
-      "emoji": "🥦",
-      "category": "vegetable",
-      "weight_raw": "125 g",
-      "weight_grams": 125,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 9,
-      "diet_tags": [],
-      "macros": {
-        "kcal": 57,
-        "p": 0.7,
-        "f": 0.3,
-        "c": 14
-      },
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp1e963972451441769bc20a9375165328.jpg",
-      "product_id": "lidl-боровинки-125g",
-      "last_seen": "2026-12-20",
-      "first_seen": "2026-05-07",
-      "price_history": [
-        {
-          "date": "2026-05-07",
-          "store": "Lidl",
-          "price": 4.99,
-          "price_eur": 2.55,
-          "old_price": 7.22,
-          "discount_pct": 31
-        },
-        {
-          "date": "2026-05-31",
-          "store": "Lidl",
-          "price": 4.67,
-          "price_eur": 2.39,
-          "old_price": 7.22,
-          "discount_pct": 35
-        },
-        {
-          "date": "2026-06-14",
-          "store": "Lidl",
-          "price": 1.94,
-          "price_eur": 0.99,
-          "old_price": 3.5,
-          "discount_pct": 45
-        },
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 7.02,
-          "price_eur": 3.59,
-          "old_price": 10.93,
-          "discount_pct": 36
-        },
-        {
-          "date": "2026-11-08",
-          "store": "Lidl",
-          "price": 1.69,
-          "price_eur": 0.86,
-          "old_price": 2.25,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-11-15",
-          "store": "Lidl",
-          "price": 1.79,
-          "price_eur": 0.92,
-          "old_price": 2.29,
-          "discount_pct": 22
-        },
-        {
-          "date": "2026-11-22",
-          "store": "Lidl",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-11-29",
-          "store": "Lidl",
-          "price": 1.95,
-          "price_eur": 1.0,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-02",
-          "store": "Lidl",
-          "price": 5.89,
-          "price_eur": 3.01,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-12",
-          "store": "Lidl",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-16",
-          "store": "Lidl",
-          "price": 1.89,
-          "price_eur": 0.97,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 1.69,
-      "lowest_price_date": "2026-11-08",
-      "avg_price": 3.26
-    },
-    {
       "name": "Пресни пилешки крила",
       "store": "Lidl",
       "emoji": "🍗",
@@ -2610011,9 +2609100,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcpcb105e474e694bc18e35464457ff95ed.png",
+      "image": "https://www.lidl.bg/assets/gcp0ebc53ff14134801a4bc87b18f344841.png",
       "product_id": "lidl-ягоди-250g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -2610047,11 +2609136,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.27,
           "old_price": 3.79,
           "discount_pct": 34
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.89,
+          "price_eur": 1.48,
+          "old_price": 3.79,
+          "discount_pct": 24
         }
       ],
       "lowest_price": 2.49,
       "lowest_price_date": "2026-12-20",
-      "avg_price": 3.05
+      "avg_price": 3.02
     },
     {
       "name": "Свинска мас за готвене",
@@ -2610160,60 +2609257,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 2.55,
       "lowest_price_date": "2026-12-12",
       "avg_price": 3.51
-    },
-    {
-      "name": "Свински врат без кост",
-      "store": "Lidl",
-      "emoji": "🍗",
-      "category": "protein",
-      "weight_raw": "600 g",
-      "weight_grams": 600,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 6,
-      "diet_tags": [
-        "high_protein",
-        "keto",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 242,
-        "p": 27,
-        "f": 14,
-        "c": 0
-      },
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp150b17d46ed64a14b56456592883212b.jpg",
-      "product_id": "lidl-свински-врат-без-кост-600g",
-      "last_seen": "2026-12-20",
-      "first_seen": "2026-04-14",
-      "price_history": [
-        {
-          "date": "2026-04-14",
-          "store": "Lidl",
-          "price": 6.79,
-          "price_eur": 3.47,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-12",
-          "store": "Lidl",
-          "price": 3.98,
-          "price_eur": 2.03,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 3.98,
-      "lowest_price_date": "2026-12-12",
-      "avg_price": 5.38
     },
     {
       "name": "Свински гърди",
@@ -2619680,7 +2618723,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20265314_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-jim-beam-бърбън-уиски-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2621045,7 +2620088,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_02100380_P.jpg",
       "product_id": "kaufland-jack-daniel-s-tennessee-уиски-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2622177,130 +2621220,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 13.29,
       "lowest_price_date": "2026-12-15",
       "avg_price": 13.29
-    },
-    {
-      "name": "Слънчогледово масло",
-      "store": "Lidl",
-      "emoji": "🫒",
-      "category": "fat",
-      "weight_raw": "6 х 1 l",
-      "weight_grams": 6000,
-      "shelf_life": "1-2г",
-      "is_food": true,
-      "is_healthy": true,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "health_score": 5,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 584,
-        "p": 21,
-        "f": 51,
-        "c": 20
-      },
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcpb2c40825245846d0adca6814cf147b21.jpg",
-      "product_id": "lidl-слънчогледово-масло-6000g",
-      "last_seen": "2026-12-20",
-      "first_seen": "2026-05-07",
-      "price_history": [
-        {
-          "date": "2026-05-07",
-          "store": "Lidl",
-          "price": 3.11,
-          "price_eur": 1.59,
-          "old_price": 3.89,
-          "discount_pct": 20
-        },
-        {
-          "date": "2026-06-07",
-          "store": "Lidl",
-          "price": 13.28,
-          "price_eur": 6.79,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 3.11,
-          "price_eur": 1.59,
-          "old_price": 3.89,
-          "discount_pct": 20
-        },
-        {
-          "date": "2026-08-02",
-          "store": "Lidl",
-          "price": 2.39,
-          "price_eur": 1.22,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-09",
-          "store": "Lidl",
-          "price": 11.44,
-          "price_eur": 5.85,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-23",
-          "store": "Lidl",
-          "price": 2.79,
-          "price_eur": 1.43,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-09-20",
-          "store": "Lidl",
-          "price": 1.42,
-          "price_eur": 0.73,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-11",
-          "store": "Lidl",
-          "price": 1.59,
-          "price_eur": 0.81,
-          "old_price": 1.78,
-          "discount_pct": 11
-        },
-        {
-          "date": "2026-11-29",
-          "store": "Lidl",
-          "price": 1.42,
-          "price_eur": 0.73,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-06",
-          "store": "Lidl",
-          "price": 2.79,
-          "price_eur": 1.43,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-16",
-          "store": "Lidl",
-          "price": 7.29,
-          "price_eur": 3.73,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 1.42,
-      "lowest_price_date": "2026-09-20",
-      "avg_price": 4.6
     },
     {
       "name": "Роле Трапезица XXL",
@@ -2625616,7 +2624535,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://www.lidl.bg/assets/gcp0c9416fddfbf4880b5b80f08d0aa358c.png",
       "product_id": "lidl-стек-от-риба-тон-280g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2625658,7 +2624577,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp487c68e1b2964fa18a4e17aa588ec5fb.png",
       "product_id": "lidl-пушена-пъстърва-150g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2625704,7 +2624623,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpbbfedbbfa41744d9bf768aee734a0bc8.png",
       "product_id": "lidl-прясно-пилешко-филе-650g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-31",
       "price_history": [
         {
@@ -2625783,7 +2624702,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://www.lidl.bg/assets/gcp7d7a388fc0dc4418a629b8474af33c5d.png",
       "product_id": "lidl-нискомаслена-извара-500g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -2625841,7 +2624760,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp9e5ea93cb02843968d6c512fb7ca0235.png",
       "product_id": "lidl-опашки-от-младо-телешко-900g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2625883,7 +2624802,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpb0d4432b8811407e815ae7c1c3c024f3.jpg",
       "product_id": "lidl-десертна-мандарина",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2625928,7 +2624847,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp19c8066f0ff942b3a84bbf9f572e5835.png",
       "product_id": "lidl-топчета-от-крем-сирене-240g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2625973,7 +2624892,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp6c643468da38448e8b3057f33656cb64.png",
       "product_id": "lidl-бланширани-картофи-2500g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-31",
       "price_history": [
         {
@@ -2626059,7 +2624978,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpaddc104c77b6437b9f6e2295ed9ac9cd.png",
       "product_id": "lidl-свински-желиран-език-и-джолан-400g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2626103,7 +2625022,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp5a12967a990e495589e6e81f5ec1392c.png",
       "product_id": "lidl-пшенично-брашно-1000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-14",
       "price_history": [
         {
@@ -2626188,7 +2625107,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp6ee75f6acef9474b82e9ebca7f633dd2.png",
       "product_id": "lidl-салам-100g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-28",
       "price_history": [
         {
@@ -2626281,7 +2625200,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpa0afca89216b407d9b1b04c4b56eee3e.png",
       "product_id": "lidl-бекон-100g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-14",
       "price_history": [
         {
@@ -2626334,7 +2625253,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpbfbc73d5e3c44158a35e838f92dd17e9.png",
       "product_id": "lidl-салам-с-дивечово-месо-400g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2626371,7 +2625290,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpd6146a043bc24acd9b5c285b72d39023.png",
       "product_id": "lidl-панагюрска-луканка-xxl-300g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-10-04",
       "price_history": [
         {
@@ -2626424,7 +2625343,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp3f9e34c53b7f47c78a2f7b81b91034fa.png",
       "product_id": "lidl-газирана-безалкохолна-напитка-330g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -2626621,7 +2625540,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpbe76f58ca35c4ee3beb066c6c9a13c88.png",
       "product_id": "lidl-универсална-подправка-500g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2626658,7 +2625577,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp5b7bcfe8786049e582ba794a78a7a2e6.png",
       "product_id": "lidl-лютеница-300g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -2626783,7 +2625702,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp834a11c2a3dd4e54a6ba479ddffd00a6.png",
       "product_id": "lidl-десерт-в-чаша-75g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-12",
       "price_history": [
         {
@@ -2626852,7 +2625771,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpa479ea0c2c4540758e956755b4ec7736.png",
       "product_id": "lidl-минерална-вода-9000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2627041,7 +2625960,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp898a5c62c896488c89e38c2704de0eda.png",
       "product_id": "lidl-сос-250g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-21",
       "price_history": [
         {
@@ -2627150,7 +2626069,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp30ee93a7b2134b2b943b359e801d6e66.png",
       "product_id": "lidl-прошуто-кото-200g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-08-23",
       "price_history": [
         {
@@ -2627211,7 +2626130,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp6d8748772122423fa87315769d84fd7b.png",
       "product_id": "lidl-бански-старец-200g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-06",
       "price_history": [
         {
@@ -2627236,51 +2626155,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 3.74
     },
     {
-      "name": "Пролетни рулца",
-      "store": "Lidl",
-      "emoji": "🛒",
-      "category": "other",
-      "weight_raw": "280 g",
-      "weight_grams": 280,
-      "shelf_life": null,
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcpb36860b4aeab4a5683cfaad6d9d938a5.png",
-      "product_id": "lidl-пролетни-рулца-280g",
-      "last_seen": "2026-12-20",
-      "first_seen": "2026-08-02",
-      "price_history": [
-        {
-          "date": "2026-08-02",
-          "store": "Lidl",
-          "price": 4.28,
-          "price_eur": 2.19,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-09-20",
-          "store": "Lidl",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 2.99,
-      "lowest_price_date": "2026-09-20",
-      "avg_price": 3.64
-    },
-    {
       "name": "Микс от антипасти",
       "store": "Lidl",
       "emoji": "🛒",
@@ -2627301,7 +2626175,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp137595dca81a4ceba32386e2cd1391d3.png",
       "product_id": "lidl-микс-от-антипасти-390g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2627338,7 +2626212,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp3eba10819e274c63aea3559c5a5775a9.png",
       "product_id": "lidl-сланина-1000g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2627375,7 +2626249,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp15e87b694daf40ababa485958eea59e8.png",
       "product_id": "lidl-топчета-за-супа-800g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2627412,7 +2626286,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpd0240a157c8d42729be4c05bcb33727a.png",
       "product_id": "lidl-бирени-пръчици-xxl-500g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2627449,7 +2626323,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp2976abe4412343a49cd6cfa587f1735c.png",
       "product_id": "lidl-плато-с-френски-сирена-300g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-20",
       "price_history": [
         {
@@ -2627569,7 +2626443,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcp1ed67ebe25ca45b3a3424e7714168302.png",
       "product_id": "lidl-прясно-мляко-1500g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2627710,7 +2626584,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpcdb1ae5c7ef44171a95a1e0affe82b85.png",
       "product_id": "lidl-изворна-вода-2500g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-16",
       "price_history": [
         {
@@ -2627891,7 +2626765,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpcd72fcac25e04607b7dafb6deb4f2c0d.png",
       "product_id": "lidl-кисели-краставички-350g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -2627960,7 +2626834,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://www.lidl.bg/assets/gcpd0c1c4b4ed904fe9b542f51317f267a6.png",
       "product_id": "lidl-сос-за-паста-350g",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-28",
       "price_history": [
         {
@@ -2628068,7 +2626942,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/38030222_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-гъби-печурки-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -2628184,7 +2627058,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4337185602986_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-авокадо-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -2628493,7 +2627367,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2829960000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-орехите-врат-тракия-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2628538,7 +2627412,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20909079_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-браво-деликатес-с-пуешки-бут-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2628580,7 +2627454,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_09701733_P.jpg",
       "product_id": "kaufland-червени-ябълки",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2628696,7 +2627570,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/511_00108989?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pom-bar-картофени-мечета-различни-вкусове-80g-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-23",
       "price_history": [
         {
@@ -2628757,7 +2627631,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20953500_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bergader-синьо-сирене-80g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-09-20",
       "price_history": [
         {
@@ -2628942,7 +2627816,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8710448691709_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-remia-американски-сос-за-пържени-картофи-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2629030,7 +2627904,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20997604_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-реколта-зелеви-листа-1650g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2629075,7 +2627949,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20995643_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nello-прясно-сирене-от-краве-мляко-160g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2629120,7 +2627994,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/304_00063894_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ведраре-сирене-дунавия-от-краве-мляко-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2629237,7 +2628111,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20995642_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-carozzi-свежо-козе-сирене-различни-видове-160g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2629282,7 +2628156,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20974137_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-president-сирене-от-краве-мляко-400g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -2629359,7 +2628233,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00041980_P.jpg",
       "product_id": "kaufland-lacrima-сирене-екстра-от-краве-мляко-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2629483,7 +2628357,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800233070194_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-оризови-кръгчета-различни-вкусове-50g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2629528,7 +2628402,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800233070019_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-оризовки-различни-вкусове-120g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2629572,7 +2628446,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800233070897_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-био-оризови-бисквити-различни-вкусове-120g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2629656,7 +2628530,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20270069_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-derby-газирирана-напитка-спринт-3000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2629695,7 +2628569,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800208647857_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-етър-содена-питка-пълнозърнеста-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2629739,7 +2628613,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800226520453_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-саяна-прясно-мляко-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-07-27",
       "price_history": [
         {
@@ -2629802,7 +2628676,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5711953184833_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-milka-млечна-напитка-различни-видове-220g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2629857,7 +2628731,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800030760021_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ввв-плодова-напитка-различни-видове-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -2629941,7 +2628815,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20906848_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тиква-белена-1кг-бр-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2629985,7 +2628859,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20953196_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-светлина-меденки-с-конфитюр-избрани-вкусове-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630027,7 +2628901,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20788976_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-eisberg-гръцка-салата-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630069,7 +2628943,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02400355_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nova-brasilia-мляно-кафе-различни-видове-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-25",
       "price_history": [
         {
@@ -2630186,7 +2629060,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010602_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-нож-за-месо",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630225,7 +2629099,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4841676004352_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-belle-flora-пенлива-напитка-fragolino-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630262,7 +2629136,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_525018_S-A-Folienrollen-fuer-Vakuumierer-v01_-GQ00_FS_GL-KL_NFVP-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-фолио-за-вакуумиране-28-x-300-см-или-20-х-300-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630299,7 +2629173,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_544614_S-C-Tranchierbesteck-Niet-Griff-Best-KAT-Tranchiermesser-KAT-vs-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-прибор-за-хранене-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630336,7 +2629210,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800173807584_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-кафеварка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630373,7 +2629247,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_516827_S-A-Kaffeemuehle-Pastell-v01_-GQ00_BK_GL-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-кафемелачка-skme-180",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630410,7 +2629284,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4006406211077_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-k-gold-edition-кафе-на-зърна-различни-видове-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-01",
       "price_history": [
         {
@@ -2630479,7 +2629353,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/494_00095315?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nescafe-кафе-капсули-dolce-gusto-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2630580,7 +2629454,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20903248_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-esperanza-сокоизстисквачка-ekj002-500-w",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630617,7 +2629491,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010900_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-smart-месомелачка-gmg-119",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630654,7 +2629528,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8720389013188_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-l-or-barista-кафемашина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630691,7 +2629565,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800214630843_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-novosad-шпеков-салам-варено-пушен-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630728,7 +2629602,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00038890_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-кфм-шунка-различни-видове-160g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2630853,7 +2629727,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/238-21003293_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-маистор-цветко-суджук-и-луканка-манастирски-220g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630890,7 +2629764,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21000474_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-луканка-за-печене-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630927,7 +2629801,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800233070859_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-био-оризов-чипс-различни-вкусове-25g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2630964,7 +2629838,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20846387_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-оризов-чипс-пълнозърнест-италиански-босилек-60g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631001,7 +2629875,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20846385?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-оризов-чипс-гръцки-риган-60g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631038,7 +2629912,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800233070118_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-оризов-чипс-различни-вкусове-60g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631075,7 +2629949,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00090519_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pepsi-газирана-напитка-mango-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631112,7 +2629986,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800747002766_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pepsi-twist-газирана-напитка-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2631165,7 +2630039,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20715210_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pepsi-mirinda-7-up-газирана-напитка-различни-видове-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2631218,7 +2630092,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800747002261_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-mirinda-газирана-напитка-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631255,7 +2630129,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00067931_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-оризови-бисквити-с-бял-шоколад-50g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631292,7 +2630166,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800233071665_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-оризови-кръгчета-с-млечен-шоколад-50g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631329,7 +2630203,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800233070163_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-оризови-бисквити-с-млечен-шоколад-90g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631366,7 +2630240,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800233070156_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rice-up-оризови-бисквити-с-черен-шоколад-90g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631403,7 +2630277,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20271897_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-детска-газирана-плодова-напитка-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631440,7 +2630314,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21002626_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-white-ube-бонбони-с-кокос-манго-и-оризов-крисп-112g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631477,7 +2630351,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800051700020_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-горна-баня-минерална-вода-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2631650,7 +2630524,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8600102672291_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-tuborg-бира-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2631815,7 +2630689,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800069005827_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-шуменско-тъмно-пиво-5-3-vol-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631852,7 +2630726,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/7622202254178_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-milka-choco-кроасан-различни-вкусове-50g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2631889,7 +2630763,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800052309130_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-staropramen-бира-500g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2631982,7 +2630856,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_517404_S-A-WC-Buerste-Rundkopf-KAT-vs-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-livarno-четка-за-тоалетна",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632019,7 +2630893,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20285392_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
       "product_id": "kaufland-staropramen-бира-0-vol-330g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2632104,7 +2630978,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5997523328276_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nissin-soba-нудли-различни-видове-110g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632141,7 +2631015,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/527_00057625?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-smilegummi-желирани-бонбони-различни-видове-100g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632178,7 +2631052,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800747001264_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pepsi-mirinda-7-up-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2632247,7 +2631121,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20810985_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-mirinda-розов-греипфрут-2000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632284,7 +2631158,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/512_20604451?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-doritos-царевичен-чипс-различни-вкусове-160g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -2632353,7 +2631227,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800208230707_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-мемо-тулумбички-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -2632430,7 +2631304,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800008611300_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-навона-бисквити-с-фъстъчен-крем-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632467,7 +2631341,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20913324_P.jpg",
       "product_id": "kaufland-аеа-тунквани-сладки-сърца-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632504,7 +2631378,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010538_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-кухненски-помощници",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632541,7 +2631415,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21006559?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dilios-хавлия-варадеро-30-х-50-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632578,7 +2631452,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20886700_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-aea-сладки-kошнички-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632615,7 +2631489,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20975089-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pierre-cardin-хавлиена-кърпа-30-x-50-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632652,7 +2631526,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02801214_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ная-вафли-различни-видове-350g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -2632737,7 +2631611,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_548140_S-B-Obstkorb-Kunststoff-Good-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-купа-за-плодове-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632774,7 +2631648,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010711_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-нож-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632811,7 +2631685,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627900600_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-четка-и-поставка-за-тоалетна",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632848,7 +2631722,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20775591_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-селско-роле-200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632885,7 +2631759,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800173807317_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-буркан-350-мл-350g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632922,7 +2631796,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627780929_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-кутии-различни-видове-и-броики",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632959,7 +2631833,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010532_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-тава-за-пица",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2632996,7 +2631870,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20834610_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-agiva-homey-универсални-почистващи-кърпи",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633033,7 +2631907,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4105470028083_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-k-gold-edition-сладолед-различни-вкусове-318g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633070,7 +2631944,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5201004023360_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-caprice-шоколадови-пури-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-18",
       "price_history": [
         {
@@ -2633187,7 +2632061,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21009892_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-буркан-700-мл-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633224,7 +2632098,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5941608001837_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-papion-суха-храна-за-кучета-различни-видове-3000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2633309,7 +2632183,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_550387_S-A-Bowl-Design-klein-sas-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-купа",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633346,7 +2632220,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20956465-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тава-28-x-23-5-x-7-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633383,7 +2632257,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_21010494_P.jpg",
       "product_id": "kaufland-luigi-ferrero-форма-за-кекс",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633420,7 +2632294,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_523925_S-A-Brauseschlauch-175m-Kunststoff-Brauseschlauch-silber-v01_-XX1H_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-шлаух-за-душ",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633457,7 +2632331,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627766879_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-ръчен-шлаиф-или-шкурка-120-части",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633494,7 +2632368,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20852261_P.jpg",
       "product_id": "kaufland-mieszko-бонбони-sweet-secret-различни-вкусове-215g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633531,7 +2632405,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010688_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-буркан-1-л-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633568,7 +2632442,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21005795_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тандем-шпек-различни-видове-230g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633605,7 +2632479,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/325_00086440_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-коледна-погача-от-нашата-пекарна-770g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633642,7 +2632516,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20956462-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-тава-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633679,7 +2632553,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010545_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-форма-за-печене-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2633716,7 +2632590,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00092456_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-fairy-препарат-за-съдове-избрани-видове-1350g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2633873,7 +2632747,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8720181359156_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dove-душ-гел-различни-видове-450g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2633966,7 +2632840,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628198648_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-купа-или-чиния",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634003,7 +2632877,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800173808604_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-сладкарска-подложка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634040,7 +2632914,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628199720_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-препарат-против-мухъл",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634077,7 +2632951,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20976418_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-zewa-кухненска-ролка-wisch-weg-smart-двупластова",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634114,7 +2632988,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800209838735_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nucrema-какаов-крем-различни-видове-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2634223,7 +2633097,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_550399_S-A-Tasse-Design-2er-ts-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-чаши-2-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634260,7 +2633134,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_21010443_P.jpg",
       "product_id": "kaufland-luigi-ferrero-форма-за-блат",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634297,7 +2633171,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2807380000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-сланина-сухо-солена-паприкована",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634334,7 +2633208,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20283987?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lesieur-маионеза-мека-и-фина-710g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-11-16",
       "price_history": [
         {
@@ -2634387,7 +2633261,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800008161393_BG_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
       "product_id": "kaufland-quantum-червено-бяло-вино-или-розе-различни-сортове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2634488,7 +2633362,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010577_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-форма-за-кекс-или-мъфини",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634525,7 +2633399,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_21006657_P.jpg",
       "product_id": "kaufland-dilios-хавлия-варадеро-50-х-90-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634562,7 +2633436,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20891696_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-coca-cola-различни-видове-2640g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-06-29",
       "price_history": [
         {
@@ -2634647,7 +2633521,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3137610000797_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pyrex-тава-bake-enjoy-2-1-л-2100g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634684,7 +2633558,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20932504-P-4250601100470-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-k-classic-котешка-тоалетна-аромат-на-лавандула-8000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634721,7 +2633595,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2830330000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-кестени",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634758,7 +2633632,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_521362_S-B-Servierplatte-Bambus-FSC-v01_-XX1H_FS_GL-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-дъска-за-сервиране-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634795,7 +2633669,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4006344816938_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-коледна-чаша-380-мл-380g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634832,7 +2633706,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010812_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-термос",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634869,7 +2633743,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8000130898654_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pierre-cardin-чорапи-39-46",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634906,7 +2633780,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/CZ20674096_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-винтове-или-дюбели-различни-видове",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634943,7 +2633817,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3137610000636_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pyrex-тава",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2634980,7 +2633854,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_506481_B-Frischhaltedosen-Set-17tlg-Good-KAT-v-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-комплект-кутии-17-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635017,7 +2633891,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20071095_P.jpg",
       "product_id": "kaufland-canti-prosecco-rose-doc-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635054,7 +2633928,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_552572_S-D-Rotwein-4er-Weisswein-4er-Sekt-4er-Wasserglaeser-4er-Good-SET-fs-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-чаши-за-вино-4-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635091,7 +2633965,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800162525697_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nature-of-agiva-тоалетна-вода-различни-видове-50g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635128,7 +2634002,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627794094_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-звездогаечни-ключове-8-части",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635165,7 +2634039,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20871214_P.jpg",
       "product_id": "kaufland-l-oreal-elseve-серум-glycolic-gloss-150g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635202,7 +2634076,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00111744_P.jpg",
       "product_id": "kaufland-perlino-пенливо-вино-prosecco-extra-dry-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635239,7 +2634113,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8410036009090_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-freixenet-пенливо-вино-различни-сортове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2635284,7 +2634158,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8410036800307_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-freixenet-пенливо-вино-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635321,7 +2634195,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21000477_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-касапско-мезе-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635358,7 +2634232,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_523942_S-C-Duschtuch-Fashion-Jacquard-550gsm-70x140cm-CO-VA-vs-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-хавлиена-кърпа-70-х-140-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635395,7 +2634269,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_540843_S-C-Badematte-Kurzflor-60x90cm-PES-vs-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-постелка-за-баня-60-х-90-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635432,7 +2634306,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/BG20916225-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-гумен-чук",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635469,7 +2634343,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3426470281751_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pyrex-форма-за-печене-cook-store-3-2-л-3200g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635506,7 +2634380,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3614002117573_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pierre-cardin-боксер-m-xxl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635543,7 +2634417,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_523263_S-B-FIX01-Etagere-Metall-KAT-et-v01_-XX1A_FS_GL-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-поставка-за-сладкиши",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635580,7 +2634454,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010555_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-тиган-за-палачинки",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635617,7 +2634491,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_523926_Handbrause-LED-Good-B-Handbrause-Temperatur-Farbwechsel-weiss-v01_-XX1H_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-душ-слушалка-хром",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635654,7 +2634528,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00099108_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-lindt-lindor-шоколадови-бонбони-различни-видове-337g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2635787,7 +2634661,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20772890?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-zubrowka-водка-biala-40-vol-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635824,7 +2634698,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800173807638_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-касерола",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635861,7 +2634735,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00107565_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-korten-червено-или-бяло-вино-различни-сортове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2635898,7 +2634772,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5099873020067_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-finlandia-водка-30-vol-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2635943,7 +2634817,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20769447_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-highland-queen-шотландско-уиски-40-vol-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -2636028,7 +2634902,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00107566_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-korten-бяло-вино-шардоне-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636065,7 +2634939,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_524991_S-C-Auflaufform-Steinzeug-glasiert-KAT-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-съд-за-печене-форми-за-печене-6-бр",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636102,7 +2634976,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800173807645_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-тиган-уок-тиган-ø24-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636139,7 +2635013,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627218293_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-универсално-менгеме",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636176,7 +2635050,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627486876_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-гедоре-3-8-13-части",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636213,7 +2635087,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800173804682_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-тиган",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636250,7 +2635124,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21006559-3?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-dilios-хавлия-варадеро-70-х-140-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636287,7 +2635161,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/7804304000093_BG_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
       "product_id": "kaufland-errazuriz-estate-червено-или-бяло-вино-избрани-сортове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636324,7 +2635198,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/7804304104715_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-errazuriz-estate-бяло-вино-совиньон-блан-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636361,7 +2635235,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20889105_P.jpg",
       "product_id": "kaufland-valdo-пенливо-вино-aquarius-бяло-или-розе-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-27",
       "price_history": [
         {
@@ -2636406,7 +2635280,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_524322_S-A-Etagere-Porzellan-3-stufig-Best-kg-v01_-XX1H_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-поднос",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636443,7 +2635317,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20997697_P.jpg",
       "product_id": "kaufland-soft-прах-различни-видове-105-пранета",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636480,7 +2635354,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/01900241_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-martini-asti-пенливо-вино-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636517,7 +2635391,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00139976_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-martini-пенливо-вино-prosecco-розе-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636554,7 +2635428,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/FY21_MARTINI_Brutt_IPX_750ml?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-martini-brut-пенливо-вино-различни-сортове-750g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636591,7 +2635465,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/BG20674375-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-макара-удължител-с-разклонител-5-м",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636628,7 +2635502,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20950442-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-adidas-шапка-с-козирка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636665,7 +2635539,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010836_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-грил-тиган",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636702,7 +2635576,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3121040087633_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-rowenta-сешоар-cv1801",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636739,7 +2635613,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20992756_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bolci-шоколадови-бонбони-метална-кутия-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636776,7 +2635650,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20999053_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-jagermeister-ликьор-35-vol-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636813,7 +2635687,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_522791_S-A-Crepemaker-v01_-GQ00_FS_EU-KL_NFVP-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-плоча-за-палачинки-scm-1500",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636850,7 +2635724,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010867_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-smart-тостер-gmg-113",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636887,7 +2635761,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010418_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-smart-електрическа-кана-gmg-111",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636924,7 +2635798,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20950445-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-adidas-мека-шапка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636961,7 +2635835,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367677922_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-adidas-тениска-s-ххl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2636998,7 +2635872,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21013728-NEO-SI-2248?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-neo-ютия-si-2248",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637035,7 +2635909,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010779_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-дълбок-тиган",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637072,7 +2635946,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800173804736_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-тенджера",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637109,7 +2635983,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2823340000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-димитър-маджаров-бабек-от-свежата-витрина",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637146,7 +2636020,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_523932_S-A-Duscheckregal-Teleskop-KAT-vs-v01_-XX1A_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-livarno-етанжерка-за-баня-3-рафта",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637183,7 +2636057,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_545261_V01_-DA00_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-акумулаторно-зарядно-устроиство-2-4-a-plg-20",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637220,7 +2636094,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20950441-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-adidas-спортен-сак-24-x-49-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637257,7 +2636131,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20890859_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-black-bush-ирландско-уиски-40-vol-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637294,7 +2636168,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/567_20660255_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-black-bush-ирландско-уиски-различни-видове-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637331,7 +2636205,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20950439-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-adidas-спортен-панталон-m-xxl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637368,7 +2636242,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20950447-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-adidas-спортен-клин-s-xl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637516,7 +2636390,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20950440-P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-adidas-раница-50-x-31-см",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637627,7 +2636501,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_21006561_P.jpg",
       "product_id": "kaufland-dilios-халат-варадеро-s-xl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637664,7 +2636538,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010070_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-smart-блендер-gmg-115",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637701,7 +2636575,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367679452_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-calvin-klein-боксер-m-xxl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637738,7 +2636612,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367677984_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-adidas-спортен-панталон-s-ххl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637775,7 +2636649,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627998843_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-ударна-бормашина-psbm-750",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637849,7 +2636723,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_522789_S-A-Doppel-Waffeleisen-v01_-GQ00_FS_EU-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-двоен-гофретник-sdw-1700",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2637886,7 +2636760,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8720689024846_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-philips-самобръсначка-s1134-00",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2638071,7 +2636945,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20294380_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-gentleman-jack-tennessee-уиски-40-vol-700g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2638367,7 +2637241,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20847598-P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-emporio-armani-тениска-m-xxl",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2638449,7 +2637323,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/788_00111353_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-muhler-bravissimo-мултикукър-bmc533-mlc-502",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2638560,7 +2637434,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010818_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-smart-контактен-грил-gmg-117",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2638708,7 +2637582,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21013726_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-neo-кухненски-робот-km-5l1000",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2638745,7 +2637619,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/BG20978070-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-silvercrest-фритюрник-с-горещ-въздух-shf-1800",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2638791,7 +2637665,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20988479_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-лесно-протеинова-пуешка-супа-с-нахут-и-спанак-350g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-21",
       "price_history": [
         {
@@ -2639092,7 +2637966,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/273_20603407_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-italpizza-пица-numero-uno-прошуто-и-гъби",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639134,7 +2638008,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20814018_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-greno-сок-ябълка-праскова-и-каисия",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639178,7 +2638052,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20814019_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-greno-сок-ябълка-банан-и-лимон",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639222,7 +2638096,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/323_2020932895_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-riceup-оризовки-паприка",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639266,7 +2638140,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/323_2020932893_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-riceup-оризовки-риган",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639308,7 +2638182,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20627084_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-xixo-студен-чаи-круша",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639345,7 +2638219,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5711953184857_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-milka-млечна-напитка-карамел",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639387,7 +2638261,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": true,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5711953184840_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-milka-млечна-напитка-лешник",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639429,7 +2638303,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20837891?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ввв-плодова-напитка-ананас",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639471,7 +2638345,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00057316_P.jpg",
       "product_id": "kaufland-remia-сос-дресинг-горчица-мед-и-копър-250g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639508,7 +2638382,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20940396_P-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-alpro-напитка-на-растителна-основа-матча-и-кокос",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639550,7 +2638424,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_21001201_P.jpg",
       "product_id": "kaufland-remia-сос-doubleshot-duke-лютив-меден",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639592,7 +2638466,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20724321_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-remia-чеснов-дресинг",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639634,7 +2638508,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20685394_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-remia-сос-дресинг-мед-и-горчица",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639671,7 +2638545,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065781916_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-sugar-free-вафла-лимон-24g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639708,7 +2638582,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20835344_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-xixo-газирана-напитка-тути-фрути",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639745,7 +2638619,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/5999571052271_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-xixo-газирана-напитка-розова-лимонада",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639782,7 +2638656,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20781915_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-детска-газирана-напитка-sonic",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639819,7 +2638693,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20781914_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-детска-газирана-напитка-lol-ябълкова-лимонада",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639856,7 +2638730,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065781930_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-sugar-free-вафла-какао-24g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639893,7 +2638767,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065784337_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-чудо-тунквана-вафла-без-захар-38g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639930,7 +2638804,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20986610_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-загорка-бира-резерва-5-5-vol-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2639967,7 +2638841,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065711227_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-sweet-plus-домашни-бисквити-140g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2640004,7 +2638878,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800065711241_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-sweet-plus-бисквити-локумки",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2640041,7 +2638915,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4017100211003_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bahlsen-бисквити-first-class",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2640078,7 +2638952,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4017100219900_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bahlsen-waffeletten-вафли-пурички",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2640115,7 +2638989,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8710448595175_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-remia-барбекю-сос-black-jack",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2640152,7 +2639026,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800162525703_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-nature-of-agiva-тоалетна-вода-50g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2640189,7 +2639063,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20074201_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-finlandia-водка-lime",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2640226,7 +2639100,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02200640_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-finlandia-водка-cranberry",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2640263,7 +2639137,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20074200_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-finlandia-водка-redberry",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2640300,7 +2639174,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20829973_P.jpg",
       "product_id": "kaufland-valdo-aquarius-розе-brut",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2640337,7 +2639211,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20889106_P.jpg",
       "product_id": "kaufland-valdo-aquarius-розе",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-22",
       "price_history": [
         {
@@ -2640352,112 +2639226,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 9.99,
       "lowest_price_date": "2026-12-22",
       "avg_price": 9.99
-    },
-    {
-      "name": "Мандарини",
-      "store": "Kaufland",
-      "emoji": "🥦",
-      "category": "vegetable",
-      "weight_raw": null,
-      "weight_grams": null,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 7,
-      "diet_tags": [],
-      "macros": {
-        "kcal": 53,
-        "p": 0.8,
-        "f": 0.3,
-        "c": 13
-      },
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00015669E_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "product_id": "kaufland-мандарини",
-      "last_seen": "2026-12-25",
-      "first_seen": "2026-04-20",
-      "price_history": [
-        {
-          "date": "2026-04-20",
-          "store": "Kaufland",
-          "price": 2.29,
-          "price_eur": 1.17,
-          "old_price": 3.99,
-          "discount_pct": 43
-        },
-        {
-          "date": "2026-10-19",
-          "store": "Kaufland",
-          "price": 1.49,
-          "price_eur": 0.76,
-          "old_price": 2.99,
-          "discount_pct": 50
-        },
-        {
-          "date": "2026-11-02",
-          "store": "Kaufland",
-          "price": 1.39,
-          "price_eur": 0.71,
-          "old_price": 2.99,
-          "discount_pct": 54
-        },
-        {
-          "date": "2026-11-12",
-          "store": "Kaufland",
-          "price": 1.29,
-          "price_eur": 0.66,
-          "old_price": 2.99,
-          "discount_pct": 57
-        },
-        {
-          "date": "2026-11-23",
-          "store": "Kaufland",
-          "price": 0.95,
-          "price_eur": 0.49,
-          "old_price": 2.19,
-          "discount_pct": 57
-        },
-        {
-          "date": "2026-12-07",
-          "store": "Kaufland",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 2.19,
-          "discount_pct": 55
-        },
-        {
-          "date": "2026-12-14",
-          "store": "Kaufland",
-          "price": 0.85,
-          "price_eur": 0.43,
-          "old_price": 2.19,
-          "discount_pct": 61
-        },
-        {
-          "date": "2026-12-21",
-          "store": "Kaufland",
-          "price": 4.75,
-          "price_eur": 2.43,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-24",
-          "store": "Kaufland",
-          "price": 0.79,
-          "price_eur": 0.4,
-          "old_price": 2.19,
-          "discount_pct": 64
-        }
-      ],
-      "lowest_price": 0.79,
-      "lowest_price_date": "2026-12-24",
-      "avg_price": 1.64
     },
     {
       "name": "Davidoff Разтворимо кафе",
@@ -2640776,7 +2639544,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627640537_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-комплект-планери",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-24",
       "price_history": [
         {
@@ -2641109,7 +2639877,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/a_521197_S-B-Schimmelentferner-1-l-und-Schimmel-Flecken-Blocker-400ml-KL-v01_-XX1H_FS_BG-KL_NFVP?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-препарат-против-мухъл-2",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-24",
       "price_history": [
         {
@@ -2641220,7 +2639988,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/21010466_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-luigi-ferrero-форма-за-мъфини",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-24",
       "price_history": [
         {
@@ -2641257,7 +2640025,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627991608_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-завеса-за-баня",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-24",
       "price_history": [
         {
@@ -2641294,7 +2640062,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20948538-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-pierre-cardin-мъжки-чорапи",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-24",
       "price_history": [
         {
@@ -2641331,7 +2640099,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/CZ20674094_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-parkside-дюбели",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-24",
       "price_history": [
         {
@@ -2641368,7 +2640136,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628107275_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-livarno-постелка-за-баня",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-24",
       "price_history": [
         {
@@ -2641405,7 +2640173,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20950434-P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-adidas-мъжка-тениска",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-24",
       "price_history": [
         {
@@ -2641442,7 +2640210,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367677960_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-adidas-спортен-панталон",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-12-24",
       "price_history": [
         {
@@ -2642897,7 +2641665,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/02100570B_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
       "product_id": "kaufland-jameson-ирландско-уиски-1000g",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -2643008,6 +2641776,2165 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 12.79,
       "lowest_price_date": "2026-10-05",
       "avg_price": 22.07
+    },
+    {
+      "name": "Бейби спанак",
+      "store": "Lidl",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": "125 g",
+      "weight_grams": 125,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 9,
+      "diet_tags": [
+        "mediterranean",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 23,
+        "p": 2.9,
+        "f": 0.4,
+        "c": 3.6
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpecedfbd83d454bd5b8fdc11f45ae6627.png",
+      "product_id": "lidl-беиби-спанак-125g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.19,
+          "price_eur": 0.61,
+          "old_price": 1.53,
+          "discount_pct": 22
+        }
+      ],
+      "lowest_price": 1.19,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 1.19
+    },
+    {
+      "name": "Червен боб",
+      "store": "Lidl",
+      "emoji": "🫘",
+      "category": "legume",
+      "weight_raw": "400 g",
+      "weight_grams": 400,
+      "shelf_life": "1-2г",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": 9,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 139,
+        "p": 9,
+        "f": 0.5,
+        "c": 25
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp551e39cb25954eb4a0dda9a27919cdd2.png",
+      "product_id": "lidl-червен-боб-400g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.29,
+          "price_eur": 0.66,
+          "old_price": 1.84,
+          "discount_pct": 30
+        }
+      ],
+      "lowest_price": 1.29,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 1.29
+    },
+    {
+      "name": "Боровинки",
+      "store": "Lidl",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": "250 g",
+      "weight_grams": 250,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 9,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 57,
+        "p": 0.7,
+        "f": 0.3,
+        "c": 14
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp8688d2d1fae947db91667d6a8dd453e0.png",
+      "product_id": "lidl-боровинки-250g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-05-07",
+      "price_history": [
+        {
+          "date": "2026-05-07",
+          "store": "Lidl",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": 7.22,
+          "discount_pct": 31
+        },
+        {
+          "date": "2026-05-31",
+          "store": "Lidl",
+          "price": 4.67,
+          "price_eur": 2.39,
+          "old_price": 7.22,
+          "discount_pct": 35
+        },
+        {
+          "date": "2026-06-14",
+          "store": "Lidl",
+          "price": 1.94,
+          "price_eur": 0.99,
+          "old_price": 3.5,
+          "discount_pct": 45
+        },
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 7.02,
+          "price_eur": 3.59,
+          "old_price": 10.93,
+          "discount_pct": 36
+        },
+        {
+          "date": "2026-11-08",
+          "store": "Lidl",
+          "price": 1.69,
+          "price_eur": 0.86,
+          "old_price": 2.25,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-11-15",
+          "store": "Lidl",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": 2.29,
+          "discount_pct": 22
+        },
+        {
+          "date": "2026-11-22",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-29",
+          "store": "Lidl",
+          "price": 1.95,
+          "price_eur": 1.0,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-02",
+          "store": "Lidl",
+          "price": 5.89,
+          "price_eur": 3.01,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-16",
+          "store": "Lidl",
+          "price": 1.89,
+          "price_eur": 0.97,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 3.59,
+          "price_eur": 1.84,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.69,
+      "lowest_price_date": "2026-11-08",
+      "avg_price": 3.28
+    },
+    {
+      "name": "Пуешки или пилешки гърди XXL",
+      "store": "Lidl",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "400 g",
+      "weight_grams": 400,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 9,
+      "diet_tags": [
+        "high_protein",
+        "keto"
+      ],
+      "macros": {
+        "kcal": 165,
+        "p": 31,
+        "f": 3.6,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpde6c6912eebe4a12ae42fc4e1f269f3d.png",
+      "product_id": "lidl-пуешки-или-пилешки-гърди-xxl-400g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": 6.29,
+          "discount_pct": 21
+        }
+      ],
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 4.99
+    },
+    {
+      "name": "Зелен грах",
+      "store": "Lidl",
+      "emoji": "🫘",
+      "category": "legume",
+      "weight_raw": "450 g",
+      "weight_grams": 450,
+      "shelf_life": "1-2г",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": 7,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 81,
+        "p": 5.4,
+        "f": 0.4,
+        "c": 14
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": true,
+      "image": "https://www.lidl.bg/assets/gcp7106c778213f4d698f660fb9e82d50f1.png",
+      "product_id": "lidl-зелен-грах-450g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-10-25",
+      "price_history": [
+        {
+          "date": "2026-10-25",
+          "store": "Lidl",
+          "price": 1.49,
+          "price_eur": 0.76,
+          "old_price": 2.04,
+          "discount_pct": 27
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 0.89,
+          "price_eur": 0.46,
+          "old_price": 1.19,
+          "discount_pct": 25
+        }
+      ],
+      "lowest_price": 0.89,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 1.19
+    },
+    {
+      "name": "Картофена салата",
+      "store": "Lidl",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": "1 kg",
+      "weight_grams": 1000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 7,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 77,
+        "p": 2,
+        "f": 0.1,
+        "c": 17
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp3b66ef20f6f946c8a690525eb6529258.png",
+      "product_id": "lidl-картофена-салата-1000g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-06-14",
+      "price_history": [
+        {
+          "date": "2026-06-14",
+          "store": "Lidl",
+          "price": 4.67,
+          "price_eur": 2.39,
+          "old_price": 6.49,
+          "discount_pct": 28
+        },
+        {
+          "date": "2026-07-12",
+          "store": "Lidl",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-18",
+          "store": "Lidl",
+          "price": 2.49,
+          "price_eur": 1.27,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.39,
+          "price_eur": 1.22,
+          "old_price": 3.32,
+          "discount_pct": 28
+        }
+      ],
+      "lowest_price": 2.39,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 3.36
+    },
+    {
+      "name": "Мандарини",
+      "store": "Kaufland",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": "2,3 кг",
+      "weight_grams": 2300,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 7,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 53,
+        "p": 0.8,
+        "f": 0.3,
+        "c": 13
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/Clementinen_23_kg-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-мандарини-2300g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-04-20",
+      "price_history": [
+        {
+          "date": "2026-04-20",
+          "store": "Kaufland",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": 3.99,
+          "discount_pct": 43
+        },
+        {
+          "date": "2026-10-19",
+          "store": "Kaufland",
+          "price": 1.49,
+          "price_eur": 0.76,
+          "old_price": 2.99,
+          "discount_pct": 50
+        },
+        {
+          "date": "2026-11-02",
+          "store": "Kaufland",
+          "price": 1.39,
+          "price_eur": 0.71,
+          "old_price": 2.99,
+          "discount_pct": 54
+        },
+        {
+          "date": "2026-11-12",
+          "store": "Kaufland",
+          "price": 1.29,
+          "price_eur": 0.66,
+          "old_price": 2.99,
+          "discount_pct": 57
+        },
+        {
+          "date": "2026-11-23",
+          "store": "Kaufland",
+          "price": 0.95,
+          "price_eur": 0.49,
+          "old_price": 2.19,
+          "discount_pct": 57
+        },
+        {
+          "date": "2026-12-07",
+          "store": "Kaufland",
+          "price": 0.99,
+          "price_eur": 0.51,
+          "old_price": 2.19,
+          "discount_pct": 55
+        },
+        {
+          "date": "2026-12-14",
+          "store": "Kaufland",
+          "price": 0.85,
+          "price_eur": 0.43,
+          "old_price": 2.19,
+          "discount_pct": 61
+        },
+        {
+          "date": "2026-12-21",
+          "store": "Kaufland",
+          "price": 4.75,
+          "price_eur": 2.43,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Kaufland",
+          "price": 0.79,
+          "price_eur": 0.4,
+          "old_price": 2.19,
+          "discount_pct": 64
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Kaufland",
+          "price": 4.75,
+          "price_eur": 2.43,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 0.79,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 1.95
+    },
+    {
+      "name": "Печени свински уши",
+      "store": "Lidl",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "400 g",
+      "weight_grams": 400,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 6,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 242,
+        "p": 27,
+        "f": 14,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpf78f7178a74d4f60a2ff8ef6c19fcc46.png",
+      "product_id": "lidl-печени-свински-уши-400g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.49,
+          "price_eur": 1.27,
+          "old_price": 3.47,
+          "discount_pct": 28
+        }
+      ],
+      "lowest_price": 2.49,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 2.49
+    },
+    {
+      "name": "Свински врат без кост",
+      "store": "Lidl",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "2.8 kg",
+      "weight_grams": 2800,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 6,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 242,
+        "p": 27,
+        "f": 14,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpd315f96c905c421eb971ee6cfc04ed48.png",
+      "product_id": "lidl-свински-врат-без-кост-2800g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-04-14",
+      "price_history": [
+        {
+          "date": "2026-04-14",
+          "store": "Lidl",
+          "price": 6.79,
+          "price_eur": 3.47,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-12",
+          "store": "Lidl",
+          "price": 3.98,
+          "price_eur": 2.03,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 3.98,
+      "lowest_price_date": "2026-12-12",
+      "avg_price": 5.38
+    },
+    {
+      "name": "Руска салата",
+      "store": "Lidl",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": "400 g",
+      "weight_grams": 400,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpb105aaa608d44447bdc4dc6aee2f7e28.png",
+      "product_id": "lidl-руска-салата-400g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 0.69,
+          "price_eur": 0.35,
+          "old_price": 1.43,
+          "discount_pct": 52
+        }
+      ],
+      "lowest_price": 0.69,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 0.69
+    },
+    {
+      "name": "Готварска сметана UHT",
+      "store": "Lidl",
+      "emoji": "🥛",
+      "category": "dairy",
+      "weight_raw": "200 ml",
+      "weight_grams": 200,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpfbc4d98b6b3d49c39866ff1728745a1d.png",
+      "product_id": "lidl-готварска-сметана-uht-200g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 0.75,
+          "price_eur": 0.38,
+          "old_price": 1.02,
+          "discount_pct": 26
+        }
+      ],
+      "lowest_price": 0.75,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 0.75
+    },
+    {
+      "name": "Италиански салатен микс",
+      "store": "Lidl",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": "125 g",
+      "weight_grams": 125,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp9ff9a6b1617a4b6cbb805b4cf3765ff0.png",
+      "product_id": "lidl-италиански-салатен-микс-125g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.19,
+          "price_eur": 0.61,
+          "old_price": 1.53,
+          "discount_pct": 22
+        }
+      ],
+      "lowest_price": 1.19,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 1.19
+    },
+    {
+      "name": "Слънчогледово масло",
+      "store": "Lidl",
+      "emoji": "🫒",
+      "category": "fat",
+      "weight_raw": "1 l",
+      "weight_grams": 1000,
+      "shelf_life": "1-2г",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": 5,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 584,
+        "p": 21,
+        "f": 51,
+        "c": 20
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpaa5152b9184a45deb8f2f046d47bd75b.png",
+      "product_id": "lidl-слънчогледово-масло-1000g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-05-07",
+      "price_history": [
+        {
+          "date": "2026-05-07",
+          "store": "Lidl",
+          "price": 3.11,
+          "price_eur": 1.59,
+          "old_price": 3.89,
+          "discount_pct": 20
+        },
+        {
+          "date": "2026-06-07",
+          "store": "Lidl",
+          "price": 13.28,
+          "price_eur": 6.79,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 3.11,
+          "price_eur": 1.59,
+          "old_price": 3.89,
+          "discount_pct": 20
+        },
+        {
+          "date": "2026-08-02",
+          "store": "Lidl",
+          "price": 2.39,
+          "price_eur": 1.22,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-09",
+          "store": "Lidl",
+          "price": 11.44,
+          "price_eur": 5.85,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-23",
+          "store": "Lidl",
+          "price": 2.79,
+          "price_eur": 1.43,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-09-20",
+          "store": "Lidl",
+          "price": 1.42,
+          "price_eur": 0.73,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-11",
+          "store": "Lidl",
+          "price": 1.59,
+          "price_eur": 0.81,
+          "old_price": 1.78,
+          "discount_pct": 11
+        },
+        {
+          "date": "2026-11-29",
+          "store": "Lidl",
+          "price": 1.42,
+          "price_eur": 0.73,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 2.79,
+          "price_eur": 1.43,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-16",
+          "store": "Lidl",
+          "price": 7.29,
+          "price_eur": 3.73,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.22,
+          "price_eur": 0.62,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.22,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 4.32
+    },
+    {
+      "name": "Черни маслини",
+      "store": "Lidl",
+      "emoji": "🫒",
+      "category": "fat",
+      "weight_raw": "350 g",
+      "weight_grams": 350,
+      "shelf_life": "1-2г",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": 5,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 115,
+        "p": 0.8,
+        "f": 11,
+        "c": 6
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp531bcb8881594ce8af5269fc3dddd808.png",
+      "product_id": "lidl-черни-маслини-350g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-08-23",
+      "price_history": [
+        {
+          "date": "2026-08-23",
+          "store": "Lidl",
+          "price": 2.28,
+          "price_eur": 1.17,
+          "old_price": 2.86,
+          "discount_pct": 20
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 3.49,
+          "price_eur": 1.78,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.25,
+          "price_eur": 1.15,
+          "old_price": 2.86,
+          "discount_pct": 21
+        }
+      ],
+      "lowest_price": 2.25,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 2.67
+    },
+    {
+      "name": "Сушени маслини Халкидики",
+      "store": "Lidl",
+      "emoji": "🫒",
+      "category": "fat",
+      "weight_raw": "200 g",
+      "weight_grams": 200,
+      "shelf_life": "1-2г",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": 5,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 115,
+        "p": 0.8,
+        "f": 11,
+        "c": 6
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp4a71a43cf63943c39272ea27b6a1fc4b.png",
+      "product_id": "lidl-сушени-маслини-халкидики-200g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.29,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 2.29
+    },
+    {
+      "name": "Български кашкавал БДС",
+      "store": "Lidl",
+      "emoji": "🥛",
+      "category": "dairy",
+      "weight_raw": "3 х 400 g",
+      "weight_grams": 1200,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 350,
+        "p": 25,
+        "f": 27,
+        "c": 1
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpa08feb1984124f8caed76b20708e6bf1.png",
+      "product_id": "lidl-български-кашкавал-бдс-1200g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-06-28",
+      "price_history": [
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 10.29,
+          "price_eur": 5.26,
+          "old_price": 11.99,
+          "discount_pct": 14
+        },
+        {
+          "date": "2026-08-02",
+          "store": "Lidl",
+          "price": 11.99,
+          "price_eur": 6.13,
+          "old_price": 23.98,
+          "discount_pct": 50
+        },
+        {
+          "date": "2026-08-30",
+          "store": "Lidl",
+          "price": 12.26,
+          "price_eur": 6.27,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-25",
+          "store": "Lidl",
+          "price": 10.12,
+          "price_eur": 5.17,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-08",
+          "store": "Lidl",
+          "price": 12.26,
+          "price_eur": 6.27,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 10.12,
+          "price_eur": 5.17,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 11.1,
+          "price_eur": 5.68,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 10.12,
+      "lowest_price_date": "2026-10-25",
+      "avg_price": 11.16
+    },
+    {
+      "name": "Пражка шунка",
+      "store": "Lidl",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "500 g",
+      "weight_grams": 500,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp45ff93a30b5d41d0abd3033b502c648f.png",
+      "product_id": "lidl-пражка-шунка-500g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-06-28",
+      "price_history": [
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 7.98,
+          "discount_pct": 27
+        },
+        {
+          "date": "2026-10-25",
+          "store": "Lidl",
+          "price": 12.79,
+          "price_eur": 6.54,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": 4.08,
+          "discount_pct": 27
+        }
+      ],
+      "lowest_price": 2.99,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 7.21
+    },
+    {
+      "name": "Кренвирши",
+      "store": "Lidl",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp4e6154db8f844ea9a6c51f1cfb929751.png",
+      "product_id": "lidl-кренвирши",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-06-28",
+      "price_history": [
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 2.91,
+          "price_eur": 1.49,
+          "old_price": 4.5,
+          "discount_pct": 35
+        },
+        {
+          "date": "2026-09-06",
+          "store": "Lidl",
+          "price": 1.59,
+          "price_eur": 0.81,
+          "old_price": 2.3,
+          "discount_pct": 31
+        },
+        {
+          "date": "2026-09-20",
+          "store": "Lidl",
+          "price": 5.09,
+          "price_eur": 2.6,
+          "old_price": 7.36,
+          "discount_pct": 31
+        },
+        {
+          "date": "2026-10-11",
+          "store": "Lidl",
+          "price": 1.15,
+          "price_eur": 0.59,
+          "old_price": 2.3,
+          "discount_pct": 50
+        },
+        {
+          "date": "2026-11-01",
+          "store": "Lidl",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": 5.11,
+          "discount_pct": 22
+        },
+        {
+          "date": "2026-11-08",
+          "store": "Lidl",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": 2.3,
+          "discount_pct": 22
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": 7.29,
+          "discount_pct": 32
+        }
+      ],
+      "lowest_price": 1.15,
+      "lowest_price_date": "2026-10-11",
+      "avg_price": 3.07
+    },
+    {
+      "name": "Луканков салам XXL",
+      "store": "Lidl",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "3 x 300 g",
+      "weight_grams": 900,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp347a4b9e6f6d4334ab8722064282ca8f.png",
+      "product_id": "lidl-луканков-салам-xxl-900g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 5.41,
+          "price_eur": 2.77,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 5.41,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 5.41
+    },
+    {
+      "name": "Саламурено сирене",
+      "store": "Lidl",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "1 kg",
+      "weight_grams": 1000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 3,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp0ca277c00d9f459b82cf253dc111a4ff.png",
+      "product_id": "lidl-саламурено-сирене-1000g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-04-20",
+      "price_history": [
+        {
+          "date": "2026-04-20",
+          "store": "Lidl",
+          "price": 10.74,
+          "price_eur": 5.49,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-04",
+          "store": "Lidl",
+          "price": 5.29,
+          "price_eur": 2.7,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": 7.69,
+          "discount_pct": 22
+        }
+      ],
+      "lowest_price": 5.29,
+      "lowest_price_date": "2026-10-04",
+      "avg_price": 7.34
+    },
+    {
+      "name": "Негазирана безалкохолна напитка Портокал",
+      "store": "Lidl",
+      "emoji": "🍞",
+      "category": "bread",
+      "weight_raw": "2 l",
+      "weight_grams": 2000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 2,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpd20b618274454bd096631845b6810f94.png",
+      "product_id": "lidl-негазирана-безалкохолна-напитка-портокал-2000g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.12,
+          "price_eur": 0.57,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.12,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 1.12
+    },
+    {
+      "name": "Негазирана безалкохолна напитка Горски плодове",
+      "store": "Lidl",
+      "emoji": "🍞",
+      "category": "bread",
+      "weight_raw": "2 l",
+      "weight_grams": 2000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 2,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp0108ef5dd87446d89ba4e117a02dea86.png",
+      "product_id": "lidl-негазирана-безалкохолна-напитка-горски-плодове-2000g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.12,
+          "price_eur": 0.57,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.12,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 1.12
+    },
+    {
+      "name": "Майонеза",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "200 g",
+      "weight_grams": 200,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpe4cb147442d643dcb9b9a1f8e8eb6935.png",
+      "product_id": "lidl-маионеза-200g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-06-28",
+      "price_history": [
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 4.28,
+          "discount_pct": 9
+        },
+        {
+          "date": "2026-08-23",
+          "store": "Lidl",
+          "price": 3.69,
+          "price_eur": 1.89,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-30",
+          "store": "Lidl",
+          "price": 4.49,
+          "price_eur": 2.3,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-09-27",
+          "store": "Lidl",
+          "price": 3.79,
+          "price_eur": 1.94,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-11",
+          "store": "Lidl",
+          "price": 0.75,
+          "price_eur": 0.38,
+          "old_price": 0.89,
+          "discount_pct": 16
+        },
+        {
+          "date": "2026-11-08",
+          "store": "Lidl",
+          "price": 3.59,
+          "price_eur": 1.84,
+          "old_price": 5.62,
+          "discount_pct": 36
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 4.49,
+          "price_eur": 2.3,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 0.65,
+          "price_eur": 0.33,
+          "old_price": 0.89,
+          "discount_pct": 27
+        }
+      ],
+      "lowest_price": 0.65,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 3.17
+    },
+    {
+      "name": "Пастет",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "150 g",
+      "weight_grams": 150,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp02812af98d0847c39b23a3f9cee4b445.jpg",
+      "product_id": "lidl-пастет-150g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-10-18",
+      "price_history": [
+        {
+          "date": "2026-10-18",
+          "store": "Lidl",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-08",
+          "store": "Lidl",
+          "price": 2.79,
+          "price_eur": 1.43,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-15",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 0.79,
+          "price_eur": 0.4,
+          "old_price": 1.02,
+          "discount_pct": 23
+        }
+      ],
+      "lowest_price": 0.79,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 1.84
+    },
+    {
+      "name": "Пролетни рулца",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "216 g",
+      "weight_grams": 216,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpc9521a2ac1e7436a833e3d3b3cbf836e.png",
+      "product_id": "lidl-пролетни-рулца-216g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-08-02",
+      "price_history": [
+        {
+          "date": "2026-08-02",
+          "store": "Lidl",
+          "price": 4.28,
+          "price_eur": 2.19,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-09-20",
+          "store": "Lidl",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.39,
+          "price_eur": 0.71,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.39,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 2.89
+    },
+    {
+      "name": "Паниран специалитет",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "250 g",
+      "weight_grams": 250,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpa27f5d40698f4152b3099afb3761ea01.png",
+      "product_id": "lidl-паниран-специалитет-250g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.49,
+          "price_eur": 0.76,
+          "old_price": 2.04,
+          "discount_pct": 27
+        }
+      ],
+      "lowest_price": 1.49,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 1.49
+    },
+    {
+      "name": "Газирана изворна вода",
+      "store": "Lidl",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": "6 х 1.5 l",
+      "weight_grams": 9000,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpcbaa6512e61c4478a0e4822b2676f40c.png",
+      "product_id": "lidl-газирана-изворна-вода-9000g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-07-26",
+      "price_history": [
+        {
+          "date": "2026-07-26",
+          "store": "Lidl",
+          "price": 2.46,
+          "price_eur": 1.26,
+          "old_price": 4.93,
+          "discount_pct": 50
+        },
+        {
+          "date": "2026-11-08",
+          "store": "Lidl",
+          "price": 0.25,
+          "price_eur": 0.13,
+          "old_price": 0.3,
+          "discount_pct": 17
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.68,
+          "price_eur": 0.86,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 0.25,
+      "lowest_price_date": "2026-11-08",
+      "avg_price": 1.46
+    },
+    {
+      "name": "Дзадзики",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "450 g",
+      "weight_grams": 450,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpd6e64b5261a6481ea2e7a6ef38c9285c.png",
+      "product_id": "lidl-дзадзики-450g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-04-14",
+      "price_history": [
+        {
+          "date": "2026-04-14",
+          "store": "Lidl",
+          "price": 3.29,
+          "price_eur": 1.68,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-07-12",
+          "store": "Lidl",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 4.99,
+          "discount_pct": 22
+        },
+        {
+          "date": "2026-07-26",
+          "store": "Lidl",
+          "price": 3.29,
+          "price_eur": 1.68,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-22",
+          "store": "Lidl",
+          "price": 1.68,
+          "price_eur": 0.86,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": 2.65,
+          "discount_pct": 25
+        }
+      ],
+      "lowest_price": 1.68,
+      "lowest_price_date": "2026-10-22",
+      "avg_price": 2.83
+    },
+    {
+      "name": "Мешена туршия",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "600 g",
+      "weight_grams": 600,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcpc9200cda48a94dd5bb7422b3444be3ad.png",
+      "product_id": "lidl-мешена-туршия-600g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": 3.06,
+          "discount_pct": 25
+        }
+      ],
+      "lowest_price": 2.29,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 2.29
+    },
+    {
+      "name": "Айвар",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "560 g",
+      "weight_grams": 560,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp41ec32bcf7254def88903cd69cef2b0f.png",
+      "product_id": "lidl-аивар-560g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-05-07",
+      "price_history": [
+        {
+          "date": "2026-05-07",
+          "store": "Lidl",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 5.98,
+          "discount_pct": 35
+        },
+        {
+          "date": "2026-07-26",
+          "store": "Lidl",
+          "price": 11.7,
+          "price_eur": 5.98,
+          "old_price": 23.39,
+          "discount_pct": 50
+        },
+        {
+          "date": "2026-09-27",
+          "store": "Lidl",
+          "price": 2.79,
+          "price_eur": 1.43,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-04",
+          "store": "Lidl",
+          "price": 5.98,
+          "price_eur": 3.06,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-11",
+          "store": "Lidl",
+          "price": 2.49,
+          "price_eur": 1.27,
+          "old_price": 2.99,
+          "discount_pct": 17
+        },
+        {
+          "date": "2026-11-22",
+          "store": "Lidl",
+          "price": 8.97,
+          "price_eur": 4.59,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 3.19,
+          "price_eur": 1.63,
+          "old_price": 4.59,
+          "discount_pct": 31
+        }
+      ],
+      "lowest_price": 2.49,
+      "lowest_price_date": "2026-10-11",
+      "avg_price": 5.57
+    },
+    {
+      "name": "Прошуто ди Парма",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "90 g",
+      "weight_grams": 90,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp2c1b1ce715a7439eaa8deb20ea5fcf72.png",
+      "product_id": "lidl-прошуто-ди-парма-90g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 3.45,
+          "price_eur": 1.76,
+          "old_price": 4.6,
+          "discount_pct": 25
+        }
+      ],
+      "lowest_price": 3.45,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 3.45
+    },
+    {
+      "name": "Тако сет",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "320 g",
+      "weight_grams": 320,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp58b9d540cd804727a0bdc2bdd9dbedc5.png",
+      "product_id": "lidl-тако-сет-320g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 3.49,
+          "price_eur": 1.78,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 3.49,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 3.49
+    },
+    {
+      "name": "Лютеница XXL",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "700 g",
+      "weight_grams": 700,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp8efee64b225a478c845e8c45ef0c1e4a.png",
+      "product_id": "lidl-лютеница-xxl-700g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-05-07",
+      "price_history": [
+        {
+          "date": "2026-05-07",
+          "store": "Lidl",
+          "price": 7.8,
+          "price_eur": 3.99,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-30",
+          "store": "Lidl",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-11-01",
+          "store": "Lidl",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 3.99,
+      "lowest_price_date": "2026-08-30",
+      "avg_price": 5.19
+    },
+    {
+      "name": "Промопакет",
+      "store": "Lidl",
+      "emoji": "🧹",
+      "category": "household",
+      "weight_raw": "580 g",
+      "weight_grams": 580,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp413186d5c6b64b62852f8d7347bd6c39.png",
+      "product_id": "lidl-промопакет-580g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-06-28",
+      "price_history": [
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 10.99,
+          "price_eur": 5.62,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-07-12",
+          "store": "Lidl",
+          "price": 11.44,
+          "price_eur": 5.85,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-23",
+          "store": "Lidl",
+          "price": 5.59,
+          "price_eur": 2.86,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-09-20",
+          "store": "Lidl",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-09-27",
+          "store": "Lidl",
+          "price": 5.62,
+          "price_eur": 2.87,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-18",
+          "store": "Lidl",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-25",
+          "store": "Lidl",
+          "price": 7.66,
+          "price_eur": 3.92,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 3.99,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 6.89
+    },
+    {
+      "name": "Шкембе и език",
+      "store": "Lidl",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "500 g",
+      "weight_grams": 500,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp0fc705ed473043c9b703e2a42bf6a46f.png",
+      "product_id": "lidl-шкембе-и-език-500g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 5.11,
+          "price_eur": 2.61,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 5.11,
+      "lowest_price_date": "2026-12-27",
+      "avg_price": 5.11
+    },
+    {
+      "name": "Кайсерован врат Тракия",
+      "store": "Lidl",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": "600 g",
+      "weight_grams": 600,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp5e51f794e51f4ba49eb57a47863fdbc7.png",
+      "product_id": "lidl-каисерован-врат-тракия-600g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-06",
+      "price_history": [
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 20.49,
+          "price_eur": 10.48,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 3.99,
+      "lowest_price_date": "2026-12-06",
+      "avg_price": 12.24
     }
   ]
 };
