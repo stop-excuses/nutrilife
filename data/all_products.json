@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:17:56.117083Z",
+  "generated_at": "2026-12-27T22:49:03.604521Z",
   "total_products": 63640,
   "products": [
     {
@@ -2643640,120 +2643640,6 @@
       "avg_price": 12.24
     },
     {
-      "name": "Мандарини",
-      "store": "Kaufland",
-      "emoji": "🥦",
-      "category": "vegetable",
-      "weight_raw": null,
-      "weight_grams": null,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 7,
-      "diet_tags": [],
-      "macros": {
-        "kcal": 53,
-        "p": 0.8,
-        "f": 0.3,
-        "c": 13
-      },
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00015669E_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "product_id": "kaufland-мандарини",
-      "last_seen": "2026-12-27",
-      "first_seen": "2026-04-20",
-      "price_history": [
-        {
-          "date": "2026-04-20",
-          "store": "Kaufland",
-          "price": 2.29,
-          "price_eur": 1.17,
-          "old_price": 3.99,
-          "discount_pct": 43
-        },
-        {
-          "date": "2026-10-19",
-          "store": "Kaufland",
-          "price": 1.49,
-          "price_eur": 0.76,
-          "old_price": 2.99,
-          "discount_pct": 50
-        },
-        {
-          "date": "2026-11-02",
-          "store": "Kaufland",
-          "price": 1.39,
-          "price_eur": 0.71,
-          "old_price": 2.99,
-          "discount_pct": 54
-        },
-        {
-          "date": "2026-11-12",
-          "store": "Kaufland",
-          "price": 1.29,
-          "price_eur": 0.66,
-          "old_price": 2.99,
-          "discount_pct": 57
-        },
-        {
-          "date": "2026-11-23",
-          "store": "Kaufland",
-          "price": 0.95,
-          "price_eur": 0.49,
-          "old_price": 2.19,
-          "discount_pct": 57
-        },
-        {
-          "date": "2026-12-07",
-          "store": "Kaufland",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 2.19,
-          "discount_pct": 55
-        },
-        {
-          "date": "2026-12-14",
-          "store": "Kaufland",
-          "price": 0.85,
-          "price_eur": 0.43,
-          "old_price": 2.19,
-          "discount_pct": 61
-        },
-        {
-          "date": "2026-12-21",
-          "store": "Kaufland",
-          "price": 4.75,
-          "price_eur": 2.43,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-24",
-          "store": "Kaufland",
-          "price": 0.79,
-          "price_eur": 0.4,
-          "old_price": 2.19,
-          "discount_pct": 64
-        },
-        {
-          "date": "2026-12-27",
-          "store": "Kaufland",
-          "price": 4.75,
-          "price_eur": 2.43,
-          "old_price": null,
-          "discount_pct": null
-        }
-      ],
-      "lowest_price": 0.79,
-      "lowest_price_date": "2026-12-24",
-      "avg_price": 1.95
-    },
-    {
       "name": "Газирана безалкохолна напитка",
       "store": "Lidl",
       "emoji": "🍞",
@@ -2643957,6 +2643843,122 @@
       "lowest_price": 0.29,
       "lowest_price_date": "2026-12-20",
       "avg_price": 2.02
+    },
+    {
+      "name": "Мандарини",
+      "store": "Kaufland",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": "2,3 кг",
+      "weight_grams": 2300,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 7,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 53,
+        "p": 0.8,
+        "f": 0.3,
+        "c": 13
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/Clementinen_23_kg-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-мандарини-2300g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-04-20",
+      "price_history": [
+        {
+          "date": "2026-04-20",
+          "store": "Kaufland",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": 3.99,
+          "discount_pct": 43
+        },
+        {
+          "date": "2026-10-19",
+          "store": "Kaufland",
+          "price": 1.49,
+          "price_eur": 0.76,
+          "old_price": 2.99,
+          "discount_pct": 50
+        },
+        {
+          "date": "2026-11-02",
+          "store": "Kaufland",
+          "price": 1.39,
+          "price_eur": 0.71,
+          "old_price": 2.99,
+          "discount_pct": 54
+        },
+        {
+          "date": "2026-11-12",
+          "store": "Kaufland",
+          "price": 1.29,
+          "price_eur": 0.66,
+          "old_price": 2.99,
+          "discount_pct": 57
+        },
+        {
+          "date": "2026-11-23",
+          "store": "Kaufland",
+          "price": 0.95,
+          "price_eur": 0.49,
+          "old_price": 2.19,
+          "discount_pct": 57
+        },
+        {
+          "date": "2026-12-07",
+          "store": "Kaufland",
+          "price": 0.99,
+          "price_eur": 0.51,
+          "old_price": 2.19,
+          "discount_pct": 55
+        },
+        {
+          "date": "2026-12-14",
+          "store": "Kaufland",
+          "price": 0.85,
+          "price_eur": 0.43,
+          "old_price": 2.19,
+          "discount_pct": 61
+        },
+        {
+          "date": "2026-12-21",
+          "store": "Kaufland",
+          "price": 4.75,
+          "price_eur": 2.43,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-24",
+          "store": "Kaufland",
+          "price": 0.79,
+          "price_eur": 0.4,
+          "old_price": 2.19,
+          "discount_pct": 64
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Kaufland",
+          "price": 4.75,
+          "price_eur": 2.43,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 0.79,
+      "lowest_price_date": "2026-12-24",
+      "avg_price": 1.95
     }
   ]
 }
