@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:17:49.242488Z",
+  "generated_at": "2026-12-27T21:17:56.117083Z",
   "total_products": 63640,
   "products": [
     {
@@ -738270,7 +738270,7 @@
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcpddc3755ca80c4412b436695117940123.png",
+      "image": "https://www.lidl.bg/assets/gcp22a180406afc489f878dd1a4f09cad06.png",
       "product_id": "lidl-сок-1000g",
       "last_seen": "2026-12-27",
       "first_seen": "2026-05-16",
@@ -738298,11 +738298,19 @@
           "price_eur": 1.35,
           "old_price": 3.57,
           "discount_pct": 26
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 3.19,
+          "price_eur": 1.63,
+          "old_price": 3.99,
+          "discount_pct": 20
         }
       ],
       "lowest_price": 2.55,
       "lowest_price_date": "2026-09-13",
-      "avg_price": 3.4
+      "avg_price": 3.34
     },
     {
       "name": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО ЛИВАДИЦА УНГАРИЯ",
@@ -2625020,7 +2625028,7 @@
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp5a12967a990e495589e6e81f5ec1392c.png",
+      "image": "https://www.lidl.bg/assets/gcp9af382cea08c47239caf7026a3f77c26.png",
       "product_id": "lidl-пшенично-брашно-1000g",
       "last_seen": "2026-12-27",
       "first_seen": "2026-06-14",
@@ -2625080,11 +2625088,19 @@
           "price_eur": 0.15,
           "old_price": 0.59,
           "discount_pct": 51
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 0.79,
+          "price_eur": 0.4,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.29,
       "lowest_price_date": "2026-12-20",
-      "avg_price": 1.35
+      "avg_price": 1.28
     },
     {
       "name": "Салам",
@@ -2625321,203 +2625337,6 @@
       "lowest_price": 5.11,
       "lowest_price_date": "2026-10-04",
       "avg_price": 6.07
-    },
-    {
-      "name": "Газирана безалкохолна напитка",
-      "store": "Lidl",
-      "emoji": "🍞",
-      "category": "bread",
-      "weight_raw": "330 ml",
-      "weight_grams": 330,
-      "shelf_life": "малотраен",
-      "is_food": true,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": 2,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://www.lidl.bg/assets/gcp3f9e34c53b7f47c78a2f7b81b91034fa.png",
-      "product_id": "lidl-газирана-безалкохолна-напитка-330g",
-      "last_seen": "2026-12-27",
-      "first_seen": "2026-05-16",
-      "price_history": [
-        {
-          "date": "2026-05-16",
-          "store": "Lidl",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-05-24",
-          "store": "Lidl",
-          "price": 3.89,
-          "price_eur": 1.99,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-06-07",
-          "store": "Lidl",
-          "price": 2.29,
-          "price_eur": 1.17,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-06-21",
-          "store": "Lidl",
-          "price": 4.99,
-          "price_eur": 2.55,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-06-28",
-          "store": "Lidl",
-          "price": 2.19,
-          "price_eur": 1.12,
-          "old_price": 2.89,
-          "discount_pct": 24
-        },
-        {
-          "date": "2026-07-05",
-          "store": "Lidl",
-          "price": 3.89,
-          "price_eur": 1.99,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-07-26",
-          "store": "Lidl",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-02",
-          "store": "Lidl",
-          "price": 2.19,
-          "price_eur": 1.12,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-08-23",
-          "store": "Lidl",
-          "price": 1.24,
-          "price_eur": 0.63,
-          "old_price": 1.56,
-          "discount_pct": 21
-        },
-        {
-          "date": "2026-08-30",
-          "store": "Lidl",
-          "price": 1.15,
-          "price_eur": 0.59,
-          "old_price": 1.56,
-          "discount_pct": 26
-        },
-        {
-          "date": "2026-09-06",
-          "store": "Lidl",
-          "price": 1.24,
-          "price_eur": 0.63,
-          "old_price": 1.56,
-          "discount_pct": 21
-        },
-        {
-          "date": "2026-09-13",
-          "store": "Lidl",
-          "price": 0.66,
-          "price_eur": 0.34,
-          "old_price": 1.02,
-          "discount_pct": 35
-        },
-        {
-          "date": "2026-09-27",
-          "store": "Lidl",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-04",
-          "store": "Lidl",
-          "price": 0.71,
-          "price_eur": 0.36,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-10-11",
-          "store": "Lidl",
-          "price": 1.17,
-          "price_eur": 0.6,
-          "old_price": 1.56,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-10-18",
-          "store": "Lidl",
-          "price": 1.24,
-          "price_eur": 0.63,
-          "old_price": 1.56,
-          "discount_pct": 21
-        },
-        {
-          "date": "2026-10-25",
-          "store": "Lidl",
-          "price": 1.65,
-          "price_eur": 0.84,
-          "old_price": 1.87,
-          "discount_pct": 12
-        },
-        {
-          "date": "2026-11-01",
-          "store": "Lidl",
-          "price": 1.24,
-          "price_eur": 0.63,
-          "old_price": 1.56,
-          "discount_pct": 21
-        },
-        {
-          "date": "2026-11-08",
-          "store": "Lidl",
-          "price": 1.15,
-          "price_eur": 0.59,
-          "old_price": 1.56,
-          "discount_pct": 26
-        },
-        {
-          "date": "2026-12-06",
-          "store": "Lidl",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": null,
-          "discount_pct": null
-        },
-        {
-          "date": "2026-12-20",
-          "store": "Lidl",
-          "price": 0.29,
-          "price_eur": 0.15,
-          "old_price": 0.5,
-          "discount_pct": 42
-        }
-      ],
-      "lowest_price": 0.29,
-      "lowest_price_date": "2026-12-20",
-      "avg_price": 2.05
     },
     {
       "name": "Универсална подправка",
@@ -2643933,6 +2643752,211 @@
       "lowest_price": 0.79,
       "lowest_price_date": "2026-12-24",
       "avg_price": 1.95
+    },
+    {
+      "name": "Газирана безалкохолна напитка",
+      "store": "Lidl",
+      "emoji": "🍞",
+      "category": "bread",
+      "weight_raw": "1.25 l",
+      "weight_grams": 1250,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 2,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://www.lidl.bg/assets/gcp5f9e6c7ff8d94a81a9fea6f6113da177.png",
+      "product_id": "lidl-газирана-безалкохолна-напитка-1250g",
+      "last_seen": "2026-12-27",
+      "first_seen": "2026-05-16",
+      "price_history": [
+        {
+          "date": "2026-05-16",
+          "store": "Lidl",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-05-24",
+          "store": "Lidl",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-06-07",
+          "store": "Lidl",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-06-21",
+          "store": "Lidl",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-06-28",
+          "store": "Lidl",
+          "price": 2.19,
+          "price_eur": 1.12,
+          "old_price": 2.89,
+          "discount_pct": 24
+        },
+        {
+          "date": "2026-07-05",
+          "store": "Lidl",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-07-26",
+          "store": "Lidl",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-02",
+          "store": "Lidl",
+          "price": 2.19,
+          "price_eur": 1.12,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-08-23",
+          "store": "Lidl",
+          "price": 1.24,
+          "price_eur": 0.63,
+          "old_price": 1.56,
+          "discount_pct": 21
+        },
+        {
+          "date": "2026-08-30",
+          "store": "Lidl",
+          "price": 1.15,
+          "price_eur": 0.59,
+          "old_price": 1.56,
+          "discount_pct": 26
+        },
+        {
+          "date": "2026-09-06",
+          "store": "Lidl",
+          "price": 1.24,
+          "price_eur": 0.63,
+          "old_price": 1.56,
+          "discount_pct": 21
+        },
+        {
+          "date": "2026-09-13",
+          "store": "Lidl",
+          "price": 0.66,
+          "price_eur": 0.34,
+          "old_price": 1.02,
+          "discount_pct": 35
+        },
+        {
+          "date": "2026-09-27",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-04",
+          "store": "Lidl",
+          "price": 0.71,
+          "price_eur": 0.36,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-10-11",
+          "store": "Lidl",
+          "price": 1.17,
+          "price_eur": 0.6,
+          "old_price": 1.56,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-10-18",
+          "store": "Lidl",
+          "price": 1.24,
+          "price_eur": 0.63,
+          "old_price": 1.56,
+          "discount_pct": 21
+        },
+        {
+          "date": "2026-10-25",
+          "store": "Lidl",
+          "price": 1.65,
+          "price_eur": 0.84,
+          "old_price": 1.87,
+          "discount_pct": 12
+        },
+        {
+          "date": "2026-11-01",
+          "store": "Lidl",
+          "price": 1.24,
+          "price_eur": 0.63,
+          "old_price": 1.56,
+          "discount_pct": 21
+        },
+        {
+          "date": "2026-11-08",
+          "store": "Lidl",
+          "price": 1.15,
+          "price_eur": 0.59,
+          "old_price": 1.56,
+          "discount_pct": 26
+        },
+        {
+          "date": "2026-12-06",
+          "store": "Lidl",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-20",
+          "store": "Lidl",
+          "price": 0.29,
+          "price_eur": 0.15,
+          "old_price": 0.5,
+          "discount_pct": 42
+        },
+        {
+          "date": "2026-12-27",
+          "store": "Lidl",
+          "price": 1.19,
+          "price_eur": 0.61,
+          "old_price": 1.56,
+          "discount_pct": 24
+        }
+      ],
+      "lowest_price": 0.29,
+      "lowest_price_date": "2026-12-20",
+      "avg_price": 2.02
     }
   ]
 }
