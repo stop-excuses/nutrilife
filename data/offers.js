@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-27T18:22:38.644810Z",
+  "generated_at": "2026-12-27T19:17:51.178982Z",
   "store_last_scraped": {
     "Billa": "2026-12-25",
     "Dar": "2026-12-25",
@@ -9,10 +9,10 @@ const OFFERS_DATA = {
     "T-Market": "2026-12-22"
   },
   "unavailable_stores": [],
-  "content_hash": "e9f72ad6358ca02d6d8e6bb63461c4d2",
-  "total_offers": 4128,
-  "promo_offers": 1447,
-  "assortment_offers": 2681,
+  "content_hash": "e8ec66a8e7b50be3c4f0998b01495d16",
+  "total_offers": 4229,
+  "promo_offers": 1539,
+  "assortment_offers": 2690,
   "stores": [
     "Billa",
     "Dar",
@@ -299,6 +299,89 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 8.99,
+      "new_price_eur": 4.6,
+      "old_price": 11.75,
+      "old_price_eur": 6.01,
+      "discount_pct": 23,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 17.98,
+      "price_per_kg_eur": 9.19,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 8.99,
+          "price_eur": 4.6,
+          "old_price": 11.75,
+          "old_price_eur": 6.01,
+          "discount_pct": 23,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 8.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-k-blue-bay-сьомга-филе-500g-2",
+      "weight_grams": 500,
+      "weight_raw": "4 x 125 г",
+      "name": "K-BLUE BAY Сьомга филе",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8595681101259_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 10,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "mediterranean"
+      ],
+      "macros": {
+        "kcal": 208,
+        "p": 20,
+        "f": 13,
+        "c": 0
+      },
+      "avg_price": 9.72,
+      "lowest_price": 8.99,
+      "lowest_price_date": "2026-11-02",
+      "price_history": [
+        [
+          "2026-09-07",
+          10.19,
+          11.75,
+          13
+        ],
+        [
+          "2026-10-08",
+          9.99,
+          11.75,
+          15
+        ],
+        [
+          "2026-11-02",
+          8.99,
+          11.75,
+          23
+        ]
+      ],
+      "price_seen_count": 3,
       "price_signal": "buy"
     },
     {
@@ -751,6 +834,89 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 9,
       "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.21,
+      "new_price_eur": 0.11,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 2.62,
+      "price_per_kg_eur": 1.34,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.21,
+          "price_eur": 0.11,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.21,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-с-бадемов-пълнеж-от-нашата-пекарна-80g",
+      "weight_grams": 80,
+      "weight_raw": "80 г",
+      "name": "Кроасан с бадемов пълнеж от нашата пекарна",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20822700_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "keto",
+        "mediterranean",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 579,
+        "p": 21,
+        "f": 49,
+        "c": 22
+      },
+      "avg_price": 0.2,
+      "lowest_price": 0.19,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-10-26",
+          0.21,
+          null,
+          null
+        ],
+        [
+          "2026-10-27",
+          0.19,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          0.21,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -4160,6 +4326,105 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.35,
+      "new_price_eur": 0.18,
+      "old_price": 0.51,
+      "old_price_eur": 0.26,
+      "discount_pct": 31,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 4.12,
+      "price_per_kg_eur": 2.11,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.35,
+          "price_eur": 0.18,
+          "old_price": 0.51,
+          "old_price_eur": 0.26,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.35,
+      "comparison_count": 1,
+      "product_id": "kaufland-веган-кроасан-с-пълнеж-каисия-85g",
+      "weight_grams": 85,
+      "weight_raw": "85 г",
+      "name": "Веган кроасан с пълнеж кайсия",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20132053C_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 48,
+        "p": 1.4,
+        "f": 0.4,
+        "c": 11
+      },
+      "avg_price": 0.52,
+      "lowest_price": 0.33,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-05-11",
+          0.78,
+          1.0,
+          22
+        ],
+        [
+          "2026-06-22",
+          0.88,
+          1.0,
+          12
+        ],
+        [
+          "2026-08-17",
+          0.45,
+          0.51,
+          12
+        ],
+        [
+          "2026-10-26",
+          0.35,
+          0.51,
+          31
+        ],
+        [
+          "2026-10-27",
+          0.33,
+          0.51,
+          35
+        ],
+        [
+          "2026-12-24",
+          0.35,
+          0.51,
+          31
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "good"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 1.65,
@@ -6282,6 +6547,122 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 0.79,
       "new_price_eur": 0.4,
+      "old_price": 2.19,
+      "old_price_eur": 1.12,
+      "discount_pct": 64,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland",
+        "Lidl"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.79,
+          "price_eur": 0.4,
+          "old_price": 2.19,
+          "old_price_eur": 1.12,
+          "discount_pct": 64,
+          "source_type": "promo"
+        },
+        {
+          "store": "Lidl",
+          "price": 0.99,
+          "price_eur": 0.51,
+          "old_price": 1.44,
+          "old_price_eur": 0.74,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.79,
+      "comparison_count": 2,
+      "product_id": "kaufland-мандарини",
+      "name": "Мандарини",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00015669E_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 53,
+        "p": 0.8,
+        "f": 0.3,
+        "c": 13
+      },
+      "avg_price": 1.95,
+      "lowest_price": 0.79,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-11-02",
+          1.39,
+          2.99,
+          54
+        ],
+        [
+          "2026-11-12",
+          1.29,
+          2.99,
+          57
+        ],
+        [
+          "2026-11-23",
+          0.95,
+          2.19,
+          57
+        ],
+        [
+          "2026-12-07",
+          0.99,
+          2.19,
+          55
+        ],
+        [
+          "2026-12-14",
+          0.85,
+          2.19,
+          61
+        ],
+        [
+          "2026-12-21",
+          4.75,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          0.79,
+          2.19,
+          64
+        ],
+        [
+          "2026-12-27",
+          4.75,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 10,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.79,
+      "new_price_eur": 0.4,
       "old_price": 1.29,
       "old_price_eur": 0.66,
       "discount_pct": 39,
@@ -7127,6 +7508,84 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.28,
+      "new_price_eur": 0.65,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 11.64,
+      "price_per_kg_eur": 5.95,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.28,
+          "price_eur": 0.65,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.28,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-с-песто-и-сушени-домати-110g",
+      "weight_grams": 110,
+      "weight_raw": "110 г",
+      "name": "Кроасан с песто и сушени домати",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/FR_Backwaren_20900010a_Pesto_20Mozzarella_20Croissant-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "macros": {
+        "kcal": 18,
+        "p": 0.9,
+        "f": 0.2,
+        "c": 3.9
+      },
+      "avg_price": 1.25,
+      "lowest_price": 1.18,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-10-26",
+          1.28,
+          null,
+          null
+        ],
+        [
+          "2026-10-27",
+          1.18,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          1.28,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -8093,6 +8552,76 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.99,
+      "new_price_eur": 1.02,
+      "old_price": 3.19,
+      "old_price_eur": 1.63,
+      "discount_pct": 38,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": 3.19,
+          "old_price_eur": 1.63,
+          "discount_pct": 38,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-краставици-клас-i",
+      "name": "Краставици Клас: I",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/09700105_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 15,
+        "p": 0.7,
+        "f": 0.1,
+        "c": 3.6
+      },
+      "avg_price": 1.89,
+      "lowest_price": 1.79,
+      "lowest_price_date": "2026-12-07",
+      "price_history": [
+        [
+          "2026-12-07",
+          1.79,
+          2.59,
+          31
+        ],
+        [
+          "2026-12-24",
+          1.99,
+          3.19,
+          38
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -9466,6 +9995,81 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 4.19,
+      "new_price_eur": 2.14,
+      "old_price": 5.09,
+      "old_price_eur": 2.6,
+      "discount_pct": 18,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 4.19,
+      "price_per_kg_eur": 2.14,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.19,
+          "price_eur": 2.14,
+          "old_price": 5.09,
+          "old_price_eur": 2.6,
+          "discount_pct": 18,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.19,
+      "comparison_count": 1,
+      "product_id": "kaufland-сирене-от-краве-мляко-от-свежата-витрина",
+      "name": "Сирене от краве мляко от свежата витрина",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01003040B_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "keto",
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "avg_price": 7.08,
+      "lowest_price": 4.19,
+      "lowest_price_date": "2026-10-08",
+      "price_history": [
+        [
+          "2026-06-09",
+          9.96,
+          11.89,
+          16
+        ],
+        [
+          "2026-10-08",
+          4.19,
+          5.09,
+          18
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 4.49,
       "new_price_eur": 2.3,
       "old_price": 5.99,
@@ -9626,127 +10230,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 5,
       "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 4.75,
-      "new_price_eur": 2.43,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-27",
-      "price_per_kg": 2.07,
-      "price_per_kg_eur": 1.06,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland",
-        "Lidl"
-      ],
-      "store_prices": [
-        {
-          "store": "Lidl",
-          "price": 0.99,
-          "price_eur": 0.51,
-          "old_price": 1.44,
-          "old_price_eur": 0.74,
-          "discount_pct": 31,
-          "source_type": "promo"
-        },
-        {
-          "store": "Kaufland",
-          "price": 4.75,
-          "price_eur": 2.43,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Lidl",
-      "best_price": 0.99,
-      "comparison_count": 2,
-      "product_id": "kaufland-мандарини-2300g",
-      "weight_grams": 2300,
-      "weight_raw": "2,3 кг",
-      "name": "Мандарини",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/Clementinen_23_kg-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 53,
-        "p": 0.8,
-        "f": 0.3,
-        "c": 13
-      },
-      "avg_price": 1.95,
-      "lowest_price": 0.79,
-      "lowest_price_date": "2026-12-24",
-      "price_history": [
-        [
-          "2026-11-02",
-          1.39,
-          2.99,
-          54
-        ],
-        [
-          "2026-11-12",
-          1.29,
-          2.99,
-          57
-        ],
-        [
-          "2026-11-23",
-          0.95,
-          2.19,
-          57
-        ],
-        [
-          "2026-12-07",
-          0.99,
-          2.19,
-          55
-        ],
-        [
-          "2026-12-14",
-          0.85,
-          2.19,
-          61
-        ],
-        [
-          "2026-12-21",
-          4.75,
-          null,
-          null
-        ],
-        [
-          "2026-12-24",
-          0.79,
-          2.19,
-          64
-        ],
-        [
-          "2026-12-27",
-          4.75,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 10,
-      "price_signal": "wait"
     },
     {
       "store": "Lidl",
@@ -12340,6 +12823,93 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 5.89,
+      "new_price_eur": 3.01,
+      "old_price": 7.41,
+      "old_price_eur": 3.79,
+      "discount_pct": 21,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 5.89,
+      "price_per_kg_eur": 3.01,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 5.89,
+          "price_eur": 3.01,
+          "old_price": 7.41,
+          "old_price_eur": 3.79,
+          "discount_pct": 21,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 5.89,
+      "comparison_count": 1,
+      "product_id": "kaufland-свински-гърди-от-свежата-витрина",
+      "name": "Свински гърди от свежата витрина",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/2800610000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 6,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 242,
+        "p": 27,
+        "f": 14,
+        "c": 0
+      },
+      "avg_price": 4.94,
+      "lowest_price": 3.89,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-10-29",
+          5.99,
+          7.41,
+          19
+        ],
+        [
+          "2026-11-23",
+          3.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-16",
+          3.89,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          5.89,
+          7.41,
+          21
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "wait"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 6.89,
@@ -12898,6 +13468,87 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 0.17,
+      "new_price_eur": 0.09,
+      "old_price": 0.25,
+      "old_price_eur": 0.13,
+      "discount_pct": 32,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 6.8,
+      "price_per_kg_eur": 3.48,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.17,
+          "price_eur": 0.09,
+          "old_price": 0.25,
+          "old_price_eur": 0.13,
+          "discount_pct": 32,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.17,
+      "comparison_count": 1,
+      "product_id": "kaufland-миникроасан-с-масло-25g",
+      "weight_grams": 25,
+      "weight_raw": "25 г",
+      "name": "Миникроасан с масло",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/9365_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 717,
+        "p": 0.9,
+        "f": 81,
+        "c": 0.1
+      },
+      "avg_price": 0.17,
+      "lowest_price": 0.16,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-10-26",
+          0.17,
+          0.25,
+          32
+        ],
+        [
+          "2026-10-27",
+          0.16,
+          0.25,
+          36
+        ],
+        [
+          "2026-12-24",
+          0.17,
+          0.25,
+          32
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 0.19,
       "new_price_eur": 0.1,
       "old_price": 0.23,
@@ -13086,6 +13737,198 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 7,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.31,
+      "new_price_eur": 0.16,
+      "old_price": 0.45,
+      "old_price_eur": 0.23,
+      "discount_pct": 31,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 5.64,
+      "price_per_kg_eur": 2.88,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.31,
+          "price_eur": 0.16,
+          "old_price": 0.45,
+          "old_price_eur": 0.23,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.31,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-с-24-масло-от-нашата-пекарна-55g",
+      "weight_grams": 55,
+      "weight_raw": "55 г",
+      "name": "Кроасан с 24% масло от нашата пекарна",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/152_2020676449C_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 717,
+        "p": 0.9,
+        "f": 81,
+        "c": 0.1
+      },
+      "avg_price": 0.36,
+      "lowest_price": 0.26,
+      "lowest_price_date": "2026-09-24",
+      "price_history": [
+        [
+          "2026-10-19",
+          0.34,
+          0.45,
+          24
+        ],
+        [
+          "2026-10-26",
+          0.31,
+          0.45,
+          31
+        ],
+        [
+          "2026-10-27",
+          0.29,
+          null,
+          null
+        ],
+        [
+          "2026-11-05",
+          0.27,
+          0.45,
+          40
+        ],
+        [
+          "2026-11-09",
+          0.29,
+          0.45,
+          36
+        ],
+        [
+          "2026-11-19",
+          0.27,
+          0.45,
+          40
+        ],
+        [
+          "2026-12-02",
+          0.29,
+          0.45,
+          36
+        ],
+        [
+          "2026-12-24",
+          0.31,
+          0.45,
+          31
+        ]
+      ],
+      "price_seen_count": 14,
+      "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.32,
+      "new_price_eur": 0.16,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 4.1,
+      "price_per_kg_eur": 2.1,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.32,
+          "price_eur": 0.16,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.32,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-с-шамфъстък-от-нашата-пекарна-78g",
+      "weight_grams": 78,
+      "weight_raw": "78 г",
+      "name": "Кроасан с шамфъстък от нашата пекарна",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4049727021314_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 567,
+        "p": 25,
+        "f": 49,
+        "c": 16
+      },
+      "avg_price": 0.31,
+      "lowest_price": 0.29,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-10-26",
+          0.32,
+          null,
+          null
+        ],
+        [
+          "2026-10-27",
+          0.29,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          0.32,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -13555,6 +14398,273 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 5,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.39,
+      "new_price_eur": 0.2,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 4.33,
+      "price_per_kg_eur": 2.21,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.39,
+          "price_eur": 0.2,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.39,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-с-крем-шамфъстък-90g",
+      "weight_grams": 90,
+      "weight_raw": "90 г",
+      "name": "Кроасан с крем шамфъстък",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3122_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 567,
+        "p": 25,
+        "f": 49,
+        "c": 16
+      },
+      "avg_price": 0.38,
+      "lowest_price": 0.36,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-10-26",
+          0.39,
+          null,
+          null
+        ],
+        [
+          "2026-10-27",
+          0.36,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          0.39,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.55,
+      "new_price_eur": 0.28,
+      "old_price": 1.39,
+      "old_price_eur": 0.71,
+      "discount_pct": 60,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 1.1,
+      "price_per_kg_eur": 0.56,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.55,
+          "price_eur": 0.28,
+          "old_price": 1.39,
+          "old_price_eur": 0.71,
+          "discount_pct": 60,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.55,
+      "comparison_count": 1,
+      "product_id": "kaufland-лимони-клас-i-500g",
+      "weight_grams": 500,
+      "weight_raw": "500 г",
+      "name": "Лимони Клас: I",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/09700112_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 29,
+        "p": 1.1,
+        "f": 0.3,
+        "c": 9
+      },
+      "avg_price": 1.45,
+      "lowest_price": 0.55,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-25",
+          4.67,
+          5.85,
+          20
+        ],
+        [
+          "2026-10-26",
+          0.79,
+          1.99,
+          60
+        ],
+        [
+          "2026-11-23",
+          0.59,
+          1.39,
+          58
+        ],
+        [
+          "2026-12-07",
+          0.65,
+          1.39,
+          53
+        ],
+        [
+          "2026-12-24",
+          0.55,
+          1.39,
+          60
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.62,
+      "new_price_eur": 0.32,
+      "old_price": 0.89,
+      "old_price_eur": 0.46,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 6.89,
+      "price_per_kg_eur": 3.52,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.62,
+          "price_eur": 0.32,
+          "old_price": 0.89,
+          "old_price_eur": 0.46,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.62,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-с-крем-брюле-и-масло-90g",
+      "weight_grams": 90,
+      "weight_raw": "90 г",
+      "name": "Кроасан с крем брюле и масло",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/9147_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 717,
+        "p": 0.9,
+        "f": 81,
+        "c": 0.1
+      },
+      "avg_price": 0.77,
+      "lowest_price": 0.57,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-08-03",
+          1.35,
+          1.74,
+          22
+        ],
+        [
+          "2026-10-05",
+          0.69,
+          0.89,
+          22
+        ],
+        [
+          "2026-10-26",
+          0.62,
+          0.89,
+          30
+        ],
+        [
+          "2026-10-27",
+          0.57,
+          0.89,
+          36
+        ],
+        [
+          "2026-12-24",
+          0.62,
+          0.89,
+          30
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "good"
     },
     {
       "store": "Lidl",
@@ -14385,6 +15495,105 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 15,
       "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.95,
+      "new_price_eur": 0.49,
+      "old_price": 1.42,
+      "old_price_eur": 0.73,
+      "discount_pct": 33,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 0.95,
+      "price_per_kg_eur": 0.49,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.95,
+          "price_eur": 0.49,
+          "old_price": 1.42,
+          "old_price_eur": 0.73,
+          "discount_pct": 33,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.95,
+      "comparison_count": 1,
+      "product_id": "kaufland-k-classic-прясно-мляко-uht-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 л",
+      "name": "K-Classic Прясно мляко UHT",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00402271_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 60,
+        "p": 3.2,
+        "f": 3.2,
+        "c": 4.8
+      },
+      "avg_price": 4.78,
+      "lowest_price": 0.95,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-04-30",
+          2.33,
+          2.78,
+          16
+        ],
+        [
+          "2026-06-11",
+          9.78,
+          13.89,
+          30
+        ],
+        [
+          "2026-07-23",
+          1.86,
+          2.78,
+          33
+        ],
+        [
+          "2026-08-21",
+          0.99,
+          1.42,
+          30
+        ],
+        [
+          "2026-11-02",
+          12.78,
+          17.04,
+          25
+        ],
+        [
+          "2026-12-24",
+          0.95,
+          1.42,
+          33
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
     },
     {
       "store": "Lidl",
@@ -20614,6 +21823,214 @@ const OFFERS_DATA = {
       "price_signal": "good"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.59,
+      "new_price_eur": 2.35,
+      "old_price": 7.66,
+      "old_price_eur": 3.92,
+      "discount_pct": 40,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 4.59,
+      "price_per_kg_eur": 2.35,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.59,
+          "price_eur": 2.35,
+          "old_price": 7.66,
+          "old_price_eur": 3.92,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-маслини-супер-колосал-от-свежата-витрина",
+      "name": "Маслини Супер Колосал от свежата витрина",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/2840170000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "fat",
+      "emoji": "🫒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 115,
+        "p": 0.8,
+        "f": 11,
+        "c": 6
+      },
+      "avg_price": 6.71,
+      "lowest_price": 4.59,
+      "lowest_price_date": "2026-09-24",
+      "price_history": [
+        [
+          "2026-08-03",
+          10.07,
+          14.98,
+          33
+        ],
+        [
+          "2026-08-21",
+          4.99,
+          7.66,
+          35
+        ],
+        [
+          "2026-08-31",
+          4.69,
+          7.66,
+          39
+        ],
+        [
+          "2026-09-24",
+          4.59,
+          7.66,
+          40
+        ],
+        [
+          "2026-10-29",
+          4.97,
+          7.66,
+          35
+        ],
+        [
+          "2026-11-19",
+          5.36,
+          7.66,
+          30
+        ],
+        [
+          "2026-11-23",
+          4.69,
+          7.66,
+          39
+        ],
+        [
+          "2026-12-24",
+          4.59,
+          7.66,
+          40
+        ]
+      ],
+      "price_seen_count": 11,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.79,
+      "new_price_eur": 2.45,
+      "old_price": 7.15,
+      "old_price_eur": 3.66,
+      "discount_pct": 33,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 5.32,
+      "price_per_kg_eur": 2.72,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.79,
+          "price_eur": 2.45,
+          "old_price": 7.15,
+          "old_price_eur": 3.66,
+          "discount_pct": 33,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.79,
+      "comparison_count": 1,
+      "product_id": "kaufland-пчелинъ-пчелен-мед-900g",
+      "weight_grams": 900,
+      "weight_raw": "900 г",
+      "name": "Пчелинъ Пчелен мед",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00079970_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 304,
+        "p": 0.3,
+        "f": 0,
+        "c": 82
+      },
+      "avg_price": 6.61,
+      "lowest_price": 4.79,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-04-27",
+          9.76,
+          13.98,
+          30
+        ],
+        [
+          "2026-06-25",
+          9.37,
+          13.98,
+          33
+        ],
+        [
+          "2026-09-03",
+          4.99,
+          7.15,
+          30
+        ],
+        [
+          "2026-11-05",
+          5.49,
+          7.15,
+          23
+        ],
+        [
+          "2026-11-19",
+          5.29,
+          7.15,
+          26
+        ],
+        [
+          "2026-12-24",
+          4.79,
+          7.15,
+          33
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 4.85,
@@ -20677,6 +22094,72 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.91,
+      "new_price_eur": 2.51,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 89.27,
+      "price_per_kg_eur": 45.64,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.91,
+          "price_eur": 2.51,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.91,
+      "comparison_count": 1,
+      "product_id": "kaufland-davidoff-кафе-капсули-различни-видове-55g",
+      "weight_grams": 55,
+      "weight_raw": "55 г",
+      "name": "Davidoff Кафе капсули различни видове",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00115146_P.jpg",
+      "category": "drinks",
+      "emoji": "🍺",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 8.0,
+      "lowest_price": 4.91,
+      "lowest_price_date": "2026-09-03",
+      "price_history": [
+        [
+          "2026-05-25",
+          11.09,
+          null,
+          null
+        ],
+        [
+          "2026-09-03",
+          4.91,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 2,
       "price_signal": "buy"
     },
     {
@@ -22297,6 +23780,66 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 7.3,
+      "new_price_eur": 3.73,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 73.0,
+      "price_per_kg_eur": 37.32,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.3,
+          "price_eur": 3.73,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.3,
+      "comparison_count": 1,
+      "product_id": "kaufland-davidoff-разтворимо-кафе-elegant-100g",
+      "weight_grams": 100,
+      "weight_raw": "100 г",
+      "name": "Davidoff Разтворимо кафе Elegant",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/Collage_Coffee?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 7.3,
+      "lowest_price": 7.3,
+      "lowest_price_date": "2026-09-03",
+      "price_history": [
+        [
+          "2026-09-03",
+          7.3,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 7.49,
       "new_price_eur": 3.83,
       "old_price": 14.99,
@@ -22423,6 +23966,250 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.59,
+      "new_price_eur": 3.88,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.59,
+          "price_eur": 3.88,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-davidoff-разтворимо-кафе",
+      "name": "Davidoff Разтворимо кафе",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4061445366713_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 7.59,
+      "lowest_price": 7.59,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          7.59,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.59,
+      "new_price_eur": 3.88,
+      "old_price": 11.69,
+      "old_price_eur": 5.98,
+      "discount_pct": 35,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 30.36,
+      "price_per_kg_eur": 15.52,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.59,
+          "price_eur": 3.88,
+          "old_price": 11.69,
+          "old_price_eur": 5.98,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-davidoff-мляно-кафе-различни-видове-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "Davidoff Мляно кафе различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/491_02402950?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 250,
+        "p": 18,
+        "f": 20,
+        "c": 0
+      },
+      "avg_price": 7.59,
+      "lowest_price": 6.59,
+      "lowest_price_date": "2026-11-23",
+      "price_history": [
+        [
+          "2026-09-14",
+          6.99,
+          12.27,
+          43
+        ],
+        [
+          "2026-10-22",
+          9.2,
+          12.27,
+          25
+        ],
+        [
+          "2026-11-23",
+          6.59,
+          11.69,
+          44
+        ],
+        [
+          "2026-12-24",
+          7.59,
+          11.69,
+          35
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.59,
+      "new_price_eur": 3.88,
+      "old_price": 11.69,
+      "old_price_eur": 5.98,
+      "discount_pct": 35,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 30.36,
+      "price_per_kg_eur": 15.52,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.59,
+          "price_eur": 3.88,
+          "old_price": 11.69,
+          "old_price_eur": 5.98,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-davidoff-кафе-различни-видове-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "Davidoff Кафе различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/493_02401600_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 9.71,
+      "lowest_price": 6.59,
+      "lowest_price_date": "2026-11-23",
+      "price_history": [
+        [
+          "2026-08-17",
+          6.89,
+          12.27,
+          44
+        ],
+        [
+          "2026-09-03",
+          7.97,
+          12.27,
+          35
+        ],
+        [
+          "2026-09-14",
+          6.99,
+          12.27,
+          43
+        ],
+        [
+          "2026-10-11",
+          6.89,
+          12.27,
+          44
+        ],
+        [
+          "2026-10-22",
+          9.2,
+          12.27,
+          25
+        ],
+        [
+          "2026-11-09",
+          6.79,
+          11.69,
+          42
+        ],
+        [
+          "2026-11-23",
+          6.59,
+          11.69,
+          44
+        ],
+        [
+          "2026-12-24",
+          7.59,
+          11.69,
+          35
+        ]
+      ],
+      "price_seen_count": 12,
+      "price_signal": "good"
     },
     {
       "store": "Kaufland",
@@ -23663,6 +25450,166 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 26.58,
+      "new_price_eur": 13.59,
+      "old_price": 40.9,
+      "old_price_eur": 20.91,
+      "discount_pct": 35,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 26.58,
+          "price_eur": 13.59,
+          "old_price": 40.9,
+          "old_price_eur": 20.91,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 26.58,
+      "comparison_count": 1,
+      "product_id": "kaufland-davidoff-кафе-на-зърна",
+      "name": "Davidoff Кафе на зърна",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4061445438243_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 26.58,
+      "lowest_price": 26.58,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          26.58,
+          40.9,
+          35
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 26.58,
+      "new_price_eur": 13.59,
+      "old_price": 40.9,
+      "old_price_eur": 20.91,
+      "discount_pct": 35,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 26.58,
+      "price_per_kg_eur": 13.59,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 26.58,
+          "price_eur": 13.59,
+          "old_price": 40.9,
+          "old_price_eur": 20.91,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 26.58,
+      "comparison_count": 1,
+      "product_id": "kaufland-davidoff-кафе-на-зърна-различни-видове-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Davidoff Кафе на зърна различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20213872_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 29.21,
+      "lowest_price": 13.99,
+      "lowest_price_date": "2026-09-20",
+      "price_history": [
+        [
+          "2026-09-20",
+          13.99,
+          25.56,
+          45
+        ],
+        [
+          "2026-10-01",
+          24.39,
+          40.9,
+          40
+        ],
+        [
+          "2026-10-22",
+          30.67,
+          40.9,
+          25
+        ],
+        [
+          "2026-10-26",
+          13.99,
+          25.56,
+          45
+        ],
+        [
+          "2026-11-02",
+          25.49,
+          40.9,
+          38
+        ],
+        [
+          "2026-11-23",
+          13.99,
+          23.59,
+          41
+        ],
+        [
+          "2026-12-14",
+          24.99,
+          40.9,
+          39
+        ],
+        [
+          "2026-12-24",
+          26.58,
+          40.9,
+          35
+        ]
+      ],
+      "price_seen_count": 15,
+      "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 26.59,
       "new_price_eur": 13.6,
       "old_price": null,
@@ -23963,6 +25910,282 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.63,
+      "new_price_eur": 0.32,
+      "old_price": 0.91,
+      "old_price_eur": 0.47,
+      "discount_pct": 31,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 6.63,
+      "price_per_kg_eur": 3.39,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.63,
+          "price_eur": 0.32,
+          "old_price": 0.91,
+          "old_price_eur": 0.47,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.63,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-с-шунка-и-кашкавал-от-нашата-пекарна-95g",
+      "weight_grams": 95,
+      "weight_raw": "95 г",
+      "name": "Кроасан с шунка и кашкавал от нашата пекарна",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00051214_P.jpg",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 0.8,
+      "lowest_price": 0.59,
+      "lowest_price_date": "2026-08-17",
+      "price_history": [
+        [
+          "2026-06-22",
+          1.15,
+          1.78,
+          35
+        ],
+        [
+          "2026-07-27",
+          1.19,
+          1.78,
+          33
+        ],
+        [
+          "2026-08-17",
+          0.59,
+          0.91,
+          35
+        ],
+        [
+          "2026-10-26",
+          0.63,
+          0.91,
+          31
+        ],
+        [
+          "2026-10-27",
+          0.59,
+          null,
+          null
+        ],
+        [
+          "2026-11-02",
+          0.65,
+          null,
+          null
+        ],
+        [
+          "2026-11-23",
+          0.59,
+          0.91,
+          35
+        ],
+        [
+          "2026-12-24",
+          0.63,
+          0.91,
+          31
+        ]
+      ],
+      "price_seen_count": 9,
+      "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.64,
+      "new_price_eur": 0.33,
+      "old_price": 0.92,
+      "old_price_eur": 0.47,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 6.74,
+      "price_per_kg_eur": 3.45,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.64,
+          "price_eur": 0.33,
+          "old_price": 0.92,
+          "old_price_eur": 0.47,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.64,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-с-пуешки-кренвирш-95g",
+      "weight_grams": 95,
+      "weight_raw": "95 г",
+      "name": "Кроасан с пуешки кренвирш",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/9427_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 0.71,
+      "lowest_price": 0.59,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-05-11",
+          1.27,
+          1.8,
+          29
+        ],
+        [
+          "2026-09-20",
+          0.65,
+          0.92,
+          29
+        ],
+        [
+          "2026-10-26",
+          0.64,
+          0.92,
+          30
+        ],
+        [
+          "2026-10-27",
+          0.59,
+          0.92,
+          36
+        ],
+        [
+          "2026-11-09",
+          0.65,
+          0.92,
+          29
+        ],
+        [
+          "2026-12-02",
+          0.59,
+          0.92,
+          36
+        ],
+        [
+          "2026-12-07",
+          0.65,
+          0.92,
+          29
+        ],
+        [
+          "2026-12-24",
+          0.64,
+          0.92,
+          30
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.35,
+      "new_price_eur": 0.69,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 12.27,
+      "price_per_kg_eur": 6.27,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.35,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-с-бекон-и-яица-110g",
+      "weight_grams": 110,
+      "weight_raw": "110 г",
+      "name": "Кроасан с бекон и яйца",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20902047?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.32,
+      "lowest_price": 1.26,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-10-26",
+          1.35,
+          null,
+          null
+        ],
+        [
+          "2026-10-27",
+          1.26,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          1.35,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
     },
     {
       "store": "Lidl",
@@ -26635,6 +28858,102 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 4,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 5.79,
+      "new_price_eur": 2.96,
+      "old_price": 8.29,
+      "old_price_eur": 4.24,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 8.27,
+      "price_per_kg_eur": 4.23,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 5.79,
+          "price_eur": 2.96,
+          "old_price": 8.29,
+          "old_price_eur": 4.24,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 5.79,
+      "comparison_count": 1,
+      "product_id": "kaufland-народен-шпек-различни-видове-700g",
+      "weight_grams": 700,
+      "weight_raw": "700 г",
+      "name": "Народен Шпек различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00096924_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 7.88,
+      "lowest_price": 4.48,
+      "lowest_price_date": "2026-05-18",
+      "price_history": [
+        [
+          "2026-04-27",
+          10.99,
+          16.0,
+          31
+        ],
+        [
+          "2026-05-18",
+          4.48,
+          6.98,
+          36
+        ],
+        [
+          "2026-06-08",
+          10.99,
+          16.0,
+          31
+        ],
+        [
+          "2026-07-13",
+          11.32,
+          16.21,
+          30
+        ],
+        [
+          "2026-08-10",
+          5.79,
+          8.29,
+          30
+        ],
+        [
+          "2026-11-26",
+          5.8,
+          8.29,
+          30
+        ],
+        [
+          "2026-12-24",
+          5.79,
+          8.29,
+          30
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "good"
     },
     {
       "store": "Kaufland",
@@ -29983,6 +32302,77 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 0.14,
+      "new_price_eur": 0.07,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 2.22,
+      "price_per_kg_eur": 1.14,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.14,
+          "price_eur": 0.07,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.14,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-с-канела-63g",
+      "weight_grams": 63,
+      "weight_raw": "63 г",
+      "name": "Кроасан с канела",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20804594_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.14,
+      "lowest_price": 0.13,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-10-26",
+          0.14,
+          null,
+          null
+        ],
+        [
+          "2026-10-27",
+          0.13,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          0.14,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 0.23,
       "new_price_eur": 0.12,
       "old_price": 0.46,
@@ -30291,6 +32681,77 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 0.31,
+      "new_price_eur": 0.16,
+      "old_price": 0.45,
+      "old_price_eur": 0.23,
+      "discount_pct": 31,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 4.77,
+      "price_per_kg_eur": 2.44,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.31,
+          "price_eur": 0.16,
+          "old_price": 0.45,
+          "old_price_eur": 0.23,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.31,
+      "comparison_count": 1,
+      "product_id": "kaufland-многозърнест-кроасан-от-нашата-пекарна-65g",
+      "weight_grams": 65,
+      "weight_raw": "65 г",
+      "name": "Многозърнест кроасан от нашата пекарна",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20819938C_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.3,
+      "lowest_price": 0.29,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-10-26",
+          0.31,
+          0.45,
+          31
+        ],
+        [
+          "2026-10-27",
+          0.29,
+          0.45,
+          36
+        ],
+        [
+          "2026-12-24",
+          0.31,
+          0.45,
+          31
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 0.32,
       "new_price_eur": 0.16,
       "old_price": 0.4,
@@ -30392,6 +32853,77 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 0.32,
+      "new_price_eur": 0.16,
+      "old_price": 0.46,
+      "old_price_eur": 0.24,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 4.71,
+      "price_per_kg_eur": 2.41,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.32,
+          "price_eur": 0.16,
+          "old_price": 0.46,
+          "old_price_eur": 0.24,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.32,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-от-бретцелово-тесто-68g",
+      "weight_grams": 68,
+      "weight_raw": "68 г",
+      "name": "Кроасан от бретцелово тесто",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20124736C_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.31,
+      "lowest_price": 0.29,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-10-26",
+          0.32,
+          0.46,
+          30
+        ],
+        [
+          "2026-10-27",
+          0.29,
+          0.46,
+          37
+        ],
+        [
+          "2026-12-24",
+          0.32,
+          0.46,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 0.33,
       "new_price_eur": 0.17,
       "old_price": 0.56,
@@ -30465,6 +32997,166 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 4,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.34,
+      "new_price_eur": 0.17,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 4.66,
+      "price_per_kg_eur": 2.38,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.34,
+          "price_eur": 0.17,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.34,
+      "comparison_count": 1,
+      "product_id": "kaufland-двуцветен-кроасан-горски-плод-73g",
+      "weight_grams": 73,
+      "weight_raw": "73 г",
+      "name": "Двуцветен кроасан горски плод",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20807834_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.37,
+      "lowest_price": 0.31,
+      "lowest_price_date": "2026-10-27",
+      "price_history": [
+        [
+          "2026-08-17",
+          0.49,
+          null,
+          null
+        ],
+        [
+          "2026-10-26",
+          0.34,
+          null,
+          null
+        ],
+        [
+          "2026-10-27",
+          0.31,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          0.34,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.39,
+      "new_price_eur": 0.2,
+      "old_price": 0.6,
+      "old_price_eur": 0.31,
+      "discount_pct": 35,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 0.26,
+      "price_per_kg_eur": 0.13,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.39,
+          "price_eur": 0.2,
+          "old_price": 0.6,
+          "old_price_eur": 0.31,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.39,
+      "comparison_count": 1,
+      "product_id": "kaufland-хисар-минерална-вода-1500g",
+      "weight_grams": 1500,
+      "weight_raw": "1,5 л",
+      "name": "Хисар Минерална вода",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02300091_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 0.49,
+      "lowest_price": 0.35,
+      "lowest_price_date": "2026-09-14",
+      "price_history": [
+        [
+          "2026-05-07",
+          0.65,
+          1.15,
+          43
+        ],
+        [
+          "2026-06-08",
+          0.68,
+          1.15,
+          41
+        ],
+        [
+          "2026-08-10",
+          0.39,
+          0.6,
+          35
+        ],
+        [
+          "2026-09-14",
+          0.35,
+          0.6,
+          42
+        ],
+        [
+          "2026-12-24",
+          0.39,
+          0.6,
+          35
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "good"
     },
     {
       "store": "Kaufland",
@@ -31394,6 +34086,164 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 14,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.51,
+      "new_price_eur": 0.26,
+      "old_price": 0.74,
+      "old_price_eur": 0.38,
+      "discount_pct": 31,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.51,
+          "price_eur": 0.26,
+          "old_price": 0.74,
+          "old_price_eur": 0.38,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.51,
+      "comparison_count": 1,
+      "product_id": "kaufland-event-тампони",
+      "name": "Event Тампони",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-11?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.51,
+      "lowest_price": 0.51,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          0.51,
+          0.74,
+          31
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.53,
+      "new_price_eur": 0.27,
+      "old_price": 0.76,
+      "old_price_eur": 0.39,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 6.16,
+      "price_per_kg_eur": 3.15,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.53,
+          "price_eur": 0.27,
+          "old_price": 0.76,
+          "old_price_eur": 0.39,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.53,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-с-нуга-крем-и-лешници-86g",
+      "weight_grams": 86,
+      "weight_raw": "86 г",
+      "name": "Кроасан с нуга крем и лешници",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00053918_P-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.58,
+      "lowest_price": 0.49,
+      "lowest_price_date": "2026-08-10",
+      "price_history": [
+        [
+          "2026-04-27",
+          0.98,
+          1.49,
+          34
+        ],
+        [
+          "2026-08-10",
+          0.49,
+          0.76,
+          36
+        ],
+        [
+          "2026-10-26",
+          0.53,
+          0.76,
+          30
+        ],
+        [
+          "2026-10-27",
+          0.49,
+          0.76,
+          36
+        ],
+        [
+          "2026-11-16",
+          0.55,
+          0.76,
+          28
+        ],
+        [
+          "2026-12-02",
+          0.49,
+          0.76,
+          36
+        ],
+        [
+          "2026-12-14",
+          0.55,
+          0.76,
+          28
+        ],
+        [
+          "2026-12-24",
+          0.53,
+          0.76,
+          30
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "good"
     },
     {
       "store": "Lidl",
@@ -32334,6 +35184,75 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 0.69,
       "new_price_eur": 0.35,
+      "old_price": 0.99,
+      "old_price_eur": 0.51,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.69,
+          "price_eur": 0.35,
+          "old_price": 0.99,
+          "old_price_eur": 0.51,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.69,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-тампони-за-грим",
+      "name": "bevola Тампони за грим",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4000851025203_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.01,
+      "lowest_price": 0.69,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-06-22",
+          1.55,
+          1.94,
+          20
+        ],
+        [
+          "2026-10-05",
+          0.79,
+          0.99,
+          20
+        ],
+        [
+          "2026-12-24",
+          0.69,
+          0.99,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.69,
+      "new_price_eur": 0.35,
       "old_price": 1.12,
       "old_price_eur": 0.57,
       "discount_pct": 38,
@@ -33097,6 +36016,384 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 0.77,
+      "new_price_eur": 0.39,
+      "old_price": 1.1,
+      "old_price_eur": 0.56,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.77,
+          "price_eur": 0.39,
+          "old_price": 1.1,
+          "old_price_eur": 0.56,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.77,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-дамски-превръзки-ultra-дълги",
+      "name": "BEVOLA Дамски превръзки Ultra дълги",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00100946_612?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.19,
+      "lowest_price": 0.77,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          1.6,
+          2.15,
+          26
+        ],
+        [
+          "2026-12-24",
+          0.77,
+          1.1,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.77,
+      "new_price_eur": 0.39,
+      "old_price": 1.1,
+      "old_price_eur": 0.56,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.77,
+          "price_eur": 0.39,
+          "old_price": 1.1,
+          "old_price_eur": 0.56,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.77,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-дамски-превръзки-различни-видове",
+      "name": "BEVOLA Дамски превръзки различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367108594_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.07,
+      "lowest_price": 0.77,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          1.6,
+          2.15,
+          26
+        ],
+        [
+          "2026-10-26",
+          0.85,
+          1.22,
+          30
+        ],
+        [
+          "2026-12-24",
+          0.77,
+          1.1,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.78,
+      "new_price_eur": 0.4,
+      "old_price": 1.12,
+      "old_price_eur": 0.57,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.78,
+          "price_eur": 0.4,
+          "old_price": 1.12,
+          "old_price_eur": 0.57,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.78,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-дамски-превръзки-с-алое-вера",
+      "name": "bevola Дамски превръзки с алое вера",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20856649-P-8594159083783?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.78,
+      "lowest_price": 0.78,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          0.78,
+          1.12,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.78,
+      "new_price_eur": 0.4,
+      "old_price": 1.12,
+      "old_price_eur": 0.57,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.78,
+          "price_eur": 0.4,
+          "old_price": 1.12,
+          "old_price_eur": 0.57,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.78,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-дамски-превръзки-maxi-алое-вера",
+      "name": "bevola Дамски превръзки Maxi алое вера",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8594159083745_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.78,
+      "lowest_price": 0.78,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          0.78,
+          1.12,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.78,
+      "new_price_eur": 0.4,
+      "old_price": 1.12,
+      "old_price_eur": 0.57,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.78,
+          "price_eur": 0.4,
+          "old_price": 1.12,
+          "old_price_eur": 0.57,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.78,
+      "comparison_count": 1,
+      "product_id": "kaufland-belova-дамски-превръзки",
+      "name": "Belova Дамски превръзки",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367015892_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.78,
+      "lowest_price": 0.78,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          0.78,
+          1.12,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.78,
+      "new_price_eur": 0.4,
+      "old_price": 1.12,
+      "old_price_eur": 0.57,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.78,
+          "price_eur": 0.4,
+          "old_price": 1.12,
+          "old_price_eur": 0.57,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.78,
+      "comparison_count": 1,
+      "product_id": "kaufland-bella-nova-дамски-превръзки-10-бр",
+      "name": "Bella Nova Дамски превръзки 10 бр.",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20079192?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.2,
+      "lowest_price": 0.78,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          1.64,
+          2.19,
+          25
+        ],
+        [
+          "2026-06-29",
+          1.53,
+          2.19,
+          30
+        ],
+        [
+          "2026-12-14",
+          0.84,
+          1.12,
+          25
+        ],
+        [
+          "2026-12-24",
+          0.78,
+          1.12,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 0.79,
       "new_price_eur": 0.4,
       "old_price": 1.13,
@@ -33485,6 +36782,144 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.85,
+      "new_price_eur": 0.43,
+      "old_price": 1.22,
+      "old_price_eur": 0.62,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.85,
+          "price_eur": 0.43,
+          "old_price": 1.22,
+          "old_price_eur": 0.62,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.85,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-дамски-превръзки",
+      "name": "bevola Дамски превръзки",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5411416076278_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.81,
+      "lowest_price": 0.78,
+      "lowest_price_date": "2026-08-10",
+      "price_history": [
+        [
+          "2026-08-10",
+          0.78,
+          1.12,
+          30
+        ],
+        [
+          "2026-12-24",
+          0.85,
+          1.22,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.85,
+      "new_price_eur": 0.43,
+      "old_price": 1.22,
+      "old_price_eur": 0.62,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.85,
+          "price_eur": 0.43,
+          "old_price": 1.22,
+          "old_price_eur": 0.62,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.85,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-ежедневни-дамски-превръзки-различни-видове",
+      "name": "Bevola Ежедневни дамски превръзки различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367100420_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.57,
+      "lowest_price": 0.85,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-04-27",
+          1.99,
+          2.39,
+          17
+        ],
+        [
+          "2026-05-11",
+          1.78,
+          2.39,
+          26
+        ],
+        [
+          "2026-06-29",
+          1.66,
+          2.39,
+          31
+        ],
+        [
+          "2026-12-24",
+          0.85,
+          1.22,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
       "price_signal": "buy"
     },
     {
@@ -34209,6 +37644,81 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.91,
+      "new_price_eur": 0.47,
+      "old_price": 1.3,
+      "old_price_eur": 0.66,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.91,
+          "price_eur": 0.47,
+          "old_price": 1.3,
+          "old_price_eur": 0.66,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.91,
+      "comparison_count": 1,
+      "product_id": "kaufland-discreet-дамски-превръзки",
+      "name": "Discreet Дамски превръзки",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/05100187_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.54,
+      "lowest_price": 0.91,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          1.9,
+          2.54,
+          25
+        ],
+        [
+          "2026-06-01",
+          4.87,
+          null,
+          null
+        ],
+        [
+          "2026-10-19",
+          2.49,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          0.91,
+          1.3,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 0.92,
@@ -34343,6 +37853,63 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.95,
+      "new_price_eur": 0.49,
+      "old_price": 1.37,
+      "old_price_eur": 0.7,
+      "discount_pct": 31,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.95,
+          "price_eur": 0.49,
+          "old_price": 1.37,
+          "old_price_eur": 0.7,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.95,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-дамски-превръзки-с-крилца",
+      "name": "bevola Дамски превръзки с крилца",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8594159083769_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.95,
+      "lowest_price": 0.95,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          0.95,
+          1.37,
+          31
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -34497,6 +38064,207 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.97,
+      "new_price_eur": 0.5,
+      "old_price": 1.39,
+      "old_price_eur": 0.71,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.97,
+          "price_eur": 0.5,
+          "old_price": 1.39,
+          "old_price_eur": 0.71,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.97,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-ежедневни-превръзки",
+      "name": "bevola Ежедневни превръзки",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5411416076339_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.97,
+      "lowest_price": 0.97,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          0.97,
+          1.39,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.99,
+      "new_price_eur": 0.51,
+      "old_price": 1.42,
+      "old_price_eur": 0.73,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.99,
+          "price_eur": 0.51,
+          "old_price": 1.42,
+          "old_price_eur": 0.73,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-bella-nova-дамски-превръзки-comfort",
+      "name": "Bella Nova Дамски превръзки Comfort",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20079184_612?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.52,
+      "lowest_price": 0.99,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.07,
+          2.78,
+          26
+        ],
+        [
+          "2026-06-29",
+          1.94,
+          2.78,
+          30
+        ],
+        [
+          "2026-12-14",
+          1.06,
+          1.42,
+          25
+        ],
+        [
+          "2026-12-24",
+          0.99,
+          1.42,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.99,
+      "new_price_eur": 0.51,
+      "old_price": 1.42,
+      "old_price_eur": 0.73,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.99,
+          "price_eur": 0.51,
+          "old_price": 1.42,
+          "old_price_eur": 0.73,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-ежедневни-превръзки-classic",
+      "name": "BEVOLA Ежедневни превръзки Classic",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367100406_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.86,
+      "lowest_price": 0.99,
+      "lowest_price_date": "2026-10-05",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.07,
+          2.78,
+          26
+        ],
+        [
+          "2026-07-27",
+          2.52,
+          2.78,
+          9
+        ],
+        [
+          "2026-10-05",
+          0.99,
+          1.42,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -35197,6 +38965,132 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.02,
       "new_price_eur": 0.52,
+      "old_price": 1.46,
+      "old_price_eur": 0.75,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.02,
+          "price_eur": 0.52,
+          "old_price": 1.46,
+          "old_price_eur": 0.75,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.02,
+      "comparison_count": 1,
+      "product_id": "kaufland-libresse-дамски-превръзки-maxi-long",
+      "name": "Libresse Дамски превръзки Maxi Long",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_05101793_P.jpg",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.57,
+      "lowest_price": 1.02,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.13,
+          2.86,
+          26
+        ],
+        [
+          "2026-12-24",
+          1.02,
+          1.46,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.02,
+      "new_price_eur": 0.52,
+      "old_price": 1.46,
+      "old_price_eur": 0.75,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.02,
+          "price_eur": 0.52,
+          "old_price": 1.46,
+          "old_price_eur": 0.75,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.02,
+      "comparison_count": 1,
+      "product_id": "kaufland-libresse-дамски-превръзки-maxi-normal",
+      "name": "Libresse Дамски превръзки Maxi Normal",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_05101792_P.jpg",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.57,
+      "lowest_price": 1.02,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.13,
+          2.86,
+          26
+        ],
+        [
+          "2026-12-24",
+          1.02,
+          1.46,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.02,
+      "new_price_eur": 0.52,
       "old_price": 1.84,
       "old_price_eur": 0.94,
       "discount_pct": 45,
@@ -35254,6 +39148,63 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.03,
+      "new_price_eur": 0.53,
+      "old_price": 1.48,
+      "old_price_eur": 0.76,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.03,
+          "price_eur": 0.53,
+          "old_price": 1.48,
+          "old_price_eur": 0.76,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.03,
+      "comparison_count": 1,
+      "product_id": "kaufland-naturella-ежедневни-превръзки",
+      "name": "Naturella Ежедневни превръзки",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-13?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.03,
+      "lowest_price": 1.03,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          1.03,
+          1.48,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Lidl",
@@ -35848,6 +39799,162 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.17,
+      "new_price_eur": 0.6,
+      "old_price": 1.68,
+      "old_price_eur": 0.86,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.17,
+          "price_eur": 0.6,
+          "old_price": 1.68,
+          "old_price_eur": 0.86,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.17,
+      "comparison_count": 1,
+      "product_id": "kaufland-every-day-ежедневни-превръзки-fresh",
+      "name": "Every Day Ежедневни превръзки Fresh",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20603431_612?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.79,
+      "lowest_price": 1.17,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.46,
+          3.29,
+          25
+        ],
+        [
+          "2026-06-29",
+          2.29,
+          3.29,
+          30
+        ],
+        [
+          "2026-12-07",
+          1.26,
+          1.68,
+          25
+        ],
+        [
+          "2026-12-24",
+          1.17,
+          1.68,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.17,
+      "new_price_eur": 0.6,
+      "old_price": 1.68,
+      "old_price_eur": 0.86,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.17,
+          "price_eur": 0.6,
+          "old_price": 1.68,
+          "old_price_eur": 0.86,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.17,
+      "comparison_count": 1,
+      "product_id": "kaufland-every-day-ежедневни-превръзки-extra-dry",
+      "name": "Every Day Ежедневни превръзки Extra dry",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00103198_612?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.93,
+      "lowest_price": 1.17,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.46,
+          3.29,
+          25
+        ],
+        [
+          "2026-06-29",
+          2.29,
+          3.29,
+          30
+        ],
+        [
+          "2026-09-14",
+          2.49,
+          3.32,
+          25
+        ],
+        [
+          "2026-12-07",
+          1.26,
+          1.68,
+          25
+        ],
+        [
+          "2026-12-24",
+          1.17,
+          1.68,
+          30
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 1.19,
@@ -36002,6 +40109,138 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 1.24,
+      "new_price_eur": 0.63,
+      "old_price": 1.78,
+      "old_price_eur": 0.91,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.24,
+          "price_eur": 0.63,
+          "old_price": 1.78,
+          "old_price_eur": 0.91,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.24,
+      "comparison_count": 1,
+      "product_id": "kaufland-always-classic-дамски-превръзки-night-super-или-normal",
+      "name": "Always Classic Дамски превръзки Night, Super или Normal",
+      "image": "https://kaufland.media.schwarz/is/content/schwarz/4015400260837_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.2,
+      "lowest_price": 1.24,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-04-27",
+          2.48,
+          null,
+          null
+        ],
+        [
+          "2026-05-11",
+          2.6,
+          3.48,
+          25
+        ],
+        [
+          "2026-06-15",
+          2.48,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          1.24,
+          1.78,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.24,
+      "new_price_eur": 0.63,
+      "old_price": 1.78,
+      "old_price_eur": 0.91,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.24,
+          "price_eur": 0.63,
+          "old_price": 1.78,
+          "old_price_eur": 0.91,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.24,
+      "comparison_count": 1,
+      "product_id": "kaufland-every-day-дамски-превръзки",
+      "name": "Every Day Дамски превръзки",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-17?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.24,
+      "lowest_price": 1.24,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          1.24,
+          1.78,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 1.27,
       "new_price_eur": 0.65,
       "old_price": 1.69,
@@ -36097,6 +40336,69 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 1.28,
+      "new_price_eur": 0.65,
+      "old_price": 1.84,
+      "old_price_eur": 0.94,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.28,
+          "price_eur": 0.65,
+          "old_price": 1.84,
+          "old_price_eur": 0.94,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.28,
+      "comparison_count": 1,
+      "product_id": "kaufland-molped-дамски-превръзки",
+      "name": "Molped Дамски превръзки",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00079620_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.99,
+      "lowest_price": 1.28,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.7,
+          3.6,
+          25
+        ],
+        [
+          "2026-12-24",
+          1.28,
+          1.84,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 1.29,
       "new_price_eur": 0.66,
       "old_price": 2.04,
@@ -36176,6 +40478,152 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 5,
       "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.29,
+      "new_price_eur": 0.66,
+      "old_price": 1.99,
+      "old_price_eur": 1.02,
+      "discount_pct": 35,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 4.87,
+      "price_per_kg_eur": 2.49,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.29,
+          "price_eur": 0.66,
+          "old_price": 1.99,
+          "old_price_eur": 1.02,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-олинеза-лютеница-избрани-видове-265g",
+      "weight_grams": 265,
+      "weight_raw": "265 г",
+      "name": "Олинеза Лютеница избрани видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01300265_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.88,
+      "lowest_price": 1.29,
+      "lowest_price_date": "2026-08-17",
+      "price_history": [
+        [
+          "2026-07-13",
+          2.72,
+          3.89,
+          30
+        ],
+        [
+          "2026-07-23",
+          2.64,
+          3.89,
+          32
+        ],
+        [
+          "2026-08-17",
+          1.29,
+          1.99,
+          35
+        ],
+        [
+          "2026-11-05",
+          1.45,
+          1.99,
+          27
+        ],
+        [
+          "2026-12-24",
+          1.29,
+          1.99,
+          35
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.3,
+      "new_price_eur": 0.66,
+      "old_price": 1.87,
+      "old_price_eur": 0.96,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.3,
+          "price_eur": 0.66,
+          "old_price": 1.87,
+          "old_price_eur": 0.96,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.3,
+      "comparison_count": 1,
+      "product_id": "kaufland-libresse-дамски-превръзки-ultra-normal",
+      "name": "Libresse Дамски превръзки Ultra Normal",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20650535_P.jpg",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.02,
+      "lowest_price": 1.3,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.74,
+          3.66,
+          25
+        ],
+        [
+          "2026-12-24",
+          1.3,
+          1.87,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -36399,6 +40847,162 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 8,
       "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.35,
+      "new_price_eur": 0.69,
+      "old_price": 1.94,
+      "old_price_eur": 0.99,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": 1.94,
+          "old_price_eur": 0.99,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.35,
+      "comparison_count": 1,
+      "product_id": "kaufland-bella-дамски-превръзки-20-бр",
+      "name": "Bella Дамски превръзки 20 бр.",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.07,
+      "lowest_price": 1.35,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.84,
+          3.79,
+          25
+        ],
+        [
+          "2026-06-29",
+          2.64,
+          3.79,
+          30
+        ],
+        [
+          "2026-12-14",
+          1.45,
+          1.94,
+          25
+        ],
+        [
+          "2026-12-24",
+          1.35,
+          1.94,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.36,
+      "new_price_eur": 0.7,
+      "old_price": 1.95,
+      "old_price_eur": 1.0,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.36,
+          "price_eur": 0.7,
+          "old_price": 1.95,
+          "old_price_eur": 1.0,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.36,
+      "comparison_count": 1,
+      "product_id": "kaufland-every-day-ежедневни-превръзки-all-cotton",
+      "name": "Every Day Ежедневни превръзки All Cotton",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00103166_612?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.88,
+      "lowest_price": 1.36,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.7,
+          3.6,
+          25
+        ],
+        [
+          "2026-06-29",
+          2.5,
+          3.6,
+          31
+        ],
+        [
+          "2026-09-14",
+          1.38,
+          1.84,
+          25
+        ],
+        [
+          "2026-12-07",
+          1.46,
+          1.95,
+          25
+        ],
+        [
+          "2026-12-24",
+          1.36,
+          1.95,
+          30
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -36933,6 +41537,408 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.42,
       "new_price_eur": 0.73,
+      "old_price": 2.04,
+      "old_price_eur": 1.04,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.42,
+          "price_eur": 0.73,
+          "old_price": 2.04,
+          "old_price_eur": 1.04,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.42,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-превръзки-за-инконтиненция",
+      "name": "BEVOLA Превръзки за инконтиненция",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367206795_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.23,
+      "lowest_price": 1.42,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-06-15",
+          3.48,
+          null,
+          null
+        ],
+        [
+          "2026-08-31",
+          1.78,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          1.42,
+          2.04,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.42,
+      "new_price_eur": 0.73,
+      "old_price": 2.04,
+      "old_price_eur": 1.04,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.42,
+          "price_eur": 0.73,
+          "old_price": 2.04,
+          "old_price_eur": 1.04,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.42,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-тампонира",
+      "name": "bevola Тампонира",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4067776079186_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.42,
+      "lowest_price": 1.42,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          1.42,
+          2.04,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.42,
+      "new_price_eur": 0.73,
+      "old_price": 2.04,
+      "old_price_eur": 1.04,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.42,
+          "price_eur": 0.73,
+          "old_price": 2.04,
+          "old_price_eur": 1.04,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.42,
+      "comparison_count": 1,
+      "product_id": "kaufland-everyday-дамски-превръзки-избрани-видове",
+      "name": "Everyday Дамски превръзки избрани видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/05102020_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.4,
+      "lowest_price": 1.42,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.99,
+          3.99,
+          25
+        ],
+        [
+          "2026-06-29",
+          2.78,
+          3.99,
+          30
+        ],
+        [
+          "2026-12-24",
+          1.42,
+          2.04,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.42,
+      "new_price_eur": 0.73,
+      "old_price": 2.04,
+      "old_price_eur": 1.04,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.42,
+          "price_eur": 0.73,
+          "old_price": 2.04,
+          "old_price_eur": 1.04,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.42,
+      "comparison_count": 1,
+      "product_id": "kaufland-always-ежедневни-превръзки-liners",
+      "name": "Always Ежедневни превръзки Liners",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-19?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.21,
+      "lowest_price": 1.42,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.99,
+          3.99,
+          25
+        ],
+        [
+          "2026-12-24",
+          1.42,
+          2.04,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.42,
+      "new_price_eur": 0.73,
+      "old_price": 2.04,
+      "old_price_eur": 1.04,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.42,
+          "price_eur": 0.73,
+          "old_price": 2.04,
+          "old_price_eur": 1.04,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.42,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-тампони",
+      "name": "bevola Тампони",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00017755_P.jpg",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.42,
+      "lowest_price": 1.42,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          1.42,
+          2.04,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.42,
+      "new_price_eur": 0.73,
+      "old_price": 2.04,
+      "old_price_eur": 1.04,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.42,
+          "price_eur": 0.73,
+          "old_price": 2.04,
+          "old_price_eur": 1.04,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.42,
+      "comparison_count": 1,
+      "product_id": "kaufland-bevola-тампони-различни-видове",
+      "name": "BEVOLA Тампони различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00017753?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.53,
+      "lowest_price": 1.42,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          2.99,
+          3.99,
+          25
+        ],
+        [
+          "2026-06-15",
+          3.19,
+          3.99,
+          20
+        ],
+        [
+          "2026-06-29",
+          2.78,
+          3.99,
+          30
+        ],
+        [
+          "2026-08-03",
+          3.19,
+          3.99,
+          20
+        ],
+        [
+          "2026-08-31",
+          1.63,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          1.42,
+          2.04,
+          30
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.42,
+      "new_price_eur": 0.73,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
@@ -37168,6 +42174,144 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.48,
+      "new_price_eur": 0.76,
+      "old_price": 2.12,
+      "old_price_eur": 1.08,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.48,
+          "price_eur": 0.76,
+          "old_price": 2.12,
+          "old_price_eur": 1.08,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.48,
+      "comparison_count": 1,
+      "product_id": "kaufland-libresse-дамски-превръзки-ultra-goodnight",
+      "name": "Libresse Дамски превръзки Ultra goodnight",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20730658_P.jpg",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.29,
+      "lowest_price": 1.48,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          3.11,
+          4.15,
+          25
+        ],
+        [
+          "2026-12-24",
+          1.48,
+          2.12,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.48,
+      "new_price_eur": 0.76,
+      "old_price": 2.12,
+      "old_price_eur": 1.08,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.48,
+          "price_eur": 0.76,
+          "old_price": 2.12,
+          "old_price_eur": 1.08,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.48,
+      "comparison_count": 1,
+      "product_id": "kaufland-libresse-ежедневни-дамски-превръзки-normal",
+      "name": "Libresse Ежедневни дамски превръзки Normal",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00081629_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.68,
+      "lowest_price": 1.48,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-04-27",
+          2.91,
+          4.15,
+          30
+        ],
+        [
+          "2026-05-11",
+          3.11,
+          4.15,
+          25
+        ],
+        [
+          "2026-06-15",
+          3.23,
+          4.15,
+          22
+        ],
+        [
+          "2026-12-24",
+          1.48,
+          2.12,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -37717,6 +42861,126 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.53,
+      "new_price_eur": 0.78,
+      "old_price": 2.19,
+      "old_price_eur": 1.12,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.53,
+          "price_eur": 0.78,
+          "old_price": 2.19,
+          "old_price_eur": 1.12,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.53,
+      "comparison_count": 1,
+      "product_id": "kaufland-o-b-pro-comfort-тампони",
+      "name": "O.B. Pro Comfort Тампони",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-15?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.53,
+      "lowest_price": 1.53,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          1.53,
+          2.19,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.55,
+      "new_price_eur": 0.79,
+      "old_price": 2.22,
+      "old_price_eur": 1.14,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.55,
+          "price_eur": 0.79,
+          "old_price": 2.22,
+          "old_price_eur": 1.14,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.55,
+      "comparison_count": 1,
+      "product_id": "kaufland-libresse-ежедневни-превръзки-multistyle",
+      "name": "Libresse Ежедневни превръзки multistyle",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20287818_P.jpg",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.4,
+      "lowest_price": 1.55,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          3.25,
+          4.34,
+          25
+        ],
+        [
+          "2026-12-24",
+          1.55,
+          2.22,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
       "price_signal": "buy"
     },
     {
@@ -38602,6 +43866,219 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.7,
+      "new_price_eur": 0.87,
+      "old_price": 2.43,
+      "old_price_eur": 1.24,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.7,
+          "price_eur": 0.87,
+          "old_price": 2.43,
+          "old_price_eur": 1.24,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.7,
+      "comparison_count": 1,
+      "product_id": "kaufland-bella-panty-ежедневни-превръзки",
+      "name": "Bella Panty Ежедневни превръзки",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-3?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.6,
+      "lowest_price": 1.7,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          3.56,
+          4.75,
+          25
+        ],
+        [
+          "2026-06-29",
+          3.32,
+          4.75,
+          30
+        ],
+        [
+          "2026-12-14",
+          1.82,
+          2.43,
+          25
+        ],
+        [
+          "2026-12-24",
+          1.7,
+          2.43,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.71,
+      "new_price_eur": 0.87,
+      "old_price": 2.45,
+      "old_price_eur": 1.25,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.71,
+          "price_eur": 0.87,
+          "old_price": 2.45,
+          "old_price_eur": 1.25,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.71,
+      "comparison_count": 1,
+      "product_id": "kaufland-libresse-дамски-превръзки-maxi-night",
+      "name": "Libresse Дамски превръзки Maxi Night",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_05101782_P.jpg",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.88,
+      "lowest_price": 1.71,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          3.58,
+          4.79,
+          25
+        ],
+        [
+          "2026-06-29",
+          3.34,
+          4.79,
+          30
+        ],
+        [
+          "2026-12-24",
+          1.71,
+          2.45,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.78,
+      "new_price_eur": 0.91,
+      "old_price": 2.55,
+      "old_price_eur": 1.3,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.78,
+          "price_eur": 0.91,
+          "old_price": 2.55,
+          "old_price_eur": 1.3,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.78,
+      "comparison_count": 1,
+      "product_id": "kaufland-always-ежедневни-превръзки-избрани-видове",
+      "name": "Always Ежедневни превръзки избрани видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00060433_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 4.08,
+      "lowest_price": 1.78,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          3.74,
+          4.99,
+          25
+        ],
+        [
+          "2026-06-01",
+          6.73,
+          8.98,
+          25
+        ],
+        [
+          "2026-12-24",
+          1.78,
+          2.55,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 1.78,
@@ -39164,6 +44641,107 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.79,
+      "new_price_eur": 0.92,
+      "old_price": 3.01,
+      "old_price_eur": 1.54,
+      "discount_pct": 41,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 6.88,
+      "price_per_kg_eur": 3.52,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": 3.01,
+          "old_price_eur": 1.54,
+          "discount_pct": 41,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.79,
+      "comparison_count": 1,
+      "product_id": "kaufland-milka-бисквити-избрани-видове-260g",
+      "weight_grams": 260,
+      "weight_raw": "260 г",
+      "name": "Milka Бисквити избрани видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/7622210689610_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.12,
+      "lowest_price": 1.79,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-04-30",
+          3.7,
+          5.89,
+          37
+        ],
+        [
+          "2026-05-18",
+          3.91,
+          5.89,
+          34
+        ],
+        [
+          "2026-06-01",
+          4.11,
+          5.89,
+          30
+        ],
+        [
+          "2026-06-19",
+          3.89,
+          5.89,
+          34
+        ],
+        [
+          "2026-07-02",
+          3.7,
+          5.89,
+          37
+        ],
+        [
+          "2026-09-20",
+          1.99,
+          3.01,
+          34
+        ],
+        [
+          "2026-10-19",
+          1.89,
+          3.01,
+          37
+        ],
+        [
+          "2026-12-24",
+          1.79,
+          3.01,
+          41
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "buy"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 1.79,
@@ -39457,6 +45035,237 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.85,
+      "new_price_eur": 0.95,
+      "old_price": 2.65,
+      "old_price_eur": 1.35,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.85,
+          "price_eur": 0.95,
+          "old_price": 2.65,
+          "old_price_eur": 1.35,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.85,
+      "comparison_count": 1,
+      "product_id": "kaufland-naturella-дамски-превръзки-различни-видове-14-16-бр",
+      "name": "Naturella дамски превръзки различни видове, 14 - 16 бр.",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.11,
+      "lowest_price": 1.85,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          3.87,
+          5.18,
+          25
+        ],
+        [
+          "2026-06-29",
+          3.62,
+          5.18,
+          30
+        ],
+        [
+          "2026-12-24",
+          1.85,
+          2.65,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.85,
+      "new_price_eur": 0.95,
+      "old_price": 2.65,
+      "old_price_eur": 1.35,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.85,
+          "price_eur": 0.95,
+          "old_price": 2.65,
+          "old_price_eur": 1.35,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.85,
+      "comparison_count": 1,
+      "product_id": "kaufland-naturella-дамски-превръзки",
+      "name": "Naturella Дамски превръзки",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-20?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.16,
+      "lowest_price": 1.85,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-08-10",
+          2.14,
+          3.06,
+          30
+        ],
+        [
+          "2026-11-16",
+          2.49,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          1.85,
+          2.65,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.87,
+      "new_price_eur": 0.96,
+      "old_price": 2.68,
+      "old_price_eur": 1.37,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.87,
+          "price_eur": 0.96,
+          "old_price": 2.68,
+          "old_price_eur": 1.37,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.87,
+      "comparison_count": 1,
+      "product_id": "kaufland-discreet-дамски-превръзки-различни-видове",
+      "name": "Discreet Дамски превръзки различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8001090162076_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.2,
+      "lowest_price": 1.87,
+      "lowest_price_date": "2026-09-14",
+      "price_history": [
+        [
+          "2026-04-27",
+          4.89,
+          null,
+          null
+        ],
+        [
+          "2026-05-11",
+          3.93,
+          5.24,
+          25
+        ],
+        [
+          "2026-06-01",
+          4.87,
+          null,
+          null
+        ],
+        [
+          "2026-08-31",
+          2.49,
+          null,
+          null
+        ],
+        [
+          "2026-09-14",
+          1.87,
+          2.68,
+          30
+        ],
+        [
+          "2026-09-28",
+          2.49,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          1.87,
+          2.68,
+          30
+        ]
+      ],
+      "price_seen_count": 7,
       "price_signal": "buy"
     },
     {
@@ -39890,6 +45699,75 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 8,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.93,
+      "new_price_eur": 0.99,
+      "old_price": 2.77,
+      "old_price_eur": 1.42,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.93,
+          "price_eur": 0.99,
+          "old_price": 2.77,
+          "old_price_eur": 1.42,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.93,
+      "comparison_count": 1,
+      "product_id": "kaufland-every-day-sensitive-дамски-превръзки-18-бр",
+      "name": "Every Day Sensitive дамски превръзки 18 бр.",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-21?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.14,
+      "lowest_price": 1.93,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          3.87,
+          5.18,
+          25
+        ],
+        [
+          "2026-06-29",
+          3.62,
+          5.18,
+          30
+        ],
+        [
+          "2026-12-24",
+          1.93,
+          2.77,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
       "price_signal": "buy"
     },
     {
@@ -41220,6 +47098,261 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 2.14,
+      "new_price_eur": 1.09,
+      "old_price": 3.06,
+      "old_price_eur": 1.56,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.14,
+          "price_eur": 1.09,
+          "old_price": 3.06,
+          "old_price_eur": 1.56,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.14,
+      "comparison_count": 1,
+      "product_id": "kaufland-naturella-дамски-превръзки-различни-видове",
+      "name": "Naturella Дамски превръзки различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4015400436058_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.49,
+      "lowest_price": 2.14,
+      "lowest_price_date": "2026-08-10",
+      "price_history": [
+        [
+          "2026-05-11",
+          4.48,
+          5.98,
+          25
+        ],
+        [
+          "2026-06-15",
+          4.67,
+          5.98,
+          22
+        ],
+        [
+          "2026-06-29",
+          4.19,
+          5.98,
+          30
+        ],
+        [
+          "2026-08-03",
+          4.67,
+          5.98,
+          22
+        ],
+        [
+          "2026-08-10",
+          2.14,
+          3.06,
+          30
+        ],
+        [
+          "2026-08-31",
+          2.39,
+          null,
+          null
+        ],
+        [
+          "2026-11-16",
+          2.49,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          2.14,
+          3.06,
+          30
+        ]
+      ],
+      "price_seen_count": 9,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.14,
+      "new_price_eur": 1.09,
+      "old_price": 3.06,
+      "old_price_eur": 1.56,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.14,
+          "price_eur": 1.09,
+          "old_price": 3.06,
+          "old_price_eur": 1.56,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.14,
+      "comparison_count": 1,
+      "product_id": "kaufland-libresse-дамски-превръзки-duo-pack-избрани-видове",
+      "name": "Libresse Дамски превръзки Duo Pack избрани видове",
+      "image": "https://kaufland.media.schwarz/is/content/schwarz/05101328_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.27,
+      "lowest_price": 2.14,
+      "lowest_price_date": "2026-08-10",
+      "price_history": [
+        [
+          "2026-04-27",
+          4.4,
+          null,
+          null
+        ],
+        [
+          "2026-05-11",
+          4.48,
+          5.98,
+          25
+        ],
+        [
+          "2026-06-29",
+          4.19,
+          5.98,
+          30
+        ],
+        [
+          "2026-08-10",
+          2.14,
+          3.06,
+          30
+        ],
+        [
+          "2026-08-31",
+          2.25,
+          3.06,
+          26
+        ],
+        [
+          "2026-12-24",
+          2.14,
+          3.06,
+          30
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.14,
+      "new_price_eur": 1.09,
+      "old_price": 3.06,
+      "old_price_eur": 1.56,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.14,
+          "price_eur": 1.09,
+          "old_price": 3.06,
+          "old_price_eur": 1.56,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.14,
+      "comparison_count": 1,
+      "product_id": "kaufland-carefree-ежедневни-превръзки-различни-видове",
+      "name": "Carefree Ежедневни превръзки различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00061792_612?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.6,
+      "lowest_price": 2.14,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          4.48,
+          5.98,
+          25
+        ],
+        [
+          "2026-06-29",
+          4.19,
+          5.98,
+          30
+        ],
+        [
+          "2026-12-24",
+          2.14,
+          3.06,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 2.18,
       "new_price_eur": 1.11,
       "old_price": 2.91,
@@ -41884,6 +48017,126 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 2.25,
       "new_price_eur": 1.15,
+      "old_price": 3.22,
+      "old_price_eur": 1.65,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.25,
+          "price_eur": 1.15,
+          "old_price": 3.22,
+          "old_price_eur": 1.65,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.25,
+      "comparison_count": 1,
+      "product_id": "kaufland-o-b-pro-comfort-тампони-различни-видове",
+      "name": "O.B. Pro Comfort Тампони различни видове",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_05100313_P.jpg",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.48,
+      "lowest_price": 2.25,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          4.71,
+          6.3,
+          25
+        ],
+        [
+          "2026-12-24",
+          2.25,
+          3.22,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.25,
+      "new_price_eur": 1.15,
+      "old_price": 3.22,
+      "old_price_eur": 1.65,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.25,
+          "price_eur": 1.15,
+          "old_price": 3.22,
+          "old_price_eur": 1.65,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.25,
+      "comparison_count": 1,
+      "product_id": "kaufland-o-b-тампони",
+      "name": "O.B. Тампони",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-18?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.25,
+      "lowest_price": 2.25,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          2.25,
+          3.22,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.25,
+      "new_price_eur": 1.15,
       "old_price": 2.55,
       "old_price_eur": 1.3,
       "discount_pct": 12,
@@ -41947,6 +48200,105 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.26,
+      "new_price_eur": 1.16,
+      "old_price": 3.23,
+      "old_price_eur": 1.65,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.26,
+          "price_eur": 1.16,
+          "old_price": 3.23,
+          "old_price_eur": 1.65,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.26,
+      "comparison_count": 1,
+      "product_id": "kaufland-every-day-дамски-превръзки-различни-видове",
+      "name": "Every Day Дамски превръзки различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/05103253C_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 4.36,
+      "lowest_price": 2.19,
+      "lowest_price_date": "2026-09-07",
+      "price_history": [
+        [
+          "2026-05-18",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-06-01",
+          4.15,
+          5.98,
+          31
+        ],
+        [
+          "2026-06-29",
+          4.19,
+          5.98,
+          30
+        ],
+        [
+          "2026-09-07",
+          2.19,
+          3.06,
+          28
+        ],
+        [
+          "2026-10-05",
+          2.26,
+          3.23,
+          30
+        ],
+        [
+          "2026-10-11",
+          2.19,
+          null,
+          null
+        ],
+        [
+          "2026-11-02",
+          2.29,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          2.26,
+          3.23,
+          30
+        ]
+      ],
+      "price_seen_count": 11,
+      "price_signal": "good"
     },
     {
       "store": "Kaufland",
@@ -43176,6 +49528,132 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 2.39,
       "new_price_eur": 1.22,
+      "old_price": 3.42,
+      "old_price_eur": 1.75,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.39,
+          "price_eur": 1.22,
+          "old_price": 3.42,
+          "old_price_eur": 1.75,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.39,
+      "comparison_count": 1,
+      "product_id": "kaufland-tampax-тампони",
+      "name": "Tampax Тампони",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-23?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.7,
+      "lowest_price": 2.39,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          5.01,
+          6.69,
+          25
+        ],
+        [
+          "2026-12-24",
+          2.39,
+          3.42,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.39,
+      "new_price_eur": 1.22,
+      "old_price": 3.42,
+      "old_price_eur": 1.75,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.39,
+          "price_eur": 1.22,
+          "old_price": 3.42,
+          "old_price_eur": 1.75,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.39,
+      "comparison_count": 1,
+      "product_id": "kaufland-naturella-дамски-превръзки-ежедневни",
+      "name": "Naturella Дамски превръзки ежедневни",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8001090604040_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.46,
+      "lowest_price": 2.39,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          4.52,
+          6.04,
+          25
+        ],
+        [
+          "2026-12-24",
+          2.39,
+          3.42,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.39,
+      "new_price_eur": 1.22,
       "old_price": 3.29,
       "old_price_eur": 1.68,
       "discount_pct": 27,
@@ -43432,6 +49910,69 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 4,
       "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.49,
+      "new_price_eur": 1.27,
+      "old_price": 3.57,
+      "old_price_eur": 1.83,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.49,
+          "price_eur": 1.27,
+          "old_price": 3.57,
+          "old_price_eur": 1.83,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.49,
+      "comparison_count": 1,
+      "product_id": "kaufland-libresse-ежедневни-превръзки-normal",
+      "name": "Libresse Ежедневни превръзки normal",
+      "image": "https://kaufland.media.schwarz/is/content/schwarz/20627927_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.85,
+      "lowest_price": 2.49,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          5.22,
+          6.98,
+          25
+        ],
+        [
+          "2026-12-24",
+          2.49,
+          3.57,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -44291,6 +50832,75 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 7,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.71,
+      "new_price_eur": 1.39,
+      "old_price": 3.88,
+      "old_price_eur": 1.98,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.71,
+          "price_eur": 1.39,
+          "old_price": 3.88,
+          "old_price_eur": 1.98,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.71,
+      "comparison_count": 1,
+      "product_id": "kaufland-о-в-тампони-organic-16бр-опаковка",
+      "name": "О.В. Тампони Organic 16бр /опаковка",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-9?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 4.57,
+      "lowest_price": 2.71,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          5.69,
+          7.59,
+          25
+        ],
+        [
+          "2026-06-29",
+          5.3,
+          7.59,
+          30
+        ],
+        [
+          "2026-12-24",
+          2.71,
+          3.88,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
       "price_signal": "buy"
     },
     {
@@ -46363,6 +52973,69 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 3.07,
+      "new_price_eur": 1.57,
+      "old_price": 4.39,
+      "old_price_eur": 2.24,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.07,
+          "price_eur": 1.57,
+          "old_price": 4.39,
+          "old_price_eur": 2.24,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.07,
+      "comparison_count": 1,
+      "product_id": "kaufland-libresse-дамски-превръзки-maxi-goodnight",
+      "name": "Libresse Дамски превръзки Maxi + Goodnight",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00100944_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 4.75,
+      "lowest_price": 3.07,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          6.43,
+          8.59,
+          25
+        ],
+        [
+          "2026-12-24",
+          3.07,
+          4.39,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 3.09,
       "new_price_eur": 1.58,
       "old_price": null,
@@ -46568,6 +53241,81 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 7,
       "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.22,
+      "new_price_eur": 1.65,
+      "old_price": 4.6,
+      "old_price_eur": 2.35,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.22,
+          "price_eur": 1.65,
+          "old_price": 4.6,
+          "old_price_eur": 2.35,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.22,
+      "comparison_count": 1,
+      "product_id": "kaufland-libresse-дамски-превръзки-различни-видове",
+      "name": "Libresse Дамски превръзки различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/05101783_612?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 6.01,
+      "lowest_price": 3.22,
+      "lowest_price_date": "2026-08-10",
+      "price_history": [
+        [
+          "2026-05-11",
+          6.75,
+          9.0,
+          25
+        ],
+        [
+          "2026-06-01",
+          7.78,
+          9.0,
+          14
+        ],
+        [
+          "2026-06-29",
+          6.3,
+          9.0,
+          30
+        ],
+        [
+          "2026-08-10",
+          3.22,
+          4.6,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -47130,6 +53878,63 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 3.35,
+      "new_price_eur": 1.71,
+      "old_price": 4.79,
+      "old_price_eur": 2.45,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.35,
+          "price_eur": 1.71,
+          "old_price": 4.79,
+          "old_price_eur": 2.45,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.35,
+      "comparison_count": 1,
+      "product_id": "kaufland-o-b-ехtrа-protect-тампони-различни-видове-16-бр",
+      "name": "O.B. Ехtrа protect тампони различни видове, 16 бр.",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20171600_P.jpg",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.35,
+      "lowest_price": 3.35,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          3.35,
+          4.79,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 3.36,
       "new_price_eur": 1.72,
       "old_price": 4.49,
@@ -47572,6 +54377,63 @@ const OFFERS_DATA = {
       "price_history": [
         [
           "2026-11-09",
+          3.49,
+          4.99,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.49,
+      "new_price_eur": 1.78,
+      "old_price": 4.99,
+      "old_price_eur": 2.55,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.49,
+          "price_eur": 1.78,
+          "old_price": 4.99,
+          "old_price_eur": 2.55,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.49,
+      "comparison_count": 1,
+      "product_id": "kaufland-every-day-дамски-превр-промопакет-различни-видове-30-бр",
+      "name": "Every Day дамски превр., промопакет различни видове, 30 бр.",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5201263181238_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "household",
+      "emoji": "🧹",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "avg_price": 3.49,
+      "lowest_price": 3.49,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
           3.49,
           4.99,
           30
@@ -48255,6 +55117,156 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 16,
       "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.56,
+      "new_price_eur": 1.82,
+      "old_price": 5.09,
+      "old_price_eur": 2.6,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.56,
+          "price_eur": 1.82,
+          "old_price": 5.09,
+          "old_price_eur": 2.6,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.56,
+      "comparison_count": 1,
+      "product_id": "kaufland-every-day-дамски-превръзки-ежедневни",
+      "name": "EVERY DAY Дамски превръзки ежедневни",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-7?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 4.92,
+      "lowest_price": 3.56,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          7.04,
+          9.39,
+          25
+        ],
+        [
+          "2026-06-29",
+          6.57,
+          9.39,
+          30
+        ],
+        [
+          "2026-09-14",
+          3.6,
+          4.8,
+          25
+        ],
+        [
+          "2026-12-07",
+          3.81,
+          5.09,
+          25
+        ],
+        [
+          "2026-12-24",
+          3.56,
+          5.09,
+          30
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.57,
+      "new_price_eur": 1.83,
+      "old_price": 5.11,
+      "old_price_eur": 2.61,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.57,
+          "price_eur": 1.83,
+          "old_price": 5.11,
+          "old_price_eur": 2.61,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.57,
+      "comparison_count": 1,
+      "product_id": "kaufland-every-day-ежедневни-превръзки-natura",
+      "name": "Every Day Ежедневни превръзки Natura",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20747689_612?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 6.01,
+      "lowest_price": 3.57,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          7.49,
+          9.99,
+          25
+        ],
+        [
+          "2026-06-29",
+          6.98,
+          9.99,
+          30
+        ],
+        [
+          "2026-12-24",
+          3.57,
+          5.11,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -48999,6 +56011,81 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 3.78,
+      "new_price_eur": 1.93,
+      "old_price": 5.41,
+      "old_price_eur": 2.77,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.78,
+          "price_eur": 1.93,
+          "old_price": 5.41,
+          "old_price_eur": 2.77,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.78,
+      "comparison_count": 1,
+      "product_id": "kaufland-every-day-дамски-превръзки-all-cotton",
+      "name": "Every Day Дамски превръзки All Cotton",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-12?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 5.58,
+      "lowest_price": 3.78,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          7.49,
+          9.99,
+          25
+        ],
+        [
+          "2026-06-29",
+          6.98,
+          9.99,
+          30
+        ],
+        [
+          "2026-12-07",
+          4.05,
+          5.41,
+          25
+        ],
+        [
+          "2026-12-24",
+          3.78,
+          5.41,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 3.79,
       "new_price_eur": 1.94,
       "old_price": null,
@@ -49153,6 +56240,75 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 10,
       "price_signal": "wait"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.93,
+      "new_price_eur": 2.01,
+      "old_price": 5.62,
+      "old_price_eur": 2.87,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.93,
+          "price_eur": 2.01,
+          "old_price": 5.62,
+          "old_price_eur": 2.87,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.93,
+      "comparison_count": 1,
+      "product_id": "kaufland-о-в-pro-comfort-тампони-различни-видове",
+      "name": "О.В. Pro Comfort Тампони различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/05102521_612?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 6.62,
+      "lowest_price": 3.93,
+      "lowest_price_date": "2026-08-10",
+      "price_history": [
+        [
+          "2026-05-11",
+          8.23,
+          10.99,
+          25
+        ],
+        [
+          "2026-06-29",
+          7.69,
+          10.99,
+          30
+        ],
+        [
+          "2026-08-10",
+          3.93,
+          5.62,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -51418,6 +58574,120 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.29,
+      "new_price_eur": 2.19,
+      "old_price": 7.15,
+      "old_price_eur": 3.66,
+      "discount_pct": 40,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.29,
+          "price_eur": 2.19,
+          "old_price": 7.15,
+          "old_price_eur": 3.66,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-duracell-батерии-optimum-6бр-аа-и-aaa",
+      "name": "DURACELL Батерии Optimum 6бр АА и AAA",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20642042_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "household",
+      "emoji": "🧹",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "avg_price": 4.29,
+      "lowest_price": 4.29,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          4.29,
+          7.15,
+          40
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.29,
+      "new_price_eur": 2.19,
+      "old_price": 7.15,
+      "old_price_eur": 3.66,
+      "discount_pct": 40,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.29,
+          "price_eur": 2.19,
+          "old_price": 7.15,
+          "old_price_eur": 3.66,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-duracell-батерии-optimum-аа-и-aaa",
+      "name": "DURACELL Батерии Optimum АА и AAA",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20642035_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "household",
+      "emoji": "🧹",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "avg_price": 4.29,
+      "lowest_price": 4.29,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-12-24",
+          4.29,
+          7.15,
+          40
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 4.29,
@@ -51475,6 +58745,105 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.34,
+      "new_price_eur": 2.22,
+      "old_price": 6.21,
+      "old_price_eur": 3.18,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.34,
+          "price_eur": 2.22,
+          "old_price": 6.21,
+          "old_price_eur": 3.18,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.34,
+      "comparison_count": 1,
+      "product_id": "kaufland-always-дамски-превръзки-различни-видове-2",
+      "name": "Always Дамски превръзки различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4015400095088_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 5.22,
+      "lowest_price": 1.85,
+      "lowest_price_date": "2026-08-10",
+      "price_history": [
+        [
+          "2026-08-31",
+          4.59,
+          null,
+          null
+        ],
+        [
+          "2026-09-07",
+          2.49,
+          null,
+          null
+        ],
+        [
+          "2026-09-28",
+          4.59,
+          6.21,
+          26
+        ],
+        [
+          "2026-10-19",
+          2.49,
+          null,
+          null
+        ],
+        [
+          "2026-11-02",
+          4.59,
+          6.21,
+          26
+        ],
+        [
+          "2026-11-09",
+          2.49,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          4.59,
+          null,
+          null
+        ],
+        [
+          "2026-12-24",
+          4.34,
+          6.21,
+          30
+        ]
+      ],
+      "price_seen_count": 19,
+      "price_signal": "good"
     },
     {
       "store": "Kaufland",
@@ -55818,6 +63187,75 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 5.36,
+      "new_price_eur": 2.74,
+      "old_price": 7.66,
+      "old_price_eur": 3.92,
+      "discount_pct": 30,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 5.36,
+          "price_eur": 2.74,
+          "old_price": 7.66,
+          "old_price_eur": 3.92,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 5.36,
+      "comparison_count": 1,
+      "product_id": "kaufland-always-дамски-превръзки-избрани-видове",
+      "name": "Always Дамски превръзки избрани видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20751388_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 9.02,
+      "lowest_price": 5.36,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          11.23,
+          14.98,
+          25
+        ],
+        [
+          "2026-06-29",
+          10.48,
+          14.98,
+          30
+        ],
+        [
+          "2026-12-24",
+          5.36,
+          7.66,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 5.36,
@@ -58339,6 +65777,71 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.29,
+      "new_price_eur": 3.22,
+      "old_price": 11.5,
+      "old_price_eur": 5.88,
+      "discount_pct": 45,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-27",
+      "price_per_kg": 8.99,
+      "price_per_kg_eur": 4.6,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.29,
+          "price_eur": 3.22,
+          "old_price": 11.5,
+          "old_price_eur": 5.88,
+          "discount_pct": 45,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-vat-69-шотландско-уиски-700g",
+      "weight_grams": 700,
+      "weight_raw": "0,7 л",
+      "name": "VAT 69 Шотландско уиски",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02100104_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 6.39,
+      "lowest_price": 6.29,
+      "lowest_price_date": "2026-12-24",
+      "price_history": [
+        [
+          "2026-10-11",
+          6.49,
+          11.5,
+          44
+        ],
+        [
+          "2026-12-24",
+          6.29,
+          11.5,
+          45
+        ]
+      ],
+      "price_seen_count": 2,
       "price_signal": "buy"
     },
     {
