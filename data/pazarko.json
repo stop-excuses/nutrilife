@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T11:34:30.137879+00:00",
+  "scraped_at": "2026-12-27T12:49:39.993727+00:00",
   "products": [
     {
       "product_name": "42/25 Вино Розе 0.75 Л",
@@ -7,7 +7,7 @@
       "old_price_eur": 7.44,
       "image_url": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/a55f6e38-9ef9-4436-8230-d1144eca89ce.png",
       "store": "Billa",
-      "db_sub_category": "Вино и алкохол",
+      "db_sub_category": "Напитки",
       "_pazarko_store": "Billa"
     },
     {
@@ -16,7 +16,7 @@
       "old_price_eur": 7.44,
       "image_url": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/d487e0a7-06b3-48f9-b317-e92eadd02f4d.png",
       "store": "Billa",
-      "db_sub_category": "Вино и алкохол",
+      "db_sub_category": "Напитки",
       "_pazarko_store": "Billa"
     },
     {
@@ -120,56 +120,47 @@
     },
     {
       "product_name": "7 Days Кроасан двоен крем ванилия/вишна 92 ГР",
-      "price_eur": 0.59,
+      "price_eur": 0.81,
       "old_price_eur": null,
       "image_url": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/a28f3684-0192-4f30-b724-ad5fc10726b3.png",
       "store": "Billa",
-      "db_sub_category": "Основни храни",
+      "db_sub_category": "Снаксове и сладки изкушения",
       "_pazarko_store": "Billa"
     },
     {
       "product_name": "7 days Кроасан двоен крем шоколад/ванилия 92 ГР",
-      "price_eur": 0.59,
+      "price_eur": 0.81,
       "old_price_eur": null,
       "image_url": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/5c9137b1-5b57-412f-8b19-40a3040d94cc.png",
       "store": "Billa",
-      "db_sub_category": "Основни храни",
-      "_pazarko_store": "Billa"
-    },
-    {
-      "product_name": "7 days Кроасан макс какао 92 ГР",
-      "price_eur": 0.59,
-      "old_price_eur": null,
-      "image_url": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/00710e00-fe66-46bc-8144-409f829cfb54.png",
-      "store": "Billa",
-      "db_sub_category": "Основни храни",
+      "db_sub_category": "Снаксове и сладки изкушения",
       "_pazarko_store": "Billa"
     },
     {
       "product_name": "7 days Кроасан макс крем брюле 92 ГР",
-      "price_eur": 0.59,
+      "price_eur": 0.81,
       "old_price_eur": null,
       "image_url": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/72bf0d5a-40e4-46b5-9060-77d1fc11cb17.png",
       "store": "Billa",
-      "db_sub_category": "Основни храни",
+      "db_sub_category": "Снаксове и сладки изкушения",
       "_pazarko_store": "Billa"
     },
     {
       "product_name": "7 days Кроасан макс лешник 92 ГР",
-      "price_eur": 0.59,
+      "price_eur": 0.81,
       "old_price_eur": null,
       "image_url": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/f7f7dd1a-04b2-453c-a208-75fb68d52446.png",
       "store": "Billa",
-      "db_sub_category": "Основни храни",
+      "db_sub_category": "Снаксове и сладки изкушения",
       "_pazarko_store": "Billa"
     },
     {
       "product_name": "7 Days Кроасан с фъстъци и какао 80 ГР",
-      "price_eur": 0.59,
+      "price_eur": 0.81,
       "old_price_eur": null,
       "image_url": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/2aa87485-1ddb-43c7-aa21-34c6815702b0.png",
       "store": "Billa",
-      "db_sub_category": "Основни храни",
+      "db_sub_category": "Снаксове и сладки изкушения",
       "_pazarko_store": "Billa"
     },
     {
@@ -182,183 +173,192 @@
       "_pazarko_store": "Billa"
     },
     {
-      "product_name": "Actimel различни видове 4 x 100 г",
-      "price_eur": 2.09,
-      "old_price_eur": 2.21,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_actimel_различни_видове_4_x_100_г_4x100г.jpg",
-      "store": "TMarket",
-      "db_sub_category": "Мляко и Млечни продукти",
-      "_pazarko_store": "TMarket"
-    },
-    {
-      "product_name": "Activia фибри различни видове 280 г",
-      "price_eur": 1.19,
-      "old_price_eur": 1.37,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_activia_фибри_различни_видове_280_г_280г.jpg",
-      "store": "TMarket",
-      "db_sub_category": "Мляко и Млечни продукти",
-      "_pazarko_store": "TMarket"
-    },
-    {
-      "product_name": "Авокадо",
-      "price_eur": 0.59,
+      "product_name": "7-Up Газирана напитка 2 Л",
+      "price_eur": 1.86,
       "old_price_eur": null,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_авокадо_бр.jpg",
+      "image_url": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/2fea5b52-2f4d-4f0e-938b-74b5f496e5ec.png",
+      "store": "Billa",
+      "db_sub_category": "Напитки",
+      "_pazarko_store": "Billa"
+    },
+    {
+      "product_name": "ACTIVIA натурална",
+      "price_eur": 0.89,
+      "old_price_eur": 0.99,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_activia_натурална_280г.jpg",
+      "store": "TMarket",
+      "db_sub_category": "Мляко и Млечни продукти",
+      "_pazarko_store": "TMarket"
+    },
+    {
+      "product_name": "Авокадо едро",
+      "price_eur": 1.09,
+      "old_price_eur": null,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_авокадо_едро_бр.jpg",
       "store": "TMarket",
       "db_sub_category": "Плодове и зеленчуци",
       "_pazarko_store": "TMarket"
     },
     {
-      "product_name": "Ароматизатор за тоалетна BREF Power Aktiv различни видове 3 x 50 г",
-      "price_eur": 3.49,
-      "old_price_eur": 5.47,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_ароматизатор_за_тоалетна_bref_power_aktiv_различни_видове_3_x_50_г_3x50г.jpg",
+      "product_name": "Агнешка предна четвърт МАП",
+      "price_eur": 9.99,
+      "old_price_eur": null,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_агнешка_предна_четвърт_мап_кг.jpg",
+      "store": "TMarket",
+      "db_sub_category": "Прясно месо",
+      "_pazarko_store": "TMarket"
+    },
+    {
+      "product_name": "Ананас",
+      "price_eur": 2.19,
+      "old_price_eur": null,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_ананас_бр.jpg",
+      "store": "TMarket",
+      "db_sub_category": "Плодове и зеленчуци",
+      "_pazarko_store": "TMarket"
+    },
+    {
+      "product_name": "Ароматизатор за тоалетна BREF Color Aktiv+ Eucalyptus 5 x 50 г",
+      "price_eur": 5.49,
+      "old_price_eur": 10.51,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_ароматизатор_за_тоалетна_bref_color_aktiv_eucalyptus_5_x_50_г_5x50г.jpg",
       "store": "TMarket",
       "db_sub_category": "Почистване",
       "_pazarko_store": "TMarket"
     },
     {
-      "product_name": "Баклава АМБЕЛИНО 700 г",
-      "price_eur": 3.59,
-      "old_price_eur": 4.95,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_баклава_амбелино_700_г_700г.jpg",
+      "product_name": "Бабек ЦЪР-ПЪР",
+      "price_eur": 3.99,
+      "old_price_eur": 5.19,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бабек_цър_пър_200г.jpg",
+      "store": "TMarket",
+      "db_sub_category": "Деликатеси",
+      "_pazarko_store": "TMarket"
+    },
+    {
+      "product_name": "Бадем печен",
+      "price_eur": 11.99,
+      "old_price_eur": 17.02,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бадем_печен_кг.jpg",
       "store": "TMarket",
       "db_sub_category": "Снаксове и сладки изкушения",
       "_pazarko_store": "TMarket"
     },
     {
-      "product_name": "Баничка със сирене бр",
-      "price_eur": 0.55,
-      "old_price_eur": 1,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_баничка_със_сирене_бр_бр.jpg",
+      "product_name": "Банани",
+      "price_eur": 1.39,
+      "old_price_eur": null,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_банани_кг.jpg",
       "store": "TMarket",
-      "db_sub_category": "Хляб и тестени изделия",
+      "db_sub_category": "Плодове и зеленчуци",
       "_pazarko_store": "TMarket"
     },
     {
-      "product_name": "Бира MORETTI кен, бутилка 500 мл",
-      "price_eur": 0.75,
-      "old_price_eur": 0.95,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бира_moretti_кен_бутилка_500_мл_500мл.jpg",
+      "product_name": "Бейби картофи със самардала",
+      "price_eur": 3.59,
+      "old_price_eur": 4.8,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бейби_картофи_със_самардала_кг.jpg",
       "store": "TMarket",
-      "db_sub_category": "Напитки",
+      "db_sub_category": "Деликатеси",
       "_pazarko_store": "TMarket"
     },
     {
-      "product_name": "Бира STELLA ARTOIS кен 500 мл",
-      "price_eur": 0.95,
-      "old_price_eur": 1.38,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бира_stella_artois_кен_500_мл_500мл.jpg",
+      "product_name": "Бекон ТАНДЕМ 200 г",
+      "price_eur": 4.08,
+      "old_price_eur": 4.08,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бекон_тандем_200_г_200г.jpg",
       "store": "TMarket",
-      "db_sub_category": "Напитки",
+      "db_sub_category": "Деликатеси",
       "_pazarko_store": "TMarket"
     },
     {
-      "product_name": "Бира АРИАНА кен 500 мл",
-      "price_eur": 0.55,
+      "product_name": "Бекон слайс XXL",
+      "price_eur": 5.99,
+      "old_price_eur": 7.92,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бекон_слайс_xxl_900г.jpg",
+      "store": "TMarket",
+      "db_sub_category": "Деликатеси",
+      "_pazarko_store": "TMarket"
+    },
+    {
+      "product_name": "Бира BARLEY",
+      "price_eur": 0.43,
+      "old_price_eur": 0.46,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бира_barley_500мл.jpg",
+      "store": "TMarket",
+      "db_sub_category": "Вино и алкохол",
+      "_pazarko_store": "TMarket"
+    },
+    {
+      "product_name": "Бира HEINEKEN различни видове",
+      "price_eur": 0.89,
+      "old_price_eur": 1.35,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бира_heineken_различни_видове_500мл.jpg",
+      "store": "TMarket",
+      "db_sub_category": "Вино и алкохол",
+      "_pazarko_store": "TMarket"
+    },
+    {
+      "product_name": "Бира STELLA ARTOIS бутилка 500 мл",
+      "price_eur": 2.86,
+      "old_price_eur": null,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бира_stella_artois_бутилка_500_мл_500мл.jpg",
+      "store": "TMarket",
+      "db_sub_category": "Вино и алкохол",
+      "_pazarko_store": "TMarket"
+    },
+    {
+      "product_name": "Бира ПИРИНСКО",
+      "price_eur": 1.29,
+      "old_price_eur": 1.65,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бира_пиринско_2л.jpg",
+      "store": "TMarket",
+      "db_sub_category": "Вино и алкохол",
+      "_pazarko_store": "TMarket"
+    },
+    {
+      "product_name": "Бира ШУМЕНСКО",
+      "price_eur": 0.59,
       "old_price_eur": 0.88,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бира_ариана_кен_500_мл_500мл.jpg",
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бира_шуменско_500мл.jpg",
       "store": "TMarket",
-      "db_sub_category": "Напитки",
+      "db_sub_category": "Вино и алкохол",
       "_pazarko_store": "TMarket"
     },
     {
-      "product_name": "Бира КАМЕНИЦА PET 1.9 л",
+      "product_name": "Бисквити MILKA Choc&Choc, Choco Biscuit 150 г",
+      "price_eur": 1.99,
+      "old_price_eur": 3.01,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бисквити_milka_choc_choc_choco_biscuit_150_г_150г.jpg",
+      "store": "TMarket",
+      "db_sub_category": "Снаксове и сладки изкушения",
+      "_pazarko_store": "TMarket"
+    },
+    {
+      "product_name": "Бисквити РОДЕН КРАЙ Златен спомен 135 г",
+      "price_eur": 1.19,
+      "old_price_eur": 1.69,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бисквити_роден_край_златен_спомен_135_г_135г.jpg",
+      "store": "TMarket",
+      "db_sub_category": "Снаксове и сладки изкушения",
+      "_pazarko_store": "TMarket"
+    },
+    {
+      "product_name": "Бисквити РОДЕН КРАЙ масло, какао 165-170 г",
       "price_eur": 0.99,
       "old_price_eur": 1.55,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бира_каменица_pet_1_9_л_1_9л.jpg",
-      "store": "TMarket",
-      "db_sub_category": "Напитки",
-      "_pazarko_store": "TMarket"
-    },
-    {
-      "product_name": "Бира ШУМЕНСКО 330 мл - 2 л",
-      "price_eur": null,
-      "old_price_eur": null,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бира_шуменско_330_мл_2_л_330мл_2л.jpg",
-      "store": "TMarket",
-      "db_sub_category": "Напитки",
-      "_pazarko_store": "TMarket"
-    },
-    {
-      "product_name": "Бисквити LAMBERTZ Коледна елха 160 г",
-      "price_eur": 2.19,
-      "old_price_eur": 2.89,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бисквити_lambertz_коледна_елха_160_г_160г.jpg",
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бисквити_роден_край_масло_какао_165_170_г_165_170г.jpg",
       "store": "TMarket",
       "db_sub_category": "Снаксове и сладки изкушения",
       "_pazarko_store": "TMarket"
     },
     {
-      "product_name": "Бисквити LAMBERTZ за чаша 220 г",
-      "price_eur": 1.89,
-      "old_price_eur": 2.49,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бисквити_lambertz_за_чаша_220_г_220г.jpg",
+      "product_name": "Боб FIORRE Добруджанка",
+      "price_eur": 1.29,
+      "old_price_eur": 1.73,
+      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_боб_fiorre_добруджанка_500г.jpg",
       "store": "TMarket",
-      "db_sub_category": "Снаксове и сладки изкушения",
-      "_pazarko_store": "TMarket"
-    },
-    {
-      "product_name": "Бисквити LOVITA различни видове",
-      "price_eur": 0.99,
-      "old_price_eur": 1.53,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бисквити_lovita_различни_видове_127_168г.jpg",
-      "store": "TMarket",
-      "db_sub_category": "Снаксове и сладки изкушения",
-      "_pazarko_store": "TMarket"
-    },
-    {
-      "product_name": "Бисквити MULTICAKE какаов крем",
-      "price_eur": 0.79,
-      "old_price_eur": 1.12,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бисквити_multicake_какаов_крем_180г.jpg",
-      "store": "TMarket",
-      "db_sub_category": "Снаксове и сладки изкушения",
-      "_pazarko_store": "TMarket"
-    },
-    {
-      "product_name": "Бисквити WINTER VILLAGE коледни 340 г",
-      "price_eur": 3.79,
-      "old_price_eur": 4.99,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бисквити_winter_village_коледни_340_г_340г.jpg",
-      "store": "TMarket",
-      "db_sub_category": "Снаксове и сладки изкушения",
-      "_pazarko_store": "TMarket"
-    },
-    {
-      "product_name": "Бисквити ЗАКУСКА",
-      "price_eur": 1.19,
-      "old_price_eur": 1.66,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бисквити_закуска_315г.jpg",
-      "store": "TMarket",
-      "db_sub_category": "Снаксове и сладки изкушения",
-      "_pazarko_store": "TMarket"
-    },
-    {
-      "product_name": "Боб или нахут КРЪСТЕВ варен",
-      "price_eur": 0.99,
-      "old_price_eur": 1.43,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_боб_или_нахут_кръстев_варен_540г.jpg",
-      "store": "TMarket",
-      "db_sub_category": "Консервирани храни",
-      "_pazarko_store": "TMarket"
-    },
-    {
-      "product_name": "Боб яхния КЕНАР 330 г",
-      "price_eur": 2.19,
-      "old_price_eur": 3.45,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_боб_яхния_кенар_330_г_330г.jpg",
-      "store": "TMarket",
-      "db_sub_category": "Консервирани храни",
-      "_pazarko_store": "TMarket"
-    },
-    {
-      "product_name": "Бонбони MERCI 400 г",
-      "price_eur": 7.99,
-      "old_price_eur": 9.99,
-      "image_url": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бонбони_merci_400_г_400г.jpg",
-      "store": "TMarket",
-      "db_sub_category": "Снаксове и сладки изкушения",
+      "db_sub_category": "Основни храни",
       "_pazarko_store": "TMarket"
     },
     {
@@ -407,15 +407,6 @@
       "_pazarko_store": "Metro"
     },
     {
-      "product_name": "0.75Л Червено вино Божоле Нуво",
-      "price_eur": 9.49,
-      "old_price_eur": 12.52,
-      "image_url": "https://cdn.metro-group.com/bg/bg_pim_291374001001_01?format=jpg&quality=80&dpi=72",
-      "store": "Metro",
-      "db_sub_category": "Вино и алкохол",
-      "_pazarko_store": "Metro"
-    },
-    {
       "product_name": "1,5КГ ЛИМОНИ МРЕЖА MC",
       "price_eur": 3.77,
       "old_price_eur": null,
@@ -428,7 +419,7 @@
       "product_name": "1.288Л=56ПР ОМЕК.COCC.",
       "price_eur": 5.99,
       "old_price_eur": null,
-      "image_url": "https://cdn.metro-group.com/bg/bg_pim_355441001001_01.png?format=jpg&quality=80&dpi=72",
+      "image_url": "https://cdn.metro-group.com/bg/bg_pim_355441003001_01.png?format=jpg&quality=80&dpi=72",
       "store": "Metro",
       "db_sub_category": "Пране и гладене",
       "_pazarko_store": "Metro"
@@ -542,10 +533,28 @@
       "_pazarko_store": "Metro"
     },
     {
+      "product_name": "100БР ЧАЙ RIOBA ЗЕЛЕН",
+      "price_eur": 3.59,
+      "old_price_eur": null,
+      "image_url": "https://cdn.metro-group.com/bg/bg_pim_357497001001_01?format=jpg&quality=80&dpi=72",
+      "store": "Metro",
+      "db_sub_category": "Кафе и чай",
+      "_pazarko_store": "Metro"
+    },
+    {
       "product_name": "10-годишно бяло вино Tcherga 750мл",
       "price_eur": 11.07,
       "old_price_eur": null,
       "image_url": "https://api.bulmag.org/thumbnails/00b295cebda570e53792c8d0e93bde40.png",
+      "store": "BulMag",
+      "db_sub_category": "Вино и алкохол",
+      "_pazarko_store": "BulMag"
+    },
+    {
+      "product_name": "10-годишно сюрприз бренди Квит 500мл",
+      "price_eur": 19.9,
+      "old_price_eur": null,
+      "image_url": "https://api.bulmag.org/thumbnails/98aa5c36e8090c67fe74a45b4fbad712.jpg",
       "store": "BulMag",
       "db_sub_category": "Вино и алкохол",
       "_pazarko_store": "BulMag"
@@ -566,15 +575,6 @@
       "image_url": "https://api.bulmag.org/thumbnails/3b1ce3557eb4941854f07fc09bbb156f.png",
       "store": "BulMag",
       "db_sub_category": "Хляб и тестени изделия",
-      "_pazarko_store": "BulMag"
-    },
-    {
-      "product_name": "17-годишно бренди Енисели 0.7л",
-      "price_eur": 24.9,
-      "old_price_eur": null,
-      "image_url": "https://api.bulmag.org/thumbnails/5a85bc89427d5883b375d8940c90d5cd.jpeg",
-      "store": "BulMag",
-      "db_sub_category": "Вино и алкохол",
       "_pazarko_store": "BulMag"
     },
     {
@@ -605,6 +605,42 @@
       "_pazarko_store": "BulMag"
     },
     {
+      "product_name": "25 занимания за малчугани играем и учим",
+      "price_eur": 7.99,
+      "old_price_eur": null,
+      "image_url": "https://api.bulmag.org/thumbnails/6c8a9b28e4638e175fd26ec3f3b94cd5.png",
+      "store": "BulMag",
+      "db_sub_category": "Бебе, дете и играчки",
+      "_pazarko_store": "BulMag"
+    },
+    {
+      "product_name": "25 занимания за малчугани творим и растем",
+      "price_eur": 7.99,
+      "old_price_eur": null,
+      "image_url": "https://api.bulmag.org/thumbnails/87bcbba8cfcb9ad730d7371c12809548.png",
+      "store": "BulMag",
+      "db_sub_category": "Бебе, дете и играчки",
+      "_pazarko_store": "BulMag"
+    },
+    {
+      "product_name": "3/4 чорапи памук сив 35-38 happy foottopia",
+      "price_eur": 3.12,
+      "old_price_eur": 3.47,
+      "image_url": "https://api.bulmag.org/thumbnails/33bce4be7ddccfc86da3468badc7d85e.png",
+      "store": "BulMag",
+      "db_sub_category": "Дневна",
+      "_pazarko_store": "BulMag"
+    },
+    {
+      "product_name": "3/4 чорапи памук сив 39-42 happy foottopia",
+      "price_eur": 3.12,
+      "old_price_eur": 3.47,
+      "image_url": "https://api.bulmag.org/thumbnails/3bf9da80c49ed5c779e55ac4be6fdf87.png",
+      "store": "BulMag",
+      "db_sub_category": "Дневна",
+      "_pazarko_store": "BulMag"
+    },
+    {
       "product_name": "300 бамбукови шишчета 20 см",
       "price_eur": 2.09,
       "old_price_eur": 3.09,
@@ -614,12 +650,12 @@
       "_pazarko_store": "BulMag"
     },
     {
-      "product_name": "3D десерт вишна 110гр Vatsak",
-      "price_eur": 4.9,
+      "product_name": "365 образователни игри 4+",
+      "price_eur": 9.2,
       "old_price_eur": null,
-      "image_url": "https://api.bulmag.org/thumbnails/64aa88a5b05921e451615e9667e48953.png",
+      "image_url": "https://api.bulmag.org/thumbnails/f240f5cdbd5a66a79a55d6d6a5066b9b.png",
       "store": "BulMag",
-      "db_sub_category": "Снаксове и сладки изкушения",
+      "db_sub_category": "Бебе, дете и играчки",
       "_pazarko_store": "BulMag"
     },
     {
@@ -632,30 +668,12 @@
       "_pazarko_store": "BulMag"
     },
     {
-      "product_name": "3D десерт праскова 110гр Vatsak",
-      "price_eur": 4.9,
-      "old_price_eur": null,
-      "image_url": "https://api.bulmag.org/thumbnails/b5553bccb2bd39341abb6c5df3dcc9c9.png",
-      "store": "BulMag",
-      "db_sub_category": "Снаксове и сладки изкушения",
-      "_pazarko_store": "BulMag"
-    },
-    {
       "product_name": "3D десерт ябълка 110гр Vatsak",
       "price_eur": 4.9,
       "old_price_eur": null,
       "image_url": "https://api.bulmag.org/thumbnails/deb603841dae6d7c3afaf8d84821000e.png",
       "store": "BulMag",
       "db_sub_category": "Снаксове и сладки изкушения",
-      "_pazarko_store": "BulMag"
-    },
-    {
-      "product_name": "5-минутни приказки за лека нощ/пан/",
-      "price_eur": 8.64,
-      "old_price_eur": null,
-      "image_url": "https://api.bulmag.org/thumbnails/39f30a7bcbcfeabf82239c968a107ae4.png",
-      "store": "BulMag",
-      "db_sub_category": "Бебе, дете и играчки",
       "_pazarko_store": "BulMag"
     },
     {
@@ -692,24 +710,6 @@
       "image_url": "https://api.bulmag.org/thumbnails/3d656e18935ac92f50c8aa44aa390d8f.png",
       "store": "BulMag",
       "db_sub_category": "За домашните любимци",
-      "_pazarko_store": "BulMag"
-    },
-    {
-      "product_name": "Air Fryer подложка силик.на дупки кв.21см",
-      "price_eur": 3.09,
-      "old_price_eur": null,
-      "image_url": "https://api.bulmag.org/thumbnails/5ffd5e7e9b832b89dfb8e031c3548c7e.jpeg",
-      "store": "BulMag",
-      "db_sub_category": "Кухненски помощници",
-      "_pazarko_store": "BulMag"
-    },
-    {
-      "product_name": "Air Fryer подложка силик.на дупки кръг Ф20",
-      "price_eur": 1.49,
-      "old_price_eur": 3.09,
-      "image_url": "https://api.bulmag.org/thumbnails/186c44289e5b199f811cde9303b6ec47.jpeg",
-      "store": "BulMag",
-      "db_sub_category": "Кухненски помощници",
       "_pazarko_store": "BulMag"
     },
     {
