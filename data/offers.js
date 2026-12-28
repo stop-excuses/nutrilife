@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-28T12:54:17.310391Z",
+  "generated_at": "2026-12-28T17:31:22.572031Z",
   "store_last_scraped": {
     "Billa": "2026-12-25",
     "Dar": "2026-12-25",
@@ -9,9 +9,9 @@ const OFFERS_DATA = {
     "T-Market": "2026-12-28"
   },
   "unavailable_stores": [],
-  "content_hash": "0fc1c9f19efc72409177a10d58a2b5b6",
-  "total_offers": 3712,
-  "promo_offers": 1184,
+  "content_hash": "bef7cb74ea3292f1a6612156bbb6595d",
+  "total_offers": 3711,
+  "promo_offers": 1183,
   "assortment_offers": 2528,
   "stores": [
     "Billa",
@@ -10585,100 +10585,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 0.95,
-      "new_price_eur": 0.49,
-      "old_price": 1.95,
-      "old_price_eur": 1.0,
-      "discount_pct": 51,
-      "valid_from": "2026-12-11",
-      "valid_until": "2027-01-03",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 0.95,
-          "price_eur": 0.49,
-          "old_price": 1.95,
-          "old_price_eur": 1.0,
-          "discount_pct": 51,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 0.95,
-      "comparison_count": 1,
-      "product_id": "kaufland-портокали",
-      "name": "Портокали",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/09700003B_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 47,
-        "p": 0.9,
-        "f": 0.1,
-        "c": 12
-      },
-      "avg_price": 1.16,
-      "lowest_price": 0.65,
-      "lowest_price_date": "2026-12-21",
-      "price_history": [
-        [
-          "2026-04-14",
-          1.94,
-          2.99,
-          35
-        ],
-        [
-          "2026-10-05",
-          1.25,
-          1.59,
-          21
-        ],
-        [
-          "2026-11-16",
-          0.99,
-          1.95,
-          49
-        ],
-        [
-          "2026-11-30",
-          1.15,
-          1.95,
-          41
-        ],
-        [
-          "2026-12-21",
-          0.65,
-          1.95,
-          67
-        ],
-        [
-          "2026-12-28",
-          0.95,
-          1.95,
-          51
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "good"
     },
     {
       "store": "Kaufland",
