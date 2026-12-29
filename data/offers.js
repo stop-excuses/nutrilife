@@ -1,12 +1,12 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-28T23:09:29.889311Z",
+  "generated_at": "2026-12-29T00:08:08.366229Z",
   "store_last_scraped": {
     "Billa": "2026-12-25",
     "Dar": "2026-12-25",
     "Fantastico": "2026-12-25",
-    "Kaufland": "2026-12-28",
+    "Kaufland": "2026-12-29",
     "Lidl": "2026-12-27",
-    "T-Market": "2026-12-28"
+    "T-Market": "2026-12-29"
   },
   "unavailable_stores": [],
   "content_hash": "bef7cb74ea3292f1a6612156bbb6595d",
