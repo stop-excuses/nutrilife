@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T19:39:38.786311Z",
-  "total_products": 63777,
+  "generated_at": "2026-12-31T20:18:14.625627Z",
+  "total_products": 63794,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -75208,7 +75208,7 @@
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "billa-billa-тоалетна-хартия-3-пласта-16-бр-в-опаковка",
-      "last_seen": "2026-07-03",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-04-14",
       "price_history": [
         {
@@ -75218,11 +75218,19 @@
           "price_eur": 5.11,
           "old_price": 12.79,
           "discount_pct": 22
+        },
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 5.0,
+          "price_eur": 2.56,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 9.99,
-      "lowest_price_date": "2026-04-14",
-      "avg_price": 9.99
+      "lowest_price": 5.0,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 7.5
     },
     {
       "name": "РАКИЯ ТРОЯНСКА КАЙСИЕВА 700 МЛ",
@@ -597653,7 +597661,9 @@
       "is_bulk_worthy": true,
       "is_long_lasting": true,
       "health_score": 5,
-      "diet_tags": [],
+      "diet_tags": [
+        "budget"
+      ],
       "macros": {
         "kcal": 115,
         "p": 0.8,
@@ -597666,7 +597676,7 @@
       "is_good_fat": false,
       "image": "images/foods/olives.svg",
       "product_id": "billa-маслини-каламата-джъмбо-181-200-от-деликатесната-витрина-за-1-кг-1000g",
-      "last_seen": "2026-07-17",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -597676,11 +597686,19 @@
           "price_eur": 5.11,
           "old_price": 17.99,
           "discount_pct": 44
+        },
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 5.19,
+          "price_eur": 2.65,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 9.99,
-      "lowest_price_date": "2026-04-30",
-      "avg_price": 9.99
+      "lowest_price": 5.19,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 7.59
     },
     {
       "name": "Manchini Кафе капсули Jawhara Colombia 56 г С вкус на сладка лимонена киселинност с послевкус на карамел. Интензитет: 7/12. Вид - 100 % Арабика",
@@ -600203,7 +600221,7 @@
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "billa-elit-sweets-кеик-идеал-72-г-произход-българия-72g",
-      "last_seen": "2026-06-12",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -600213,11 +600231,19 @@
           "price_eur": 0.59,
           "old_price": 1.49,
           "discount_pct": 23
+        },
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 0.59,
+          "price_eur": 0.3,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 1.15,
-      "lowest_price_date": "2026-04-30",
-      "avg_price": 1.15
+      "lowest_price": 0.59,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 0.87
     },
     {
       "name": "Bionino Трапезна вода 1,3 л",
@@ -656533,7 +656559,7 @@
       "is_good_fat": false,
       "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/6ac95387-27de-486b-a6bd-9bade8470354.png",
       "product_id": "billa-dove-крем-сапун-90-г-90g",
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -737209,7 +737235,7 @@
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "billa-gibson-s-джин-pink-0-7-л-700g",
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-05-14",
       "price_history": [
         {
@@ -737227,11 +737253,19 @@
           "price_eur": 4.34,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 8.19,
+          "price_eur": 4.19,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 8.49,
-      "lowest_price_date": "2026-11-12",
-      "avg_price": 12.25
+      "lowest_price": 8.19,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 10.89
     },
     {
       "name": "Сега в Billa - Perfex Тоалетна хартия 3 пласта 32 + 16 бр. в опаковка Продукт, маркиран със синя звезда",
@@ -899606,7 +899640,7 @@
       "is_good_fat": true,
       "image": "images/foods/yogurt.svg",
       "product_id": "billa-саяна-кашкавалено-роле-от-деликатесната-витрина-за-1-кг-1000g",
-      "last_seen": "2026-09-11",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-06-04",
       "price_history": [
         {
@@ -899624,11 +899658,19 @@
           "price_eur": 4.19,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 8.18,
+          "price_eur": 4.18,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 8.19,
-      "lowest_price_date": "2026-09-10",
-      "avg_price": 12.11
+      "lowest_price": 8.18,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 10.8
     },
     {
       "name": "Супер цена - Lavazza Кафе на Зърна Suerte 1 кг",
@@ -901118,7 +901160,7 @@
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "billa-billa-кухненска-ролка-3-пласта-2-бр-в-опаковка",
-      "last_seen": "2026-11-20",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-06-04",
       "price_history": [
         {
@@ -901136,11 +901178,19 @@
           "price_eur": 0.56,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 0.34,
+          "price_eur": 0.17,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 1.09,
-      "lowest_price_date": "2026-09-03",
-      "avg_price": 1.54
+      "lowest_price": 0.34,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 1.14
     },
     {
       "name": "Милинка От Billa пекарна 90 г Произход - България Billa Ready",
@@ -2122676,7 +2122726,7 @@
       "is_good_fat": false,
       "image": "images/foods/oats.svg",
       "product_id": "billa-донът-с-шоколадов-пълнеж-или-с-ванилов-пълнеж-71-г-billa-ready-71g",
-      "last_seen": "2026-11-06",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-06-18",
       "price_history": [
         {
@@ -2153718,7 +2153768,7 @@
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "billa-само-с-billa-app-vivess-кърпа-за-почистване-на-баня-30x30-см",
-      "last_seen": "2026-06-26",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-06-25",
       "price_history": [
         {
@@ -2153728,11 +2153778,19 @@
           "price_eur": 1.55,
           "old_price": 3.99,
           "discount_pct": 24
+        },
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 0.24,
+          "price_eur": 0.12,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 3.03,
-      "lowest_price_date": "2026-06-25",
-      "avg_price": 3.03
+      "lowest_price": 0.24,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 1.63
     },
     {
       "name": "** ПАСТА ЗА ЗЪБИ COLGATE MAX FRESH GREEN TEA 75 МЛ",
@@ -2180178,7 +2180236,7 @@
       "is_good_fat": false,
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
       "product_id": "billa-само-с-billa-app-моята-природа-крем-за-ръце-75-мл-произход-българия-75g",
-      "last_seen": "2026-07-03",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-07-02",
       "price_history": [
         {
@@ -2180188,11 +2180246,19 @@
           "price_eur": 0.86,
           "old_price": 2.19,
           "discount_pct": 23
+        },
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 0.23,
+          "price_eur": 0.12,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 1.68,
-      "lowest_price_date": "2026-07-02",
-      "avg_price": 1.68
+      "lowest_price": 0.23,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 0.95
     },
     {
       "name": "Супер цена - Ариана бира 1,2 л Произход - България",
@@ -2224282,7 +2224348,7 @@
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "billa-fairy-препарат-за-съдове-900-мл-или-650-мл-1-бр-продукт-маркиран-със-синя-",
-      "last_seen": "2026-07-17",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-07-16",
       "price_history": [
         {
@@ -2224292,11 +2224358,19 @@
           "price_eur": 2.79,
           "old_price": 8.0,
           "discount_pct": 32
+        },
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 2.79,
+          "price_eur": 1.43,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 5.46,
-      "lowest_price_date": "2026-07-16",
-      "avg_price": 5.46
+      "lowest_price": 2.79,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 4.12
     },
     {
       "name": "Lacalut Aktiv Паста за зъби 75 мл или Четка за зъби 1 бр.",
@@ -2446446,7 +2446520,7 @@
       "avg_price": 5.4
     },
     {
-      "name": "Somat All In 1 Таблетки за съдомиялна 75 бр. в опаковка",
+      "name": "Somat All in 1 Таблетки за съдомиялна 75 бр. в опаковка",
       "store": "Billa",
       "emoji": "🧹",
       "category": "household",
@@ -2446466,7 +2446540,7 @@
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "billa-somat-all-in-1-таблетки-за-съдомиялна-75-бр-в-опаковка",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-10-08",
       "price_history": [
         {
@@ -2494982,7 +2495056,7 @@
       "is_good_fat": false,
       "image": "images/foods/olive-oil.svg",
       "product_id": "billa-обичам-слънчогледово-олио-1-л-до-5-бр-на-клиент-на-ден-1000g",
-      "last_seen": "2026-10-30",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -2494992,11 +2495066,19 @@
           "price_eur": 0.76,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 1.59,
+          "price_eur": 0.81,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.49,
       "lowest_price_date": "2026-10-29",
-      "avg_price": 1.49
+      "avg_price": 1.54
     },
     {
       "name": "Черни маслини от свежата витрина",
@@ -2533305,7 +2533387,7 @@
       "avg_price": 1.45
     },
     {
-      "name": "Lenor Омекотител 71 пранета или Парфюмни перли 140 г 1 опаковка 1 изпиране = 0,06 € / 71 пранета",
+      "name": "Lenor Омекотител 71 пранета или парфюмни перли 140 г 1 опаковка 1 изпиране = 0,06 € / 71 пранета",
       "store": "Billa",
       "emoji": "🧹",
       "category": "household",
@@ -2533325,7 +2533407,7 @@
       "is_good_fat": false,
       "image": "images/fallback-household.svg",
       "product_id": "billa-lenor-омекотител-71-пранета-или-парфюмни-перли-140-г-1-опаковка-1-изпира-4",
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-31",
       "first_seen": "2026-11-12",
       "price_history": [
         {
@@ -2653658,6 +2653740,670 @@
       "lowest_price": 7.99,
       "lowest_price_date": "2026-12-14",
       "avg_price": 9.32
+    },
+    {
+      "name": "Billa Риба тон в собствен сос 3 x 80 г или в слънчогледово олио 3 x 65 г 1 опаковка Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "3 x 80 г",
+      "weight_grams": 240,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 10,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "mediterranean",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 584,
+        "p": 21,
+        "f": 51,
+        "c": 20
+      },
+      "is_junk": false,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "image": "images/foods/tuna.svg",
+      "product_id": "billa-billa-риба-тон-в-собствен-сос-3-x-80-г-или-в-слънчогледово-олио-3-x-65-г-1",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 0.28,
+          "price_eur": 0.14,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 0.28,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 0.28
+    },
+    {
+      "name": "Сами М Панирани пилешки хапки филе замразени 1 кг",
+      "store": "Billa",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "1 кг",
+      "weight_grams": 1000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 9,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 165,
+        "p": 31,
+        "f": 3.6,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "billa-сами-м-панирани-пилешки-хапки-филе-замразени-1-кг-1000g",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 4.99
+    },
+    {
+      "name": "Кешбек оферта - Давидово Краве сирене От деликатесната витрина За 1 кг Кешбек в Billa Card - 0,50 €",
+      "store": "Billa",
+      "emoji": "🥛",
+      "category": "dairy",
+      "weight_raw": "1 кг",
+      "weight_grams": 1000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 7,
+      "diet_tags": [
+        "keto",
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/cheese.svg",
+      "product_id": "billa-кешбек-оферта-давидово-краве-сирене-от-деликатесната-витрина-за-1-кг-кешбе",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 6.49,
+          "price_eur": 3.32,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 6.49,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 6.49
+    },
+    {
+      "name": "Пескадо Груп Разбит салатен хайвер От деликатесната витрина За 1 кг Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": "1 кг",
+      "weight_grams": 1000,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 5,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 25,
+        "f": 18,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "billa-пескадо-груп-разбит-салатен-хаивер-от-деликатесната-витрина-за-1-кг-продук",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 5.69,
+          "price_eur": 2.91,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 5.69,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 5.69
+    },
+    {
+      "name": "Кешбек оферта - MсGold Хот дог хлебчета 4 x 65 г Произход - България  Кешбек в Billa Card - 0,10 €",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "4 x 65 г",
+      "weight_grams": 260,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-кешбек-оферта-mсgold-хот-дог-хлебчета-4-x-65-г-произход-българия-кешбек-в-",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 1.19,
+          "price_eur": 0.61,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.19,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 1.19
+    },
+    {
+      "name": "Bingo Омекотител 60 пранета 1 изпиране = 0,04 € / 60 пранета",
+      "store": "Billa",
+      "emoji": "🧹",
+      "category": "household",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/fallback-household.svg",
+      "product_id": "billa-bingo-омекотител-60-пранета-1-изпиране-0-04-60-пранета",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.29,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 2.29
+    },
+    {
+      "name": "Coccolino Омекотител 74 пранета, 1 изпиране = 0,06 € / 74 пранета",
+      "store": "Billa",
+      "emoji": "🧹",
+      "category": "household",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/fallback-household.svg",
+      "product_id": "billa-coccolino-омекотител-74-пранета-1-изпиране-0-06-74-пранета-3",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 4.45,
+          "price_eur": 2.28,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 4.45,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 4.45
+    },
+    {
+      "name": "Царска туршия От деликатесната витрина За 1 кг Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "1 кг",
+      "weight_grams": 1000,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-царска-туршия-от-деликатесната-витрина-за-1-кг-продукт-маркиран-със-синя-з",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 4.59,
+          "price_eur": 2.35,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 4.59,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 4.59
+    },
+    {
+      "name": "Billa Premium Тигрови скариди бланширани замразени 450 г Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "450 г",
+      "weight_grams": 450,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-billa-premium-тигрови-скариди-бланширани-замразени-450-г-продукт-маркиран-",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 6.99,
+          "price_eur": 3.57,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 6.99,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 6.99
+    },
+    {
+      "name": "LED лампа от солен кристал 1 бр. Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-led-лампа-от-солен-кристал-1-бр-продукт-маркиран-със-синя-звезда",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 8.99,
+          "price_eur": 4.6,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 8.99,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 8.99
+    },
+    {
+      "name": "Perwoll Гел за пране 60 пранета, 1 изпиране = 0,22 € / 60 пранета",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-perwoll-гел-за-пране-60-пранета-1-изпиране-0-22-60-пранета-2",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 12.99,
+          "price_eur": 6.64,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 12.99,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 12.99
+    },
+    {
+      "name": "Електронен кантар 1 бр. Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-електронен-кантар-1-бр-продукт-маркиран-със-синя-звезда",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 13.99,
+          "price_eur": 7.15,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 13.99,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 13.99
+    },
+    {
+      "name": "Beurer Апарат за измерване на кръвно налягане 1 бр. Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-beurer-апарат-за-измерване-на-кръвно-налягане-1-бр-продукт-маркиран-със-си",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 16.99,
+          "price_eur": 8.69,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 16.99,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 16.99
+    },
+    {
+      "name": "Beurer Инфрачервена лампа 1 бр. Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-beurer-инфрачервена-лампа-1-бр-продукт-маркиран-със-синя-звезда",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 16.99,
+          "price_eur": 8.69,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 16.99,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 16.99
+    },
+    {
+      "name": "Beurer Апарат за измерване на кръвно налягане за китка 1 бр. Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-beurer-апарат-за-измерване-на-кръвно-налягане-за-китка-1-бр-продукт-маркир",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 18.99,
+          "price_eur": 9.71,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 18.99,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 18.99
+    },
+    {
+      "name": "Finish Таблетки за съдомиялна Quantum All in 1 100 бр.или Ultimate 80 бр. 1 опаковка",
+      "store": "Billa",
+      "emoji": "🧹",
+      "category": "household",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "1-2г",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/fallback-household.svg",
+      "product_id": "billa-finish-таблетки-за-съдомиялна-quantum-all-in-1-100-бр-или-ultimate-80-бр-4",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 19.93,
+          "price_eur": 10.19,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 19.93,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 19.93
+    },
+    {
+      "name": "Звезден проектор - астронавт, включено дистанционно управление, таймер с две функции за 45 или 90 мин 1 бр. Продукт, маркиран със синя звезда",
+      "store": "Billa",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/200px-No-Image-Placeholder.svg.png",
+      "product_id": "billa-звезден-проектор-астронавт-включено-дистанционно-управление-таимер-с-две-ф",
+      "last_seen": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "store": "Billa",
+          "price": 21.99,
+          "price_eur": 11.24,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 21.99,
+      "lowest_price_date": "2026-12-31",
+      "avg_price": 21.99
     }
   ]
 }
