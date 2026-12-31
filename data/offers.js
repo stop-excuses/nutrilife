@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-31T11:43:26.775970Z",
+  "generated_at": "2026-12-31T13:33:23.039878Z",
   "store_last_scraped": {
     "Billa": "2026-12-31",
     "Dar": "2026-12-31",
@@ -9,10 +9,10 @@ const OFFERS_DATA = {
     "T-Market": "2026-12-29"
   },
   "unavailable_stores": [],
-  "content_hash": "4ae57e9644287dc374e0f49ee53f08c8",
-  "total_offers": 3781,
-  "promo_offers": 1138,
-  "assortment_offers": 2643,
+  "content_hash": "a8336e32ad6012f4e990993d4d005d97",
+  "total_offers": 3778,
+  "promo_offers": 1137,
+  "assortment_offers": 2641,
   "stores": [
     "Billa",
     "Dar",
@@ -42058,112 +42058,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 11,
-      "price_signal": "wait"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 2.99,
-      "new_price_eur": 1.53,
-      "old_price": 4.75,
-      "old_price_eur": 2.43,
-      "discount_pct": 37,
-      "valid_from": "2026-12-11",
-      "valid_until": "2027-01-03",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": 4.75,
-          "old_price_eur": 2.43,
-          "discount_pct": 37,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 2.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-розови-домати",
-      "name": "Розови домати",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/AdobeStock_482676327?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 18,
-        "p": 0.9,
-        "f": 0.2,
-        "c": 3.9
-      },
-      "avg_price": 2.74,
-      "lowest_price": 1.29,
-      "lowest_price_date": "2026-09-07",
-      "price_history": [
-        [
-          "2026-08-03",
-          2.52,
-          5.85,
-          57
-        ],
-        [
-          "2026-09-07",
-          1.29,
-          1.99,
-          35
-        ],
-        [
-          "2026-09-28",
-          1.39,
-          2.39,
-          42
-        ],
-        [
-          "2026-10-19",
-          1.63,
-          3.05,
-          47
-        ],
-        [
-          "2026-11-09",
-          1.89,
-          1.99,
-          5
-        ],
-        [
-          "2026-11-19",
-          1.95,
-          3.05,
-          36
-        ],
-        [
-          "2026-12-16",
-          1.99,
-          3.79,
-          47
-        ],
-        [
-          "2026-12-28",
-          2.99,
-          4.75,
-          37
-        ]
-      ],
-      "price_seen_count": 13,
       "price_signal": "wait"
     },
     {
@@ -252575,105 +252469,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 7.59,
-      "new_price_eur": 3.88,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-12-11",
-      "valid_until": "2027-01-03",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 7.59,
-          "price_eur": 3.88,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 7.59,
-      "comparison_count": 1,
-      "product_id": "kaufland-орхидея-фаленопсис-ø12-см",
-      "name": "Орхидея Фаленопсис Ø12 см",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/09902123G_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 12.74,
-      "lowest_price": 7.59,
-      "lowest_price_date": "2026-12-15",
-      "price_history": [
-        [
-          "2026-06-30",
-          17.19,
-          21.49,
-          20
-        ],
-        [
-          "2026-07-06",
-          13.67,
-          null,
-          null
-        ],
-        [
-          "2026-07-28",
-          14.98,
-          null,
-          null
-        ],
-        [
-          "2026-08-25",
-          7.66,
-          null,
-          null
-        ],
-        [
-          "2026-12-01",
-          9.99,
-          null,
-          null
-        ],
-        [
-          "2026-12-15",
-          7.59,
-          null,
-          null
-        ],
-        [
-          "2026-12-22",
-          9.99,
-          null,
-          null
-        ],
-        [
-          "2026-12-29",
-          7.59,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 11,
-      "price_signal": "buy"
-    },
-    {
       "store": "Fantastico",
       "address": null,
       "new_price": 7.59,
@@ -260631,69 +260426,6 @@ const OFFERS_DATA = {
         ],
         [
           "2026-12-28",
-          8.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 8.99,
-      "new_price_eur": 4.6,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": "2026-12-11",
-      "valid_until": "2027-01-03",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 8.99,
-          "price_eur": 4.6,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 8.99,
-      "comparison_count": 1,
-      "product_id": "kaufland-букет-цветен-микс-50-см",
-      "name": "Букет Цветен микс 50 см",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00106391D_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 11.33,
-      "lowest_price": 8.99,
-      "lowest_price_date": "2026-12-29",
-      "price_history": [
-        [
-          "2026-05-26",
-          13.67,
-          null,
-          null
-        ],
-        [
-          "2026-12-29",
           8.99,
           null,
           null
